@@ -1,0 +1,222 @@
+[range-parser] round 1: liftx4
+[range-parser] round 2: recordx3, intentx1
+[range-parser] round 3: print_dynx1, typex2, recordx1
+[range-parser] round 4: intentx3, print_dynx1
+[range-parser] round 5: typex2, print_dynx2
+[range-parser] round 6: polishx1
+[range-parser] round 7: replay_typedx1
+[range-parser] round 8: skip_provex1, assemblex1
+[range-parser] round 9: replay_dynx1, buildx1
+[range-parser] round 10: replay_dynx3, choosex1
+[range-parser] round 11: choosex3, gatex1
+[range-parser] round 12: gatex3
+[range-parser] round 13: reportx1
+range-parser explore8 wall 5.7 node_cost 1.79 lib_cost 5.11 gate 0
+[ngeohash] round 1: liftx15
+[ngeohash] round 2: recordx12, intentx3
+[ngeohash] round 3: print_dynx3, intentx9, recordx3
+[ngeohash] round 4: typex10, print_dynx4, intentx1
+[ngeohash] round 5: intentx2, polishx1, print_dynx6, typex5, skip_print_dynx1
+[ngeohash] round 6: flag_bugx2, skip_print_dynx1, polishx3, skip_provex1
+[ngeohash] round 7: replay_typedx4, polishx1
+[ngeohash] round 8: skip_provex2, provex2, replay_typedx1
+[ngeohash] round 9: assemblex1
+[ngeohash] round 10: buildx1
+[ngeohash] round 11: replay_dynx11, choosex2, skip_replay_dynx2
+[ngeohash] round 12: assemblex1
+[ngeohash] round 13: buildx1
+[ngeohash] round 14: choosex13, gatex2
+[ngeohash] round 15: gatex13
+[ngeohash] round 16: reportx1
+ngeohash explore8 wall 18.8 node_cost 57.0 lib_cost 17.56 gate 8
+[jsonpointer] round 1: liftx7
+[jsonpointer] round 2: recordx6, intentx1
+[jsonpointer] round 3: typex2, intentx4, recordx1
+[jsonpointer] round 4: intentx2, typex4, print_dynx1
+[jsonpointer] round 5: print_dynx6, typex1
+[jsonpointer] round 6: flag_bugx1, assemblex1
+[jsonpointer] round 7: buildx1
+[jsonpointer] round 8: replay_dynx7
+[jsonpointer] round 9: choosex7
+[jsonpointer] round 10: gatex7
+[jsonpointer] round 11: reportx1
+jsonpointer explore8 wall 3.6 node_cost 1.67 lib_cost 2.99 gate 5
+[leb128] round 1: liftx10
+[leb128] round 2: recordx9, intentx1
+[leb128] round 3: intentx7, recordx1, typex2
+[leb128] round 4: typex6, print_dynx2, intentx2
+[leb128] round 5: print_dynx7, typex2, flag_bugx1
+[leb128] round 6: skip_flag_bugx1, print_dynx1
+[leb128] round 7: assemblex1
+[leb128] round 8: buildx1
+[leb128] round 9: choosex10
+[leb128] round 10: gatex10
+[leb128] round 11: reportx1
+leb128 explore8 wall 1.7 node_cost 0.45 lib_cost 1.27 gate 0
+[parse-link-header] round 1: liftx6
+[parse-link-header] round 2: recordx6
+[parse-link-header] round 3: typex2, intentx4
+[parse-link-header] round 4: intentx1, typex2, print_dynx3
+[parse-link-header] round 5: print_dynx2, intentx1, typex2, skip_print_dynx1
+[parse-link-header] round 6: polishx1
+[parse-link-header] round 7: replay_typedx1
+[parse-link-header] round 8: provex1, assemblex1
+[parse-link-header] round 9: buildx1
+[parse-link-header] round 10: replay_dynx2, choosex4
+[parse-link-header] round 11: choosex2, gatex4
+[parse-link-header] round 12: gatex2
+[parse-link-header] round 13: reportx1
+parse-link-header explore8 wall 3.3 node_cost 3.19 lib_cost 2.7 gate 2
+[querystringify] round 1: liftx4
+[querystringify] round 2: intentx1, recordx3
+[querystringify] round 3: recordx1, print_dynx1, intentx2
+[querystringify] round 4: typex1, intentx1, print_dynx2
+[querystringify] round 5: print_dynx1, typex3
+[querystringify] round 6: assemblex1
+[querystringify] round 7: buildx1
+[querystringify] round 8: replay_dynx4
+[querystringify] round 9: assemblex1
+[querystringify] round 10: buildx1
+[querystringify] round 11: choosex4
+[querystringify] round 12: gatex4
+[querystringify] round 13: reportx1
+querystringify explore8 wall 5.6 node_cost 3.99 lib_cost 5.14 gate 1
+[shell-quote] round 1: liftx8
+[shell-quote] round 2: recordx7, intentx1
+[shell-quote] round 3: typex2, intentx5, recordx1
+[shell-quote] round 4: print_dynx2, typex6
+[shell-quote] round 5: intentx2, print_dynx6
+[shell-quote] round 6: assemblex1
+[shell-quote] round 7: buildx1
+[shell-quote] round 8: replay_dynx8
+[shell-quote] round 9: assemblex1
+[shell-quote] round 10: buildx1
+[shell-quote] round 11: choosex8
+[shell-quote] round 12: gatex8
+[shell-quote] round 13: reportx1
+shell-quote explore8 wall 12.2 node_cost 7.93 lib_cost 11.52 gate 3
+[strip-json-comments] round 1: liftx4
+[strip-json-comments] round 2: recordx3, intentx1
+[strip-json-comments] round 3: intentx2, print_dynx1, recordx1
+[strip-json-comments] round 4: typex2, print_dynx1, intentx1
+[strip-json-comments] round 5: print_dynx2, typex2
+[strip-json-comments] round 6: polishx1
+[strip-json-comments] round 7: replay_typedx1
+[strip-json-comments] round 8: skip_provex1, assemblex1
+[strip-json-comments] round 9: skip_replay_dynx1, buildx1
+[strip-json-comments] round 10: choosex1, replay_dynx3
+[strip-json-comments] round 11: gatex1, choosex3
+[strip-json-comments] round 12: gatex3
+[strip-json-comments] round 13: reportx1
+strip-json-comments explore8 wall 5.2 node_cost 1.72 lib_cost 4.6 gate 2
+[range-parser] round 1: liftx4
+[range-parser] round 2: recordx4
+[range-parser] round 3: intentx3, typex1
+[range-parser] round 4: typex2, polishx1, print_dynx1
+[range-parser] round 5: print_dynx2, intentx1, typex1
+[range-parser] round 6: skip_print_dynx1
+[range-parser] round 7: replay_typedx1
+[range-parser] round 8: skip_provex1, assemblex1
+[range-parser] round 9: buildx1
+[range-parser] round 10: replay_dynx3, choosex1
+[range-parser] round 11: choosex3, gatex1
+[range-parser] round 12: gatex3
+[range-parser] round 13: reportx1
+range-parser explore9 wall 5.8 node_cost 1.66 lib_cost 5.13 gate 0
+[ngeohash] round 1: liftx15
+[ngeohash] round 2: intentx5, recordx10
+[ngeohash] round 3: recordx5, intentx8, typex2
+[ngeohash] round 4: flag_bugx1, print_dynx2, typex10, intentx2
+[ngeohash] round 5: typex3, print_dynx10, flag_bugx1, skip_print_dynx1
+[ngeohash] round 6: print_dynx2, polishx4, skip_provex1
+[ngeohash] round 7: replay_typedx3, skip_provex1, polishx1
+[ngeohash] round 8: provex2, skip_provex1, replay_typedx2
+[ngeohash] round 9: assemblex1
+[ngeohash] round 10: skip_replay_dynx1, buildx1
+[ngeohash] round 11: replay_dynx12, skip_replay_dynx1, choosex2
+[ngeohash] round 12: assemblex1
+[ngeohash] round 13: buildx1
+[ngeohash] round 14: choosex13, gatex2
+[ngeohash] round 15: gatex13
+[ngeohash] round 16: reportx1
+ngeohash explore9 wall 19.6 node_cost 41.28 lib_cost 18.34 gate 8
+[jsonpointer] round 1: liftx7
+[jsonpointer] round 2: recordx6, intentx1
+[jsonpointer] round 3: intentx6, recordx1
+[jsonpointer] round 4: typex3, print_dynx4
+[jsonpointer] round 5: print_dynx2, typex4, skip_flag_bugx1
+[jsonpointer] round 6: print_dynx1
+[jsonpointer] round 7: assemblex1
+[jsonpointer] round 8: buildx1
+[jsonpointer] round 9: replay_dynx7
+[jsonpointer] round 10: choosex7
+[jsonpointer] round 11: gatex7
+[jsonpointer] round 12: reportx1
+jsonpointer explore9 wall 3.7 node_cost 1.68 lib_cost 3.11 gate 5
+[leb128] round 1: liftx10
+[leb128] round 2: intentx3, recordx7
+[leb128] round 3: recordx3, intentx6, typex1
+[leb128] round 4: print_dynx3, typex6, intentx1
+[leb128] round 5: typex3, print_dynx7
+[leb128] round 6: skip_flag_bugx1, flag_bugx1, assemblex1
+[leb128] round 7: buildx1
+[leb128] round 8: choosex10
+[leb128] round 9: gatex10
+[leb128] round 10: reportx1
+leb128 explore9 wall 1.6 node_cost 0.42 lib_cost 1.17 gate 0
+[parse-link-header] round 1: liftx6
+[parse-link-header] round 2: recordx4, intentx2
+[parse-link-header] round 3: print_dynx1, recordx2, typex1, intentx2
+[parse-link-header] round 4: intentx2, typex3, print_dynx1
+[parse-link-header] round 5: typex2, print_dynx3, skip_print_dynx1
+[parse-link-header] round 6: polishx1
+[parse-link-header] round 7: replay_typedx1
+[parse-link-header] round 8: skip_provex1, assemblex1
+[parse-link-header] round 9: buildx1
+[parse-link-header] round 10: replay_dynx2, choosex4
+[parse-link-header] round 11: choosex2, gatex4
+[parse-link-header] round 12: gatex2
+[parse-link-header] round 13: reportx1
+parse-link-header explore9 wall 3.3 node_cost 1.58 lib_cost 2.72 gate 2
+[querystringify] round 1: liftx4
+[querystringify] round 2: recordx2, intentx2
+[querystringify] round 3: intentx2, recordx2
+[querystringify] round 4: typex3, print_dynx1
+[querystringify] round 5: print_dynx3, typex1
+[querystringify] round 6: assemblex1
+[querystringify] round 7: buildx1
+[querystringify] round 8: replay_dynx4
+[querystringify] round 9: assemblex1
+[querystringify] round 10: buildx1
+[querystringify] round 11: choosex4
+[querystringify] round 12: gatex4
+[querystringify] round 13: reportx1
+querystringify explore9 wall 5.8 node_cost 4.02 lib_cost 5.34 gate 1
+[shell-quote] round 1: liftx8
+[shell-quote] round 2: recordx8
+[shell-quote] round 3: typex1, print_dynx2, intentx5
+[shell-quote] round 4: print_dynx2, intentx2, typex4
+[shell-quote] round 5: intentx1, typex3, print_dynx4
+[shell-quote] round 6: assemblex1
+[shell-quote] round 7: buildx1
+[shell-quote] round 8: replay_dynx8
+[shell-quote] round 9: assemblex1
+[shell-quote] round 10: buildx1
+[shell-quote] round 11: choosex8
+[shell-quote] round 12: gatex8
+[shell-quote] round 13: reportx1
+shell-quote explore9 wall 12.0 node_cost 7.92 lib_cost 11.36 gate 3
+[strip-json-comments] round 1: liftx4
+[strip-json-comments] round 2: intentx1, recordx3
+[strip-json-comments] round 3: recordx1, print_dynx1, intentx2
+[strip-json-comments] round 4: print_dynx1, typex3
+[strip-json-comments] round 5: typex1, intentx1, print_dynx2
+[strip-json-comments] round 6: polishx1
+[strip-json-comments] round 7: replay_typedx1
+[strip-json-comments] round 8: provex1, assemblex1
+[strip-json-comments] round 9: buildx1
+[strip-json-comments] round 10: replay_dynx4
+[strip-json-comments] round 11: choosex4
+[strip-json-comments] round 12: gatex4
+[strip-json-comments] round 13: reportx1
+strip-json-comments explore9 wall 5.2 node_cost 4.08 lib_cost 4.59 gate 2

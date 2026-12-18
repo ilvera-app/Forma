@@ -1,0 +1,110 @@
+total 181 typed-pass 39 (library calls fully covered: 26, clippy clean: 20)
+baseline 21 still pass: 21; baseline lost: 
+NEW (not in baseline): word-wrap/trimEnd, word-wrap/identity, compare-versions/forceType, content-type/isTypeValid, content-type/isTokenValid, content-type/isTokenCode, content-type/parameterValue, content-type/unescapeQuotedPairs, parse-link-header/checkHeader, jsesc/isString, jsesc/isNumber, ngeohash/encode_int, suncalc/deltaT, suncalc/toDaysTT, percentile/lessThanZeroError, percentile/greaterThanHundredError, percentile/nanError, percentile/getPsValue
+
+key | params -> ret | throws | n | lib covered | clippy
+word-wrap/trimEnd | (str) -> str | plain | 240/240 dist=125 | 40/40 | clean
+word-wrap/identity | (str) -> str | plain | 240/240 dist=141 | 40/40 | clean
+compare-versions/isWildcard | (str) -> bool | plain | 221/221 dist=2 | 21/40 | clean
+compare-versions/forceType | (str, str) -> Vec<str> | plain | 210/210 dist=205 | 10/40 | error: this `if` has identical blocks
+content-type/isTypeValid | (str, Option<num>, Option<num>) -> bool | plain | 204/204 dist=2 | 4/4 | error: this expression creates a reference which is immediately dereferenced by the compiler
+content-type/isTokenValid | (str, Option<num>, Option<num>) -> bool | plain | 204/204 dist=2 | 4/4 | error: this expression creates a reference which is immediately dereferenced by the compiler
+content-type/isTokenCode | (num) -> bool | plain | 240/240 dist=2 | 40/40 | clean
+content-type/parameterValue | (str) -> str | Result | 203/203 dist=85 | 3/3 | clean
+content-type/unescapeQuotedPairs | (str, num, num) -> str | plain | 184/184 dist=37 | 0/0 | clean
+range-parser/parsePos | (str, num, num) -> num | plain | 186/186 dist=2 | 0/0 | error: manual `!RangeInclusive::contains` implementation
+parse-link-header/checkHeader | (str) -> bool | Result | 240/240 dist=2 | 40/40 | error: this boolean expression can be simplified
+tinyduration/r | (str, str) -> str | plain | 207/207 dist=204 | 7/7 | clean
+fast-diff/diff_commonPrefix | (str, str) -> num | plain | 211/211 dist=3 | 11/40 | error: this boolean expression can be simplified
+fast-diff/diff_commonSuffix | (str, str) -> num | plain | 240/240 dist=3 | 40/40 | error: this boolean expression can be simplified
+fast-diff/is_surrogate_pair_start | (num) -> bool | plain | 231/231 dist=2 | 31/31 | error: manual `RangeInclusive::contains` implementation
+fast-diff/is_surrogate_pair_end | (num) -> bool | plain | 240/240 dist=2 | 40/40 | error: manual `RangeInclusive::contains` implementation
+fast-diff/starts_with_pair_end | (str) -> bool | plain | 220/220 dist=2 | 20/30 | error: manual `RangeInclusive::contains` implementation
+fast-diff/ends_with_pair_start | (str) -> bool | plain | 222/222 dist=2 | 22/40 | error: manual `RangeInclusive::contains` implementation
+strip-json-comments/stripWithoutWhitespace | () -> str | plain | 200/200 dist=1 | 0/0 | clean
+jsesc/fourHexEscape | (str) -> str | plain | 204/204 dist=145 | 4/4 | error: useless use of `vec!`
+jsesc/isString | (str) -> bool | plain | 213/213 dist=1 | 13/40 | clean
+jsesc/isNumber | (num) -> bool | plain | 225/225 dist=1 | 25/40 | clean
+color-diff/degrees | (num) -> num | plain | 240/240 dist=168 | 40/40 | clean
+color-diff/radians | (num) -> num | plain | 240/240 dist=169 | 40/40 | clean
+color-diff/dhpF | (num, num, num, num) -> num | Result | 240/240 dist=207 | 40/40 | error: unneeded `return` statement
+color-diff/aHpF | (num, num, num, num) -> num | Result | 240/240 dist=219 | 40/40 | error: unneeded `return` statement
+markdown-table/defaultStringLength | (str) -> num | plain | 240/240 dist=15 | 40/40 | clean
+ngeohash/encode_int | (num, num, num) -> num | plain | 207/207 dist=117 | 20/40 | error: manual implementation of an assign operation
+ngeohash/ensure_valid_lon | (num) -> num | plain | 240/240 dist=143 | 40/40 | clean
+ngeohash/ensure_valid_lat | (num) -> num | plain | 240/240 dist=65 | 40/40 | clean
+suncalc/deltaT | (num) -> num | plain | 221/221 dist=162 | 21/40 | clean
+suncalc/toDaysTT | (num) -> num | plain | 240/240 dist=188 | 40/40 | clean
+suncalc/siderealTime | (num, num) -> num | plain | 240/240 dist=215 | 40/40 | clean
+suncalc/observerAngle | (num) -> num | plain | 223/223 dist=121 | 23/40 | clean
+suncalc/wrapPi | (num) -> num | plain | 240/240 dist=185 | 40/40 | error: unnecessary parentheses
+percentile/lessThanZeroError | (num) -> str | plain | 240/240 dist=144 | 40/40 | error: useless use of `vec!`
+percentile/greaterThanHundredError | (str) -> str | plain | 200/200 dist=93 | 0/40 | error: useless use of `vec!`
+percentile/nanError | (str) -> str | plain | 234/234 dist=115 | 34/40 | error: useless use of `vec!`
+percentile/getPsValue | (num, str) -> Option<str> | plain | 200/200 dist=29 | 0/20 | clean
+
+Partial lib coverage:
+compare-versions/isWildcard 21/40
+compare-versions/forceType 10/40
+fast-diff/diff_commonPrefix 11/40
+fast-diff/starts_with_pair_end 20/30
+fast-diff/ends_with_pair_start 22/40
+jsesc/isString 13/40
+jsesc/isNumber 25/40
+ngeohash/encode_int 20/40
+suncalc/deltaT 21/40
+suncalc/observerAngle 23/40
+percentile/greaterThanHundredError 0/40
+percentile/nanError 34/40
+percentile/getPsValue 0/20
+
+Blockers:
+18  expression new
+13  expression regex
+10  method valueOf undetermined
+8  Math.pow (libm / fdlibm last-bit risk)
+7  Math.sin (libm / fdlibm last-bit risk)
+6  expression fn
+6  type not determined
+5  recursive type
+4  function used as a value
+4  statement try
+4  .length undetermined
+4  type clash str vs Vec<str>
+3  nested function (closure)
+3  statement forin
+3  binary in
+2  destructuring declaration parr
+2  string method toLowerCase
+2  method toString undetermined
+2  index of Option<?>
+2  type clash num vs str
+2  method concat
+2  call of a local value
+2  type clash bool vs str
+2  type clash str vs Option<num>
+2  module value Array not a printable constant
+1  type clash str vs num
+1  call of unknown function compareVersions
+1  rustc rejected: error[EN]: can't compare `&fN` wit
+1  module value Object not a printable constant
+1  expression opt-chain
+1  string method replace
+1  .length of num
+1  rustc rejected: error: denote infinite loops with 
+1  number expected, found str
+1  call of unknown function Boolean
+1  destructuring default
+1  method exec
+1  module value String not a printable constant
+1  method toString
+1  module value Buffer not a printable constant
+1  Math.atanN (libm / fdlibm last-bit risk)
+1  method codePointAt undetermined
+1  statement switch
+1  Math.tan (libm / fdlibm last-bit risk)
+1  module value Error not a printable constant
+1  module value Date not a printable constant
+1  module value RegExp not a printable constant
+1  type clash {isBuffer:?} vs bool
+1  void

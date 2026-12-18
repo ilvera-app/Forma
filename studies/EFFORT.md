@@ -1,0 +1,9 @@
+# Avoid unsupported extra work
+
+15 December 2026 · A selection rule for new code · [Full agreement still required](../PLAN.md)
+
+One smoke test concerned an unknown function from a test module. The examples admitted both a multiplication and a construction that built a list and summed it. The latter fails on negative input and can allocate in proportion to an argument. Neither counterfactual is a specification. It is reasonable to prefer an equally supported shorter expression that has lower worst-case work and accepts a wider input range.
+
+For an already checked new function, compare materialized sequences, passes and expression size. Retain the source-backed prior if there is one. Require the exact same input roles, no additional constants, no loss of measured input coverage, no weaker explicit method preference and a strict decrease in unneeded allocation. Preserve an explicit override and record any distinguishing question without making up an answer. These are transparent engineering preferences. They do not prove which program was requested, or establish that a scalar expression is cheap on every machine.
+
+Before selecting the policy use the 119 earlier development problems and a controlled set of arithmetic and collection descriptions. Score an earlier hidden response that was never given to the proposal. Keep every changed decision and count newly wrong and newly correct. Separately measure computation on admitted pairs. For scaled experiments observe outputs and effort, with no manufactured output target. Keep the same checkpoint and intervention budget. If the policy helps in controlled cases without lowering the aggregate development count, include the advice in the next prototype. Retain the option of disabling it for comparisons. The external practice cohort stays sealed until these choices are fixed.

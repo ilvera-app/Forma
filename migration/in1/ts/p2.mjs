@@ -1,0 +1,13 @@
+import {createRequire} from 'module';
+process.env.NODE_PATH=(process.env.FORMA_MIGRATION_ROOT + '/rb1/deps/node_modules');
+const R=createRequire((process.env.FORMA_MIGRATION_ROOT + '/rb1/deps/node_modules/x.js'));
+const B=(process.env.FORMA_MIGRATION_ROOT + '/rb1/repos/');
+const td=await import('file:///'+B+'tinyduration/package/dist/index.js');
+console.log(td.serialize({}), td.serialize({years:1,negative:true}), td.parse('PT0S'), td.parse('P1.5Y',{}) );
+const ct=await import('file:///'+B+'content-type/package/dist/index.js');
+console.log(JSON.stringify(ct.parse('text/html; charset=utf-8; a="b\\"c"')), ct.format({type:'a/b',parameters:{x:'y z'}}));
+const cv=R(B+'compare-versions/package/lib/umd/index.js'); console.log(cv.compareVersions('1.2.3','1.2.4'),cv.satisfies('1.2.3','^1.0.0'),cv.validate('1.2'));
+const k=R(B+'kind-of/package/index.js'); console.log(k(1n),k(new Map),k(Symbol()),k(new Uint8Array(1)));
+const pl=R(B+'parse-link-header/package/index.js'); console.log(JSON.stringify(pl('<http://a/b?page=2>; rel="next", <http://a/b?page=1>; rel="prev"; title="x"')));
+const sh=R(B+'shell-quote/package/index.js'); console.log(sh.quote(['a b',"it's",'']), JSON.stringify(sh.parse('a "b c" $X',{X:'1'})));
+const cd=R(B+'color-diff/package/index.cjs'); const l=cd.rgb_to_lab({R:255,G:0,B:0}); console.log(l, cd.diff(l,cd.rgb_to_lab({R:0,G:0,B:0})));

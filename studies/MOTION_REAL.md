@@ -1,0 +1,11 @@
+# Which observed programs can this state model actually learn?
+
+15 December 2026 · [Discrete comparison](MOTION_TRIAL.md)
+
+Take every eligible one-list-to-integer routine in the 414 fit and 119 development [MBPP](https://github.com/google-research/google-research/tree/master/mbpp) tasks and both clean [project snapshots](WORKSHOP.md). Select by signatures and the types of their examples before scoring. Preserve broken, unsupported and ill-defined cases. Record whether each named function agrees with every observed example before any learning. Separately test Python library computations, choices that are deliberately nonlinear in state and misleading cases that depart from an observable pattern after a delay. Keep results separate. The working programs are a diagnostic with previous exposure. The new inquiry mechanism receives only the integer answers to current calls. Check via exact execution inside the same disposable guest for all outside code.
+
+Use at most 256 experiments with integer sequences, in addition to the initial examples. For admission replay the public observations in a different execution and collect 16 further challenges with lengths 13 through 28. No execution trace, AST, identifier or additional call may identify the objective to the learner. Report queries used including repeat calls. A disagreement or missing execution stops admission. A constant observation supplies no evidence of an internal change. The relation is empirical unless an independent proof supports a stronger claim.
+
+Only after recording the proposals, compare 32 independently generated sequences of length 30 to 61. Use small signed inputs to expose new regimes and include strictly positive sequences. Outside-domain calls can fail on the original. Count successful integer observations, eligible trials and missing reference observations separately. Require all eligible trials for an agreement, at least 8. Also report success on the full 32. No claim is made that arbitrary probes comply with real project preconditions.
+
+Check the full CLI route through a warehouse fixture, including the case of one existing testable definition and an explicit new function. Record warm, fresh, restored, wrong person and changed result. Probe a new context and recheck all facts independently. The [original comparison](MOTION_TRIAL.md) stays frozen.

@@ -1,0 +1,845 @@
+{
+ "shell-quote/parse.js::matchAll": {
+  "id": "shell-quote/parse.js::matchAll",
+  "lib": "shell-quote",
+  "kind": "fn",
+  "fn": "parse.js::matchAll",
+  "file": "parse.js",
+  "name": "matchAll",
+  "module": "parse",
+  "lifted": "ok",
+  "rec_n": 797,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "method exec"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "match_all",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_shell_quote",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 769,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 50,
+     "cap": 89
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 343,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "shell-quote/parse.js::getVar": {
+  "id": "shell-quote/parse.js::getVar",
+  "lib": "shell-quote",
+  "kind": "fn",
+  "fn": "parse.js::getVar",
+  "file": "parse.js",
+  "name": "getVar",
+  "module": "parse",
+  "lifted": "ok",
+  "rec_n": 1032,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "call of a local value"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "get_var",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_shell_quote",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 1002,
+   "bad": 87,
+   "state": "unresolved",
+   "skipped": 30,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "87 mismatches of 1002 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 42,
+     "cap": 86
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "shell-quote/parse.js::expandAnsiCEscape": {
+  "id": "shell-quote/parse.js::expandAnsiCEscape",
+  "lib": "shell-quote",
+  "kind": "fn",
+  "fn": "parse.js::expandAnsiCEscape",
+  "file": "parse.js",
+  "name": "expandAnsiCEscape",
+  "module": "parse",
+  "lifted": "ok",
+  "rec_n": 908,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/shell-quote__expandAnsiCEscape.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/shell-quote__expandAnsiCEscape.exe",
+   "types": [
+    "str",
+    "str"
+   ],
+   "ret": "str",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "expand_ansi_cescape",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_shell_quote",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 161,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 747,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 880,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": "baseline written"
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 46,
+     "cap": 107
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "shell-quote/parse.js::expandAnsiC": {
+  "id": "shell-quote/parse.js::expandAnsiC",
+  "lib": "shell-quote",
+  "kind": "fn",
+  "fn": "parse.js::expandAnsiC",
+  "file": "parse.js",
+  "name": "expandAnsiC",
+  "module": "parse",
+  "lifted": "ok",
+  "rec_n": 490,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "replace callback with more parameters"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "expand_ansi_c",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_shell_quote",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 490,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 19,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "shell-quote/parse.js::closesAnsiC": {
+  "id": "shell-quote/parse.js::closesAnsiC",
+  "lib": "shell-quote",
+  "kind": "fn",
+  "fn": "parse.js::closesAnsiC",
+  "file": "parse.js",
+  "name": "closesAnsiC",
+  "module": "parse",
+  "lifted": "ok",
+  "rec_n": 748,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "field assignment on a temporary"
+  },
+  "dyn": {
+   "status": "refuted",
+   "why": null,
+   "unit": "u0",
+   "rname": "closes_ansi_c",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_shell_quote",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 727,
+   "bad": 14,
+   "state": "refuted",
+   "skipped": 21,
+   "rows": [
+    {
+     "input": [
+      "$'a\\",
+      -7
+     ],
+     "expected": "F",
+     "got": "throw err(TypeError:Cannot read properties of null (reading '1'))",
+     "where": "out(throw-vs-value)",
+     "id": "0c543d9468"
+    },
+    {
+     "input": [
+      "$'a\\",
+      -1
+     ],
+     "expected": "F",
+     "got": "throw err(TypeError:Cannot read properties of null (reading '1'))",
+     "where": "out(throw-vs-value)",
+     "id": "1fd566512f"
+    },
+    {
+     "input": [
+      "$'a\\",
+      -2147483649
+     ],
+     "expected": "F",
+     "got": "throw err(TypeError:Cannot read properties of null (reading '1'))",
+     "where": "out(throw-vs-value)",
+     "id": "09e1e030b1"
+    }
+   ],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": null,
+  "form": "none",
+  "gate": {
+   "passed": false,
+   "why": "no candidate: typed: field assignment on a temporary; translator: refuted; translator replay refuted (14 of 727 differ)",
+   "rules": {}
+  },
+  "level": "REFUTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "shell-quote/parse.js::parseInternal": {
+  "id": "shell-quote/parse.js::parseInternal",
+  "lib": "shell-quote",
+  "kind": "fn",
+  "fn": "parse.js::parseInternal",
+  "file": "parse.js",
+  "name": "parseInternal",
+  "module": "parse",
+  "lifted": "ok",
+  "rec_n": 1014,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "expression new"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "parse_internal",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_shell_quote",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 972,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 42,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "2 mismatches of 972 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 2
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "1152 Rust lines > cap 620 (3 x 190 + 50)",
+     "rust_lines": 1152,
+     "cap": 620
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "shell-quote/parse.js::module.exports": {
+  "id": "shell-quote/parse.js::module.exports",
+  "lib": "shell-quote",
+  "kind": "fn",
+  "fn": "parse.js::module.exports",
+  "file": "parse.js",
+  "name": "module.exports",
+  "module": "parse",
+  "lifted": "ok",
+  "rec_n": 944,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "throw inside a callback"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "module_exports",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_shell_quote",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 916,
+   "bad": 518,
+   "state": "unresolved",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "518 mismatches of 916 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 113,
+     "cap": 119
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "shell-quote/quote.js::module.exports": {
+  "id": "shell-quote/quote.js::module.exports",
+  "lib": "shell-quote",
+  "kind": "fn",
+  "fn": "quote.js::module.exports",
+  "file": "quote.js",
+  "name": "module.exports",
+  "module": "quote",
+  "lifted": "ok",
+  "rec_n": 600,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "throw inside a callback"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u1",
+   "rname": "module_exports",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_shell_quote",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 593,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 113,
+     "cap": 197
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "LIB:shell-quote": {
+  "id": "LIB:shell-quote",
+  "lib": "shell-quote",
+  "kind": "lib",
+  "assembled": 2,
+  "built": 2,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/shell-quote/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "shell-quote/parse.js::matchAll": "dynamic",
+   "shell-quote/parse.js::getVar": "dynamic",
+   "shell-quote/parse.js::expandAnsiCEscape": "typed",
+   "shell-quote/parse.js::expandAnsiC": "dynamic",
+   "shell-quote/parse.js::closesAnsiC": "none",
+   "shell-quote/parse.js::parseInternal": "dynamic",
+   "shell-quote/parse.js::module.exports": "dynamic",
+   "shell-quote/quote.js::module.exports": "dynamic"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 1,
+   "failed": 0,
+   "tail": "ning unittests src\\main.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\shell_quote_rs_check-829ca76265c7458b.exe)\n     Running tests\\t_parse_expand_ansi_cescape.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_parse_expand_ansi_cescape-2eeef94f00d1ca89.exe)\n   Doc-tests shell_quote_rs\n"
+  },
+  "tests_written": "tests written 1, skipped 0",
+  "crate_name": "shell_quote_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/shell-quote/crate/",
+  "mods": {
+   "parse": [
+    "shell-quote/parse.js::matchAll",
+    "shell-quote/parse.js::getVar",
+    "shell-quote/parse.js::expandAnsiCEscape",
+    "shell-quote/parse.js::expandAnsiC",
+    "shell-quote/parse.js::closesAnsiC",
+    "shell-quote/parse.js::parseInternal",
+    "shell-quote/parse.js::module.exports"
+   ],
+   "quote": [
+    "shell-quote/quote.js::module.exports"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/shell_quote_rs_check.exe",
+  "clippy_dirty": {},
+  "clippy_counts": {},
+  "clippy_lines": {}
+ }
+}

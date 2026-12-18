@@ -1,0 +1,2427 @@
+{
+  "artifacts": {
+    "preview/ferry/fees.py": "02839a240254150ec56078efa80e25e174877ec6963a84cca21133f95b1099c1",
+    "preview/ferry/wait.py": "62a202671e80365441be7792dc42e7ba01e978224a782dfc8ba49d304b5954ee",
+    "proposal.patch": "bdbfb3b6090f4f14197000e6087a6d9ce03d43396e69dbeb08301603f5506f72",
+    "units/billable.py": "76d04f00c389ab46c5cebce3660b9d37f66b5cfcc3cd4a980bc8790e028087d7",
+    "units/billable.wasm": "05bd0dbff956ec46f0746a3fe5bdc18c1a6c020fe6e9e0ac056a89984dd633b0",
+    "units/billable.wat": "924aab5814c390a8716eadda377ea8eb753629a087e7a96bb440c11bd7b318f2",
+    "units/charge.py": "ad430c14f2fa9f1cb230d8e8cf293cbc2f99bf20be9d2f7aa0438b3f24ddf51c",
+    "units/charge.wasm": "9aa258681571f1d19c102a83b9e4c65ad41b6bf73178f496f787a536027e27da",
+    "units/charge.wat": "b38323650a443be9893ceefc88d2e00a2cfd15471cc765a2f04216db2f0e17e6",
+    "world.json": "4fb6be72309ee106692c7aff2d87bc9357fd64a3695c4b78d5d0c1116d0be7f5"
+  },
+  "before": "630176368f11da4210f6815f6d7f75f1e0ba0c369a11a03c5a7dd569203cbc8b",
+  "brief": "Fix billable and charge. Test invoice and keep its existing interface.",
+  "checkpoint": "41472c16bb4bae0748c6af8648b2c0a8979400a42afc173b3aadc13285a8acef",
+  "cost": {
+    "check": 1375.0,
+    "finish": 16.0,
+    "focus": 16.0,
+    "guest": 281.0,
+    "imagine": 265.0,
+    "interpret": 1672.0,
+    "memory": 47.0,
+    "observe": 15.0,
+    "practice": 14578.0,
+    "render": 250.0,
+    "total": 18234.0
+  },
+  "decision": {
+    "chosen": {
+      "candidate": "aa77a22923d2ba004c0858ed04cccc9cf1d65115c2ac3dca526836b4848ddb71",
+      "effects": {
+        "after": {
+          "cap": false,
+          "checks": [
+            {
+              "args": [
+                2,
+                8
+              ],
+              "correct": true,
+              "expected": 2,
+              "line": 7,
+              "name": "billable",
+              "observed": 2,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                8,
+                2
+              ],
+              "correct": true,
+              "expected": 2,
+              "line": 8,
+              "name": "billable",
+              "observed": 2,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                0,
+                9
+              ],
+              "correct": true,
+              "expected": 0,
+              "line": 9,
+              "name": "billable",
+              "observed": 0,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                7,
+                7
+              ],
+              "correct": true,
+              "expected": 7,
+              "line": 10,
+              "name": "billable",
+              "observed": 7,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                4,
+                2
+              ],
+              "correct": true,
+              "expected": 8,
+              "line": 14,
+              "name": "charge",
+              "observed": 8,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "charge"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                7,
+                3
+              ],
+              "correct": true,
+              "expected": 21,
+              "line": 15,
+              "name": "charge",
+              "observed": 21,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "charge"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                0,
+                5
+              ],
+              "correct": true,
+              "expected": 0,
+              "line": 16,
+              "name": "charge",
+              "observed": 0,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "charge"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                7,
+                3,
+                5
+              ],
+              "correct": true,
+              "expected": 15,
+              "line": 20,
+              "name": "invoice",
+              "observed": 15,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "billable"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "invoice"
+                ],
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "invoice"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                2,
+                6,
+                4
+              ],
+              "correct": true,
+              "expected": 8,
+              "line": 21,
+              "name": "invoice",
+              "observed": 8,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "billable"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "invoice"
+                ],
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "invoice"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                0,
+                10,
+                4
+              ],
+              "correct": true,
+              "expected": 0,
+              "line": 22,
+              "name": "invoice",
+              "observed": 0,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "billable"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "invoice"
+                ],
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "invoice"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            }
+          ],
+          "claim": "modeled direct calls only",
+          "failed": 0,
+          "inspected": 10,
+          "passed": 10,
+          "paths": [
+            "ferry/fees.py",
+            "ferry/invoice.py",
+            "ferry/wait.py",
+            "tests/test_billing.py"
+          ],
+          "source": "0ab6d958298138229bcbef913e43254cea7cfdd40d742728e6a82f24156015ce",
+          "undecided": 0,
+          "unresolved_ownership_or_syntax": 0
+        },
+        "before": {
+          "cap": false,
+          "checks": [
+            {
+              "args": [
+                2,
+                8
+              ],
+              "correct": false,
+              "expected": 2,
+              "line": 7,
+              "name": "billable",
+              "observed": 8,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                8,
+                2
+              ],
+              "correct": false,
+              "expected": 2,
+              "line": 8,
+              "name": "billable",
+              "observed": 8,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                0,
+                9
+              ],
+              "correct": false,
+              "expected": 0,
+              "line": 9,
+              "name": "billable",
+              "observed": 9,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                7,
+                7
+              ],
+              "correct": true,
+              "expected": 7,
+              "line": 10,
+              "name": "billable",
+              "observed": 7,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                4,
+                2
+              ],
+              "correct": false,
+              "expected": 8,
+              "line": 14,
+              "name": "charge",
+              "observed": 6,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "charge"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                7,
+                3
+              ],
+              "correct": false,
+              "expected": 21,
+              "line": 15,
+              "name": "charge",
+              "observed": 10,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "charge"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                0,
+                5
+              ],
+              "correct": false,
+              "expected": 0,
+              "line": 16,
+              "name": "charge",
+              "observed": 5,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "charge"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                7,
+                3,
+                5
+              ],
+              "correct": false,
+              "expected": 15,
+              "line": 20,
+              "name": "invoice",
+              "observed": 12,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "billable"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "invoice"
+                ],
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "invoice"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                2,
+                6,
+                4
+              ],
+              "correct": false,
+              "expected": 8,
+              "line": 21,
+              "name": "invoice",
+              "observed": 10,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "billable"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "invoice"
+                ],
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "invoice"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                0,
+                10,
+                4
+              ],
+              "correct": false,
+              "expected": 0,
+              "line": 22,
+              "name": "invoice",
+              "observed": 14,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "billable"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "invoice"
+                ],
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "invoice"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            }
+          ],
+          "claim": "modeled direct calls only",
+          "failed": 9,
+          "inspected": 10,
+          "passed": 1,
+          "paths": [
+            "ferry/fees.py",
+            "ferry/invoice.py",
+            "ferry/wait.py",
+            "tests/test_billing.py"
+          ],
+          "source": "2ae52e55194a7d28a161b76d82c108642f9d3a29685f52d011f6bf1e46ad0a9a",
+          "undecided": 0,
+          "unresolved_ownership_or_syntax": 0
+        },
+        "fixed": [
+          {
+            "args": [
+              2,
+              8
+            ],
+            "correct": true,
+            "expected": 2,
+            "line": 7,
+            "name": "billable",
+            "observed": 2,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/wait.py",
+                "billable"
+              ],
+              [
+                "tests/test_billing.py",
+                "billable"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              8,
+              2
+            ],
+            "correct": true,
+            "expected": 2,
+            "line": 8,
+            "name": "billable",
+            "observed": 2,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/wait.py",
+                "billable"
+              ],
+              [
+                "tests/test_billing.py",
+                "billable"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              0,
+              9
+            ],
+            "correct": true,
+            "expected": 0,
+            "line": 9,
+            "name": "billable",
+            "observed": 0,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/wait.py",
+                "billable"
+              ],
+              [
+                "tests/test_billing.py",
+                "billable"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              4,
+              2
+            ],
+            "correct": true,
+            "expected": 8,
+            "line": 14,
+            "name": "charge",
+            "observed": 8,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/fees.py",
+                "charge"
+              ],
+              [
+                "tests/test_billing.py",
+                "charge"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              7,
+              3
+            ],
+            "correct": true,
+            "expected": 21,
+            "line": 15,
+            "name": "charge",
+            "observed": 21,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/fees.py",
+                "charge"
+              ],
+              [
+                "tests/test_billing.py",
+                "charge"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              0,
+              5
+            ],
+            "correct": true,
+            "expected": 0,
+            "line": 16,
+            "name": "charge",
+            "observed": 0,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/fees.py",
+                "charge"
+              ],
+              [
+                "tests/test_billing.py",
+                "charge"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              7,
+              3,
+              5
+            ],
+            "correct": true,
+            "expected": 15,
+            "line": 20,
+            "name": "invoice",
+            "observed": 15,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/fees.py",
+                "charge"
+              ],
+              [
+                "ferry/invoice.py",
+                "billable"
+              ],
+              [
+                "ferry/invoice.py",
+                "charge"
+              ],
+              [
+                "ferry/invoice.py",
+                "invoice"
+              ],
+              [
+                "ferry/wait.py",
+                "billable"
+              ],
+              [
+                "tests/test_billing.py",
+                "invoice"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              2,
+              6,
+              4
+            ],
+            "correct": true,
+            "expected": 8,
+            "line": 21,
+            "name": "invoice",
+            "observed": 8,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/fees.py",
+                "charge"
+              ],
+              [
+                "ferry/invoice.py",
+                "billable"
+              ],
+              [
+                "ferry/invoice.py",
+                "charge"
+              ],
+              [
+                "ferry/invoice.py",
+                "invoice"
+              ],
+              [
+                "ferry/wait.py",
+                "billable"
+              ],
+              [
+                "tests/test_billing.py",
+                "invoice"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              0,
+              10,
+              4
+            ],
+            "correct": true,
+            "expected": 0,
+            "line": 22,
+            "name": "invoice",
+            "observed": 0,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/fees.py",
+                "charge"
+              ],
+              [
+                "ferry/invoice.py",
+                "billable"
+              ],
+              [
+                "ferry/invoice.py",
+                "charge"
+              ],
+              [
+                "ferry/invoice.py",
+                "invoice"
+              ],
+              [
+                "ferry/wait.py",
+                "billable"
+              ],
+              [
+                "tests/test_billing.py",
+                "invoice"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          }
+        ],
+        "inconclusive": false,
+        "lost": [],
+        "protected_checks": [
+          {
+            "args": [
+              7,
+              3,
+              5
+            ],
+            "correct": true,
+            "expected": 15,
+            "name": "invoice",
+            "observed": 15,
+            "path": "ferry/invoice.py"
+          },
+          {
+            "args": [
+              2,
+              6,
+              4
+            ],
+            "correct": true,
+            "expected": 8,
+            "name": "invoice",
+            "observed": 8,
+            "path": "ferry/invoice.py"
+          },
+          {
+            "args": [
+              0,
+              10,
+              4
+            ],
+            "correct": true,
+            "expected": 0,
+            "name": "invoice",
+            "observed": 0,
+            "path": "ferry/invoice.py"
+          }
+        ],
+        "regressions": []
+      },
+      "revision": "0ab6d958298138229bcbef913e43254cea7cfdd40d742728e6a82f24156015ce",
+      "targets": [
+        {
+          "id": "245626f1c85f53a93591b673fd45e84b214170869b1c0378d39ad9c676b6b30e",
+          "judgment": {
+            "cost": 0.42264973081037416,
+            "craft": 0.4174799231359182,
+            "disagreement": 0.21265327656921593,
+            "estimated_reliability": 0.6185352206230164,
+            "fit": 0.8434381783008575,
+            "novelty": 0.6666666666666667,
+            "opinion": 0,
+            "preservation": 0.5969057083129883,
+            "repair": 0.020881637930870056
+          },
+          "name": "billable",
+          "parent": "9f0451a028c448fbd6afb97f5163ffbf26156e8a65a077c7eac9306d2c49d5b4",
+          "path": "ferry/wait.py",
+          "program": "def billable(minutes, ceiling):\n    return min(minutes, ceiling)\n",
+          "relation": [
+            "smaller",
+            [
+              "input",
+              0
+            ],
+            [
+              "input",
+              1
+            ]
+          ],
+          "role": "revision",
+          "score": 0.36240068967522726
+        },
+        {
+          "id": "f30caf772f055e84e059078a643969c4759fca6962fb9bcda6c9dcda0767663e",
+          "judgment": {
+            "cost": 0.75,
+            "craft": 0.5262908214413535,
+            "disagreement": 0.20167639788011435,
+            "estimated_reliability": 0.12431244552135468,
+            "fit": 0.8439753949642181,
+            "novelty": 0.6666666666666667,
+            "opinion": 0,
+            "preservation": 0.2130535989999771,
+            "repair": 0.1897556334733963
+          },
+          "name": "charge",
+          "parent": "0392bfeb59c7c163f77d39359990688245c6f98bc91c9a0c3985846a7fb3d8fb",
+          "path": "ferry/fees.py",
+          "program": "def charge(minutes, rate):\n    return max((minutes * rate), (((minutes * (minutes - rate)) - minutes) + (-(minutes * rate))))\n",
+          "relation": [
+            "larger",
+            [
+              "product",
+              [
+                "input",
+                0
+              ],
+              [
+                "input",
+                1
+              ]
+            ],
+            [
+              "combine",
+              [
+                "difference",
+                [
+                  "product",
+                  [
+                    "input",
+                    0
+                  ],
+                  [
+                    "difference",
+                    [
+                      "input",
+                      0
+                    ],
+                    [
+                      "input",
+                      1
+                    ]
+                  ]
+                ],
+                [
+                  "input",
+                  0
+                ]
+              ],
+              [
+                "negate",
+                [
+                  "product",
+                  [
+                    "input",
+                    0
+                  ],
+                  [
+                    "input",
+                    1
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "role": "composition",
+          "score": 0.10250277016720068
+        }
+      ]
+    },
+    "disagreement": false,
+    "expiry": "8d6c77d15ae81105a4bd36468cfad13581173fac6158a4297908a94240ff96d9",
+    "general_correctness": "unknown",
+    "language_coverage": "open",
+    "pending": [],
+    "permission": null,
+    "reasons": [],
+    "recommendation": {
+      "candidate": "aa77a22923d2ba004c0858ed04cccc9cf1d65115c2ac3dca526836b4848ddb71",
+      "effects": {
+        "after": {
+          "cap": false,
+          "checks": [
+            {
+              "args": [
+                2,
+                8
+              ],
+              "correct": true,
+              "expected": 2,
+              "line": 7,
+              "name": "billable",
+              "observed": 2,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                8,
+                2
+              ],
+              "correct": true,
+              "expected": 2,
+              "line": 8,
+              "name": "billable",
+              "observed": 2,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                0,
+                9
+              ],
+              "correct": true,
+              "expected": 0,
+              "line": 9,
+              "name": "billable",
+              "observed": 0,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                7,
+                7
+              ],
+              "correct": true,
+              "expected": 7,
+              "line": 10,
+              "name": "billable",
+              "observed": 7,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                4,
+                2
+              ],
+              "correct": true,
+              "expected": 8,
+              "line": 14,
+              "name": "charge",
+              "observed": 8,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "charge"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                7,
+                3
+              ],
+              "correct": true,
+              "expected": 21,
+              "line": 15,
+              "name": "charge",
+              "observed": 21,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "charge"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                0,
+                5
+              ],
+              "correct": true,
+              "expected": 0,
+              "line": 16,
+              "name": "charge",
+              "observed": 0,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "charge"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                7,
+                3,
+                5
+              ],
+              "correct": true,
+              "expected": 15,
+              "line": 20,
+              "name": "invoice",
+              "observed": 15,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "billable"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "invoice"
+                ],
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "invoice"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                2,
+                6,
+                4
+              ],
+              "correct": true,
+              "expected": 8,
+              "line": 21,
+              "name": "invoice",
+              "observed": 8,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "billable"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "invoice"
+                ],
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "invoice"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                0,
+                10,
+                4
+              ],
+              "correct": true,
+              "expected": 0,
+              "line": 22,
+              "name": "invoice",
+              "observed": 0,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "billable"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "invoice"
+                ],
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "invoice"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            }
+          ],
+          "claim": "modeled direct calls only",
+          "failed": 0,
+          "inspected": 10,
+          "passed": 10,
+          "paths": [
+            "ferry/fees.py",
+            "ferry/invoice.py",
+            "ferry/wait.py",
+            "tests/test_billing.py"
+          ],
+          "source": "0ab6d958298138229bcbef913e43254cea7cfdd40d742728e6a82f24156015ce",
+          "undecided": 0,
+          "unresolved_ownership_or_syntax": 0
+        },
+        "before": {
+          "cap": false,
+          "checks": [
+            {
+              "args": [
+                2,
+                8
+              ],
+              "correct": false,
+              "expected": 2,
+              "line": 7,
+              "name": "billable",
+              "observed": 8,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                8,
+                2
+              ],
+              "correct": false,
+              "expected": 2,
+              "line": 8,
+              "name": "billable",
+              "observed": 8,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                0,
+                9
+              ],
+              "correct": false,
+              "expected": 0,
+              "line": 9,
+              "name": "billable",
+              "observed": 9,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                7,
+                7
+              ],
+              "correct": true,
+              "expected": 7,
+              "line": 10,
+              "name": "billable",
+              "observed": 7,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "billable"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                4,
+                2
+              ],
+              "correct": false,
+              "expected": 8,
+              "line": 14,
+              "name": "charge",
+              "observed": 6,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "charge"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                7,
+                3
+              ],
+              "correct": false,
+              "expected": 21,
+              "line": 15,
+              "name": "charge",
+              "observed": 10,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "charge"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                0,
+                5
+              ],
+              "correct": false,
+              "expected": 0,
+              "line": 16,
+              "name": "charge",
+              "observed": 5,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "charge"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                7,
+                3,
+                5
+              ],
+              "correct": false,
+              "expected": 15,
+              "line": 20,
+              "name": "invoice",
+              "observed": 12,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "billable"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "invoice"
+                ],
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "invoice"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                2,
+                6,
+                4
+              ],
+              "correct": false,
+              "expected": 8,
+              "line": 21,
+              "name": "invoice",
+              "observed": 10,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "billable"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "invoice"
+                ],
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "invoice"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            },
+            {
+              "args": [
+                0,
+                10,
+                4
+              ],
+              "correct": false,
+              "expected": 0,
+              "line": 22,
+              "name": "invoice",
+              "observed": 14,
+              "path": "tests/test_billing.py",
+              "roles": [
+                [
+                  "ferry/fees.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "billable"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "charge"
+                ],
+                [
+                  "ferry/invoice.py",
+                  "invoice"
+                ],
+                [
+                  "ferry/wait.py",
+                  "billable"
+                ],
+                [
+                  "tests/test_billing.py",
+                  "invoice"
+                ]
+              ],
+              "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+            }
+          ],
+          "claim": "modeled direct calls only",
+          "failed": 9,
+          "inspected": 10,
+          "passed": 1,
+          "paths": [
+            "ferry/fees.py",
+            "ferry/invoice.py",
+            "ferry/wait.py",
+            "tests/test_billing.py"
+          ],
+          "source": "2ae52e55194a7d28a161b76d82c108642f9d3a29685f52d011f6bf1e46ad0a9a",
+          "undecided": 0,
+          "unresolved_ownership_or_syntax": 0
+        },
+        "fixed": [
+          {
+            "args": [
+              2,
+              8
+            ],
+            "correct": true,
+            "expected": 2,
+            "line": 7,
+            "name": "billable",
+            "observed": 2,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/wait.py",
+                "billable"
+              ],
+              [
+                "tests/test_billing.py",
+                "billable"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              8,
+              2
+            ],
+            "correct": true,
+            "expected": 2,
+            "line": 8,
+            "name": "billable",
+            "observed": 2,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/wait.py",
+                "billable"
+              ],
+              [
+                "tests/test_billing.py",
+                "billable"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              0,
+              9
+            ],
+            "correct": true,
+            "expected": 0,
+            "line": 9,
+            "name": "billable",
+            "observed": 0,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/wait.py",
+                "billable"
+              ],
+              [
+                "tests/test_billing.py",
+                "billable"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              4,
+              2
+            ],
+            "correct": true,
+            "expected": 8,
+            "line": 14,
+            "name": "charge",
+            "observed": 8,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/fees.py",
+                "charge"
+              ],
+              [
+                "tests/test_billing.py",
+                "charge"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              7,
+              3
+            ],
+            "correct": true,
+            "expected": 21,
+            "line": 15,
+            "name": "charge",
+            "observed": 21,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/fees.py",
+                "charge"
+              ],
+              [
+                "tests/test_billing.py",
+                "charge"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              0,
+              5
+            ],
+            "correct": true,
+            "expected": 0,
+            "line": 16,
+            "name": "charge",
+            "observed": 0,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/fees.py",
+                "charge"
+              ],
+              [
+                "tests/test_billing.py",
+                "charge"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              7,
+              3,
+              5
+            ],
+            "correct": true,
+            "expected": 15,
+            "line": 20,
+            "name": "invoice",
+            "observed": 15,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/fees.py",
+                "charge"
+              ],
+              [
+                "ferry/invoice.py",
+                "billable"
+              ],
+              [
+                "ferry/invoice.py",
+                "charge"
+              ],
+              [
+                "ferry/invoice.py",
+                "invoice"
+              ],
+              [
+                "ferry/wait.py",
+                "billable"
+              ],
+              [
+                "tests/test_billing.py",
+                "invoice"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              2,
+              6,
+              4
+            ],
+            "correct": true,
+            "expected": 8,
+            "line": 21,
+            "name": "invoice",
+            "observed": 8,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/fees.py",
+                "charge"
+              ],
+              [
+                "ferry/invoice.py",
+                "billable"
+              ],
+              [
+                "ferry/invoice.py",
+                "charge"
+              ],
+              [
+                "ferry/invoice.py",
+                "invoice"
+              ],
+              [
+                "ferry/wait.py",
+                "billable"
+              ],
+              [
+                "tests/test_billing.py",
+                "invoice"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          },
+          {
+            "args": [
+              0,
+              10,
+              4
+            ],
+            "correct": true,
+            "expected": 0,
+            "line": 22,
+            "name": "invoice",
+            "observed": 0,
+            "path": "tests/test_billing.py",
+            "roles": [
+              [
+                "ferry/fees.py",
+                "charge"
+              ],
+              [
+                "ferry/invoice.py",
+                "billable"
+              ],
+              [
+                "ferry/invoice.py",
+                "charge"
+              ],
+              [
+                "ferry/invoice.py",
+                "invoice"
+              ],
+              [
+                "ferry/wait.py",
+                "billable"
+              ],
+              [
+                "tests/test_billing.py",
+                "invoice"
+              ]
+            ],
+            "source": "6d4f96886abb0a657cc47a4931c854b3ec9a3a049c0606f45863dee71a390013"
+          }
+        ],
+        "inconclusive": false,
+        "lost": [],
+        "protected_checks": [
+          {
+            "args": [
+              7,
+              3,
+              5
+            ],
+            "correct": true,
+            "expected": 15,
+            "name": "invoice",
+            "observed": 15,
+            "path": "ferry/invoice.py"
+          },
+          {
+            "args": [
+              2,
+              6,
+              4
+            ],
+            "correct": true,
+            "expected": 8,
+            "name": "invoice",
+            "observed": 8,
+            "path": "ferry/invoice.py"
+          },
+          {
+            "args": [
+              0,
+              10,
+              4
+            ],
+            "correct": true,
+            "expected": 0,
+            "name": "invoice",
+            "observed": 0,
+            "path": "ferry/invoice.py"
+          }
+        ],
+        "regressions": []
+      },
+      "revision": "0ab6d958298138229bcbef913e43254cea7cfdd40d742728e6a82f24156015ce",
+      "targets": [
+        {
+          "id": "245626f1c85f53a93591b673fd45e84b214170869b1c0378d39ad9c676b6b30e",
+          "judgment": {
+            "cost": 0.42264973081037416,
+            "craft": 0.4174799231359182,
+            "disagreement": 0.21265327656921593,
+            "estimated_reliability": 0.6185352206230164,
+            "fit": 0.8434381783008575,
+            "novelty": 0.6666666666666667,
+            "opinion": 0,
+            "preservation": 0.5969057083129883,
+            "repair": 0.020881637930870056
+          },
+          "name": "billable",
+          "parent": "9f0451a028c448fbd6afb97f5163ffbf26156e8a65a077c7eac9306d2c49d5b4",
+          "path": "ferry/wait.py",
+          "program": "def billable(minutes, ceiling):\n    return min(minutes, ceiling)\n",
+          "relation": [
+            "smaller",
+            [
+              "input",
+              0
+            ],
+            [
+              "input",
+              1
+            ]
+          ],
+          "role": "revision",
+          "score": 0.36240068967522726
+        },
+        {
+          "id": "f30caf772f055e84e059078a643969c4759fca6962fb9bcda6c9dcda0767663e",
+          "judgment": {
+            "cost": 0.75,
+            "craft": 0.5262908214413535,
+            "disagreement": 0.20167639788011435,
+            "estimated_reliability": 0.12431244552135468,
+            "fit": 0.8439753949642181,
+            "novelty": 0.6666666666666667,
+            "opinion": 0,
+            "preservation": 0.2130535989999771,
+            "repair": 0.1897556334733963
+          },
+          "name": "charge",
+          "parent": "0392bfeb59c7c163f77d39359990688245c6f98bc91c9a0c3985846a7fb3d8fb",
+          "path": "ferry/fees.py",
+          "program": "def charge(minutes, rate):\n    return max((minutes * rate), (((minutes * (minutes - rate)) - minutes) + (-(minutes * rate))))\n",
+          "relation": [
+            "larger",
+            [
+              "product",
+              [
+                "input",
+                0
+              ],
+              [
+                "input",
+                1
+              ]
+            ],
+            [
+              "combine",
+              [
+                "difference",
+                [
+                  "product",
+                  [
+                    "input",
+                    0
+                  ],
+                  [
+                    "difference",
+                    [
+                      "input",
+                      0
+                    ],
+                    [
+                      "input",
+                      1
+                    ]
+                  ]
+                ],
+                [
+                  "input",
+                  0
+                ]
+              ],
+              [
+                "negate",
+                [
+                  "product",
+                  [
+                    "input",
+                    0
+                  ],
+                  [
+                    "input",
+                    1
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "role": "composition",
+          "score": 0.10250277016720068
+        }
+      ]
+    },
+    "requested": {},
+    "status": "checked preview"
+  },
+  "episode": "8d6c77d15ae81105a4bd36468cfad13581173fac6158a4297908a94240ff96d9",
+  "forecast": {
+    "diary": {
+      "executable preview": {
+        "bias": -0.5,
+        "brier": 0.25,
+        "n": 1,
+        "success": 1
+      }
+    },
+    "estimated": 0.5,
+    "new_questions": [
+      {
+        "cost": 1.5,
+        "id": "95b7bc4697d55b8daab5d92bf68d1e0100320cec2f3d12af268ce6df384912cf",
+        "impact": 1.0,
+        "permission": null,
+        "question": "What should charge return on [4, 0]?",
+        "reason": "2 different predictions remain",
+        "source": "8d6c77d15ae81105a4bd36468cfad13581173fac6158a4297908a94240ff96d9",
+        "surprise": 0.5,
+        "uncertainty": 0.9632993975679849
+      }
+    ],
+    "next_allocation": {
+      "attempts": 325,
+      "attention": 8,
+      "exploration": 0.4339487326806083,
+      "innovation": 0.19166949197401426,
+      "patience": 0.664268746908,
+      "reflection": 0.38223389320332835,
+      "verify": 0.7363721588760108
+    },
+    "observed": 1,
+    "priority": [
+      {
+        "cost": 1.5,
+        "id": "95b7bc4697d55b8daab5d92bf68d1e0100320cec2f3d12af268ce6df384912cf",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.2165852682334621,
+        "question": "What should charge return on [4, 0]?",
+        "reason": "2 different predictions remain",
+        "source": "8d6c77d15ae81105a4bd36468cfad13581173fac6158a4297908a94240ff96d9",
+        "surprise": 0.5,
+        "uncertainty": 0.9632993975679849
+      }
+    ],
+    "signals": {
+      "after": {
+        "concern": 0.5860575043924616,
+        "curiosity": 0.7071208956388628,
+        "delight": 0.04835323710000001,
+        "doubt": 0.7968123834023124,
+        "drive": 0.5225566975362568,
+        "familiarity": 0.07982649284400001,
+        "frustration": 0.052280357888,
+        "satisfaction": 0.38081785170399995,
+        "surprise": 0.36833157619199997
+      },
+      "before": {
+        "concern": 0.554176,
+        "curiosity": 0.577688,
+        "delight": 0.07686000000000001,
+        "doubt": 0.7478319999999998,
+        "drive": 0.46766399999999997,
+        "familiarity": 0.104412,
+        "frustration": 0.064256,
+        "satisfaction": 0.137028,
+        "surprise": 0.037343999999999995
+      },
+      "inputs": {
+        "chance_to_learn": 0.85,
+        "conflict": 0.0,
+        "estimate": 0.5,
+        "impact": 0.75,
+        "measured": 1,
+        "novelty": 1.0,
+        "obstruction": 0.0,
+        "preference": null,
+        "uncertainty": 0.9043949136483367
+      },
+      "step": 2
+    },
+    "unstable": false
+  },
+  "identity": "owner",
+  "limitations": [
+    "Source remains unchanged",
+    "Static dependencies may be incomplete",
+    "Only isolated generated functions ran",
+    "Additional prose and unseen inputs remain open"
+  ],
+  "model": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+  "practice": {
+    "candidate": "46a57c14b9000a9e4624ed5a3a80517cbb44dc7b0c97ac4ea27919ef151b162f",
+    "incumbent": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+    "outcome": {
+      "automatic_release": false,
+      "decision": "keep incumbent",
+      "permission": null,
+      "reasons": [
+        "No clear gain over old",
+        "No clear gain over random",
+        "Higher error on compose",
+        "Higher error on investigate",
+        "Higher error on locate",
+        "Higher error on prefer/code",
+        "Higher error on prefer/visual",
+        "Higher error on prefer/writing",
+        "Higher error on repair"
+      ]
+    },
+    "scores": {
+      "average": {
+        "old": 0.12558557775580564,
+        "random": 0.12538363323145818,
+        "student": 0.12649821824680693
+      },
+      "error": {
+        "old": {
+          "compose": 0.021613280472054647,
+          "investigate": 0.05131923937880261,
+          "locate": 0.020073834293725668,
+          "prefer/arena": 0.24447000943697417,
+          "prefer/code": 0.2167254489119209,
+          "prefer/visual": 0.237519617912767,
+          "prefer/writing": 0.23080463636162568,
+          "preserve": 0.056219844325178674,
+          "repair": 0.007915017298253908,
+          "works": 0.16919484916675304
+        },
+        "random": {
+          "compose": 0.022364406182184524,
+          "investigate": 0.04998693923460283,
+          "locate": 0.019519722002062027,
+          "prefer/arena": 0.24888597486110833,
+          "prefer/code": 0.21381881871748537,
+          "prefer/visual": 0.23478657005762216,
+          "prefer/writing": 0.23040587300747828,
+          "preserve": 0.05559926540991962,
+          "repair": 0.008845557781713163,
+          "works": 0.16962320506040537
+        },
+        "student": {
+          "compose": 0.022365383289103397,
+          "investigate": 0.05228393783420129,
+          "locate": 0.02085989961455602,
+          "prefer/arena": 0.24288197740530357,
+          "prefer/code": 0.22409380882889743,
+          "prefer/visual": 0.23792429402237758,
+          "prefer/writing": 0.23652410992438258,
+          "preserve": 0.05607704798256883,
+          "repair": 0.008514864042804712,
+          "works": 0.16345685952387395
+        }
+      },
+      "groups": {
+        "compose": 28,
+        "investigate": 17,
+        "locate": 9,
+        "prefer/arena": 39,
+        "prefer/code": 140,
+        "prefer/visual": 256,
+        "prefer/writing": 2,
+        "preserve": 28,
+        "repair": 28,
+        "works": 20
+      },
+      "improvement": {
+        "old": {
+          "average": -0.0009126404910013066,
+          "by_question": {
+            "compose": -0.0007521028170487524,
+            "investigate": -0.0009646984553986891,
+            "locate": -0.0007860653208303524,
+            "prefer/arena": 0.0015880320316705948,
+            "prefer/code": -0.00736835991697652,
+            "prefer/visual": -0.0004046761096105911,
+            "prefer/writing": -0.005719473562756899,
+            "preserve": 0.00014279634260986612,
+            "repair": -0.0005998467445508046,
+            "works": 0.005737989642879083
+          },
+          "interval": [
+            -0.0026721101939217555,
+            0.0009262065533955633
+          ]
+        },
+        "random": {
+          "average": -0.0011145850153487622,
+          "by_question": {
+            "compose": -9.771069188695632e-07,
+            "investigate": -0.0022969985995984618,
+            "locate": -0.0013401776124939918,
+            "prefer/arena": 0.0060039974558047755,
+            "prefer/code": -0.010274990111412037,
+            "prefer/visual": -0.0031377239647554234,
+            "prefer/writing": -0.0061182369169043155,
+            "preserve": -0.00047778257264918946,
+            "repair": 0.0003306937389084518,
+            "works": 0.006166345536531439
+          },
+          "interval": [
+            -0.0027523333690112105,
+            0.0004895293859255441
+          ]
+        }
+      }
+    },
+    "separation": {
+      "judge": "ea0530ab7c6ab4ac5199b0da2f7a6d336b903c6dbd9f43190f1bff08ac736b31",
+      "judge_groups": 1950,
+      "judge_receipts": {
+        "arena": "4f613cdf982878c9298752cd4e161448f3fa6782236a022135d284081ff37781",
+        "behavior": "2e83557b9445af3eef3ac082736b8c09fc29c5406bf1e110df7ecbbe2bfd5b0f",
+        "code": "95dcffcdd262d02be6080bcf69c58793b984f46322f63ffa008639097e44ae28",
+        "investigate": "eaef53714f8856406782335a3d2213726943001b569ec05dad85b798f0e95e8b",
+        "locate": "d5b2981d5b7e02668b8897a60ea6400dbc2dd0b518b4cdf6243166551d1df722",
+        "visual": "d649e328124c1a7a1cb16e03fc25dafc9153e0ce64f2b249b3d4a69f4b9489b4",
+        "writing": "5cf4542c5dc6ff68f6ef1a80d251f306b7fe0c0bc144e14fa3c7e474ec7c76cf"
+      },
+      "overlap": 0,
+      "partition": "f8bd291773d637060746a450f4c170bc71b5689b27bf319438f550e5e8826b10",
+      "train": "8c1dabc09b6c3e20ebb7d85e10767ff22fa91834895d31fe1bb39c3947b6be32",
+      "train_groups": 6551,
+      "training_receipts": {
+        "arena": "e4bcdeaba06d33b8e8c7a85bf395638f7a5739e1d5033904cd1edc5f3cde6d84",
+        "behavior": "b75432337105ed0b459c2a8d1dd13a8b33cbbf029ec974ce365519a56a0f0d58",
+        "code": "c64698e0810b47cc0f9686492df861151858d42bc70b9414993f3a82581618fc",
+        "investigate": "4bb027549477ee2146cdafd3bd883e0fa6ffc3b2510bfc464e1a7af498427583",
+        "locate": "1f2128a9bf81a6c7dd337edc2efdbaf0781cbbd61e85e948dde72e24ac8fa868",
+        "visual": "85c096049db06ec967a45a8539ff677b278f3e6c60322e67594d8435135dca0c",
+        "writing": "6ef72d9c2677ed6f96b8e2d926946513a170dd6942f3a50f4db9ebbdd895bfdf"
+      }
+    },
+    "weights": {
+      "old": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+      "random": "eb379c008a42f4b0a697dcc03512a9a54c5468a8c8267344f258d07e4b469b6b",
+      "student": "663e7d52a3c90773a83b2073c9df846d0641d893eaeacecb848a30cf4d124b23"
+    }
+  },
+  "source": {
+    "coverage": "selected source files and statically identifiable references",
+    "files": 5,
+    "links": 5,
+    "omitted": 0,
+    "possible_links": 0,
+    "project": "Ferry",
+    "revision": "2ae52e55194a7d28a161b76d82c108642f9d3a29685f52d011f6bf1e46ad0a9a",
+    "status": {
+      "parsed": 5
+    },
+    "symbols": 6
+  },
+  "targets": [
+    {
+      "binding": "62a202671e80365441be7792dc42e7ba01e978224a782dfc8ba49d304b5954ee",
+      "comparison": {
+        "a": "245626f1c85f53a93591b673fd45e84b214170869b1c0378d39ad9c676b6b30e",
+        "b": "0b4ad70f122dc2f5d252c5532e48511abde1625c5f6946ecd51f96ed376d8039",
+        "bound": 10000,
+        "domain": "mathematical expressions with all intermediates inside signed 64-bit range",
+        "result": "equivalent within bound",
+        "types": [
+          "integer",
+          "integer"
+        ]
+      },
+      "name": "billable",
+      "path": "ferry/wait.py",
+      "relation": "245626f1c85f53a93591b673fd45e84b214170869b1c0378d39ad9c676b6b30e",
+      "revision": "0ab6d958298138229bcbef913e43254cea7cfdd40d742728e6a82f24156015ce",
+      "unit": "76d04f00c389ab46c5cebce3660b9d37f66b5cfcc3cd4a980bc8790e028087d7",
+      "wasm": {
+        "claim": "same as the concept on listed inputs only",
+        "concept": "245626f1c85f53a93591b673fd45e84b214170869b1c0378d39ad9c676b6b30e",
+        "counterexample": null,
+        "domain": "d05d030225a094e08241e0fecbf592a8961b5eabb60764a514a3e165ec1bdb6a",
+        "equivalent": true,
+        "expected": "bb699389487bdc6cc06a8d68fa6f1e618988449d3a35c8d0413fe7a9dde23b68",
+        "fuel": 595,
+        "grid_count": 81,
+        "grid_radius": 4,
+        "inputs": [
+          "integer",
+          "integer"
+        ],
+        "measured": "bb699389487bdc6cc06a8d68fa6f1e618988449d3a35c8d0413fe7a9dde23b68",
+        "measured_examples": 4,
+        "output": "integer",
+        "rows": 85,
+        "unique": 85,
+        "wasm": "05bd0dbff956ec46f0746a3fe5bdc18c1a6c020fe6e9e0ac056a89984dd633b0"
+      }
+    },
+    {
+      "binding": "02839a240254150ec56078efa80e25e174877ec6963a84cca21133f95b1099c1",
+      "comparison": {
+        "a": "f30caf772f055e84e059078a643969c4759fca6962fb9bcda6c9dcda0767663e",
+        "b": "27d74a6929cd07c158dba56f9b6bfc05ca8c560b578c5f340f8f6bc99f6e4304",
+        "bound": 10000,
+        "domain": "mathematical expressions with all intermediates inside signed 64-bit range",
+        "input": [
+          -10000,
+          0
+        ],
+        "outputs": [
+          100010000,
+          0
+        ],
+        "result": "distinct",
+        "types": [
+          "integer",
+          "integer"
+        ],
+        "wanted": null
+      },
+      "name": "charge",
+      "path": "ferry/fees.py",
+      "relation": "f30caf772f055e84e059078a643969c4759fca6962fb9bcda6c9dcda0767663e",
+      "revision": "0ab6d958298138229bcbef913e43254cea7cfdd40d742728e6a82f24156015ce",
+      "unit": "ad430c14f2fa9f1cb230d8e8cf293cbc2f99bf20be9d2f7aa0438b3f24ddf51c",
+      "wasm": {
+        "claim": "same as the concept on listed inputs only",
+        "concept": "f30caf772f055e84e059078a643969c4759fca6962fb9bcda6c9dcda0767663e",
+        "counterexample": null,
+        "domain": "fb30cd1a1fbd5ecf3892453151966d45c304bf42ffc51ccfcff4d94f6e0d2297",
+        "equivalent": true,
+        "expected": "4b86e3f70c90b0add437688c58a089e347b13b4455da99baf9e817e203b6b671",
+        "fuel": 2905,
+        "grid_count": 81,
+        "grid_radius": 4,
+        "inputs": [
+          "integer",
+          "integer"
+        ],
+        "measured": "4b86e3f70c90b0add437688c58a089e347b13b4455da99baf9e817e203b6b671",
+        "measured_examples": 3,
+        "output": "integer",
+        "rows": 83,
+        "unique": 83,
+        "wasm": "9aa258681571f1d19c102a83b9e4c65ad41b6bf73178f496f787a536027e27da"
+      }
+    }
+  ],
+  "totals": {
+    "dreams": 2,
+    "evaluated": 522,
+    "files": 5,
+    "goals": 2,
+    "history": 1,
+    "joint": 1,
+    "latent_rows": 355972,
+    "opinions": 50,
+    "proposed": 8456,
+    "world": 91
+  }
+}

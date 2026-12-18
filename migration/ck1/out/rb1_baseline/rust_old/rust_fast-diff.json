@@ -1,0 +1,46 @@
+{
+ "skipped": [],
+ "lib": "fast-diff",
+ "nProgs": 2,
+ "printed": [
+  "is_surrogate_pair_end",
+  "starts_with_pair_end"
+ ],
+ "cant": [],
+ "compileOk": true,
+ "compileErrors": 0,
+ "log": "",
+ "tree": "crate gen8\n  types.rs  (record structs: 0)\n  diff.rs  (2 fn: 2 pub, 0 private)\n",
+ "clippyFirstOk": true,
+ "clippyFirstLints": [],
+ "clippyOk": true,
+ "clippyN": 0,
+ "clippyLog": "",
+ "testsPass": false,
+ "testLine": "test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+ "cases": 1729,
+ "badBy": {
+  "is_surrogate_pair_end": 1
+ },
+ "first": [
+  {
+   "in": "is_surrogate_pair_end 40ebd637cec8d000",
+   "want": "t",
+   "got": "f"
+  }
+ ],
+ "runOk": true,
+ "runErr": "",
+ "perFn": {
+  "is_surrogate_pair_end": {
+   "cases": 290,
+   "realFail": 0,
+   "encFail": 0
+  },
+  "starts_with_pair_end": {
+   "cases": 1439,
+   "realFail": 0,
+   "encFail": 0
+  }
+ }
+}

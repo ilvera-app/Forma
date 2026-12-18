@@ -1,0 +1,338 @@
+{
+ "lib": "parse-link-header",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "parse-link-header",
+   "file": "index.js",
+   "name": "hasRel",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "x"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "x:{\"rec\":[]}[.rel]",
+   "nProbe": 13,
+   "nGood": 13,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 13,
+   "goodRows": 13,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 10,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "parse-link-header",
+   "file": "index.js",
+   "name": "intoRels",
+   "public": false,
+   "calls": [],
+   "deps": [
+    {
+     "local": "xtend",
+     "module": "xtend",
+     "kind": "pkg"
+    }
+   ],
+   "params": [
+    "acc",
+    "x"
+   ],
+   "types": [
+    "str",
+    {
+     "rec": []
+    }
+   ],
+   "why": "fewer than 4 good rows after 296 typed probes (throws 296, hangs 0)",
+   "nProbe": 296,
+   "nGood": 0,
+   "nThrow": 296,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "parse-link-header",
+   "file": "index.js",
+   "name": "createObjects",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "acc",
+    "p"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "acc:str[[i]]; p:str[.match()]",
+   "nProbe": 474,
+   "nGood": 468,
+   "nThrow": 6,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 36,
+   "goodRows": 30,
+   "badRows": 6,
+   "goodShare": 0.83,
+   "distinctOut": 76,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "parse-link-header",
+   "file": "index.js",
+   "name": "parseLink",
+   "public": false,
+   "calls": [],
+   "deps": [
+    {
+     "local": "qs",
+     "module": "querystring",
+     "kind": "builtin",
+     "member": "parse"
+    },
+    {
+     "local": "url",
+     "module": "url",
+     "kind": "builtin",
+     "member": "parse"
+    },
+    {
+     "local": "xtend",
+     "module": "xtend",
+     "kind": "pkg"
+    }
+   ],
+   "params": [
+    "link"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "link:str[.match()]",
+   "nProbe": 47,
+   "nGood": 47,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 14,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "parse-link-header",
+   "file": "index.js",
+   "name": "checkHeader",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "linkHeader"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "linkHeader:str[.length]",
+   "nProbe": 66,
+   "nGood": 66,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 15,
+   "goodRows": 15,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "parse-link-header",
+   "file": "index.js",
+   "name": "module.exports",
+   "public": true,
+   "calls": [
+    "checkHeader"
+   ],
+   "deps": [],
+   "params": [
+    "linkHeader"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "fewer than 4 good rows after 44 typed probes (throws 0, hangs 0)",
+   "nProbe": 44,
+   "nGood": 44,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 1,
+   "goodRows": 1,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "poor-table"
+  }
+ ],
+ "deps": [
+  {
+   "module": "xtend",
+   "status": "not-a-function-or-missing",
+   "kind": "pkg"
+  },
+  {
+   "module": "querystring",
+   "member": "parse",
+   "kind": "builtin",
+   "repo": "node:querystring",
+   "file": "",
+   "name": "parse",
+   "types": [
+    "any"
+   ],
+   "lib": "node:querystring",
+   "public": true,
+   "params": [
+    "p0"
+   ],
+   "why": "dep",
+   "nProbe": 76,
+   "nGood": 76,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 35,
+   "status": "read"
+  },
+  {
+   "module": "url",
+   "member": "parse",
+   "kind": "builtin",
+   "repo": "node:url",
+   "file": "",
+   "name": "parse",
+   "types": [
+    "any"
+   ],
+   "lib": "node:url",
+   "public": true,
+   "params": [
+    "p0"
+   ],
+   "why": "dep",
+   "nProbe": 76,
+   "nGood": 35,
+   "nThrow": 41,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  }
+ ],
+ "missing": []
+}

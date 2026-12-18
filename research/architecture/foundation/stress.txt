@@ -1,0 +1,25 @@
+local full {'build_s': 0.5587, 'median_ms': 240.4407, 'p95_ms': 256.0754, 'median_nodes': 99600.0}
+local closure {'build_s': 0.7542, 'median_ms': 2.82605, 'p95_ms': 3.9794, 'median_nodes': 996.0}
+local static {'build_s': 0.6828, 'median_ms': 1.1723, 'p95_ms': 2.4396, 'median_nodes': 440.0}
+local active {'build_s': 0.6639, 'median_ms': 0.46355, 'p95_ms': 0.736, 'median_nodes': 80.0}
+switch full {'build_s': 0.615, 'median_ms': 246.9843, 'p95_ms': 265.3102, 'median_nodes': 99600.0}
+switch closure {'build_s': 0.704, 'median_ms': 2.838, 'p95_ms': 3.9638, 'median_nodes': 996.0}
+switch static {'build_s': 0.6909, 'median_ms': 1.07025, 'p95_ms': 2.0481, 'median_nodes': 400.0}
+switch active {'build_s': 0.6859, 'median_ms': 1.5844, 'p95_ms': 1.7121, 'median_nodes': 400.0}
+dense full {'build_s': 0.5372, 'median_ms': 241.5646, 'p95_ms': 251.1081, 'median_nodes': 99600}
+dense closure {'build_s': 0.7075, 'median_ms': 367.7136, 'p95_ms': 423.7484, 'median_nodes': 99600}
+dense static {'build_s': 0.6688, 'median_ms': 354.1167, 'p95_ms': 563.7925, 'median_nodes': 99600}
+dense active {'build_s': 0.644, 'median_ms': 436.9442, 'p95_ms': 448.2585, 'median_nodes': 99600}
+deep full {'build_s': 0.5385, 'median_ms': 232.7586, 'p95_ms': 250.4607, 'median_nodes': 99999}
+deep closure {'build_s': 0.5974, 'median_ms': 288.5837, 'p95_ms': 294.0758, 'median_nodes': 99999}
+deep static {'build_s': 0.5966, 'median_ms': 280.6976, 'p95_ms': 304.6423, 'median_nodes': 99999}
+deep active {'build_s': 0.6297, 'median_ms': 307.105, 'p95_ms': 307.1257, 'median_nodes': 99999}
+fanout full {'build_s': 0.4992, 'median_ms': 236.8463, 'p95_ms': 257.5585, 'median_nodes': 99999}
+fanout closure {'build_s': 0.5914, 'median_ms': 358.1491, 'p95_ms': 395.2389, 'median_nodes': 99999}
+fanout static {'build_s': 0.6054, 'median_ms': 359.5335, 'p95_ms': 370.9651, 'median_nodes': 99999}
+fanout active {'build_s': 0.6241, 'median_ms': 368.5678, 'p95_ms': 371.7172, 'median_nodes': 99999}
+full peak allocation MiB 33.33
+closure peak allocation MiB 48.43
+static peak allocation MiB 48.36
+active peak allocation MiB 45.35
+local reduction 0.60458 20% gate True

@@ -1,0 +1,148 @@
+{
+  "advisories": [],
+  "artifacts": {
+    "confirmation.json": "dd4b3a58eddc1e7ef7999a3653a2942d9da9d37bb266d43e3b4b10b77da216bb",
+    "inspection.json": "8997fbfd0cdad69c95746213dae0bed7b8fcce666c288879911d583cf3228d00",
+    "learning.json": "6330d011efd26716c668907003cb42e2d2a865a890d73da2d7755fa73848b120",
+    "search.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "world.json": "f1a4674303e363be61ba70dd322b0d6e1b914a5d506021b78a98a46de9fd6883"
+  },
+  "attention": [
+    {
+      "affected": [
+        "stock.py"
+      ],
+      "depends_on": [],
+      "path": "stock.py",
+      "probability": 0.023817718029022217,
+      "query_score": 0.0,
+      "source": "f038e0606900fbe2ce7063adb2c40b42702794db54f1627f79e3b0ed73245d6f",
+      "spans": [
+        [
+          "storage_charge",
+          4,
+          10
+        ]
+      ]
+    }
+  ],
+  "callers": null,
+  "checkpoint": "927cb27bcb504b1bef7029d40ff2b03d535b34c759437de42c09d65244af980d",
+  "coverage": {
+    "assert": 4,
+    "assertions_seen": 4,
+    "conflicts": 0,
+    "executable": 1,
+    "functions": 1,
+    "modules": 1,
+    "subjects": 1,
+    "unique_inputs": 4
+  },
+  "decision": {
+    "chosen": null,
+    "external_changes": 0,
+    "general_correctness": "unknown",
+    "limitations": [],
+    "permission": null,
+    "questions": 0,
+    "remaining": [],
+    "status": "inspection only",
+    "unknown": [],
+    "unverified": []
+  },
+  "detected": [],
+  "diagnostics": [],
+  "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+  "excluded": {},
+  "history": {
+    "ms": 1.497,
+    "previous": "9cfc5e2cb1e7b081215a392ce46ff098372ddeb25b8d66482d6afa14c977633a",
+    "reason": "restored original measurements",
+    "restored": 1
+  },
+  "learning": {
+    "attempted": 1,
+    "authority": null,
+    "claims": [
+      {
+        "calls": 108,
+        "dimension": 3,
+        "family": "history",
+        "name": "storage_charge",
+        "reason": null,
+        "status": "measured on these observations",
+        "subject": "24fe90f23caa866a16cec209da6c33a8da1f380231f7a2c847783b38cd74c4da"
+      }
+    ],
+    "confirmed": 1,
+    "eligible": 1,
+    "retained": 1
+  },
+  "limits": {
+    "checks_only": true,
+    "discover": false,
+    "edits": 64,
+    "fresh": false,
+    "learn_changes": false,
+    "methods": [
+      "full"
+    ],
+    "parallel": 1,
+    "study": 1,
+    "subjects": 4
+  },
+  "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+  "observed": {
+    "agreed": 4,
+    "digest": "a74329a5e98d6092f63f17f676b668879fc2f6d92f23bee2336f05d152dfb28b",
+    "disagreed": 0,
+    "observations": 4,
+    "performance": {
+      "reused": 1,
+      "seconds": 0.0
+    },
+    "project": "warehouse",
+    "reader": "a5d4a859772b88658092828883d5b2054d46ae7c3a26603abc8639a1f1d9944e",
+    "reported_errors": 0,
+    "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+    "states": {
+      "agree": 1
+    },
+    "total": 4
+  },
+  "request": "Find disagreements with existing examples. Report only. Test earlier integer sequence behavior as a reusable hypothesis.",
+  "reviewed": 0,
+  "scope": "literal positive examples and statically owned Python projections",
+  "second": {
+    "agreed": 4,
+    "digest": "a74329a5e98d6092f63f17f676b668879fc2f6d92f23bee2336f05d152dfb28b",
+    "disagreed": 0,
+    "observations": 4,
+    "performance": {
+      "reused": 1,
+      "seconds": 0.0
+    },
+    "project": "warehouse",
+    "reader": "a5d4a859772b88658092828883d5b2054d46ae7c3a26603abc8639a1f1d9944e",
+    "reported_errors": 0,
+    "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+    "states": {
+      "agree": 1
+    },
+    "total": 4
+  },
+  "source": {
+    "coverage": "selected source files and statically identifiable references",
+    "files": 1,
+    "links": 0,
+    "omitted": 0,
+    "possible_links": 0,
+    "project": "warehouse",
+    "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+    "status": {
+      "parsed": 1
+    },
+    "symbols": 1
+  },
+  "study": "project inspection"
+}

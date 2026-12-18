@@ -1,0 +1,6 @@
+--- a/cost.py
++++ b/cost.py
+@@ -1,2 +1,2 @@
+ def value(x: int, y: int, z: int) -> int:
+-    return 0
++    return ((((x * y) * 7) - (abs(z) * 4)) + 332)

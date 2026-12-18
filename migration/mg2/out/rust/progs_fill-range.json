@@ -1,0 +1,295 @@
+{
+ "progs": [
+  {
+   "name": "isObject",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "or",
+    [
+     "or",
+     [
+      "typeis",
+      "rec",
+      [
+       "var",
+       "p0"
+      ]
+     ],
+     [
+      "typeis",
+      "set",
+      [
+       "var",
+       "p0"
+      ]
+     ]
+    ],
+    [
+     "typeis",
+     "map",
+     [
+      "var",
+      "p0"
+     ]
+    ]
+   ],
+   "id": "mg1/fill-range/index.js::isObject|f0@0",
+   "how": "dnf",
+   "lib": "fill-range"
+  },
+  {
+   "name": "isValidValue",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "or",
+    [
+     "typeis",
+     "num",
+     [
+      "var",
+      "p0"
+     ]
+    ],
+    [
+     "and",
+     [
+      "not",
+      [
+       "eq",
+       [
+        "var",
+        "p0"
+       ],
+       [
+        "lit",
+        ""
+       ]
+      ]
+     ],
+     [
+      "typeis",
+      "str",
+      [
+       "var",
+       "p0"
+      ]
+     ]
+    ]
+   ],
+   "id": "mg1/fill-range/index.js::isValidValue|f0@0",
+   "how": "dnf",
+   "lib": "fill-range"
+  },
+  {
+   "name": "isNumber",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "if",
+    [
+     "typeis",
+     "big",
+     [
+      "var",
+      "p0"
+     ]
+    ],
+    [
+     "throw"
+    ],
+    [
+     "prim",
+     "n_isInteger",
+     [
+      "tonum",
+      [
+       "var",
+       "p0"
+      ]
+     ]
+    ]
+   ],
+   "id": "mg1/fill-range/index.js::isNumber|f0@0",
+   "how": "guard+dec",
+   "lib": "fill-range"
+  },
+  {
+   "name": "stringify",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ],
+    [
+     "p1",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ],
+    [
+     "p2",
+     "obj"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "or",
+    [
+     "or",
+     [
+      "typeis",
+      "str",
+      [
+       "var",
+       "p1"
+      ]
+     ],
+     [
+      "typeis",
+      "str",
+      [
+       "var",
+       "p0"
+      ]
+     ]
+    ],
+    [
+     "eq",
+     [
+      "oget",
+      [
+       "var",
+       "p2"
+      ],
+      [
+       "lit",
+       "stringify"
+      ]
+     ],
+     [
+      "lit",
+      true
+     ]
+    ]
+   ],
+   "id": "mg1/fill-range/index.js::stringify|f0@0",
+   "how": "dnf",
+   "lib": "fill-range"
+  },
+  {
+   "name": "invalidRange",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ],
+    [
+     "p1",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ],
+    [
+     "p2",
+     "obj"
+    ]
+   ],
+   "out": "L<num>",
+   "expr": [
+    "if",
+    [
+     "eq",
+     [
+      "oget",
+      [
+       "var",
+       "p2"
+      ],
+      [
+       "lit",
+       "strictRanges"
+      ]
+     ],
+     [
+      "lit",
+      true
+     ]
+    ],
+    [
+     "throw"
+    ],
+    [
+     "lit",
+     []
+    ]
+   ],
+   "id": "mg1/fill-range/index.js::invalidRange|f0@0",
+   "how": "guard+const",
+   "lib": "fill-range"
+  },
+  {
+   "name": "invalidStep",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ],
+    [
+     "p1",
+     "obj"
+    ]
+   ],
+   "out": "L<num>",
+   "expr": [
+    "if",
+    [
+     "eq",
+     [
+      "oget",
+      [
+       "var",
+       "p1"
+      ],
+      [
+       "lit",
+       "strictRanges"
+      ]
+     ],
+     [
+      "lit",
+      true
+     ]
+    ],
+    [
+     "throw"
+    ],
+    [
+     "lit",
+     []
+    ]
+   ],
+   "id": "mg1/fill-range/index.js::invalidStep|f0@0",
+   "how": "guard+const",
+   "lib": "fill-range"
+  }
+ ]
+}

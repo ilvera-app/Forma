@@ -1,0 +1,1374 @@
+{
+ "jsonpointer/jsonpointer.js::escapeReplacer": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::escapeReplacer",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 382,
+  "lock": true,
+  "n": 382,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::untilde": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::untilde",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 439,
+  "lock": true,
+  "n": 439,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::setter": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::setter",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 512,
+  "lock": true,
+  "n": 512,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::compilePointer": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::compilePointer",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 532,
+  "lock": true,
+  "n": 532,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::get": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::get",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 427,
+  "lock": true,
+  "n": 427,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::set": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::set",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 479,
+  "lock": true,
+  "n": 479,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::compile": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::compile",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 481,
+  "lock": true,
+  "n": 481,
+  "bad": 44,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "47663d00ce",
+    "sig": "50f622dd",
+    "id": "08f3f996b1e2",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      187.0621993392706,
+      2,
+      -778,
+      17
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "edbcaf741b",
+    "sig": "50f622dd",
+    "id": "c83692d30781",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "0 s eec0ag0"
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "7fa3272644",
+    "sig": "50f622dd",
+    "id": "514960f90242",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "~1"
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "2bb219ad3c",
+    "sig": "50f622dd",
+    "id": "d33fda4e07df",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      {
+       "$n": "-0"
+      },
+      11,
+      914,
+      256
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "0e205720ac",
+    "sig": "50f622dd",
+    "id": "eb3f9d39c615",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      0,
+      2147483648,
+      29,
+      1
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "f3b012f0dd",
+    "sig": "50f622dd",
+    "id": "aa5a218ce09d",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     "/ ga"
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "d8b509eb14",
+    "sig": "50f622dd",
+    "id": "d59dd9b1325b",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      -950,
+      0
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "d287c835ed",
+    "sig": "50f622dd",
+    "id": "88417228ca22",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "]"
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "e92d7e768c",
+    "sig": "50f622dd",
+    "id": "f788c6ea660a",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     ""
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "7461f931d9",
+    "sig": "50f622dd",
+    "id": "ae07922b3dc6",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "number01",
+      "]Ii",
+      "/\"+!+"
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "59815e5d71",
+    "sig": "50f622dd",
+    "id": "c0a2999a42e4",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "constructor]prototype",
+      "",
+      "-",
+      "object",
+      "undefined"
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "9f8935b1f5",
+    "sig": "50f622dd",
+    "id": "395617a2babb",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "undefined__proto__",
+      "'#+'}b\t{!\te",
+      ""
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "cdc6595056",
+    "sig": "50f622dd",
+    "id": "876fac437625",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     "/~1"
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "23f7e30244",
+    "sig": "50f622dd",
+    "id": "b975f87f685e",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     "/Ieeaa0"
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "d686d10dbf",
+    "sig": "50f622dd",
+    "id": "72b6ed9cfba6",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      325.1519242487848,
+      "gdbane1u0"
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "536343b53d",
+    "sig": "50f622dd",
+    "id": "409955def6f8",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "~constructor",
+      "01",
+      "Invalid JSON pointer for set.",
+      "-",
+      "01"
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "ccf9867c1b",
+    "sig": "50f622dd",
+    "id": "e77b07531132",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "~0"
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "75c90e8cf6",
+    "sig": "50f622dd",
+    "id": "012fedfb10e2",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      0,
+      -339.4253699295223,
+      5,
+      -276.8519569002092,
+      278.5203953459859
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "1ffdcaeffe",
+    "sig": "50f622dd",
+    "id": "9fc9f0ebeed2",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "",
+      "$\\"
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "fd730c99ca",
+    "sig": "50f622dd",
+    "id": "c3fd7ba00417",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "~\"-_<!~%",
+      "g"
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "73a71425aa",
+    "sig": "50f622dd",
+    "id": "4edf4424de5b",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     []
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "b03efb2b91",
+    "sig": "50f622dd",
+    "id": "2aceffd56ae1",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "[ea /igleea1~",
+      "Invalid JSON pointer.",
+      "number/",
+      "numberundefined"
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "318554c377",
+    "sig": "50f622dd",
+    "id": "29f2088f0fe4",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      0.5,
+      31,
+      -180
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "1009e36a12",
+    "sig": "50f622dd",
+    "id": "baf5eb64cbed",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      -2147483648,
+      -180,
+      -90,
+      449,
+      -472
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "mid": "f8d962e1a8",
+    "sig": "50f622dd",
+    "id": "ecc79eb731a5",
+    "fn": "jsonpointer.js::compile",
+    "path": "out.$o[0][1].$f",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      1
+     ]
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": "get"
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": "set"
+        }
+       ]
+      ]
+     }
+    },
+    "got": {
+     "ok": {
+      "$o": [
+       [
+        "get",
+        {
+         "$f": ""
+        }
+       ],
+       [
+        "set",
+        {
+         "$f": ""
+        }
+       ]
+      ]
+     }
+    }
+   }
+  ],
+  "candidate": "ok"
+ }
+}

@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forma 1 · Chapter 1 evidence</title><style>
+body{background:#f4f4ef;color:#14373c;font:16px/1.5 Segoe UI,sans-serif;margin:0}main{max-width:1060px;margin:auto;padding:28px 4vw}header{background:#123d3e;color:white;border-radius:16px;padding:26px 30px}
+h1,h2{font:normal 38px Georgia,serif;margin:8px 0}h2{font-size:27px}small{font:600 12px Consolas,monospace;text-transform:uppercase;letter-spacing:1.6px}
+section{margin-top:16px;border:1px solid #d5dad4;border-radius:14px;background:white;padding:22px;overflow:auto}p{margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:15px;margin-top:22px}.grid b{display:block;color:#a6efcc;font-size:26px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:15px}th,td{text-align:right;font-variant-numeric:tabular-nums;padding:9px 10px;border-bottom:1px solid #d8ded9}th:first-child{text-align:left}thead{background:#eff4f1}td.best{color:#106445;background:#d6f2e0;font-weight:bold}a{color:#076153}footer{margin-top:18px}pre{background:#eef1ed;padding:12px;white-space:pre-wrap;font-size:13px}
+</style><main><header><small>Forma 1 &nbsp; / &nbsp; Chapter 1 &nbsp; / &nbsp; Reference prototype</small>
+<h1>What changed, and what stayed true?</h1>
+<p>One graph links a learned prediction to two decisions while keeping confirmation tied to evidence.</p>
+<div class="grid"><div><b>1.6 million</b>values and read sets checked</div><div><b>1,000</b>isolated branches</div><div><b>100,000</b>nodes per stress graph</div><div><b>60.5%</b>local median time saved</div></div></header>
+<section><small>01 &nbsp; / &nbsp; Computation</small><h2>Selective activation wins on local edits</h2>
+<p>Median milliseconds per update. Green identifies the fastest strategy in each workload. The comparison for local edits uses static subscribers with the same early stopping rule.</p>
+<table><thead><tr><th>Workload</th><th>Rebuild</th><th>All dependents</th><th>Static readers</th><th>Active readers</th></tr></thead><tbody><tr><th>Local edit</th><td class="">240.441</td><td class="">2.826</td><td class="">1.172</td><td class="best">0.464</td></tr><tr><th>Switch input</th><td class="">246.984</td><td class="">2.838</td><td class="best">1.070</td><td class="">1.584</td></tr><tr><th>Dense edit</th><td class="best">241.565</td><td class="">367.714</td><td class="">354.117</td><td class="">436.944</td></tr><tr><th>Deep chain</th><td class="best">232.759</td><td class="">288.584</td><td class="">280.698</td><td class="">307.105</td></tr><tr><th>Fan-out</th><td class="best">236.846</td><td class="">358.149</td><td class="">359.534</td><td class="">368.568</td></tr></tbody></table>
+<p>Only 80 derived nodes ran on a typical local edit, compared with 440 for static readers. Rebuilding won when the whole graph changed. These are generated workloads, not repository timings.</p></section>
+<section><small>02 &nbsp; / &nbsp; Learning</small><h2>One view predicts several consequences</h2>
+<table><thead><tr><th>1,800 replays each</th><th>Constant</th><th>One observation</th><th>Learned tree</th></tr></thead><tbody><tr><th>Original policy</th><td>0.13561</td><td>0.11336</td><td>0.09926</td></tr><tr><th>Changed retry policy</th><td>0.15215</td><td>0.13228</td><td>0.12214</td></tr></tbody></table>
+<p>Lower squared probability error is better. A fixed pair chosen on development data tied the learned tree exactly. No claim of superiority over that simpler method.</p></section>
+<section><small>03 &nbsp; / &nbsp; Decision history</small><h2>A receipt loses its authority</h2>
+<p>This scripted example replays a real simulator snapshot. Proposals are advisory. A hypothetical receipt cannot issue a live confirmation.</p>
+<table><thead><tr><th>Step</th><th>Suggestion</th><th>Risk to inspect</th><th>UI preference</th><th>Confirmation</th></tr></thead><tbody><tr><th>Timeout</th><td>wait</td><td>overwrite on resend</td><td>quiet</td><td>Withheld</td></tr><tr><th>Imagined receipt</th><td>wait</td><td>overwrite on resend</td><td>quiet</td><td>Branch only</td></tr><tr><th>Change goal</th><td>resend</td><td>overwrite on resend</td><td>quiet</td><td>Withheld</td></tr><tr><th>Reader reports revision 7</th><td>resend</td><td>overwrite on resend</td><td>quiet</td><td>Supported</td></tr><tr><th>Change preference</th><td>resend</td><td>overwrite on resend</td><td>prominent</td><td>Supported</td></tr><tr><th>Broken account scope</th><td>resend</td><td>overwrite on resend</td><td>prominent</td><td>Withheld</td></tr><tr><th>Scoped confirmation and peer edit</th><td>resend</td><td>overwrite on resend</td><td>prominent</td><td>Supported</td></tr><tr><th>Remove learned distinctions</th><td>resend</td><td>overwrite on resend</td><td>prominent</td><td>Supported</td></tr><tr><th>Restore learned view</th><td>resend</td><td>overwrite on resend</td><td>prominent</td><td>Supported</td></tr></tbody></table>
+<p>The later peer edit remains recorded even when the earlier write is confirmed. No external actions were executed.</p></section>
+<section><small>04 &nbsp; / &nbsp; Failure checks</small><h2>What the suite actually checked</h2><pre>PASS provenance switch, stale authority, branch isolation, trust, cycle, atomic rollback, divergent histories
+PASS same-first-write divergent batch regression
+PASS 1000 two-writer rounds, 1000 stale proposals rejected, disjoint batch committed
+PASS 162 ternary/Boolean states, 26244 ordered transitions
+PASS 10000 random batches, 4 engines, 160 nodes each, 1600000 reference values and read sets, 1000 forks, 60 historical restores
+seconds 29.299
+</pre>
+<p>We fixed one identity bug involving two histories with the same first write. The revised ID includes every proposal in the batch. The regression and full suite passed after the fix.</p></section>
+<footer><a href="README.md">Methods and limits</a> · <a href="protocol.md">Original pass criteria</a> · <a href="stress.json">Raw timings</a> · <a href="../chapters.md">Chapter requirements</a></footer></main></html>

@@ -1,0 +1,396 @@
+[
+ {
+  "name": "capitalize",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 5010
+ },
+ {
+  "name": "isHttp",
+  "status": "built",
+  "prog": "lib_String_startsWith(p0, \"http\")",
+  "ast": [
+   "lib_String_startsWith",
+   [
+    "v",
+    "p0"
+   ],
+   [
+    "c",
+    "http"
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 3,
+  "checked": 3216,
+  "firstWrong": null,
+  "ms": 231
+ },
+ {
+  "name": "isTsFile",
+  "status": "built",
+  "prog": "lib_String_includes(p0, \".ts\")",
+  "ast": [
+   "lib_String_includes",
+   [
+    "v",
+    "p0"
+   ],
+   [
+    "c",
+    ".ts"
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 3,
+  "checked": 3216,
+  "firstWrong": null,
+  "ms": 222
+ },
+ {
+  "name": "isUrlLike",
+  "status": "built",
+  "prog": "or(lib_String_startsWith(p0, \"http\"), lib_String_startsWith(p0, \"/\"))",
+  "ast": [
+   "or",
+   [
+    "lib_String_startsWith",
+    [
+     "v",
+     "p0"
+    ],
+    [
+     "c",
+     "http"
+    ]
+   ],
+   [
+    "lib_String_startsWith",
+    [
+     "v",
+     "p0"
+    ],
+    [
+     "c",
+     "/"
+    ]
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 7,
+  "checked": 3216,
+  "firstWrong": null,
+  "ms": 2083
+ },
+ {
+  "name": "extOf",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 5033
+ },
+ {
+  "name": "withSlash",
+  "status": "built",
+  "prog": "ifs(lib_String_includes(p0, \"/\"), p0, cat(p0, \"/\"))",
+  "ast": [
+   "ifs",
+   [
+    "lib_String_includes",
+    [
+     "v",
+     "p0"
+    ],
+    [
+     "c",
+     "/"
+    ]
+   ],
+   [
+    "v",
+    "p0"
+   ],
+   [
+    "cat",
+    [
+     "v",
+     "p0"
+    ],
+    [
+     "c",
+     "/"
+    ]
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 8,
+  "checked": 3216,
+  "firstWrong": null,
+  "ms": 4135
+ },
+ {
+  "name": "containsIgnoreCase",
+  "status": "cant",
+  "why": "time",
+  "repairs": 1,
+  "wrong1": 1,
+  "nprobe": 29,
+  "ms": 5562
+ },
+ {
+  "name": "padLeft",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 5018
+ },
+ {
+  "name": "clamp",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 5023
+ },
+ {
+  "name": "absDiff",
+  "status": "built",
+  "prog": "lib_Math_abs(sub(p0, p1))",
+  "ast": [
+   "lib_Math_abs",
+   [
+    "sub",
+    [
+     "v",
+     "p0"
+    ],
+    [
+     "v",
+     "p1"
+    ]
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 4,
+  "checked": 3216,
+  "firstWrong": null,
+  "ms": 336
+ },
+ {
+  "name": "isWhole",
+  "status": "built",
+  "prog": "lib_Number_isInteger(p0)",
+  "ast": [
+   "lib_Number_isInteger",
+   [
+    "v",
+    "p0"
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 2,
+  "checked": 3108,
+  "firstWrong": null,
+  "ms": 19
+ },
+ {
+  "name": "min3",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 5024
+ },
+ {
+  "name": "fracPart",
+  "status": "built",
+  "prog": "sub(lib_Math_abs(p0), floor(lib_Math_abs(p0)))",
+  "ast": [
+   "sub",
+   [
+    "lib_Math_abs",
+    [
+     "v",
+     "p0"
+    ]
+   ],
+   [
+    "floor",
+    [
+     "lib_Math_abs",
+     [
+      "v",
+      "p0"
+     ]
+    ]
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 6,
+  "checked": 3108,
+  "firstWrong": null,
+  "ms": 359
+ },
+ {
+  "name": "nanToZero",
+  "status": "built",
+  "prog": "ifn(lib_Number_isNaN(p0), 0, p0)",
+  "ast": [
+   "ifn",
+   [
+    "lib_Number_isNaN",
+    [
+     "v",
+     "p0"
+    ]
+   ],
+   [
+    "c",
+    0
+   ],
+   [
+    "v",
+    "p0"
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 5,
+  "checked": 3108,
+  "firstWrong": null,
+  "ms": 246
+ },
+ {
+  "name": "hasZero",
+  "status": "built",
+  "prog": "any(p0, eqn(x, 0))",
+  "ast": [
+   "any",
+   [
+    "v",
+    "p0"
+   ],
+   [
+    "eqn",
+    [
+     "v",
+     "x"
+    ],
+    [
+     "c",
+     0
+    ]
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 5,
+  "checked": 3072,
+  "firstWrong": null,
+  "ms": 303
+ },
+ {
+  "name": "lastOrNeg1",
+  "status": "built",
+  "prog": "fold(p0, -1, x)",
+  "ast": [
+   "fold",
+   [
+    "v",
+    "p0"
+   ],
+   [
+    "c",
+    -1
+   ],
+   [
+    "v",
+    "x"
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 4,
+  "checked": 3072,
+  "firstWrong": null,
+  "ms": 223
+ },
+ {
+  "name": "minOrZero",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 5012
+ },
+ {
+  "name": "firstOfReversed",
+  "status": "built",
+  "prog": "fold(p0, -1, x)",
+  "ast": [
+   "fold",
+   [
+    "v",
+    "p0"
+   ],
+   [
+    "c",
+    -1
+   ],
+   [
+    "v",
+    "x"
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 4,
+  "checked": 3072,
+  "firstWrong": null,
+  "ms": 210
+ },
+ {
+  "name": "joinComma",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 5038
+ },
+ {
+  "name": "keyCount",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 5005
+ },
+ {
+  "name": "trimmedLen",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 5012
+ }
+]

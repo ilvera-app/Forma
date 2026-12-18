@@ -1,0 +1,254 @@
+[
+ {
+  "name": "String.trim",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14108
+ },
+ {
+  "name": "String.trimEnd",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14113
+ },
+ {
+  "name": "String.startsWith",
+  "status": "built",
+  "prog": "eqn(0, sindex(p0, p1))",
+  "ast": [
+   "eqn",
+   [
+    "c",
+    0
+   ],
+   [
+    "sindex",
+    [
+     "v",
+     "p0"
+    ],
+    [
+     "v",
+     "p1"
+    ]
+   ]
+  ],
+  "repairs": 2,
+  "wrong1": 2,
+  "size": 5,
+  "checked": 3432,
+  "firstWrong": "lts(p1, \"\\t\")   (cex [s\"c,\",s\"c\"] want T got F)",
+  "ms": 4626
+ },
+ {
+  "name": "String.toUpperCase",
+  "status": "built",
+  "prog": "join0(map(chars(p0), T(x)))",
+  "ast": [
+   "join0",
+   [
+    "map",
+    [
+     "chars",
+     [
+      "v",
+      "p0"
+     ]
+    ],
+    [
+     "T",
+     [
+      "v",
+      "x"
+     ]
+    ]
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 6,
+  "checked": 3216,
+  "firstWrong": null,
+  "ms": 2736
+ },
+ {
+  "name": "String.repeat",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14142
+ },
+ {
+  "name": "String.split",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14073
+ },
+ {
+  "name": "String.lastIndexOf",
+  "status": "cant",
+  "why": "time",
+  "repairs": 3,
+  "wrong1": 3,
+  "nprobe": 31,
+  "ms": 40255
+ },
+ {
+  "name": "Array.includes",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14045
+ },
+ {
+  "name": "Array.lastIndexOf",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14072
+ },
+ {
+  "name": "Array.slice",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14069
+ },
+ {
+  "name": "Math.min(2)",
+  "status": "cant",
+  "why": "time",
+  "repairs": 2,
+  "wrong1": 2,
+  "nprobe": 30,
+  "ms": 19575
+ },
+ {
+  "name": "Math.min(...list)",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14008
+ },
+ {
+  "name": "Math.sign",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14003
+ },
+ {
+  "name": "Math.trunc",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14085
+ },
+ {
+  "name": "Math.sqrt",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14059
+ },
+ {
+  "name": "Number.isNaN",
+  "status": "built",
+  "prog": "not(le(p0, p0))",
+  "ast": [
+   "not",
+   [
+    "le",
+    [
+     "v",
+     "p0"
+    ],
+    [
+     "v",
+     "p0"
+    ]
+   ]
+  ],
+  "repairs": 2,
+  "wrong1": 2,
+  "size": 4,
+  "checked": 3108,
+  "firstWrong": "not(lt(p0, Infinity))   (cex [nInfinity] want F got T)",
+  "ms": 1571
+ },
+ {
+  "name": "Number.isInteger",
+  "status": "built",
+  "prog": "le(0, sub(floor(p0), p0))",
+  "ast": [
+   "le",
+   [
+    "c",
+    0
+   ],
+   [
+    "sub",
+    [
+     "floor",
+     [
+      "v",
+      "p0"
+     ]
+    ],
+    [
+     "v",
+     "p0"
+    ]
+   ]
+  ],
+  "repairs": 1,
+  "wrong1": 1,
+  "size": 6,
+  "checked": 3108,
+  "firstWrong": "le(p0, floor(p0))   (cex [nInfinity] want F got T)",
+  "ms": 1380
+ },
+ {
+  "name": "String(number)",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14005
+ },
+ {
+  "name": "Object.values",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14025
+ }
+]

@@ -1,0 +1,1065 @@
+[
+  {
+    "assets": [
+      "1499a7412b1e88e3d5f96e6aa0b53aaaadd887de4573bd64e8db10a527b5073b"
+    ],
+    "before": "53d6f37904f8b7753183ab5df7fbdc2ef1b0c5ccd4868db7fb644a2e175005aa",
+    "episode": "512fd792d217418e257fd6ad18751e31e2afa947b8afc7a1cf59ec80be959c6c",
+    "head": "3862db4822473ed02e177115edbcd4a7c81d0a5d4674afad69ff61b91a595d7a",
+    "origin": "session",
+    "payload": {
+      "budget": {
+        "proposal": 1200,
+        "reflection": 3,
+        "rounds": 2,
+        "study": 2
+      },
+      "request": "Implement tidy"
+    },
+    "permission": null,
+    "phase": "start",
+    "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+  },
+  {
+    "assets": [],
+    "before": "3862db4822473ed02e177115edbcd4a7c81d0a5d4674afad69ff61b91a595d7a",
+    "episode": "512fd792d217418e257fd6ad18751e31e2afa947b8afc7a1cf59ec80be959c6c",
+    "head": "7b75e1165b38deb840b655c9edcae0a4e13b706320e9ee401f30e3534fde8f68",
+    "origin": "observed",
+    "payload": {
+      "lineage": [
+        {
+          "artifacts": {
+            "preview/labels.py": "368b7ba5815868a81e3b48847da2cb7743fd0f75921db69d6d2e094bdd66b9bb",
+            "proposal.patch": "1dad0a88b16ff851366c5f7dcf9543b1240dff480158212c3ae9326303653588",
+            "units/tidy.py": "368b7ba5815868a81e3b48847da2cb7743fd0f75921db69d6d2e094bdd66b9bb",
+            "world.json": "ea316f4d7f7d828511a5e7577bcbbac1da9bcd70bd2b47eab887afb021c22cb2"
+          },
+          "checkpoint": "cb995446ccc144228514d316726802caec63af69ceb521477e2f5f704951eb8b",
+          "decision": "69882b23f82bf75cc13d2c6b4d3167ae83e316ee25e19c5d4f7d61161a392320",
+          "episode": "8f1e291f4aabb95e24b19b88837200ccb8b06297d6af483a9d26657d2f006751",
+          "project": "Caps",
+          "revision": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+        },
+        {
+          "artifacts": {
+            "world.json": "8210eb6133ac81925de8af34de18ba9635f6e007d8fc04ba6911a657d75c3e9d"
+          },
+          "checkpoint": "53d6f37904f8b7753183ab5df7fbdc2ef1b0c5ccd4868db7fb644a2e175005aa",
+          "decision": "a1b08fa5c2b6c29d16174c32ca9f3cee4d320d724b0f1105bd35d163d666a876",
+          "episode": "8913faacd0bcc2d55854d57defea1e0abd7bc3b7121449d6f164bde85233e529",
+          "project": "Caps",
+          "revision": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+        }
+      ],
+      "snapshot": {
+        "coverage": "selected source files and statically identifiable references",
+        "files": 1,
+        "links": 0,
+        "omitted": 0,
+        "possible_links": 0,
+        "project": "Caps",
+        "revision": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744",
+        "status": {
+          "parsed": 1
+        },
+        "symbols": 1
+      }
+    },
+    "permission": null,
+    "phase": "observe",
+    "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+  },
+  {
+    "assets": [],
+    "before": "7b75e1165b38deb840b655c9edcae0a4e13b706320e9ee401f30e3534fde8f68",
+    "episode": "512fd792d217418e257fd6ad18751e31e2afa947b8afc7a1cf59ec80be959c6c",
+    "head": "0a76bc5891b21eef76aecdf29490ad54da9b25c741fed982af37703945503953",
+    "origin": "proposed",
+    "payload": {
+      "goal": [
+        "33328906b43d76fae0c7223d458b38db28189c9270130c08251f0e5466ee3a04"
+      ],
+      "question": "Implement tidy",
+      "unknown": []
+    },
+    "permission": null,
+    "phase": "interpret",
+    "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+  },
+  {
+    "assets": [],
+    "before": "0a76bc5891b21eef76aecdf29490ad54da9b25c741fed982af37703945503953",
+    "episode": "512fd792d217418e257fd6ad18751e31e2afa947b8afc7a1cf59ec80be959c6c",
+    "head": "fe3bc60ff1f30dc6b3e2c9ff0b3436083b87d2fc21535ab1d71f6d4aacd45778",
+    "origin": "proposed",
+    "payload": {
+      "route": {
+        "diagnose": false,
+        "patterns": "off",
+        "reason": "No usable additional observations",
+        "split": false,
+        "study": 0
+      },
+      "targets": [
+        [
+          "labels.py",
+          "tidy"
+        ]
+      ]
+    },
+    "permission": null,
+    "phase": "focus",
+    "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+  },
+  {
+    "assets": [],
+    "before": "fe3bc60ff1f30dc6b3e2c9ff0b3436083b87d2fc21535ab1d71f6d4aacd45778",
+    "episode": "512fd792d217418e257fd6ad18751e31e2afa947b8afc7a1cf59ec80be959c6c",
+    "head": "f5a52c84e3ebbd42e556d1dad07b09ed13d5e026b98a0eb05ae34e8a7777e65a",
+    "origin": "imagined",
+    "payload": {
+      "isolated": true,
+      "proposed": {
+        "candidate": "6e2188c7bbccf9301ce5a7a5ef6d7fe7992b57f35896c87d50e682eaaa0a3aa3",
+        "effects": {
+          "after": {
+            "cap": false,
+            "checks": [
+              {
+                "args": [
+                  [
+                    "TEAM",
+                    "roOm"
+                  ]
+                ],
+                "claim": "8c4d35efd58438569ccafb543987bbbeb32f1e7fb870e7cbd25d61d5804214e5",
+                "correct": true,
+                "expected": [
+                  "team",
+                  "room"
+                ],
+                "line": 4,
+                "name": "tidy",
+                "observed": [
+                  "team",
+                  "room"
+                ],
+                "path": "test_labels.py",
+                "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+                "roles": [
+                  [
+                    "labels.py",
+                    "tidy"
+                  ],
+                  [
+                    "test_labels.py",
+                    "tidy"
+                  ]
+                ],
+                "source": "7b29a97874757b68fa2c3cd1cb83efec6ad20beefee273e05502eaaa90cd8df0"
+              },
+              {
+                "args": [
+                  [
+                    "New",
+                    "York"
+                  ]
+                ],
+                "claim": "10c40b3ccc2ee84897f98409ad0b71e8f444d24664752632d947496984aaba22",
+                "correct": true,
+                "expected": [
+                  "new",
+                  "york"
+                ],
+                "line": 5,
+                "name": "tidy",
+                "observed": [
+                  "new",
+                  "york"
+                ],
+                "path": "test_labels.py",
+                "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+                "roles": [
+                  [
+                    "labels.py",
+                    "tidy"
+                  ],
+                  [
+                    "test_labels.py",
+                    "tidy"
+                  ]
+                ],
+                "source": "7b29a97874757b68fa2c3cd1cb83efec6ad20beefee273e05502eaaa90cd8df0"
+              },
+              {
+                "args": [
+                  []
+                ],
+                "claim": "29e6470733071dbe63be0c09ecad74286914ea8b29f37c8a20a3da7b89735cb6",
+                "correct": true,
+                "expected": [],
+                "line": 6,
+                "name": "tidy",
+                "observed": [],
+                "path": "test_labels.py",
+                "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+                "roles": [
+                  [
+                    "labels.py",
+                    "tidy"
+                  ],
+                  [
+                    "test_labels.py",
+                    "tidy"
+                  ]
+                ],
+                "source": "7b29a97874757b68fa2c3cd1cb83efec6ad20beefee273e05502eaaa90cd8df0"
+              },
+              {
+                "args": [
+                  [
+                    "LO",
+                    "YES",
+                    "I"
+                  ]
+                ],
+                "claim": "0d788cd23e47ab99251127712db616bf0c7302554a27cae9e47fbd5538bb0cfd",
+                "correct": true,
+                "expected": [
+                  "lo",
+                  "yes",
+                  "i"
+                ],
+                "line": 7,
+                "name": "tidy",
+                "observed": [
+                  "lo",
+                  "yes",
+                  "i"
+                ],
+                "path": "test_labels.py",
+                "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+                "roles": [
+                  [
+                    "labels.py",
+                    "tidy"
+                  ],
+                  [
+                    "test_labels.py",
+                    "tidy"
+                  ]
+                ],
+                "source": "7b29a97874757b68fa2c3cd1cb83efec6ad20beefee273e05502eaaa90cd8df0"
+              }
+            ],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 4,
+            "passed": 4,
+            "paths": [
+              "labels.py",
+              "test_labels.py"
+            ],
+            "source": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "before": {
+            "cap": false,
+            "checks": [],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 0,
+            "passed": 0,
+            "paths": [],
+            "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "fixed": [],
+          "inconclusive": false,
+          "lost": [],
+          "protected_checks": [],
+          "regressions": []
+        },
+        "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+        "targets": [
+          {
+            "id": "807c025de4742c13918a1d05c25ad6ffb8423b03bef887ad4687549754c54e23",
+            "judgment": {
+              "comparison": {
+                "agreement": 0.18033553303804825,
+                "continuity": 0.0,
+                "previous": null,
+                "probability": 0.9625418186187744,
+                "weight": 1.2815453477441587
+              },
+              "cost": 0.7739760316291208,
+              "craft": 0.499999999552965,
+              "disagreement": 1.6653345369377346e-16,
+              "estimated_reliability": 0.9625418186187744,
+              "fit": 0.5,
+              "method": {
+                "claim": "operator tokens and syntactic calls only",
+                "constraints": [],
+                "observed": {
+                  "comprehension": 1,
+                  "for": 1,
+                  "lower": 1
+                },
+                "permitted": true,
+                "preference": null
+              },
+              "novelty": 1.0,
+              "opinion": 0,
+              "preservation": null,
+              "repair": null
+            },
+            "name": "tidy",
+            "parent": "a531c072a96ef44643f757c8d2e68f6bae54466e9a13d4ad00dcbce3525079df",
+            "path": "labels.py",
+            "program": "def tidy(x0):\n    return [(item).lower() for item in x0]\n",
+            "relation": [
+              "map_each",
+              [
+                "input",
+                0
+              ],
+              [
+                "lower",
+                [
+                  "input",
+                  14
+                ]
+              ]
+            ],
+            "role": "lifted composition",
+            "score": 1.1958595530567235
+          }
+        ]
+      },
+      "route": {
+        "diagnose": false,
+        "patterns": "off",
+        "reason": "No usable additional observations",
+        "split": false,
+        "study": 0
+      }
+    },
+    "permission": null,
+    "phase": "imagine",
+    "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+  },
+  {
+    "assets": [],
+    "before": "f5a52c84e3ebbd42e556d1dad07b09ed13d5e026b98a0eb05ae34e8a7777e65a",
+    "episode": "512fd792d217418e257fd6ad18751e31e2afa947b8afc7a1cf59ec80be959c6c",
+    "head": "11617083213fbbbc9b824f4f1666047c165c797dba900a1c2f023b02c9cf6d1c",
+    "origin": "measured",
+    "payload": {
+      "admission": {
+        "permission": null,
+        "requirements": [
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "original project still current",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "within time budget",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "candidate accepted by the earlier checks",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "all target roles independently mapped",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "the same patch reconstitutes the checked snapshot",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "fresh execution agrees on all mapped calls",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "no regression in tracked callers or neighboring obligations",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "no contradicting document found",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "review complete",
+            "positive": true,
+            "state": "yes"
+          }
+        ],
+        "satisfaction": "yes",
+        "satisfied": true,
+        "scope": "9017c2c3e74371cb769188ff9104edb524394e119e92d5e79e1447a9857fdaa0",
+        "witnesses": [
+          "22d0a331810755efc52c2968e8f9f91e01a4bcbd8ae3a2e1a4f04eed55cda0f7",
+          "29c9ec5fa061e9b3e156fcbc3a5f990aa073fb25559acf3336399955169e9212",
+          "34e8d6a3844fc695c344535d03c49e0d84371ba256d076097359e08fc6cb80eb",
+          "4e09ae647d7fb5930e1bc4cd1616a8b6c910f093ee8a0b9806571ddb2decc16b",
+          "6849da8ae3abd71a68b85565bd0161cd5e77b59525f9c1e5746f3374837cb255",
+          "68f5e1e55c9f5ba70909ac66a96cc801b2758bfc7ac0f0b0321b692c7ae062ad",
+          "a1238507182abff89b3da68ad1e4f380d4c440f574a2672c60efa6c7c44ff7df",
+          "b27d5749a707124d589a96e4e25c8aa16bb808ce71c4fffb05ecf991cdc5e3c3",
+          "c56907e17179d42309c3b5f18c9160964969711c676fa9ffceba71fc6d5a91f3"
+        ]
+      },
+      "conditions": [
+        [
+          "original project still current",
+          true
+        ],
+        [
+          "within time budget",
+          true
+        ],
+        [
+          "candidate accepted by the earlier checks",
+          true
+        ],
+        [
+          "all target roles independently mapped",
+          true
+        ],
+        [
+          "the same patch reconstitutes the checked snapshot",
+          true
+        ],
+        [
+          "fresh execution agrees on all mapped calls",
+          true
+        ],
+        [
+          "no regression in tracked callers or neighboring obligations",
+          true
+        ],
+        [
+          "no contradicting document found",
+          true
+        ],
+        [
+          "review complete",
+          true
+        ]
+      ],
+      "trial": {
+        "fresh": "66b092969d2999ccd48be1c6f42be35acd3a3767ec4bd42840913f08242bc66e",
+        "issues": null,
+        "trial": {
+          "artifacts": {
+            "preview/labels.py": "368b7ba5815868a81e3b48847da2cb7743fd0f75921db69d6d2e094bdd66b9bb",
+            "proposal.patch": "1dad0a88b16ff851366c5f7dcf9543b1240dff480158212c3ae9326303653588",
+            "units/tidy.py": "368b7ba5815868a81e3b48847da2cb7743fd0f75921db69d6d2e094bdd66b9bb",
+            "world.json": "ea316f4d7f7d828511a5e7577bcbbac1da9bcd70bd2b47eab887afb021c22cb2"
+          },
+          "checkpoint": "cb995446ccc144228514d316726802caec63af69ceb521477e2f5f704951eb8b",
+          "decision": "69882b23f82bf75cc13d2c6b4d3167ae83e316ee25e19c5d4f7d61161a392320",
+          "episode": "8f1e291f4aabb95e24b19b88837200ccb8b06297d6af483a9d26657d2f006751",
+          "project": "Caps",
+          "revision": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+        }
+      }
+    },
+    "permission": null,
+    "phase": "check",
+    "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+  },
+  {
+    "assets": [],
+    "before": "11617083213fbbbc9b824f4f1666047c165c797dba900a1c2f023b02c9cf6d1c",
+    "episode": "512fd792d217418e257fd6ad18751e31e2afa947b8afc7a1cf59ec80be959c6c",
+    "head": "0e5e32193e2d4a52df8fdd7a422f9c081f7bfed3ec4dcaf4843517159513323e",
+    "origin": "recommendation",
+    "payload": {
+      "authorization": null,
+      "chosen": {
+        "candidate": "6e2188c7bbccf9301ce5a7a5ef6d7fe7992b57f35896c87d50e682eaaa0a3aa3",
+        "effects": {
+          "after": {
+            "cap": false,
+            "checks": [
+              {
+                "args": [
+                  [
+                    "TEAM",
+                    "roOm"
+                  ]
+                ],
+                "claim": "8c4d35efd58438569ccafb543987bbbeb32f1e7fb870e7cbd25d61d5804214e5",
+                "correct": true,
+                "expected": [
+                  "team",
+                  "room"
+                ],
+                "line": 4,
+                "name": "tidy",
+                "observed": [
+                  "team",
+                  "room"
+                ],
+                "path": "test_labels.py",
+                "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+                "roles": [
+                  [
+                    "labels.py",
+                    "tidy"
+                  ],
+                  [
+                    "test_labels.py",
+                    "tidy"
+                  ]
+                ],
+                "source": "7b29a97874757b68fa2c3cd1cb83efec6ad20beefee273e05502eaaa90cd8df0"
+              },
+              {
+                "args": [
+                  [
+                    "New",
+                    "York"
+                  ]
+                ],
+                "claim": "10c40b3ccc2ee84897f98409ad0b71e8f444d24664752632d947496984aaba22",
+                "correct": true,
+                "expected": [
+                  "new",
+                  "york"
+                ],
+                "line": 5,
+                "name": "tidy",
+                "observed": [
+                  "new",
+                  "york"
+                ],
+                "path": "test_labels.py",
+                "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+                "roles": [
+                  [
+                    "labels.py",
+                    "tidy"
+                  ],
+                  [
+                    "test_labels.py",
+                    "tidy"
+                  ]
+                ],
+                "source": "7b29a97874757b68fa2c3cd1cb83efec6ad20beefee273e05502eaaa90cd8df0"
+              },
+              {
+                "args": [
+                  []
+                ],
+                "claim": "29e6470733071dbe63be0c09ecad74286914ea8b29f37c8a20a3da7b89735cb6",
+                "correct": true,
+                "expected": [],
+                "line": 6,
+                "name": "tidy",
+                "observed": [],
+                "path": "test_labels.py",
+                "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+                "roles": [
+                  [
+                    "labels.py",
+                    "tidy"
+                  ],
+                  [
+                    "test_labels.py",
+                    "tidy"
+                  ]
+                ],
+                "source": "7b29a97874757b68fa2c3cd1cb83efec6ad20beefee273e05502eaaa90cd8df0"
+              },
+              {
+                "args": [
+                  [
+                    "LO",
+                    "YES",
+                    "I"
+                  ]
+                ],
+                "claim": "0d788cd23e47ab99251127712db616bf0c7302554a27cae9e47fbd5538bb0cfd",
+                "correct": true,
+                "expected": [
+                  "lo",
+                  "yes",
+                  "i"
+                ],
+                "line": 7,
+                "name": "tidy",
+                "observed": [
+                  "lo",
+                  "yes",
+                  "i"
+                ],
+                "path": "test_labels.py",
+                "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+                "roles": [
+                  [
+                    "labels.py",
+                    "tidy"
+                  ],
+                  [
+                    "test_labels.py",
+                    "tidy"
+                  ]
+                ],
+                "source": "7b29a97874757b68fa2c3cd1cb83efec6ad20beefee273e05502eaaa90cd8df0"
+              }
+            ],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 4,
+            "passed": 4,
+            "paths": [
+              "labels.py",
+              "test_labels.py"
+            ],
+            "source": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "before": {
+            "cap": false,
+            "checks": [],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 0,
+            "passed": 0,
+            "paths": [],
+            "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "fixed": [],
+          "inconclusive": false,
+          "lost": [],
+          "protected_checks": [],
+          "regressions": []
+        },
+        "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+        "targets": [
+          {
+            "id": "807c025de4742c13918a1d05c25ad6ffb8423b03bef887ad4687549754c54e23",
+            "judgment": {
+              "comparison": {
+                "agreement": 0.18033553303804825,
+                "continuity": 0.0,
+                "previous": null,
+                "probability": 0.9625418186187744,
+                "weight": 1.2815453477441587
+              },
+              "cost": 0.7739760316291208,
+              "craft": 0.499999999552965,
+              "disagreement": 1.6653345369377346e-16,
+              "estimated_reliability": 0.9625418186187744,
+              "fit": 0.5,
+              "method": {
+                "claim": "operator tokens and syntactic calls only",
+                "constraints": [],
+                "observed": {
+                  "comprehension": 1,
+                  "for": 1,
+                  "lower": 1
+                },
+                "permitted": true,
+                "preference": null
+              },
+              "novelty": 1.0,
+              "opinion": 0,
+              "preservation": null,
+              "repair": null
+            },
+            "name": "tidy",
+            "parent": "a531c072a96ef44643f757c8d2e68f6bae54466e9a13d4ad00dcbce3525079df",
+            "path": "labels.py",
+            "program": "def tidy(x0):\n    return [(item).lower() for item in x0]\n",
+            "relation": [
+              "map_each",
+              [
+                "input",
+                0
+              ],
+              [
+                "lower",
+                [
+                  "input",
+                  14
+                ]
+              ]
+            ],
+            "role": "lifted composition",
+            "score": 1.1958595530567235
+          }
+        ]
+      },
+      "conflicts": [],
+      "directed": false,
+      "disagreement": false,
+      "earlier": "2e13ec5823b3b2ef98c1d0541bbefaacd698a0210b3fb85d7e3208488e998e72",
+      "expiry": "512fd792d217418e257fd6ad18751e31e2afa947b8afc7a1cf59ec80be959c6c",
+      "external_changes": 0,
+      "general_correctness": "unknown",
+      "prose": "unverified",
+      "reasons": [],
+      "recommendation": {
+        "candidate": "6e2188c7bbccf9301ce5a7a5ef6d7fe7992b57f35896c87d50e682eaaa0a3aa3",
+        "effects": {
+          "after": {
+            "cap": false,
+            "checks": [
+              {
+                "args": [
+                  [
+                    "TEAM",
+                    "roOm"
+                  ]
+                ],
+                "claim": "8c4d35efd58438569ccafb543987bbbeb32f1e7fb870e7cbd25d61d5804214e5",
+                "correct": true,
+                "expected": [
+                  "team",
+                  "room"
+                ],
+                "line": 4,
+                "name": "tidy",
+                "observed": [
+                  "team",
+                  "room"
+                ],
+                "path": "test_labels.py",
+                "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+                "roles": [
+                  [
+                    "labels.py",
+                    "tidy"
+                  ],
+                  [
+                    "test_labels.py",
+                    "tidy"
+                  ]
+                ],
+                "source": "7b29a97874757b68fa2c3cd1cb83efec6ad20beefee273e05502eaaa90cd8df0"
+              },
+              {
+                "args": [
+                  [
+                    "New",
+                    "York"
+                  ]
+                ],
+                "claim": "10c40b3ccc2ee84897f98409ad0b71e8f444d24664752632d947496984aaba22",
+                "correct": true,
+                "expected": [
+                  "new",
+                  "york"
+                ],
+                "line": 5,
+                "name": "tidy",
+                "observed": [
+                  "new",
+                  "york"
+                ],
+                "path": "test_labels.py",
+                "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+                "roles": [
+                  [
+                    "labels.py",
+                    "tidy"
+                  ],
+                  [
+                    "test_labels.py",
+                    "tidy"
+                  ]
+                ],
+                "source": "7b29a97874757b68fa2c3cd1cb83efec6ad20beefee273e05502eaaa90cd8df0"
+              },
+              {
+                "args": [
+                  []
+                ],
+                "claim": "29e6470733071dbe63be0c09ecad74286914ea8b29f37c8a20a3da7b89735cb6",
+                "correct": true,
+                "expected": [],
+                "line": 6,
+                "name": "tidy",
+                "observed": [],
+                "path": "test_labels.py",
+                "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+                "roles": [
+                  [
+                    "labels.py",
+                    "tidy"
+                  ],
+                  [
+                    "test_labels.py",
+                    "tidy"
+                  ]
+                ],
+                "source": "7b29a97874757b68fa2c3cd1cb83efec6ad20beefee273e05502eaaa90cd8df0"
+              },
+              {
+                "args": [
+                  [
+                    "LO",
+                    "YES",
+                    "I"
+                  ]
+                ],
+                "claim": "0d788cd23e47ab99251127712db616bf0c7302554a27cae9e47fbd5538bb0cfd",
+                "correct": true,
+                "expected": [
+                  "lo",
+                  "yes",
+                  "i"
+                ],
+                "line": 7,
+                "name": "tidy",
+                "observed": [
+                  "lo",
+                  "yes",
+                  "i"
+                ],
+                "path": "test_labels.py",
+                "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+                "roles": [
+                  [
+                    "labels.py",
+                    "tidy"
+                  ],
+                  [
+                    "test_labels.py",
+                    "tidy"
+                  ]
+                ],
+                "source": "7b29a97874757b68fa2c3cd1cb83efec6ad20beefee273e05502eaaa90cd8df0"
+              }
+            ],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 4,
+            "passed": 4,
+            "paths": [
+              "labels.py",
+              "test_labels.py"
+            ],
+            "source": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "before": {
+            "cap": false,
+            "checks": [],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 0,
+            "passed": 0,
+            "paths": [],
+            "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "fixed": [],
+          "inconclusive": false,
+          "lost": [],
+          "protected_checks": [],
+          "regressions": []
+        },
+        "revision": "7709031039d553fe512c0c3482c1f77d0fed0f22b84bca886c2246cbac47b1ff",
+        "targets": [
+          {
+            "id": "807c025de4742c13918a1d05c25ad6ffb8423b03bef887ad4687549754c54e23",
+            "judgment": {
+              "comparison": {
+                "agreement": 0.18033553303804825,
+                "continuity": 0.0,
+                "previous": null,
+                "probability": 0.9625418186187744,
+                "weight": 1.2815453477441587
+              },
+              "cost": 0.7739760316291208,
+              "craft": 0.499999999552965,
+              "disagreement": 1.6653345369377346e-16,
+              "estimated_reliability": 0.9625418186187744,
+              "fit": 0.5,
+              "method": {
+                "claim": "operator tokens and syntactic calls only",
+                "constraints": [],
+                "observed": {
+                  "comprehension": 1,
+                  "for": 1,
+                  "lower": 1
+                },
+                "permitted": true,
+                "preference": null
+              },
+              "novelty": 1.0,
+              "opinion": 0,
+              "preservation": null,
+              "repair": null
+            },
+            "name": "tidy",
+            "parent": "a531c072a96ef44643f757c8d2e68f6bae54466e9a13d4ad00dcbce3525079df",
+            "path": "labels.py",
+            "program": "def tidy(x0):\n    return [(item).lower() for item in x0]\n",
+            "relation": [
+              "map_each",
+              [
+                "input",
+                0
+              ],
+              [
+                "lower",
+                [
+                  "input",
+                  14
+                ]
+              ]
+            ],
+            "role": "lifted composition",
+            "score": 1.1958595530567235
+          }
+        ]
+      },
+      "status": "checked preview"
+    },
+    "permission": null,
+    "phase": "decide",
+    "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+  },
+  {
+    "assets": [
+      "e04349cac7a47a2ab24657545e94ec5b69bdca194acc8cde87e143c9a90076c8",
+      "66b092969d2999ccd48be1c6f42be35acd3a3767ec4bd42840913f08242bc66e",
+      "1dad0a88b16ff851366c5f7dcf9543b1240dff480158212c3ae9326303653588",
+      "368b7ba5815868a81e3b48847da2cb7743fd0f75921db69d6d2e094bdd66b9bb",
+      "368b7ba5815868a81e3b48847da2cb7743fd0f75921db69d6d2e094bdd66b9bb",
+      "9a4077c56c4cda65465217bb4fa7e7ab95276133d7c45a84b1e711da9bbe22a8"
+    ],
+    "before": "0e5e32193e2d4a52df8fdd7a422f9c081f7bfed3ec4dcaf4843517159513323e",
+    "episode": "512fd792d217418e257fd6ad18751e31e2afa947b8afc7a1cf59ec80be959c6c",
+    "head": "3cd53460b1978b7db24dee9b05b6d7ae6a085bf1fe3da9b3ba781563a8d0e860",
+    "origin": "measured",
+    "payload": {
+      "committed": false,
+      "outputs": {
+        "inverse.patch": "9a4077c56c4cda65465217bb4fa7e7ab95276133d7c45a84b1e711da9bbe22a8",
+        "preview/labels.py": "368b7ba5815868a81e3b48847da2cb7743fd0f75921db69d6d2e094bdd66b9bb",
+        "proposal.patch": "1dad0a88b16ff851366c5f7dcf9543b1240dff480158212c3ae9326303653588",
+        "recheck.json": "66b092969d2999ccd48be1c6f42be35acd3a3767ec4bd42840913f08242bc66e",
+        "timeline.json": "e04349cac7a47a2ab24657545e94ec5b69bdca194acc8cde87e143c9a90076c8",
+        "units/tidy.py": "368b7ba5815868a81e3b48847da2cb7743fd0f75921db69d6d2e094bdd66b9bb",
+        "world.json": "b550339ab22d13a07598df55a8212184acbd70576bc2f98d28ef37a9e6a615f3"
+      }
+    },
+    "permission": null,
+    "phase": "render",
+    "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+  },
+  {
+    "assets": [],
+    "before": "3cd53460b1978b7db24dee9b05b6d7ae6a085bf1fe3da9b3ba781563a8d0e860",
+    "episode": "512fd792d217418e257fd6ad18751e31e2afa947b8afc7a1cf59ec80be959c6c",
+    "head": "4d437d578769b827bb05149266a1a8473b3d81f215e743863754c564b9d24be0",
+    "origin": "memory",
+    "payload": {
+      "authority": null,
+      "hypotheses": 1,
+      "promoted": true
+    },
+    "permission": null,
+    "phase": "remember",
+    "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+  },
+  {
+    "assets": [],
+    "before": "4d437d578769b827bb05149266a1a8473b3d81f215e743863754c564b9d24be0",
+    "episode": "512fd792d217418e257fd6ad18751e31e2afa947b8afc7a1cf59ec80be959c6c",
+    "head": "249570db7d5658e4f8085c797ecd0d73402eedb46950f4c9e0566133b2e8641f",
+    "origin": "inferred",
+    "payload": {
+      "action": "b51e6728c37f626163c0f2d1eb159b3e2ee51cb8c0849cb5bc2e3ae1b8f92be4",
+      "next": []
+    },
+    "permission": null,
+    "phase": "reflect",
+    "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+  },
+  {
+    "assets": [
+      "b550339ab22d13a07598df55a8212184acbd70576bc2f98d28ef37a9e6a615f3"
+    ],
+    "before": "249570db7d5658e4f8085c797ecd0d73402eedb46950f4c9e0566133b2e8641f",
+    "episode": "512fd792d217418e257fd6ad18751e31e2afa947b8afc7a1cf59ec80be959c6c",
+    "head": "53b8d1e08bc8ceafec4a7612c1179d90a5ec524519842aa36ab44ee55769c76f",
+    "origin": "session",
+    "payload": {
+      "artifacts": {
+        "inverse.patch": "9a4077c56c4cda65465217bb4fa7e7ab95276133d7c45a84b1e711da9bbe22a8",
+        "preview/labels.py": "368b7ba5815868a81e3b48847da2cb7743fd0f75921db69d6d2e094bdd66b9bb",
+        "proposal.patch": "1dad0a88b16ff851366c5f7dcf9543b1240dff480158212c3ae9326303653588",
+        "recheck.json": "66b092969d2999ccd48be1c6f42be35acd3a3767ec4bd42840913f08242bc66e",
+        "timeline.json": "e04349cac7a47a2ab24657545e94ec5b69bdca194acc8cde87e143c9a90076c8",
+        "units/tidy.py": "368b7ba5815868a81e3b48847da2cb7743fd0f75921db69d6d2e094bdd66b9bb",
+        "world.json": "b550339ab22d13a07598df55a8212184acbd70576bc2f98d28ef37a9e6a615f3"
+      },
+      "external_changes": 0,
+      "status": "checked preview"
+    },
+    "permission": null,
+    "phase": "finish",
+    "source": "5b33f7a95b123701c4b7a28d405891c9e69a0bf04e7b5de4e551dde25198d744"
+  }
+]

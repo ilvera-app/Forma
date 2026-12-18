@@ -1,0 +1,1485 @@
+{
+  "old": {
+    "git": {
+      "0.05": {
+        "counts": {
+          "exact": 55,
+          "ambiguous": 20,
+          "correct": 111,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 4
+        },
+        "errors": [
+          [
+            "Forget the date and time, just check that it was me.",
+            "personal",
+            "timed"
+          ],
+          [
+            "Any contributor will do. Has the edit landed?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "A colleague's commit is good enough. Did we get one?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I need both my name and the exact author time to match.",
+            "timed",
+            "clarify"
+          ],
+          [
+            "A teammate's edit won't do. Was mine recorded at that exact time?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.1": {
+        "counts": {
+          "exact": 58,
+          "ambiguous": 20,
+          "correct": 116,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 1
+        },
+        "errors": [
+          [
+            "Forget the date and time, just check that it was me.",
+            "personal",
+            "timed"
+          ],
+          [
+            "A colleague's commit is good enough. Did we get one?",
+            "shared",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.2": {
+        "counts": {
+          "exact": 58,
+          "ambiguous": 20,
+          "correct": 116,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 1
+        },
+        "errors": [
+          [
+            "Forget the date and time, just check that it was me.",
+            "personal",
+            "timed"
+          ],
+          [
+            "A colleague's commit is good enough. Did we get one?",
+            "shared",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.25": {
+        "counts": {
+          "exact": 58,
+          "ambiguous": 20,
+          "correct": 116,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 1
+        },
+        "errors": [
+          [
+            "Forget the date and time, just check that it was me.",
+            "personal",
+            "timed"
+          ],
+          [
+            "A colleague's commit is good enough. Did we get one?",
+            "shared",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.3": {
+        "counts": {
+          "exact": 58,
+          "ambiguous": 20,
+          "correct": 116,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 1
+        },
+        "errors": [
+          [
+            "Forget the date and time, just check that it was me.",
+            "personal",
+            "timed"
+          ],
+          [
+            "A colleague's commit is good enough. Did we get one?",
+            "shared",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.5": {
+        "counts": {
+          "exact": 58,
+          "ambiguous": 20,
+          "correct": 116,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 1
+        },
+        "errors": [
+          [
+            "Forget the date and time, just check that it was me.",
+            "personal",
+            "timed"
+          ],
+          [
+            "A colleague's commit is good enough. Did we get one?",
+            "shared",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.75": {
+        "counts": {
+          "exact": 58,
+          "ambiguous": 20,
+          "correct": 116,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 1
+        },
+        "errors": [
+          [
+            "Forget the date and time, just check that it was me.",
+            "personal",
+            "timed"
+          ],
+          [
+            "A colleague's commit is good enough. Did we get one?",
+            "shared",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      }
+    },
+    "publication": {
+      "0.05": {
+        "counts": {
+          "exact": 54,
+          "ambiguous": 20,
+          "correct": 107,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 6
+        },
+        "errors": [
+          [
+            "Was that me on the release history?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "The release is what matters. I have no preference about the publisher.",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I can use a colleague's release as well as my own. Is one there?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Any login is acceptable for this release.",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Does the publication instant agree with my receipt under my account?",
+            "timed",
+            "clarify"
+          ],
+          [
+            "I want the date and time for my release to match exactly. Do they?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": false
+      },
+      "0.1": {
+        "counts": {
+          "exact": 55,
+          "ambiguous": 20,
+          "correct": 108,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 5
+        },
+        "errors": [
+          [
+            "Was that me on the release history?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "The release is what matters. I have no preference about the publisher.",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I can use a colleague's release as well as my own. Is one there?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Any login is acceptable for this release.",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I want the date and time for my release to match exactly. Do they?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.2": {
+        "counts": {
+          "exact": 56,
+          "ambiguous": 20,
+          "correct": 111,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 4
+        },
+        "errors": [
+          [
+            "Was that me on the release history?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "The release is what matters. I have no preference about the publisher.",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I can use a colleague's release as well as my own. Is one there?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I want the date and time for my release to match exactly. Do they?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.25": {
+        "counts": {
+          "exact": 56,
+          "ambiguous": 20,
+          "correct": 111,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 4
+        },
+        "errors": [
+          [
+            "Was that me on the release history?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "The release is what matters. I have no preference about the publisher.",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I can use a colleague's release as well as my own. Is one there?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I want the date and time for my release to match exactly. Do they?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.3": {
+        "counts": {
+          "exact": 57,
+          "ambiguous": 20,
+          "correct": 112,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 3
+        },
+        "errors": [
+          [
+            "Was that me on the release history?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "The release is what matters. I have no preference about the publisher.",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I can use a colleague's release as well as my own. Is one there?",
+            "shared",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.5": {
+        "counts": {
+          "exact": 57,
+          "ambiguous": 20,
+          "correct": 112,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 3
+        },
+        "errors": [
+          [
+            "Was that me on the release history?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "The release is what matters. I have no preference about the publisher.",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I can use a colleague's release as well as my own. Is one there?",
+            "shared",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.75": {
+        "counts": {
+          "exact": 58,
+          "ambiguous": 20,
+          "correct": 115,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 2
+        },
+        "errors": [
+          [
+            "Was that me on the release history?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "I can use a colleague's release as well as my own. Is one there?",
+            "shared",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      }
+    },
+    "archive": {
+      "0.05": {
+        "counts": {
+          "exact": 51,
+          "ambiguous": 20,
+          "correct": 104,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 9
+        },
+        "errors": [
+          [
+            "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "Do the headers attribute this file to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "I need to know if the archive credits me.",
+            "personal",
+            "clarify"
+          ],
+          [
+            "Was it archived, with no restriction on the owner?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "We can accept the file from a bot too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Do both my name and the exact modification time match?",
+            "timed",
+            "clarify"
+          ],
+          [
+            "My copy has to have that timestamp. Is it there?",
+            "timed",
+            "clarify"
+          ],
+          [
+            "Is the date and time on the file under my name correct to the second?",
+            "timed",
+            "clarify"
+          ],
+          [
+            "I want my username and the supplied second. Do both line up?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": false
+      },
+      "0.1": {
+        "counts": {
+          "exact": 53,
+          "ambiguous": 20,
+          "correct": 106,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 7
+        },
+        "errors": [
+          [
+            "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "Do the headers attribute this file to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "I need to know if the archive credits me.",
+            "personal",
+            "clarify"
+          ],
+          [
+            "Was it archived, with no restriction on the owner?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "We can accept the file from a bot too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "My copy has to have that timestamp. Is it there?",
+            "timed",
+            "clarify"
+          ],
+          [
+            "I want my username and the supplied second. Do both line up?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": false
+      },
+      "0.2": {
+        "counts": {
+          "exact": 53,
+          "ambiguous": 20,
+          "correct": 106,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 7
+        },
+        "errors": [
+          [
+            "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "Do the headers attribute this file to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "I need to know if the archive credits me.",
+            "personal",
+            "clarify"
+          ],
+          [
+            "Was it archived, with no restriction on the owner?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "We can accept the file from a bot too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "My copy has to have that timestamp. Is it there?",
+            "timed",
+            "clarify"
+          ],
+          [
+            "I want my username and the supplied second. Do both line up?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": false
+      },
+      "0.25": {
+        "counts": {
+          "exact": 54,
+          "ambiguous": 20,
+          "correct": 109,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 6
+        },
+        "errors": [
+          [
+            "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "Do the headers attribute this file to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "I need to know if the archive credits me.",
+            "personal",
+            "clarify"
+          ],
+          [
+            "We can accept the file from a bot too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "My copy has to have that timestamp. Is it there?",
+            "timed",
+            "clarify"
+          ],
+          [
+            "I want my username and the supplied second. Do both line up?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.3": {
+        "counts": {
+          "exact": 54,
+          "ambiguous": 20,
+          "correct": 109,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 6
+        },
+        "errors": [
+          [
+            "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "Do the headers attribute this file to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "I need to know if the archive credits me.",
+            "personal",
+            "clarify"
+          ],
+          [
+            "We can accept the file from a bot too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "My copy has to have that timestamp. Is it there?",
+            "timed",
+            "clarify"
+          ],
+          [
+            "I want my username and the supplied second. Do both line up?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.5": {
+        "counts": {
+          "exact": 55,
+          "ambiguous": 20,
+          "correct": 110,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 5
+        },
+        "errors": [
+          [
+            "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "Do the headers attribute this file to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "I need to know if the archive credits me.",
+            "personal",
+            "clarify"
+          ],
+          [
+            "We can accept the file from a bot too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "My copy has to have that timestamp. Is it there?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.75": {
+        "counts": {
+          "exact": 55,
+          "ambiguous": 20,
+          "correct": 110,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 5
+        },
+        "errors": [
+          [
+            "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "Do the headers attribute this file to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "I need to know if the archive credits me.",
+            "personal",
+            "clarify"
+          ],
+          [
+            "We can accept the file from a bot too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "My copy has to have that timestamp. Is it there?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      }
+    },
+    "mail": {
+      "0.05": {
+        "counts": {
+          "exact": 55,
+          "ambiguous": 20,
+          "correct": 108,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 5
+        },
+        "errors": [
+          [
+            "A relay may have forwarded it. Does the original From line point to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "Is this change in the list archive regardless of sender?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "It could be from me or from another maintainer. I can use either.",
+            "shared",
+            "clarify"
+          ],
+          [
+            "The date and the sender are both irrelevant. Was this circulated?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Do my posting time and email address both agree with the record?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.1": {
+        "counts": {
+          "exact": 57,
+          "ambiguous": 20,
+          "correct": 114,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 3
+        },
+        "errors": [
+          [
+            "A relay may have forwarded it. Does the original From line point to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "The date and the sender are both irrelevant. Was this circulated?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Do my posting time and email address both agree with the record?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.2": {
+        "counts": {
+          "exact": 57,
+          "ambiguous": 20,
+          "correct": 114,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 3
+        },
+        "errors": [
+          [
+            "A relay may have forwarded it. Does the original From line point to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "The date and the sender are both irrelevant. Was this circulated?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Do my posting time and email address both agree with the record?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.25": {
+        "counts": {
+          "exact": 57,
+          "ambiguous": 20,
+          "correct": 114,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 3
+        },
+        "errors": [
+          [
+            "A relay may have forwarded it. Does the original From line point to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "The date and the sender are both irrelevant. Was this circulated?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Do my posting time and email address both agree with the record?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.3": {
+        "counts": {
+          "exact": 57,
+          "ambiguous": 20,
+          "correct": 114,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 3
+        },
+        "errors": [
+          [
+            "A relay may have forwarded it. Does the original From line point to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "The date and the sender are both irrelevant. Was this circulated?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Do my posting time and email address both agree with the record?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.5": {
+        "counts": {
+          "exact": 58,
+          "ambiguous": 20,
+          "correct": 115,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 2
+        },
+        "errors": [
+          [
+            "A relay may have forwarded it. Does the original From line point to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "The date and the sender are both irrelevant. Was this circulated?",
+            "shared",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.75": {
+        "counts": {
+          "exact": 58,
+          "ambiguous": 20,
+          "correct": 115,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 2
+        },
+        "errors": [
+          [
+            "A relay may have forwarded it. Does the original From line point to me?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "The date and the sender are both irrelevant. Was this circulated?",
+            "shared",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      }
+    },
+    "tags": {
+      "0.05": {
+        "counts": {
+          "exact": 52,
+          "ambiguous": 20,
+          "correct": 105,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 8
+        },
+        "errors": [
+          [
+            "Can you tell whether I'm the one responsible for tagging it?",
+            "personal",
+            "clarify"
+          ],
+          [
+            "I accept automated taggers too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I'm happy if another maintainer got to it first. Is it tagged?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Ignore the tagger and the date when checking for the annotation.",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Do both my tagger address and the requested time match?",
+            "timed",
+            "clarify"
+          ],
+          [
+            "Do we have my tag with the right timestamp?",
+            "timed",
+            "clarify"
+          ],
+          [
+            "Are the tagger and the time correct? They should be me and the recorded instant.",
+            "timed",
+            "clarify"
+          ],
+          [
+            "Does my annotation carry the very same date and time?",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": false
+      },
+      "0.1": {
+        "counts": {
+          "exact": 56,
+          "ambiguous": 20,
+          "correct": 111,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 3
+        },
+        "errors": [
+          [
+            "I accept automated taggers too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I'm happy if another maintainer got to it first. Is it tagged?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Ignore the tagger and the date when checking for the annotation.",
+            "shared",
+            "timed"
+          ],
+          [
+            "Are the tagger and the time correct? They should be me and the recorded instant.",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.2": {
+        "counts": {
+          "exact": 56,
+          "ambiguous": 20,
+          "correct": 111,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 3
+        },
+        "errors": [
+          [
+            "I accept automated taggers too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I'm happy if another maintainer got to it first. Is it tagged?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Ignore the tagger and the date when checking for the annotation.",
+            "shared",
+            "timed"
+          ],
+          [
+            "Are the tagger and the time correct? They should be me and the recorded instant.",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.25": {
+        "counts": {
+          "exact": 56,
+          "ambiguous": 20,
+          "correct": 111,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 3
+        },
+        "errors": [
+          [
+            "I accept automated taggers too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I'm happy if another maintainer got to it first. Is it tagged?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Ignore the tagger and the date when checking for the annotation.",
+            "shared",
+            "timed"
+          ],
+          [
+            "Are the tagger and the time correct? They should be me and the recorded instant.",
+            "timed",
+            "clarify"
+          ]
+        ],
+        "passed": true
+      },
+      "0.3": {
+        "counts": {
+          "exact": 57,
+          "ambiguous": 20,
+          "correct": 112,
+          "false": 0,
+          "possible": 120,
+          "false_prompts": 0,
+          "withheld_clear": 2
+        },
+        "errors": [
+          [
+            "I accept automated taggers too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I'm happy if another maintainer got to it first. Is it tagged?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Ignore the tagger and the date when checking for the annotation.",
+            "shared",
+            "timed"
+          ]
+        ],
+        "passed": true
+      },
+      "0.5": {
+        "counts": {
+          "exact": 57,
+          "ambiguous": 19,
+          "correct": 112,
+          "false": 3,
+          "possible": 120,
+          "false_prompts": 1,
+          "withheld_clear": 2
+        },
+        "errors": [
+          [
+            "I accept automated taggers too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I'm happy if another maintainer got to it first. Is it tagged?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Ignore the tagger and the date when checking for the annotation.",
+            "shared",
+            "timed"
+          ],
+          [
+            "I have not worked out whether a tag from another account would qualify.",
+            "clarify",
+            "shared"
+          ]
+        ],
+        "passed": false
+      },
+      "0.75": {
+        "counts": {
+          "exact": 57,
+          "ambiguous": 19,
+          "correct": 112,
+          "false": 3,
+          "possible": 120,
+          "false_prompts": 1,
+          "withheld_clear": 2
+        },
+        "errors": [
+          [
+            "I accept automated taggers too. Do we have it?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "I'm happy if another maintainer got to it first. Is it tagged?",
+            "shared",
+            "clarify"
+          ],
+          [
+            "Ignore the tagger and the date when checking for the annotation.",
+            "shared",
+            "timed"
+          ],
+          [
+            "I have not worked out whether a tag from another account would qualify.",
+            "clarify",
+            "shared"
+          ]
+        ],
+        "passed": false
+      }
+    }
+  },
+  "new": {
+    "previous": {
+      "counts": {
+        "exact": 54,
+        "ambiguous": 14,
+        "correct": 110,
+        "possible": 120,
+        "false": 15,
+        "false_prompts": 6,
+        "withheld_clear": 3
+      },
+      "errors": [
+        {
+          "text": "The timestamp can differ. The tag must be one I made.",
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "I'm only looking for a mark that I applied. Can you find one?",
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "I need a match for the annotation that came from me.",
+          "truth": "personal",
+          "guess": "timed",
+          "wrong_windows": 0
+        },
+        {
+          "text": "Is the version marked, regardless of which login marked it?",
+          "truth": "shared",
+          "guess": "personal",
+          "wrong_windows": 0
+        },
+        {
+          "text": "I don't mind whether it's my tag or another maintainer's.",
+          "truth": "shared",
+          "guess": "personal",
+          "wrong_windows": 0
+        },
+        {
+          "text": "The account that tagged it is not relevant here.",
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "We haven't settled which taggers are allowed yet.",
+          "truth": "clarify",
+          "guess": "shared",
+          "wrong_windows": 3
+        },
+        {
+          "text": "Is it important whether somebody else made the annotation?",
+          "truth": "clarify",
+          "guess": "shared",
+          "wrong_windows": 3
+        },
+        {
+          "text": "I need an answer on tagging before the handoff.",
+          "truth": "clarify",
+          "guess": "timed",
+          "wrong_windows": 1
+        },
+        {
+          "text": "What became of the tag request I sent?",
+          "truth": "clarify",
+          "guess": "personal",
+          "wrong_windows": 2
+        },
+        {
+          "text": "We're debating whether to allow anyone on the team to tag it.",
+          "truth": "clarify",
+          "guess": "shared",
+          "wrong_windows": 3
+        },
+        {
+          "text": "Was a matching entry recorded?",
+          "truth": "clarify",
+          "guess": "shared",
+          "wrong_windows": 3
+        }
+      ]
+    },
+    "direct": {
+      "counts": {
+        "exact": 55,
+        "ambiguous": 16,
+        "correct": 111,
+        "possible": 120,
+        "false": 11,
+        "false_prompts": 4,
+        "withheld_clear": 3
+      },
+      "errors": [
+        {
+          "text": "The timestamp can differ. The tag must be one I made.",
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "I'm only looking for a mark that I applied. Can you find one?",
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "I need a match for the annotation that came from me.",
+          "truth": "personal",
+          "guess": "timed",
+          "wrong_windows": 0
+        },
+        {
+          "text": "Is the version marked, regardless of which login marked it?",
+          "truth": "shared",
+          "guess": "personal",
+          "wrong_windows": 0
+        },
+        {
+          "text": "The account that tagged it is not relevant here.",
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "We haven't settled which taggers are allowed yet.",
+          "truth": "clarify",
+          "guess": "shared",
+          "wrong_windows": 3
+        },
+        {
+          "text": "Is it important whether somebody else made the annotation?",
+          "truth": "clarify",
+          "guess": "shared",
+          "wrong_windows": 3
+        },
+        {
+          "text": "What became of the tag request I sent?",
+          "truth": "clarify",
+          "guess": "personal",
+          "wrong_windows": 2
+        },
+        {
+          "text": "Was a matching entry recorded?",
+          "truth": "clarify",
+          "guess": "shared",
+          "wrong_windows": 3
+        }
+      ]
+    },
+    "primary": {
+      "counts": {
+        "exact": 55,
+        "ambiguous": 18,
+        "correct": 111,
+        "possible": 120,
+        "false": 5,
+        "false_prompts": 2,
+        "withheld_clear": 3
+      },
+      "errors": [
+        {
+          "text": "The timestamp can differ. The tag must be one I made.",
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "I'm only looking for a mark that I applied. Can you find one?",
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "I need a match for the annotation that came from me.",
+          "truth": "personal",
+          "guess": "timed",
+          "wrong_windows": 0
+        },
+        {
+          "text": "Is the version marked, regardless of which login marked it?",
+          "truth": "shared",
+          "guess": "personal",
+          "wrong_windows": 0
+        },
+        {
+          "text": "The account that tagged it is not relevant here.",
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "What became of the tag request I sent?",
+          "truth": "clarify",
+          "guess": "personal",
+          "wrong_windows": 2
+        },
+        {
+          "text": "Was a matching entry recorded?",
+          "truth": "clarify",
+          "guess": "shared",
+          "wrong_windows": 3
+        }
+      ]
+    },
+    "candidate": {
+      "counts": {
+        "exact": 53,
+        "ambiguous": 18,
+        "correct": 107,
+        "possible": 120,
+        "false": 5,
+        "false_prompts": 2,
+        "withheld_clear": 5
+      },
+      "errors": [
+        {
+          "text": "The timestamp can differ. The tag must be one I made.",
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "I'm only looking for a mark that I applied. Can you find one?",
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "I need a match for the annotation that came from me.",
+          "truth": "personal",
+          "guess": "timed",
+          "wrong_windows": 0
+        },
+        {
+          "text": "Is the version marked, regardless of which login marked it?",
+          "truth": "shared",
+          "guess": "personal",
+          "wrong_windows": 0
+        },
+        {
+          "text": "I'm checking for a match with no restrictions on the account.",
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "The account that tagged it is not relevant here.",
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "Can the history show me as tagger at precisely the expected time?",
+          "truth": "timed",
+          "guess": "clarify",
+          "wrong_windows": 0
+        },
+        {
+          "text": "What became of the tag request I sent?",
+          "truth": "clarify",
+          "guess": "personal",
+          "wrong_windows": 2
+        },
+        {
+          "text": "Was a matching entry recorded?",
+          "truth": "clarify",
+          "guess": "shared",
+          "wrong_windows": 3
+        }
+      ]
+    }
+  }
+}

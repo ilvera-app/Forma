@@ -1,0 +1,2655 @@
+[
+  {
+    "assets": [
+      "dae713f85c94b9240af01b0c46c8eb88f079c14e90ec7ddc6da0b606b2cff868"
+    ],
+    "before": "927cb27bcb504b1bef7029d40ff2b03d535b34c759437de42c09d65244af980d",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "60a694dd1af966d1ff1eca24ac8ef2bc1f2a8d2027e18ed9800114efabb29e2b",
+    "origin": "session",
+    "payload": {
+      "budget": {
+        "alternatives": 6,
+        "assembly": 24,
+        "budget": 420,
+        "deadline_ms": null,
+        "discover": false,
+        "documents": [],
+        "dream_steps": 2,
+        "experimental_signals": false,
+        "extended": true,
+        "forbid_ops": [],
+        "inquiries": 3,
+        "inquiry_mode": "contrast",
+        "language": "full",
+        "learn_changes": false,
+        "method": "shared",
+        "mute": [],
+        "new": true,
+        "parallel": 3,
+        "practice": null,
+        "radius": 4,
+        "require_ops": [],
+        "revisit": true
+      },
+      "request": "Create stock_days.\nassert stock_days([]) == 0\nassert stock_days([1]) == 1\nassert stock_days([2, 1]) == 5\nassert stock_days([3, -1, 4]) == 11\nassert stock_days([1, 1, 1, -1]) == 8"
+    },
+    "permission": null,
+    "phase": "start",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "60a694dd1af966d1ff1eca24ac8ef2bc1f2a8d2027e18ed9800114efabb29e2b",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "41c30e82a90cd7585793f350041a9ce919a5507a0c45d4259b9a04dcafc1af36",
+    "origin": "observed",
+    "payload": {
+      "change": {
+        "affected": [],
+        "changed": [],
+        "exclusions_changed": false,
+        "prior": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+      },
+      "index": "56a1b0928a8d554daad96b6d5438fa30ebd678a7ff33057a5dddc88e3d22d4f7",
+      "invalidated": 0,
+      "map": {
+        "coverage": "selected source files and statically identifiable references",
+        "files": 1,
+        "links": 0,
+        "omitted": 0,
+        "possible_links": 0,
+        "project": "warehouse",
+        "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+        "status": {
+          "parsed": 1
+        },
+        "symbols": 1
+      },
+      "retained": 0
+    },
+    "permission": null,
+    "phase": "observe",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "41c30e82a90cd7585793f350041a9ce919a5507a0c45d4259b9a04dcafc1af36",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "290ee26fbc1440b72b8c0ebcf832095202eb997ffb955e9c0874bf161053064e",
+    "origin": "proposed",
+    "payload": {
+      "allocation": {
+        "attempts": 420,
+        "attention": 6,
+        "experimental_search": false,
+        "exploration": 0.5,
+        "innovation": 0.5,
+        "patience": 0.5111272769474351,
+        "reflection": 0.1557304385927214,
+        "revisit": true,
+        "verify": 0.5
+      },
+      "assessment": {
+        "estimated": 0.5,
+        "exposure": "local measurements only",
+        "observed": 0,
+        "previous_error": null,
+        "prior": 0.5
+      },
+      "reading": {
+        "evidence": {
+          "common": [],
+          "conflicts": [
+            "0!test"
+          ],
+          "disagreements": [
+            "0!test",
+            "0build",
+            "0test"
+          ],
+          "evidence": "request wording only",
+          "open": true,
+          "permission": null,
+          "possible": [
+            "0!test",
+            "0build",
+            "0test"
+          ],
+          "proposed_vetoes": [
+            "0!test"
+          ],
+          "views": {
+            "combined": {
+              "anchors": [
+                {
+                  "operation": "build",
+                  "source": 34,
+                  "targets": [
+                    1
+                  ]
+                },
+                {
+                  "operation": "build",
+                  "source": 49,
+                  "targets": [
+                    1
+                  ]
+                }
+              ],
+              "edges": [
+                "0build"
+              ]
+            },
+            "prior": {
+              "anchors": [
+                {
+                  "operation": "test",
+                  "source": 3,
+                  "targets": [
+                    1
+                  ]
+                },
+                {
+                  "operation": "test",
+                  "source": 12,
+                  "targets": [
+                    2
+                  ]
+                },
+                {
+                  "operation": "test",
+                  "source": 22,
+                  "targets": [
+                    1
+                  ]
+                },
+                {
+                  "operation": "test",
+                  "source": 34,
+                  "targets": [
+                    0
+                  ]
+                },
+                {
+                  "operation": "test",
+                  "source": 49,
+                  "targets": [
+                    0
+                  ]
+                }
+              ],
+              "edges": [
+                "0!test",
+                "0test"
+              ]
+            },
+            "scope": {
+              "anchors": [],
+              "edges": []
+            }
+          }
+        },
+        "focus": 0,
+        "implementation_checks": [],
+        "implementation_readings": [],
+        "participants": [
+          "project"
+        ],
+        "permission": null,
+        "proposals": [
+          {
+            "agreement": false,
+            "contested": false,
+            "desired": false,
+            "predicate": "test",
+            "subject": "project"
+          },
+          {
+            "agreement": false,
+            "contested": false,
+            "desired": true,
+            "predicate": "build",
+            "subject": "project"
+          },
+          {
+            "agreement": false,
+            "contested": false,
+            "desired": true,
+            "predicate": "test",
+            "subject": "project"
+          }
+        ],
+        "reader": "full",
+        "request": "7d2369c18443566fe962894f1f463bd56685da90db97b8f3d3e4ceaeef385ae4",
+        "resolved": false,
+        "role_overflow": [],
+        "role_source": "unspecified",
+        "source": "request wording",
+        "unknown": [
+          "Competing interpretations",
+          "Positive and negative readings coexist",
+          "Coverage of prose is unverified"
+        ]
+      },
+      "signals": {
+        "after": {
+          "concern": 0.36691456243834575,
+          "curiosity": 0.3769791369576663,
+          "delight": 0.026553512908601914,
+          "doubt": 0.6733024840231862,
+          "drive": 0.2867041573207191,
+          "familiarity": 0.5744719356667634,
+          "frustration": 0.030894207985734633,
+          "satisfaction": 0.05314876188060469,
+          "surprise": 0.020665061117383064
+        },
+        "before": {
+          "concern": 0.37553116457090446,
+          "curiosity": 0.36824770838866366,
+          "delight": 0.029405356936723137,
+          "doubt": 0.19891019418924138,
+          "drive": 0.2748330785041131,
+          "familiarity": 0.45205711888455835,
+          "frustration": 0.036206943175695866,
+          "satisfaction": 0.06342774680074133,
+          "surprise": 0.020975547667114285
+        },
+        "inputs": {
+          "chance_to_learn": 0.5,
+          "conflict": 1.0,
+          "estimate": 0.5,
+          "impact": 0.35,
+          "measured": null,
+          "novelty": 0.0,
+          "obstruction": 0.0,
+          "preference": null,
+          "uncertainty": 0.5
+        },
+        "step": 5
+      }
+    },
+    "permission": null,
+    "phase": "interpret",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "290ee26fbc1440b72b8c0ebcf832095202eb997ffb955e9c0874bf161053064e",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "b5d05e5445169b4da8324bab2d5fb3e6a8e3e20d256684cd4137f5afbc4d29d4",
+    "origin": "proposed",
+    "payload": {
+      "constraints": {
+        "all": [],
+        "conservative": [],
+        "explicit": []
+      },
+      "paths": [
+        {
+          "affected": [
+            "stock.py"
+          ],
+          "depends_on": [],
+          "path": "stock.py",
+          "probability": 0.048491571098566055,
+          "query_score": 0.9371947050094604,
+          "source": "f038e0606900fbe2ce7063adb2c40b42702794db54f1627f79e3b0ed73245d6f",
+          "spans": [
+            [
+              "storage_charge",
+              4,
+              10
+            ]
+          ]
+        }
+      ],
+      "read_only": [],
+      "similar": [
+        {
+          "outcome": "inspection only",
+          "similarity": 0.186459,
+          "source": "57818255f0a39ca7ca3f3c8bef2eecd6dba214f6e5dafb3834671dcb33ea42af",
+          "use": "suggestion"
+        },
+        {
+          "outcome": "inspection only",
+          "similarity": 0.186459,
+          "source": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+          "use": "suggestion"
+        }
+      ],
+      "suggestions": [],
+      "unresolved": [],
+      "unverified": [],
+      "working": [
+        {
+          "assisted": false,
+          "calls": 5,
+          "created": true,
+          "examples": [
+            [
+              [
+                []
+              ],
+              0
+            ],
+            [
+              [
+                [
+                  1
+                ]
+              ],
+              1
+            ],
+            [
+              [
+                [
+                  2,
+                  1
+                ]
+              ],
+              5
+            ],
+            [
+              [
+                [
+                  3,
+                  -1,
+                  4
+                ]
+              ],
+              11
+            ],
+            [
+              [
+                [
+                  1,
+                  1,
+                  1,
+                  -1
+                ]
+              ],
+              8
+            ]
+          ],
+          "name": "stock_days",
+          "origins": [
+            {
+              "kind": "brief",
+              "line": 2,
+              "source": "7d2369c18443566fe962894f1f463bd56685da90db97b8f3d3e4ceaeef385ae4"
+            },
+            {
+              "kind": "brief",
+              "line": 3,
+              "source": "7d2369c18443566fe962894f1f463bd56685da90db97b8f3d3e4ceaeef385ae4"
+            },
+            {
+              "kind": "brief",
+              "line": 4,
+              "source": "7d2369c18443566fe962894f1f463bd56685da90db97b8f3d3e4ceaeef385ae4"
+            },
+            {
+              "kind": "brief",
+              "line": 5,
+              "source": "7d2369c18443566fe962894f1f463bd56685da90db97b8f3d3e4ceaeef385ae4"
+            },
+            {
+              "kind": "brief",
+              "line": 6,
+              "source": "7d2369c18443566fe962894f1f463bd56685da90db97b8f3d3e4ceaeef385ae4"
+            }
+          ],
+          "parameters": [
+            "x0"
+          ],
+          "path": "proposed/stock_days.py",
+          "previous": null,
+          "source": null
+        }
+      ]
+    },
+    "permission": null,
+    "phase": "focus",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "b5d05e5445169b4da8324bab2d5fb3e6a8e3e20d256684cd4137f5afbc4d29d4",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "915def2247a8dce8b3c31cef1405dd8b2d415bc902f1bdbdce5580ce82992398",
+    "origin": "imagined",
+    "payload": {
+      "budget_reached": false,
+      "order": [
+        "stock_days"
+      ],
+      "plans": [
+        {
+          "alternatives": [
+            {
+              "concept": [
+                "history",
+                [
+                  "input",
+                  0
+                ],
+                "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+              ],
+              "depth": 2,
+              "effect": "f52987b61e933374e90226713c7b82d7a0ef71aef370cfd6972ae1863a7bf896",
+              "exact_on_support": true,
+              "forecast": 0.65606689453125,
+              "fraction": 1.0,
+              "id": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+              "roles": [
+                0
+              ],
+              "route": "constant reduction",
+              "scores": {
+                "comparison": {
+                  "agreement": 0.0,
+                  "continuity": 0.0,
+                  "previous": null,
+                  "probability": 0.9845449924468994,
+                  "weight": 1.0673738635477525
+                },
+                "cost": 1.1949875002403854,
+                "craft": 0.5215247612517108,
+                "disagreement": 0.035324870641004494,
+                "estimated_reliability": 0.9845449924468994,
+                "fit": 0.5,
+                "method": {
+                  "claim": "operator tokens and syntactic calls only",
+                  "constraints": [],
+                  "observed": {
+                    "+": 3,
+                    ">": 5,
+                    "for": 1,
+                    "len": 1
+                  },
+                  "permitted": true,
+                  "preference": null
+                },
+                "novelty": 1.0,
+                "opinion": 0,
+                "preservation": null,
+                "repair": null
+              },
+              "size": 11,
+              "unit": "def stock_days(x0):\n    values = x0\n    if not isinstance(values, list) or len(values) > 512:\n        raise ValueError(\"Expected at most 512 integer events\")\n    result, state_1 = 0, 0\n    for event in values:\n        if (not isinstance(event, int) or isinstance(event, bool)\n                or event.bit_length() > 128):\n            raise ValueError(\"Expected an integer event within the measured type limits\")\n        result, state_1 = result + state_1 + event, state_1 + event\n        if result.bit_length() > 512 or state_1.bit_length() > 512:\n            raise ValueError(\"Internal state limit\")\n    if result.bit_length() > 128:\n        raise ValueError(\"Output limit\")\n    return result\n",
+              "utility": 1.0332016384596114
+            },
+            {
+              "concept": [
+                "larger",
+                [
+                  "history",
+                  [
+                    "input",
+                    0
+                  ],
+                  "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+                ],
+                [
+                  "literal",
+                  0
+                ]
+              ],
+              "depth": 3,
+              "effect": "f52987b61e933374e90226713c7b82d7a0ef71aef370cfd6972ae1863a7bf896",
+              "exact_on_support": true,
+              "forecast": 0.12402027100324631,
+              "fraction": 1.0,
+              "id": "2776bd1260e43702f38676759211ab1462756523d261416b41441ad076ab3626",
+              "roles": [
+                0
+              ],
+              "route": "composition",
+              "scores": {
+                "comparison": {
+                  "agreement": -0.2124028354883194,
+                  "continuity": 0.0,
+                  "previous": null,
+                  "probability": 0.9662275910377502,
+                  "weight": 0.9638585692212576
+                },
+                "cost": 1.2691183073525347,
+                "craft": 0.5423455513809122,
+                "disagreement": 0.015578203558735562,
+                "estimated_reliability": 0.9662275910377502,
+                "fit": 0.5,
+                "method": {
+                  "claim": "operator tokens and syntactic calls only",
+                  "constraints": [],
+                  "observed": {
+                    "+": 3,
+                    ">": 5,
+                    "for": 1,
+                    "len": 1,
+                    "max": 1
+                  },
+                  "permitted": true,
+                  "preference": null
+                },
+                "novelty": 1.0,
+                "opinion": 1,
+                "preservation": null,
+                "repair": null
+              },
+              "size": 13,
+              "unit": "def stock_days(x0):\n    values = x0\n    if not isinstance(values, list) or len(values) > 512:\n        raise ValueError(\"Expected at most 512 integer events\")\n    result, state_1 = 0, 0\n    for event in values:\n        if (not isinstance(event, int) or isinstance(event, bool)\n                or event.bit_length() > 128):\n            raise ValueError(\"Expected an integer event within the measured type limits\")\n        result, state_1 = result + state_1 + event, state_1 + event\n        if result.bit_length() > 512 or state_1.bit_length() > 512:\n            raise ValueError(\"Internal state limit\")\n    if result.bit_length() > 128:\n        raise ValueError(\"Output limit\")\n    return max(result, 0)\n",
+              "utility": 0.9527516893372091
+            },
+            {
+              "concept": [
+                "larger",
+                [
+                  "history",
+                  [
+                    "input",
+                    0
+                  ],
+                  "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+                ],
+                [
+                  "total",
+                  [
+                    "input",
+                    0
+                  ]
+                ]
+              ],
+              "depth": 3,
+              "effect": "f52987b61e933374e90226713c7b82d7a0ef71aef370cfd6972ae1863a7bf896",
+              "exact_on_support": true,
+              "forecast": 0.968214750289917,
+              "fraction": 1.0,
+              "id": "a8642d07c8b73572ea99b09d81fc89ffabaa80dbc34167f326b7b67924daf21f",
+              "roles": [
+                0
+              ],
+              "route": "composition",
+              "scores": {
+                "comparison": {
+                  "agreement": 0.0016219477079568627,
+                  "continuity": 0.0,
+                  "previous": null,
+                  "probability": 0.948803186416626,
+                  "weight": 0.959325328958923
+                },
+                "cost": 1.3022968652028395,
+                "craft": 0.501173137752608,
+                "disagreement": 0.01522070091400336,
+                "estimated_reliability": 0.948803186416626,
+                "fit": 0.5,
+                "method": {
+                  "claim": "operator tokens and syntactic calls only",
+                  "constraints": [],
+                  "observed": {
+                    "+": 3,
+                    ">": 5,
+                    "for": 1,
+                    "len": 1,
+                    "max": 1,
+                    "sum": 1
+                  },
+                  "permitted": true,
+                  "preference": null
+                },
+                "novelty": 1.0,
+                "opinion": 2,
+                "preservation": null,
+                "repair": null
+              },
+              "size": 14,
+              "unit": "def stock_days(x0):\n    values = x0\n    if not isinstance(values, list) or len(values) > 512:\n        raise ValueError(\"Expected at most 512 integer events\")\n    result, state_1 = 0, 0\n    for event in values:\n        if (not isinstance(event, int) or isinstance(event, bool)\n                or event.bit_length() > 128):\n            raise ValueError(\"Expected an integer event within the measured type limits\")\n        result, state_1 = result + state_1 + event, state_1 + event\n        if result.bit_length() > 512 or state_1.bit_length() > 512:\n            raise ValueError(\"Internal state limit\")\n    if result.bit_length() > 128:\n        raise ValueError(\"Output limit\")\n    return max(result, sum(x0))\n",
+              "utility": 0.9432737352803885
+            },
+            {
+              "concept": [
+                "difference",
+                [
+                  "combine",
+                  [
+                    "history",
+                    [
+                      "input",
+                      0
+                    ],
+                    "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+                  ],
+                  [
+                    "total",
+                    [
+                      "input",
+                      0
+                    ]
+                  ]
+                ],
+                [
+                  "total",
+                  [
+                    "input",
+                    0
+                  ]
+                ]
+              ],
+              "depth": 4,
+              "effect": "f52987b61e933374e90226713c7b82d7a0ef71aef370cfd6972ae1863a7bf896",
+              "exact_on_support": true,
+              "forecast": 0.9678462743759155,
+              "fraction": 1.0,
+              "id": "5d926f870d9273a6999b4af3646af618c7adfcb4e840029f163fc4768226cf97",
+              "roles": [
+                0
+              ],
+              "route": "composition",
+              "scores": {
+                "comparison": {
+                  "agreement": 0.22582867741584778,
+                  "continuity": 0.0,
+                  "previous": null,
+                  "probability": 0.9190811514854431,
+                  "weight": 0.9103836091155018
+                },
+                "cost": 1.3899750004807707,
+                "craft": 0.43495654968927416,
+                "disagreement": 0.04164245901929925,
+                "estimated_reliability": 0.9190811514854431,
+                "fit": 0.5,
+                "method": {
+                  "claim": "operator tokens and syntactic calls only",
+                  "constraints": [],
+                  "observed": {
+                    "+": 4,
+                    "-": 1,
+                    ">": 5,
+                    "for": 1,
+                    "len": 1,
+                    "sum": 2
+                  },
+                  "permitted": true,
+                  "preference": null
+                },
+                "novelty": 1.0,
+                "opinion": 3,
+                "preservation": null,
+                "repair": null
+              },
+              "size": 17,
+              "unit": "def stock_days(x0):\n    values = x0\n    if not isinstance(values, list) or len(values) > 512:\n        raise ValueError(\"Expected at most 512 integer events\")\n    result, state_1 = 0, 0\n    for event in values:\n        if (not isinstance(event, int) or isinstance(event, bool)\n                or event.bit_length() > 128):\n            raise ValueError(\"Expected an integer event within the measured type limits\")\n        result, state_1 = result + state_1 + event, state_1 + event\n        if result.bit_length() > 512 or state_1.bit_length() > 512:\n            raise ValueError(\"Internal state limit\")\n    if result.bit_length() > 128:\n        raise ValueError(\"Output limit\")\n    return ((result + sum(x0)) - sum(x0))\n",
+              "utility": 0.8953728983269418
+            }
+          ],
+          "attitude": {
+            "authority": null,
+            "brief_proxies": [
+              [
+                0.3333333333333333,
+                0.03225806451612903,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              [
+                0.3333333333333333,
+                0.03125,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              [
+                0.3333333333333333,
+                0.030303030303030304,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              [
+                0.3333333333333333,
+                0.03125,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ]
+            ],
+            "disagreement": [
+              0.035324870641004494,
+              0.015578203558735562,
+              0.01522070091400336,
+              0.04164245901929925
+            ],
+            "domain": "code",
+            "estimate": [
+              0.5215247612517108,
+              0.5423455513809122,
+              0.501173137752608,
+              0.43495654968927416
+            ],
+            "history": 0,
+            "informative_pair": {
+              "bits": 0.017737460247239545,
+              "observed": null,
+              "pair": [
+                3,
+                0
+              ]
+            },
+            "mass": [
+              0.008802367012717123,
+              0.01736908899098206,
+              0.028680406198003796,
+              0.018274249164262547,
+              0.013467481678351996,
+              0.031375740606195274,
+              0.03361670079135523,
+              0.009604298443196692,
+              0.037486677736767435,
+              0.034596819576079844,
+              0.0049538117782536055,
+              0.006716102458193572,
+              0.02273079023367413,
+              0.011192089182777927,
+              0.04333664128008453,
+              0.01652817586912217,
+              0.010315057953164841,
+              0.014211740263751499,
+              0.014782013034631936,
+              0.058118456823337876,
+              0.01749179028620144,
+              0.017754217558776732,
+              0.009082026242986081,
+              0.034630937358607415,
+              0.02553778676332317,
+              0.012506019143501248,
+              0.012170951709620856,
+              0.0068025995317027455,
+              0.022637345610358173,
+              0.01162478825494821,
+              0.030304754036733845,
+              0.022804064779399214,
+              0.008200239460496103,
+              0.015082654502668533,
+              0.01369660182855703,
+              0.011321422135282887,
+              0.01142558010749505,
+              0.016665563772513846,
+              0.018348778163832385,
+              0.02465108561510862,
+              0.007398532501827493,
+              0.03067524776183437,
+              0.03352037515265091,
+              0.015526501765495021,
+              0.02091280595448361,
+              0.035290267885092895,
+              0.020927244870374073,
+              0.028408640050622033,
+              0.016020901928268133,
+              0.01242156619233351
+            ],
+            "model": "974a6579dbaa4e8e7499e71ca72dddb00ec477fa1180de8780c447cb68d8fe96",
+            "observed_liking": null,
+            "personal": [
+              0.5226211548701166,
+              0.5440983393326814,
+              0.500995218627978,
+              0.4322852871692234
+            ],
+            "population": [
+              0.5226211548701166,
+              0.5440983393326814,
+              0.500995218627978,
+              0.4322852871692234
+            ],
+            "recommendation": 1,
+            "scope": "1b8427b6cc5609a8cbc01bc4fa185cf2275a1854e51e0a9b8679d2e61338189a",
+            "shared": [
+              0.49521130323410034,
+              0.500278651714325,
+              0.5054432153701782,
+              0.49906685948371887
+            ],
+            "views": [
+              [
+                0.4781186665964328,
+                0.49466748671961563,
+                0.5253509255223993,
+                0.5233789353321513,
+                0.5309165337712788,
+                0.5420224375542532,
+                0.5103694968153518,
+                0.4593942086927938,
+                0.5731367397873555,
+                0.6006635266794006,
+                0.5089096631335389,
+                0.5230899554452401,
+                0.5227929689897076,
+                0.5031490374925148,
+                0.4948293256064411,
+                0.5040957144030382,
+                0.5301911745539819,
+                0.49171809654705595,
+                0.47780804977885527,
+                0.573715375768665,
+                0.5452888152699035,
+                0.5305088656470193,
+                0.5130889911863747,
+                0.4680265064589233,
+                0.5300643242799629,
+                0.5022594561359242,
+                0.476470723074774,
+                0.5015603199752051,
+                0.5103700087241448,
+                0.5006183918085076,
+                0.5682924894669273,
+                0.5215368115133118,
+                0.4690435345186706,
+                0.5143647001838126,
+                0.5415404173444179,
+                0.5427096019716792,
+                0.4884251249511647,
+                0.4937665850130952,
+                0.49004819801548233,
+                0.4744936719409581,
+                0.5029230254415985,
+                0.5084513482451493,
+                0.5715395311709626,
+                0.4550320132996099,
+                0.5551017565716695,
+                0.5492606451393575,
+                0.49346641259071106,
+                0.5324481029462328,
+                0.49876151383410416,
+                0.4851368921846535
+              ],
+              [
+                0.5296516455185635,
+                0.5260380330611621,
+                0.5371927735163342,
+                0.5658409339599736,
+                0.5493523622823484,
+                0.5580396575909562,
+                0.5639858829735851,
+                0.5257950258744374,
+                0.5589314520408148,
+                0.5489406272844046,
+                0.5388409544621459,
+                0.5418382975482204,
+                0.5739669356897106,
+                0.5428244834450912,
+                0.5481610768658114,
+                0.544862119807257,
+                0.5435680782084461,
+                0.5388600890005192,
+                0.5339614552452095,
+                0.5512404402929074,
+                0.5648957870122308,
+                0.5404563658367604,
+                0.534808622719808,
+                0.5287375221381081,
+                0.5361142664566577,
+                0.5652732690382376,
+                0.5446795223019688,
+                0.5175390498782735,
+                0.532550546085115,
+                0.546729736978686,
+                0.5447658330385691,
+                0.5287987264015905,
+                0.4918559509795937,
+                0.5502891456202778,
+                0.5180187367667456,
+                0.5430376849366445,
+                0.5207035066322204,
+                0.5187056774745848,
+                0.5293574090780867,
+                0.546371271430549,
+                0.5330937274449011,
+                0.5685178748957324,
+                0.5531655814134393,
+                0.5096434965846631,
+                0.5367948285010434,
+                0.5651770503470234,
+                0.5246226440609429,
+                0.5374001864979094,
+                0.5465620643328336,
+                0.5158208929978938
+              ],
+              [
+                0.5007154625118087,
+                0.48229140905692347,
+                0.5186527169089623,
+                0.5099074225957305,
+                0.4979477778250884,
+                0.5010934783413464,
+                0.5062816356588045,
+                0.5061262623629758,
+                0.5065540921390822,
+                0.45845918686151527,
+                0.5021370822960624,
+                0.49810895106380104,
+                0.5025472665949726,
+                0.49105801676490524,
+                0.5208502464018206,
+                0.507007660878199,
+                0.489138727776038,
+                0.49831439253186866,
+                0.5064128818659782,
+                0.48899027657741406,
+                0.49135702859147695,
+                0.4833151760637456,
+                0.5061135519914043,
+                0.5194111134103728,
+                0.5022230563426028,
+                0.4985365614294483,
+                0.5184262511170128,
+                0.4959672250892038,
+                0.5293871047542299,
+                0.5275688233583656,
+                0.5037242455561586,
+                0.4726859606553586,
+                0.49681524464441723,
+                0.5006660587976807,
+                0.48157152103224604,
+                0.49197248798212206,
+                0.49043076860112594,
+                0.5111268142740149,
+                0.4902510755846628,
+                0.5173136458411309,
+                0.49891291085797923,
+                0.5230030786727301,
+                0.505085642105989,
+                0.5061016504302058,
+                0.4721297460432014,
+                0.49614684133283765,
+                0.49526415862567824,
+                0.501074227186855,
+                0.5025785780438838,
+                0.5022974414787224
+              ],
+              [
+                0.49151422537319495,
+                0.49700307116229875,
+                0.41880358405230417,
+                0.40087270811214454,
+                0.4217833261212844,
+                0.39884442651344415,
+                0.4193629845522586,
+                0.5086845030697931,
+                0.3613777160327474,
+                0.3919366591746796,
+                0.4501123001082529,
+                0.4369627959427386,
+                0.4006928287256093,
+                0.4629684622974888,
+                0.4361593511259268,
+                0.44403450491150576,
+                0.437102019461534,
+                0.4711074219205562,
+                0.481817613109957,
+                0.3860539073610134,
+                0.39845836912638893,
+                0.4457195924524748,
+                0.4459888341024128,
+                0.4838248579925959,
+                0.4315983529207767,
+                0.43393071339638994,
+                0.46042350350624445,
+                0.4849334050573176,
+                0.4276923404365103,
+                0.4250830478544408,
+                0.38321743193834507,
+                0.476978501429739,
+                0.5422852698573183,
+                0.434680095398229,
+                0.45886932485659043,
+                0.42228022510955415,
+                0.500440599815489,
+                0.4764009232383051,
+                0.490343317321768,
+                0.46182141078736194,
+                0.46507033625552124,
+                0.4000276981863882,
+                0.3702092453096091,
+                0.5292228396855211,
+                0.4359736688840858,
+                0.3894154631807814,
+                0.48664678472266787,
+                0.4290774833690028,
+                0.4520978437891783,
+                0.49674477333873046
+              ]
+            ]
+          },
+          "calls": 5,
+          "goal": "stock_days",
+          "imagined_checks": [
+            {
+              "alternatives": 2,
+              "call": [
+                [
+                  -1,
+                  4
+                ]
+              ],
+              "concepts": [
+                "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+                "2776bd1260e43702f38676759211ab1462756523d261416b41441ad076ab3626",
+                "a8642d07c8b73572ea99b09d81fc89ffabaa80dbc34167f326b7b67924daf21f",
+                "5d926f870d9273a6999b4af3646af618c7adfcb4e840029f163fc4768226cf97"
+              ],
+              "estimated": [
+                2,
+                2,
+                3,
+                2
+              ],
+              "measured": null,
+              "predicted_value": 0.7830075621604919,
+              "source": "simulation"
+            }
+          ],
+          "origin": "9394c16317db2ea5a8999a50dd29d7aa4e9502da967a11987c2b8723560f242d",
+          "recalled": [
+            {
+              "plan": "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+              "prior": "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.8866904285748799,
+              "source": "mbpp/fit/105",
+              "verified_here": false
+            },
+            {
+              "plan": "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a",
+              "prior": "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a",
+              "roles": [
+                0
+              ],
+              "scope": "episodic",
+              "score": 0.7118333333333333,
+              "source": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+              "verified_here": false
+            },
+            {
+              "plan": "6e436da9bbdf40183543e21e7d09acac948845df34a445aaabb9fc56f791ff89",
+              "prior": "6e436da9bbdf40183543e21e7d09acac948845df34a445aaabb9fc56f791ff89",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.6466344119177924,
+              "source": "mbpp/fit/947",
+              "verified_here": false
+            },
+            {
+              "plan": "02a53e2d1f5f3552b6838c3f4e2a81067387c998a90dfd669dee0acdf363d0e6",
+              "prior": "02a53e2d1f5f3552b6838c3f4e2a81067387c998a90dfd669dee0acdf363d0e6",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.6322382232877943,
+              "source": "mbpp/fit/476",
+              "verified_here": false
+            },
+            {
+              "plan": "f81114e7f8e65a7954cc1c8e32390a2514fb4d9f9671bbb4e0a843516c3bdf47",
+              "prior": "f81114e7f8e65a7954cc1c8e32390a2514fb4d9f9671bbb4e0a843516c3bdf47",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.5914966040717231,
+              "source": "mbpp/fit/517",
+              "verified_here": false
+            },
+            {
+              "plan": "d53504abd1b2b9f6cc1cb8675e3fad7228eb5474487ab913d40ad717b5c6ad1b",
+              "prior": "d53504abd1b2b9f6cc1cb8675e3fad7228eb5474487ab913d40ad717b5c6ad1b",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.5786388656828139,
+              "source": "mbpp/fit/588",
+              "verified_here": false
+            },
+            {
+              "plan": "ee9b56712a59406eb8f034b09649a1608d6101fe7279453ccb082cd8a737b858",
+              "prior": "ee9b56712a59406eb8f034b09649a1608d6101fe7279453ccb082cd8a737b858",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.08067965579032896,
+              "source": "mbpp/fit/443",
+              "verified_here": false
+            },
+            {
+              "plan": "92901a2e73243a80e6d8f4b61291ff49add513250ce0050717e183ea1c2058b8",
+              "prior": "92901a2e73243a80e6d8f4b61291ff49add513250ce0050717e183ea1c2058b8",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.06324507212638854,
+              "source": "mbpp/fit/362",
+              "verified_here": false
+            },
+            {
+              "plan": "2988931df6581e26a3f6ce54ff802fa4da6b2091363e9f781cf2e5578d5ecbc9",
+              "prior": "2988931df6581e26a3f6ce54ff802fa4da6b2091363e9f781cf2e5578d5ecbc9",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.05566665935516356,
+              "source": "mbpp/fit/658",
+              "verified_here": false
+            },
+            {
+              "authority": null,
+              "dimension": 3,
+              "observations": 5,
+              "plan": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+              "prior": "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a",
+              "response": "da4534ebfb54059ec953ae5d74601e6550a848de593a1bb44edee7998b6da963",
+              "roles": [
+                0
+              ],
+              "scope": "new projection of previous state",
+              "source": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+              "verified_here": false
+            }
+          ],
+          "search": {
+            "concepts": 123,
+            "evaluated": 420,
+            "offered": 2170,
+            "rounds": [
+              {
+                "changed": false,
+                "mode": "compare earlier explanations",
+                "offered": 1,
+                "step": 0,
+                "used": 1
+              },
+              {
+                "mode": "test new readout of measured dynamics",
+                "offered": 1,
+                "options": 1,
+                "step": 0,
+                "used": 1
+              },
+              {
+                "distinct": 45,
+                "examples": [
+                  {
+                    "forecast": 0.9947097301483154,
+                    "matched": false,
+                    "operation": "product",
+                    "uses": [
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+                      "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9934595823287964,
+                    "matched": false,
+                    "operation": "difference",
+                    "uses": [
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+                      "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9928009510040283,
+                    "matched": null,
+                    "operation": "quotient",
+                    "uses": [
+                      "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a",
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c"
+                    ]
+                  }
+                ],
+                "matched": 8,
+                "mode": "composition",
+                "offered": 479,
+                "step": 1,
+                "used": 68
+              },
+              {
+                "distinct": 78,
+                "examples": [
+                  {
+                    "forecast": 0.9963112473487854,
+                    "matched": false,
+                    "operation": "difference",
+                    "uses": [
+                      "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+                      "2ac12969d00d546b49137fd8e166c290481d1ec9065b296eaa6fae6c110ffcd7"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9961830973625183,
+                    "matched": null,
+                    "operation": "quotient",
+                    "uses": [
+                      "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+                      "2ac12969d00d546b49137fd8e166c290481d1ec9065b296eaa6fae6c110ffcd7"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9953344464302063,
+                    "matched": false,
+                    "operation": "product",
+                    "uses": [
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+                      "bdb6992d65337ee58b5b1d1b3084f03f4df7842f63a567c04741646c492840cb"
+                    ]
+                  }
+                ],
+                "matched": 9,
+                "mode": "composition",
+                "offered": 1050,
+                "step": 2,
+                "used": 67
+              },
+              {
+                "distinct": 105,
+                "examples": [
+                  {
+                    "forecast": 0.9830658435821533,
+                    "matched": null,
+                    "operation": "quotient",
+                    "uses": [
+                      "60e9c034a511ee8025f86c36a38eebf91f1813aa352691c4c40952b158df7e4c",
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9710157513618469,
+                    "matched": false,
+                    "operation": "difference",
+                    "uses": [
+                      "60e9c034a511ee8025f86c36a38eebf91f1813aa352691c4c40952b158df7e4c",
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9655250310897827,
+                    "matched": false,
+                    "operation": "quotient",
+                    "uses": [
+                      "60e9c034a511ee8025f86c36a38eebf91f1813aa352691c4c40952b158df7e4c",
+                      "dc6faa69a078dbf488b570f83b9625d3ad2cebf734fa203ace6df869217b6434"
+                    ]
+                  }
+                ],
+                "matched": 9,
+                "mode": "composition",
+                "offered": 268,
+                "step": 3,
+                "used": 67
+              },
+              {
+                "distinct": 123,
+                "examples": [
+                  {
+                    "forecast": 0.9891828894615173,
+                    "matched": false,
+                    "operation": "product",
+                    "uses": [
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+                      "757e05c9bcf4d0f74866682c09930b32d285b872f03fb2e0601ecbb5515d7726"
+                    ]
+                  },
+                  {
+                    "forecast": 0.6145427227020264,
+                    "matched": false,
+                    "operation": "difference",
+                    "uses": [
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+                      "757e05c9bcf4d0f74866682c09930b32d285b872f03fb2e0601ecbb5515d7726"
+                    ]
+                  },
+                  {
+                    "forecast": 0.558240532875061,
+                    "matched": null,
+                    "operation": "quotient",
+                    "uses": [
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+                      "757e05c9bcf4d0f74866682c09930b32d285b872f03fb2e0601ecbb5515d7726"
+                    ]
+                  }
+                ],
+                "matched": 9,
+                "mode": "composition",
+                "offered": 123,
+                "step": 4,
+                "used": 67
+              },
+              {
+                "matched": 0,
+                "mode": "higher order",
+                "offered": 238,
+                "step": 5,
+                "used": 139
+              }
+            ],
+            "stop": "budget"
+          },
+          "skipped": [],
+          "source": "b39a01ee03a442a1ba61566e785ae9350361aa7f071bc8b244d9feb3944e9187",
+          "useful_near_misses": [
+            {
+              "concept": [
+                "smaller",
+                [
+                  "history",
+                  [
+                    "input",
+                    0
+                  ],
+                  "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+                ],
+                [
+                  "product",
+                  [
+                    "total",
+                    [
+                      "input",
+                      0
+                    ]
+                  ],
+                  [
+                    "total",
+                    [
+                      "input",
+                      0
+                    ]
+                  ]
+                ]
+              ],
+              "depth": 4,
+              "effect": "09390928768e6ca3b9d4afb3be6fde690152031e368992130a363444359ff308",
+              "exact_on_support": false,
+              "forecast": 0.9757964611053467,
+              "fraction": 0.8,
+              "id": "2bb5a28b20d629b99e5078e035d1badf5e0586a4a75b803dab0d5c2ccd641cc4",
+              "roles": [
+                0
+              ],
+              "route": "composition",
+              "size": 17
+            },
+            {
+              "concept": [
+                "larger",
+                [
+                  "history",
+                  [
+                    "input",
+                    0
+                  ],
+                  "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+                ],
+                [
+                  "literal",
+                  1
+                ]
+              ],
+              "depth": 3,
+              "effect": "34b78db8072cbb23b7e54a762a341ff4d7ac589a81d3988096ecc9fc9e87850b",
+              "exact_on_support": false,
+              "forecast": 0.5591025352478027,
+              "fraction": 0.8,
+              "id": "d99a896dbdbb75211cce4b7330739ca732148b85daa27251455df428eeb87f74",
+              "roles": [
+                0
+              ],
+              "route": "composition",
+              "size": 13
+            }
+          ]
+        }
+      ]
+    },
+    "permission": null,
+    "phase": "imagine",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "915def2247a8dce8b3c31cef1405dd8b2d415bc902f1bdbdce5580ce82992398",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "4df3e07aa6631f6915f9ec194fe53110bbac8716e1dbbbc9b6c94a476e009847",
+    "origin": "measured",
+    "payload": {
+      "current": true,
+      "guest": {
+        "diagnostic": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "fuel": 924384145,
+        "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+        "output": "557d450da6d2c0b933e06f67a57414d40a05705a6d3ea86dcf7c622c1d25f895",
+        "program": "93b54112ddac730674baddb032b3467acda475e7ee8732ad33a5d8a28787416d",
+        "state": "ran"
+      },
+      "trials": [
+        {
+          "candidate": "8da33b605484c9e7f426d993d37969231d4f92fe762273c2f622816ffbcaee5c",
+          "decision": {
+            "permission": null,
+            "requirements": [
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "source compiler"
+                ],
+                "name": "compiles in scope",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "static call composition"
+                ],
+                "name": "mapped assertions agree",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "static call composition"
+                ],
+                "name": "read-only obligations met",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "comparison"
+                ],
+                "name": "earlier successes retained",
+                "positive": true,
+                "state": "yes"
+              }
+            ],
+            "satisfaction": "yes",
+            "satisfied": true,
+            "scope": "8da33b605484c9e7f426d993d37969231d4f92fe762273c2f622816ffbcaee5c",
+            "witnesses": [
+              "06e452e0e63d1d11d87e1595c013f188b0fd5eee473bd12e979d657b23b67847",
+              "0e6df10b5d5432d3e7fa1aa9449fc6885da6196da934d78e0f5a7b9cd8867860",
+              "66508d1675791eb0aa6434ebe57fd9cd4d5a4faf1a1d5d67bb9cbcbf559f0019",
+              "80faae4226d6a08f63fc2416bc829304ae9ecab60807abdecca04a545918570e"
+            ]
+          },
+          "effects": {
+            "after": {
+              "cap": false,
+              "checks": [],
+              "claim": "modeled direct calls only",
+              "failed": 0,
+              "inspected": 0,
+              "passed": 0,
+              "paths": [
+                "proposed/stock_days.py"
+              ],
+              "source": "4b6c34ee183d5cc5e32bb37ae442ede0c98fb73e3f5fe23f53a2db886b17d80f",
+              "undecided": 0,
+              "unresolved_ownership_or_syntax": 0
+            },
+            "before": {
+              "cap": false,
+              "checks": [],
+              "claim": "modeled direct calls only",
+              "failed": 0,
+              "inspected": 0,
+              "passed": 0,
+              "paths": [],
+              "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+              "undecided": 0,
+              "unresolved_ownership_or_syntax": 0
+            },
+            "fixed": [],
+            "inconclusive": false,
+            "lost": [],
+            "protected_checks": [],
+            "regressions": []
+          },
+          "goals": [
+            "stock_days"
+          ],
+          "plans": [
+            "491febfa1462c88154bec56bc8fd3eb8c03b4bcc71a1f28e928e13579a4936ed"
+          ],
+          "revision": "4b6c34ee183d5cc5e32bb37ae442ede0c98fb73e3f5fe23f53a2db886b17d80f",
+          "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+        }
+      ],
+      "units": {
+        "491febfa1462c88154bec56bc8fd3eb8c03b4bcc71a1f28e928e13579a4936ed": {
+          "decision": {
+            "permission": null,
+            "requirements": [
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "concept-execution"
+                ],
+                "name": "generated expression matches input examples",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "emitted syntax"
+                ],
+                "name": "operator and call obligations",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "guest"
+                ],
+                "name": "emitted Python matches examples",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "comparison"
+                ],
+                "name": "emission agrees with simulation",
+                "positive": true,
+                "state": "yes"
+              }
+            ],
+            "satisfaction": "yes",
+            "satisfied": true,
+            "scope": "491febfa1462c88154bec56bc8fd3eb8c03b4bcc71a1f28e928e13579a4936ed",
+            "witnesses": [
+              "2326278c8557e7a699d390e7fbbe1426ed2746e15daa993b25063f5ef2235c7f",
+              "35d3a6610c4ab4b0dac908a11113f2f8e563fe8f403d31cd1825b939cb77a38c",
+              "3b5a1d83c2332df72c805a7e3ce13e4722c05d1f487af45bf0092af793ebb806",
+              "6758b3371c7b6b8856e0ce17af4158c65c73909c7c3e84cd25949fc94ce6f190"
+            ]
+          },
+          "examples": 5,
+          "probes": 4,
+          "proof": {
+            "code": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+            "inputs": [
+              [
+                []
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ]
+              ],
+              [
+                [
+                  3,
+                  -1,
+                  4
+                ]
+              ],
+              [
+                [
+                  1,
+                  1,
+                  1,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -1,
+                  4
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ]
+              ],
+              [
+                [
+                  4,
+                  -1,
+                  3
+                ]
+              ],
+              [
+                [
+                  -1,
+                  1,
+                  1,
+                  1
+                ]
+              ]
+            ],
+            "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+            "output": [
+              0,
+              1,
+              5,
+              11,
+              8,
+              2,
+              4,
+              13,
+              2
+            ],
+            "run": "93b54112ddac730674baddb032b3467acda475e7ee8732ad33a5d8a28787416d",
+            "target": [
+              0,
+              1,
+              5,
+              11,
+              8
+            ]
+          }
+        },
+        "73ef189baae0fc65f16ffb0e868898cb721c1f27073629be2ee521734e18f9ce": {
+          "decision": {
+            "permission": null,
+            "requirements": [
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "concept-execution"
+                ],
+                "name": "generated expression matches input examples",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "emitted syntax"
+                ],
+                "name": "operator and call obligations",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "guest"
+                ],
+                "name": "emitted Python matches examples",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "comparison"
+                ],
+                "name": "emission agrees with simulation",
+                "positive": true,
+                "state": "yes"
+              }
+            ],
+            "satisfaction": "yes",
+            "satisfied": true,
+            "scope": "73ef189baae0fc65f16ffb0e868898cb721c1f27073629be2ee521734e18f9ce",
+            "witnesses": [
+              "079546cbc98105bc6317a473596338979bb500b96b1d54421942f97ea7940cf5",
+              "3d421550fefb13a55ea0f097750a49a3f8db978e7ae78b34d1fe5449b428a33c",
+              "6353e8dd2508c99e20122d413c06c576bea416ef654813873c2728abaadee5e8",
+              "fc6cfe5434e4a8c9bec3d0855035fb63dad0d1d3bf92292e5c4100f1226e92c6"
+            ]
+          },
+          "examples": 5,
+          "probes": 4,
+          "proof": {
+            "code": "a19711fb6a894c4a7a2b8a6ea7f624a546820c082e3b4d924230eb47a4c1e3de",
+            "inputs": [
+              [
+                []
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ]
+              ],
+              [
+                [
+                  3,
+                  -1,
+                  4
+                ]
+              ],
+              [
+                [
+                  1,
+                  1,
+                  1,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -1,
+                  4
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ]
+              ],
+              [
+                [
+                  4,
+                  -1,
+                  3
+                ]
+              ],
+              [
+                [
+                  -1,
+                  1,
+                  1,
+                  1
+                ]
+              ]
+            ],
+            "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+            "output": [
+              0,
+              1,
+              5,
+              11,
+              8,
+              2,
+              4,
+              13,
+              2
+            ],
+            "run": "93b54112ddac730674baddb032b3467acda475e7ee8732ad33a5d8a28787416d",
+            "target": [
+              0,
+              1,
+              5,
+              11,
+              8
+            ]
+          }
+        },
+        "aece3febcc271f116436b8188c787b52d4a311c0c492c4baac17f213020d8db1": {
+          "decision": {
+            "permission": null,
+            "requirements": [
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "concept-execution"
+                ],
+                "name": "generated expression matches input examples",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "emitted syntax"
+                ],
+                "name": "operator and call obligations",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "guest"
+                ],
+                "name": "emitted Python matches examples",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "comparison"
+                ],
+                "name": "emission agrees with simulation",
+                "positive": true,
+                "state": "yes"
+              }
+            ],
+            "satisfaction": "yes",
+            "satisfied": true,
+            "scope": "aece3febcc271f116436b8188c787b52d4a311c0c492c4baac17f213020d8db1",
+            "witnesses": [
+              "184b517c24871129312b2f6226353763b49bdd92a34b7ce148931ddda0487656",
+              "539e82d9706373ba221d09d9c2b0f2b5cf3c9e2823ca14cf195af035b3ff2a2b",
+              "54238917a789aab6a73df0ce3f0a425da0e244d18fe39035a60f3cd90bb0c410",
+              "5651e3dad271dcf3e1c046a462e0c56d30b0212d606330a98298ff4a4ac903ce"
+            ]
+          },
+          "examples": 5,
+          "probes": 4,
+          "proof": {
+            "code": "fd58d513846557c908b55b5e2b8e43cfcd04d8bd5d578629d9cf0c4b8a588ad4",
+            "inputs": [
+              [
+                []
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ]
+              ],
+              [
+                [
+                  3,
+                  -1,
+                  4
+                ]
+              ],
+              [
+                [
+                  1,
+                  1,
+                  1,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -1,
+                  4
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ]
+              ],
+              [
+                [
+                  4,
+                  -1,
+                  3
+                ]
+              ],
+              [
+                [
+                  -1,
+                  1,
+                  1,
+                  1
+                ]
+              ]
+            ],
+            "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+            "output": [
+              0,
+              1,
+              5,
+              11,
+              8,
+              3,
+              4,
+              13,
+              2
+            ],
+            "run": "93b54112ddac730674baddb032b3467acda475e7ee8732ad33a5d8a28787416d",
+            "target": [
+              0,
+              1,
+              5,
+              11,
+              8
+            ]
+          }
+        },
+        "ca7e0bae0d72fc1ee0e6838971505aabef962a940000476268d71ec8aa9eca48": {
+          "decision": {
+            "permission": null,
+            "requirements": [
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "concept-execution"
+                ],
+                "name": "generated expression matches input examples",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "emitted syntax"
+                ],
+                "name": "operator and call obligations",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "guest"
+                ],
+                "name": "emitted Python matches examples",
+                "positive": true,
+                "state": "yes"
+              },
+              {
+                "against_origins": [],
+                "for_origins": [
+                  "comparison"
+                ],
+                "name": "emission agrees with simulation",
+                "positive": true,
+                "state": "yes"
+              }
+            ],
+            "satisfaction": "yes",
+            "satisfied": true,
+            "scope": "ca7e0bae0d72fc1ee0e6838971505aabef962a940000476268d71ec8aa9eca48",
+            "witnesses": [
+              "0894dc1b6d58f3aaac140fdd5a31ba81367f983a5a5d720c27e8265dd9285e76",
+              "62312f34af8e1aa5431e5dc92b6219ba0ca25e88cf94675e2eda8966bcab9edf",
+              "683332a80e53a34428201e068420cd301cd2711721e0ff88e7b216b2f325c9f5",
+              "b14820927c2a0df0bdd0b8c17869fca7808cc575d9926ed74071af5d04a0210b"
+            ]
+          },
+          "examples": 5,
+          "probes": 4,
+          "proof": {
+            "code": "6394b0dd141cfd5fcb65798414c072bd3fa4ea64a218b261f6d606103bc181a6",
+            "inputs": [
+              [
+                []
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2,
+                  1
+                ]
+              ],
+              [
+                [
+                  3,
+                  -1,
+                  4
+                ]
+              ],
+              [
+                [
+                  1,
+                  1,
+                  1,
+                  -1
+                ]
+              ],
+              [
+                [
+                  -1,
+                  4
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ]
+              ],
+              [
+                [
+                  4,
+                  -1,
+                  3
+                ]
+              ],
+              [
+                [
+                  -1,
+                  1,
+                  1,
+                  1
+                ]
+              ]
+            ],
+            "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+            "output": [
+              0,
+              1,
+              5,
+              11,
+              8,
+              2,
+              4,
+              13,
+              2
+            ],
+            "run": "93b54112ddac730674baddb032b3467acda475e7ee8732ad33a5d8a28787416d",
+            "target": [
+              0,
+              1,
+              5,
+              11,
+              8
+            ]
+          }
+        }
+      }
+    },
+    "permission": null,
+    "phase": "check",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "4df3e07aa6631f6915f9ec194fe53110bbac8716e1dbbbc9b6c94a476e009847",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "446eeafd0b5df392ece177b49be3bb85061ab01ffa9acf46c58a6105e5d15bdd",
+    "origin": "recommendation",
+    "payload": {
+      "chosen": {
+        "candidate": "8da33b605484c9e7f426d993d37969231d4f92fe762273c2f622816ffbcaee5c",
+        "effects": {
+          "after": {
+            "cap": false,
+            "checks": [],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 0,
+            "passed": 0,
+            "paths": [
+              "proposed/stock_days.py"
+            ],
+            "source": "4b6c34ee183d5cc5e32bb37ae442ede0c98fb73e3f5fe23f53a2db886b17d80f",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "before": {
+            "cap": false,
+            "checks": [],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 0,
+            "passed": 0,
+            "paths": [],
+            "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "fixed": [],
+          "inconclusive": false,
+          "lost": [],
+          "protected_checks": [],
+          "regressions": []
+        },
+        "revision": "4b6c34ee183d5cc5e32bb37ae442ede0c98fb73e3f5fe23f53a2db886b17d80f",
+        "targets": [
+          {
+            "id": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+            "judgment": {
+              "comparison": {
+                "agreement": 0.0,
+                "continuity": 0.0,
+                "previous": null,
+                "probability": 0.9845449924468994,
+                "weight": 1.0673738635477525
+              },
+              "cost": 1.1949875002403854,
+              "craft": 0.5215247612517108,
+              "disagreement": 0.035324870641004494,
+              "estimated_reliability": 0.9845449924468994,
+              "fit": 0.5,
+              "method": {
+                "claim": "operator tokens and syntactic calls only",
+                "constraints": [],
+                "observed": {
+                  "+": 3,
+                  ">": 5,
+                  "for": 1,
+                  "len": 1
+                },
+                "permitted": true,
+                "preference": null
+              },
+              "novelty": 1.0,
+              "opinion": 0,
+              "preservation": null,
+              "repair": null
+            },
+            "name": "stock_days",
+            "parent": "491febfa1462c88154bec56bc8fd3eb8c03b4bcc71a1f28e928e13579a4936ed",
+            "path": "proposed/stock_days.py",
+            "program": "def stock_days(x0):\n    values = x0\n    if not isinstance(values, list) or len(values) > 512:\n        raise ValueError(\"Expected at most 512 integer events\")\n    result, state_1 = 0, 0\n    for event in values:\n        if (not isinstance(event, int) or isinstance(event, bool)\n                or event.bit_length() > 128):\n            raise ValueError(\"Expected an integer event within the measured type limits\")\n        result, state_1 = result + state_1 + event, state_1 + event\n        if result.bit_length() > 512 or state_1.bit_length() > 512:\n            raise ValueError(\"Internal state limit\")\n    if result.bit_length() > 128:\n        raise ValueError(\"Output limit\")\n    return result\n",
+            "relation": [
+              "history",
+              [
+                "input",
+                0
+              ],
+              "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+            ],
+            "role": "constant reduction",
+            "score": 1.0332016384596114
+          }
+        ]
+      },
+      "competing_relations": [],
+      "counterexamples": [],
+      "disagreement": false,
+      "expiry": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+      "exploratory": [],
+      "general_correctness": "unknown",
+      "language_coverage": "open",
+      "pending": [],
+      "permission": null,
+      "reasons": [],
+      "recommendation": {
+        "candidate": "8da33b605484c9e7f426d993d37969231d4f92fe762273c2f622816ffbcaee5c",
+        "effects": {
+          "after": {
+            "cap": false,
+            "checks": [],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 0,
+            "passed": 0,
+            "paths": [
+              "proposed/stock_days.py"
+            ],
+            "source": "4b6c34ee183d5cc5e32bb37ae442ede0c98fb73e3f5fe23f53a2db886b17d80f",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "before": {
+            "cap": false,
+            "checks": [],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 0,
+            "passed": 0,
+            "paths": [],
+            "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "fixed": [],
+          "inconclusive": false,
+          "lost": [],
+          "protected_checks": [],
+          "regressions": []
+        },
+        "revision": "4b6c34ee183d5cc5e32bb37ae442ede0c98fb73e3f5fe23f53a2db886b17d80f",
+        "targets": [
+          {
+            "id": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+            "judgment": {
+              "comparison": {
+                "agreement": 0.0,
+                "continuity": 0.0,
+                "previous": null,
+                "probability": 0.9845449924468994,
+                "weight": 1.0673738635477525
+              },
+              "cost": 1.1949875002403854,
+              "craft": 0.5215247612517108,
+              "disagreement": 0.035324870641004494,
+              "estimated_reliability": 0.9845449924468994,
+              "fit": 0.5,
+              "method": {
+                "claim": "operator tokens and syntactic calls only",
+                "constraints": [],
+                "observed": {
+                  "+": 3,
+                  ">": 5,
+                  "for": 1,
+                  "len": 1
+                },
+                "permitted": true,
+                "preference": null
+              },
+              "novelty": 1.0,
+              "opinion": 0,
+              "preservation": null,
+              "repair": null
+            },
+            "name": "stock_days",
+            "parent": "491febfa1462c88154bec56bc8fd3eb8c03b4bcc71a1f28e928e13579a4936ed",
+            "path": "proposed/stock_days.py",
+            "program": "def stock_days(x0):\n    values = x0\n    if not isinstance(values, list) or len(values) > 512:\n        raise ValueError(\"Expected at most 512 integer events\")\n    result, state_1 = 0, 0\n    for event in values:\n        if (not isinstance(event, int) or isinstance(event, bool)\n                or event.bit_length() > 128):\n            raise ValueError(\"Expected an integer event within the measured type limits\")\n        result, state_1 = result + state_1 + event, state_1 + event\n        if result.bit_length() > 512 or state_1.bit_length() > 512:\n            raise ValueError(\"Internal state limit\")\n    if result.bit_length() > 128:\n        raise ValueError(\"Output limit\")\n    return result\n",
+            "relation": [
+              "history",
+              [
+                "input",
+                0
+              ],
+              "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+            ],
+            "role": "constant reduction",
+            "score": 1.0332016384596114
+          }
+        ]
+      },
+      "requested": {},
+      "status": "checked preview"
+    },
+    "permission": null,
+    "phase": "decide",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [
+      "4a2822972927684bbe35c73d86e88d8737389f1a0c3e60ac2c3a68830cdb37e9",
+      "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+      "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74"
+    ],
+    "before": "446eeafd0b5df392ece177b49be3bb85061ab01ffa9acf46c58a6105e5d15bdd",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "0eeab941796acf368f5576d19ef81be916f76a9cec946e22bbae57d4592ba15e",
+    "origin": "measured",
+    "payload": {
+      "artifacts": {
+        "preview/proposed/stock_days.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+        "proposal.patch": "4a2822972927684bbe35c73d86e88d8737389f1a0c3e60ac2c3a68830cdb37e9",
+        "units/stock_days.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74"
+      },
+      "live_write": false,
+      "targets": [
+        {
+          "binding": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+          "comparison": {
+            "a": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+            "b": "2776bd1260e43702f38676759211ab1462756523d261416b41441ad076ab3626",
+            "bound": 10000,
+            "domain": "mathematical expressions with all intermediates inside signed 64-bit range",
+            "result": "unsupported",
+            "types": [
+              "sequence"
+            ]
+          },
+          "name": "stock_days",
+          "path": "proposed/stock_days.py",
+          "relation": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+          "revision": "4b6c34ee183d5cc5e32bb37ae442ede0c98fb73e3f5fe23f53a2db886b17d80f",
+          "unit": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+          "wasm": {
+            "equivalent": null,
+            "unsupported": "Unsupported target signature"
+          }
+        }
+      ]
+    },
+    "permission": null,
+    "phase": "render",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "0eeab941796acf368f5576d19ef81be916f76a9cec946e22bbae57d4592ba15e",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "1d5d53d37ab973c0eeb6856da4fddc169f4f4679d633736332036cec5792d6ea",
+    "origin": "memory",
+    "payload": {
+      "alternative": null,
+      "episode": {
+        "changes": "4b6c34ee183d5cc5e32bb37ae442ede0c98fb73e3f5fe23f53a2db886b17d80f",
+        "context": {
+          "assumptions": "acb37db16f5ce0e4a2ca720382441d2fdf4adc03723f33a88f954195a44e56a9",
+          "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+          "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+          "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+          "roles": [
+            "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+          ]
+        },
+        "decision": "1f325d64872a0552b5e6104c92f0a80aca160c78ef1b742acab08de1f1454aec",
+        "latent": [
+          0.4596744179725647,
+          0.993898868560791,
+          -0.8612088561058044,
+          -0.861344039440155,
+          -0.41854435205459595,
+          0.7522745728492737,
+          0.9655410647392273,
+          0.0699789896607399,
+          -0.4707595705986023,
+          0.24581138789653778,
+          0.7330501079559326,
+          -0.5439363121986389,
+          0.686129629611969,
+          0.9964491724967957,
+          -0.9462772011756897,
+          0.6919330954551697,
+          0.9633918404579163,
+          0.8823441863059998,
+          0.3229720890522003,
+          0.8806344866752625,
+          0.9766539931297302,
+          0.4070296585559845,
+          0.45169591903686523,
+          -0.959771454334259,
+          -0.4141123592853546,
+          0.9466006755828857,
+          -0.9323670268058777,
+          -0.6825459599494934,
+          0.7648319005966187,
+          -0.7183771729469299,
+          -0.9881500005722046,
+          -0.8481537103652954,
+          -0.9003732204437256,
+          0.03789074718952179,
+          -0.9884154200553894,
+          -0.9440895915031433,
+          0.9094134569168091,
+          -0.9639987945556641,
+          0.11501830816268921,
+          -0.9745931029319763,
+          0.8177907466888428,
+          -0.3391634523868561,
+          -0.9892094135284424,
+          -0.8003973364830017,
+          -0.9299517869949341,
+          0.9910106658935547,
+          0.2763187289237976,
+          0.9453234076499939
+        ],
+        "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+        "outcome": "checked preview",
+        "request": "7d2369c18443566fe962894f1f463bd56685da90db97b8f3d3e4ceaeef385ae4",
+        "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+        "source": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7"
+      },
+      "recorded_concepts": 2,
+      "state": {
+        "disposition": {
+          "concern": 0.3641463006038831,
+          "curiosity": 0.6046130570941554,
+          "delight": 0.13131914145921794,
+          "doubt": 0.43425172301540604,
+          "drive": 0.5508964128871692,
+          "familiarity": 0.1617006073607374,
+          "frustration": 0.07670105049549539,
+          "satisfaction": 0.18458895728248423,
+          "surprise": 0.1168461406984794
+        },
+        "steps": 6,
+        "values": {
+          "concern": 0.4704022093838237,
+          "curiosity": 0.49715711859692124,
+          "delight": 0.025109798528310488,
+          "doubt": 0.780704540171824,
+          "drive": 0.4121161477675236,
+          "familiarity": 0.5321937044020917,
+          "frustration": 0.026825894720555764,
+          "satisfaction": 0.32504412566183916,
+          "surprise": 0.36480261702568056
+        }
+      }
+    },
+    "permission": null,
+    "phase": "remember",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "1d5d53d37ab973c0eeb6856da4fddc169f4f4679d633736332036cec5792d6ea",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "435e6493799ca532bb4d9172136101d056124cadc986b57a59e90e749a5ba449",
+    "origin": "inferred",
+    "payload": {
+      "agenda": {
+        "archived": 0,
+        "context": {
+          "assumptions": "acb37db16f5ce0e4a2ca720382441d2fdf4adc03723f33a88f954195a44e56a9",
+          "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+          "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+          "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+          "roles": [
+            "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+          ]
+        },
+        "pending": 1,
+        "permission": null,
+        "shelved": 0,
+        "transitions": []
+      },
+      "diary": {
+        "executable preview": {
+          "bias": -0.5,
+          "brier": 0.25,
+          "n": 1,
+          "success": 1
+        }
+      },
+      "estimated": 0.5,
+      "new_questions": [
+        {
+          "cost": 1.5,
+          "id": "fc98f48c48ec7b0b266a1cc3dd9871d283683f3b53db59b0c0d58ce0f9905103",
+          "impact": 1.0,
+          "permission": null,
+          "question": "What should stock_days return on [[-1, 4]]?",
+          "reason": "2 different predictions remain",
+          "source": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+          "surprise": 0.5,
+          "uncertainty": 0.9195500508775977
+        }
+      ],
+      "next_allocation": {
+        "attempts": 316,
+        "attention": 7,
+        "exploration": 0.4408796620285215,
+        "innovation": 0.2578241199443615,
+        "patience": 0.6491091154706417,
+        "reflection": 0.3208640379355771,
+        "verify": 0.6838570031575995
+      },
+      "observed": 1,
+      "priority": [
+        {
+          "context": {
+            "assumptions": "acb37db16f5ce0e4a2ca720382441d2fdf4adc03723f33a88f954195a44e56a9",
+            "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+            "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+            "family": "code",
+            "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+            "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+            "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+            "roles": [
+              "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+            ]
+          },
+          "cost": 1.5,
+          "id": "fc98f48c48ec7b0b266a1cc3dd9871d283683f3b53db59b0c0d58ce0f9905103",
+          "impact": 1.0,
+          "permission": null,
+          "priority": 1.1329971472585847,
+          "question": "What should stock_days return on [[-1, 4]]?",
+          "reason": "2 different predictions remain",
+          "source": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+          "status": "active",
+          "surprise": 0.5,
+          "uncertainty": 0.9195500508775977
+        }
+      ],
+      "signals": {
+        "after": {
+          "concern": 0.4704022093838237,
+          "curiosity": 0.49715711859692124,
+          "delight": 0.025109798528310488,
+          "doubt": 0.780704540171824,
+          "drive": 0.4121161477675236,
+          "familiarity": 0.5321937044020917,
+          "frustration": 0.026825894720555764,
+          "satisfaction": 0.32504412566183916,
+          "surprise": 0.36480261702568056
+        },
+        "before": {
+          "concern": 0.36691456243834575,
+          "curiosity": 0.3769791369576663,
+          "delight": 0.026553512908601914,
+          "doubt": 0.6733024840231862,
+          "drive": 0.2867041573207191,
+          "familiarity": 0.5744719356667634,
+          "frustration": 0.030894207985734633,
+          "satisfaction": 0.05314876188060469,
+          "surprise": 0.020665061117383064
+        },
+        "inputs": {
+          "chance_to_learn": 0.85,
+          "conflict": 0.0,
+          "estimate": 0.5,
+          "impact": 0.75,
+          "measured": 1,
+          "novelty": 0.0,
+          "obstruction": 0.0,
+          "preference": null,
+          "uncertainty": 0.9195500508775977
+        },
+        "step": 6
+      },
+      "unstable": false
+    },
+    "permission": null,
+    "phase": "reflect",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "435e6493799ca532bb4d9172136101d056124cadc986b57a59e90e749a5ba449",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "80da13b9f2ae5a6eb95e46651f4eff4191ab2f5338c2d41ccde7946bc56d7e44",
+    "origin": "imagined",
+    "payload": {
+      "alternative": [
+        "some",
+        [
+          "input",
+          0
+        ]
+      ],
+      "intervention": null,
+      "measured": null,
+      "origin": "imagined",
+      "outcomes": null,
+      "parent": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+      "permission": null
+    },
+    "permission": null,
+    "phase": "dream",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "80da13b9f2ae5a6eb95e46651f4eff4191ab2f5338c2d41ccde7946bc56d7e44",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "7c017de09df289df364e0c2c2df81977db40ff7d943daa144ffe2fa26fbc6276",
+    "origin": "imagined",
+    "payload": {
+      "alternative": [
+        "lower",
+        [
+          "input",
+          0
+        ]
+      ],
+      "intervention": null,
+      "measured": null,
+      "origin": "imagined",
+      "outcomes": null,
+      "parent": "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a",
+      "permission": null
+    },
+    "permission": null,
+    "phase": "dream",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [
+      "7add371e2f29b10ec514e0f24d599a6a708fae1c59c04ea0f41133c3a36d60ec"
+    ],
+    "before": "7c017de09df289df364e0c2c2df81977db40ff7d943daa144ffe2fa26fbc6276",
+    "episode": "744c23a0e954b6d1f4133dd4d120cc054f8dec88044a91dc1775704c4d1ebac7",
+    "head": "890cc16508f2aaf5a2242c2292787eb14fd4a399ce3daf7dd62c241dd9525dbf",
+    "origin": "session",
+    "payload": {
+      "artifacts": {
+        "preview/proposed/stock_days.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+        "proposal.patch": "4a2822972927684bbe35c73d86e88d8737389f1a0c3e60ac2c3a68830cdb37e9",
+        "units/stock_days.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+        "world.json": "7add371e2f29b10ec514e0f24d599a6a708fae1c59c04ea0f41133c3a36d60ec"
+      },
+      "counts": {
+        "dreams": 2,
+        "evaluated": 420,
+        "files": 1,
+        "goals": 1,
+        "history": 3,
+        "joint": 1,
+        "latent_rows": 2021,
+        "observations": 0,
+        "opinions": 50,
+        "proposed": 2170,
+        "refutations": 0,
+        "world": 47
+      },
+      "external_changes": 0,
+      "knowledge": "1f325d64872a0552b5e6104c92f0a80aca160c78ef1b742acab08de1f1454aec",
+      "status": "checked preview"
+    },
+    "permission": null,
+    "phase": "finish",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  }
+]

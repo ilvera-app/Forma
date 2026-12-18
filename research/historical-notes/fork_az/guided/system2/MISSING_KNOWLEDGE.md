@@ -1,0 +1,162 @@
+# MISSING KNOWLEDGE (SYS2): T1 wishes where the system says "I do not know this yet" (full2, gate at wrong<=5%, seed 0)
+Line = wish words | why it did not commit | what memory holds
+
+- "module export descr" | no fit: 20 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "date" | no fit: 17 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "change ext" | no fit: 9 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "default" | no fit: 7 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "encode" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "oklch.ansi256" | no fit: 17 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "flat map deep" | no fit: 7 answers disagree (allowed 6) | a correct piece IS in memory (gate was careful)
+- "default" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "snake case" | no fit: 10 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "default" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "default" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "xyz.cmyk" | no fit: 21 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "is decimal" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "ansi256.apple" | no fit: 20 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "default" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "string to path" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "split" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "last" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "default" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "async iterator" | no fit: 15 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "zebra" | no fit: 16 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "utilities.split qname" | no fit: 15 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "decode original scopes" | no fit: 13 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "hsl.xyz" | no fit: 17 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "bg yellow" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "default" | no fit: 16 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "parse64 i" | no fit: 19 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "object" | no fit: 21 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "parse" | no fit: 10 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "pascalcase" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "parse32 f" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "parse urlwith validation errors" | no fit: 20 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "unescape" | no fit: 10 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "to title case" | no fit: 14 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "default" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "constructor" | no fit: 16 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "from bytes be" | no fit: 15 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "pathcase" | no fit: 8 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "charmap" | no fit: 19 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "from minutes" | no fit: 15 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "default" | no fit: 11 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "default" | no fit: 21 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "arrayify" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "normalize email" | no fit: 19 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "titlecase" | no fit: 9 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "unix" | no fit: 17 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "default" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "encode xml" | no fit: 11 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- " .prep" | no fit: 11 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "location" | no fit: 17 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "magenta" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "default" | no fit: 16 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "decode" | no fit: 17 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "parse" | no fit: 18 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "is full width" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "func param" | no fit: 18 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "es2018.day" | no fit: 11 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "util.seed block" | no fit: 20 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "gitignore to minimatch" | no fit: 15 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "reg exp.escape" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "make re" | no fit: 16 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "resolve" | no fit: 17 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "default" | no fit: 8 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "zalgo" | no fit: 18 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "is json" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "posix.resolve" | no fit: 20 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "unemojify" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "escape" | no fit: 8 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "create" | no fit: 20 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "ast array mutation helpers.replace in array" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "scan" | no fit: 21 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "default" | no fit: 18 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "es7.day from year" | no fit: 18 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "east asian width" | no fit: 18 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "pseudo" | no fit: 20 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "stringify info" | no fit: 19 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "extname" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "complement" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "win32.to namespaced path" | no fit: 13 answers disagree (allowed 4) | NO correct piece in memory: knowledge must be fetched
+- "stringify" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "resolve" | no fit: 17 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "root" | no fit: 21 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "math.sinh" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "encode" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "select with resolver" | no fit: 7 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "number.to integer" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "title" | no fit: 11 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "humanize" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "default" | no fit: 7 answers disagree (allowed 6) | a correct piece IS in memory (gate was careful)
+- "image" | no fit: 21 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "from byte array" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "default" | no fit: 10 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "set tag.represent" | no fit: 17 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "back" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "is path valid" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "match to token" | no fit: 15 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "date.ensure time value" | no fit: 8 answers disagree (allowed 6) | a correct piece IS in memory (gate was careful)
+- "stringify" | no fit: 11 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "parse expression at" | no fit: 18 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "first" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "default" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "parse" | no fit: 20 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "default" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "obj" | no fit: 22 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "computed mimetype" | no fit: 18 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "foreign key" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "from microseconds" | no fit: 15 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "pct dec chars" | no fit: 19 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "default" | no fit: 16 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "attribute" | no fit: 17 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "default" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "load all" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "default" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "float" | no fit: 10 answers disagree (allowed 6) | a correct piece IS in memory (gate was careful)
+- "sanitize" | no fit: 9 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "default" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "rule" | no fit: 20 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "from value" | no fit: 20 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "strip" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "encode" | no fit: 20 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "decode" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "foreign key" | no fit: 10 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "default" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "name" | no fit: 19 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- " canonicalize encoding" | no fit: 6 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "get type" | no fit: 12 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "create colors" | no fit: 17 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "escape text" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "default" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "lookup" | no fit: 9 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "synchronized output" | no fit: 18 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "from markdown" | no fit: 17 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- " is full width" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "parse" | no fit: 17 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "reg exp" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "encode" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "base64.to base64" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "default" | low confidence (gate) | a correct piece IS in memory (gate was careful)
+- "default" | no fit: 18 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "parser" | no fit: 19 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "get max key len" | no fit: 7 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "parameterize" | no fit: 11 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "is alphanumerical" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "default" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "default" | no fit: 20 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "camel case" | no fit: 7 answers disagree (allowed 6) | a correct piece IS in memory (gate was careful)
+- "dump" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "decompress from encoded uricomponent" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "normalize trim" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "from int" | no fit: 21 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "to regex" | no fit: 16 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "decode" | no fit: 15 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "coerce" | no fit: 18 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "default" | low confidence (gate) | NO correct piece in memory: knowledge must be fetched
+- "to unicode" | no fit: 19 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "  await" | no fit: 21 answers disagree (allowed 6) | NO correct piece in memory: knowledge must be fetched
+- "compile" | no fit: 20 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "s" | no fit: 17 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched
+- "parse document" | no fit: 20 answers disagree (allowed 5) | NO correct piece in memory: knowledge must be fetched

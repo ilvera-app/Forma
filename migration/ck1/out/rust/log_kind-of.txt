@@ -1,0 +1,12 @@
+{
+ "skipped": [],
+ "lib": "kind-of",
+ "nProgs": 1,
+ "printed": [
+  "isArray"
+ ],
+ "cant": [],
+ "compileOk": false,
+ "compileErrors": 2,
+ "log": "     Locking 1 package to latest compatible version\n   Compiling jsrt v0.1.0 (C:\\Users\\ilver\\Desktop\\AI\\model\\innov\\e104\\jsrt)\n   Compiling kind_of v0.1.0 (C:\\Users\\ilver\\Desktop\\AI\\ck1\\crates\\kind_of)\nerror[E0425]: cannot find type `Any` in this scope\n --> src\\main.rs:7:70\n  |\n7 | ...   \"isArray\" => { let a0 = { let mut p = Parser::new(args[0]); <Any as Dec>::dec(&mut p) }; let r = gen8::index::is_array(a0); let...\n  |                                                                    ^^^ not found in this scope\n  |\nhelp: consider importing this trait\n  |\n1 + use std::any::Any;\n  |\n\nFor more information about this error, try `rustc --explain E0425`.\nerror: could not compile `kind_of` (bin \"harness\") due to 1 previous error\n"
+}

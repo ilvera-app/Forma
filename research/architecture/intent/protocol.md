@@ -1,0 +1,9 @@
+# A · Frozen first trial
+
+Use the Chapter 3 snapshot and all 24 saved Chapter 2 [input layouts](../perception/transfer/selection/runs.json). Keep the selector's observed picks fixed per layout. Test three simulated goals. Personal requires all five inputs. Shared asks only about the same document, submission, content and revision. Timed personal adds the recorded time slot. Keep role positions and the count of required fields outside the search function.
+
+Given a known successful example, ask whether changing a subset of 64 anonymous positions would preserve success. A simulated judge rejects any change touching a requirement. This strong assumption supplies clean judgments and a conjunction of independent conditions. No language interpretation or database verification is being tested. A discovered requirement is distinct from an available observation. Save missing links as unresolved. Never issue authority.
+
+Compare adaptive bisection with the stored selector, one question per field and a left-to-right scan at the same question count. Cap bisection at 56 calls per goal, full scan at 64. Require at least 65/72 exact sets, at least 12 more than the selector, fewer than 64 calls on average, zero skipped missing requirements on all exact cases and six of six missing-owner personal cases flagged. With no responses or a four-call limit require explicit uncertainty for unresolved fields. Include a hidden interaction outside the assumed family and preserve any failure. Report costs and all supplied information. No tuning on this set.
+
+Pre-run schema clarification. The Django layout names the four non-actor positions type, target, marker and payload. The earlier description used the Flaskr vocabulary. Keep exactly the same four positions. The sixth control is a candidate timestamp even when it was absent in calibration.

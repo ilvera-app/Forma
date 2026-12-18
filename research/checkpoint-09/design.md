@@ -1,0 +1,3 @@
+# Development decision
+
+Use only the two anonymous input pools and outcomes for development sites already scored in Checkpoint 08. Keep its reserved owners unscored during algorithm design. Attempt sparse expression construction from the same atomic tests. When a rule has extra positive predictions, try suppressing them with another check. When a rule misses positives, try adding a check. Allow a new composition to become the input of another. Charge each proposal. Compare fixed, blind and error-guided composition plus the previous library. Develop with repeated exact matches and mean probability error as distinct goals. No claim of inventing operators that we supply.

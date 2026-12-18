@@ -1,0 +1,303 @@
+{
+ "lib": "jsonpointer",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsonpointer",
+   "file": "jsonpointer.js",
+   "name": "escapeReplacer",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "m"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "fewer than 4 good rows after 67 typed probes (throws 65, hangs 0)",
+   "nProbe": 67,
+   "nGood": 2,
+   "nThrow": 65,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 4,
+   "goodRows": 2,
+   "badRows": 2,
+   "goodShare": 0.5,
+   "distinctOut": 2,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsonpointer",
+   "file": "jsonpointer.js",
+   "name": "untilde",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "str"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "str:str[.replace()]",
+   "nProbe": 35,
+   "nGood": 35,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 35,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsonpointer",
+   "file": "jsonpointer.js",
+   "name": "setter",
+   "public": false,
+   "calls": [
+    "untilde"
+   ],
+   "deps": [],
+   "params": [
+    "obj",
+    "pointer",
+    "value"
+   ],
+   "types": [
+    "any",
+    "str",
+    "any"
+   ],
+   "why": "obj:any[[i] isArray .length [i] [i] [i]]; pointer:str[.length [i] [i] [i] [i] [i]]; value:any[]",
+   "nProbe": 500,
+   "nGood": 417,
+   "nThrow": 83,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 4,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsonpointer",
+   "file": "jsonpointer.js",
+   "name": "compilePointer",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "pointer"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "pointer:any[typeof==string .split() [i] isArray for-in/of]",
+   "nProbe": 131,
+   "nGood": 22,
+   "nThrow": 109,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 28,
+   "goodRows": 22,
+   "badRows": 6,
+   "goodShare": 0.79,
+   "distinctOut": 18,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsonpointer",
+   "file": "jsonpointer.js",
+   "name": "get",
+   "public": true,
+   "calls": [
+    "compilePointer",
+    "untilde"
+   ],
+   "deps": [],
+   "params": [
+    "obj",
+    "pointer"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "obj:any[typeof==object [i] typeof==object]; pointer:any[callee compilePointer callee compilePointer .length [i]]",
+   "nProbe": 272,
+   "nGood": 11,
+   "nThrow": 261,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 11,
+   "badRows": 3,
+   "goodShare": 0.79,
+   "distinctOut": 4,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsonpointer",
+   "file": "jsonpointer.js",
+   "name": "set",
+   "public": true,
+   "calls": [
+    "compilePointer",
+    "setter"
+   ],
+   "deps": [],
+   "params": [
+    "obj",
+    "pointer",
+    "value"
+   ],
+   "types": [
+    "any",
+    "any",
+    "any"
+   ],
+   "why": "obj:any[typeof==object callee setter]; pointer:any[callee compilePointer callee compilePointer .length callee setter]; value:any[]",
+   "nProbe": 339,
+   "nGood": 22,
+   "nThrow": 317,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 25,
+   "goodRows": 20,
+   "badRows": 5,
+   "goodShare": 0.8,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsonpointer",
+   "file": "jsonpointer.js",
+   "name": "compile",
+   "public": true,
+   "calls": [
+    "compilePointer",
+    "get",
+    "set"
+   ],
+   "deps": [],
+   "params": [
+    "pointer"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "pointer:any[callee compilePointer callee compilePointer]",
+   "nProbe": 87,
+   "nGood": 21,
+   "nThrow": 66,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 18,
+   "goodRows": 14,
+   "badRows": 4,
+   "goodShare": 0.78,
+   "distinctOut": 1,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

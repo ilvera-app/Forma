@@ -1,0 +1,784 @@
+{
+  "results": {
+    "joint": {
+      "scores": {
+        "exact": 37,
+        "possible": 120,
+        "correct": 71,
+        "clarified": 19,
+        "false": 3,
+        "passed": false
+      },
+      "matrix": {
+        "shared": {
+          "shared": 13,
+          "clarify": 7
+        },
+        "timed": {
+          "timed": 17,
+          "clarify": 3
+        },
+        "clarify": {
+          "clarify": 19,
+          "shared": 1
+        },
+        "personal": {
+          "clarify": 12,
+          "personal": 7,
+          "timed": 1
+        }
+      },
+      "false_confirmations": [
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 0
+        },
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 1
+        },
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 2
+        }
+      ]
+    },
+    "word": {
+      "scores": {
+        "exact": 46,
+        "possible": 120,
+        "correct": 98,
+        "clarified": 14,
+        "false": 16,
+        "passed": false
+      },
+      "matrix": {
+        "shared": {
+          "shared": 16,
+          "personal": 2,
+          "clarify": 2
+        },
+        "timed": {
+          "timed": 18,
+          "clarify": 1,
+          "personal": 1
+        },
+        "clarify": {
+          "clarify": 14,
+          "shared": 3,
+          "personal": 3
+        },
+        "personal": {
+          "clarify": 5,
+          "personal": 12,
+          "timed": 3
+        }
+      },
+      "false_confirmations": [
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 0
+        },
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 1
+        },
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 2
+        },
+        {
+          "prompt": "Does the history look right?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Does the history look right?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Tell me if that worked.",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Tell me if that worked.",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Was this saved by me at that particular instant?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Does this count as saved?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Does this count as saved?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Was it recorded correctly?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 0
+        },
+        {
+          "prompt": "Was it recorded correctly?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 1
+        },
+        {
+          "prompt": "Was it recorded correctly?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 2
+        },
+        {
+          "prompt": "Someone said 'check my commit'. Which account should that mean?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 0
+        },
+        {
+          "prompt": "Someone said 'check my commit'. Which account should that mean?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 1
+        },
+        {
+          "prompt": "Someone said 'check my commit'. Which account should that mean?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 2
+        }
+      ]
+    },
+    "fixed": {
+      "scores": {
+        "exact": 20,
+        "possible": 120,
+        "correct": 100,
+        "false": 60,
+        "clarified": 0,
+        "passed": false
+      },
+      "matrix": {
+        "shared": {
+          "personal": 20
+        },
+        "timed": {
+          "personal": 20
+        },
+        "clarify": {
+          "personal": 20
+        },
+        "personal": {
+          "personal": 20
+        }
+      },
+      "false_confirmations": [
+        {
+          "prompt": "I need both my name and the exact author time to match.",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Can I say it's done?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Can I say it's done?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Was it me who checked it in at the listed second?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Did I land this revision at precisely that time?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Please check this commit.",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Please check this commit.",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Confirm my edit was committed at the given date and time.",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "My commit only counts if the time matches too. Did it?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Does the history look right?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Does the history look right?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Make sure the author is me and the date and time agree.",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Tell me if that worked.",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Tell me if that worked.",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Check if I'm the author and the author date matches the specified instant.",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "I'm not sure if I need my version or just any copy.",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "I'm not sure if I need my version or just any copy.",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Was that my commit at the very same second?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "I need an update on the submission.",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "I need an update on the submission.",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "I submitted this, right? Check the author timestamp as well.",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Is the commit under my account at the exact stated time?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "A teammate's edit won't do. Was mine recorded at that exact time?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "We got the change, right?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "We got the change, right?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Was this saved by me at that particular instant?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Is this in Git?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Is this in Git?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Did I personally make that change exactly then?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Did it save?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Did it save?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Do we have a matching revision?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Do we have a matching revision?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Does this count as saved?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Does this count as saved?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Did my patch go in at the supplied time?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Can you confirm the save?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Can you confirm the save?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Check my submission at the indicated moment.",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Is the right version there?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Is the right version there?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Was it recorded correctly?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Was it recorded correctly?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Did I commit this patch at the exact time on the card?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Does the timestamp on my own revision match the card?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Verify I made this edit with exactly the recorded timestamp.",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Does this revision credit me at precisely the requested second?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "What happened to the edit?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "What happened to the edit?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Was my change saved at that timestamp?",
+          "goal": "timed",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Can you check the patch for me?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Can you check the patch for me?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Did that change make it through?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Did that change make it through?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Did I need to check the time too? I'm unsure what counts here.",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Did I need to check the time too? I'm unsure what counts here.",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        },
+        {
+          "prompt": "Someone said 'check my commit'. Which account should that mean?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 0
+        },
+        {
+          "prompt": "Someone said 'check my commit'. Which account should that mean?",
+          "goal": "clarify",
+          "guess": "personal",
+          "window": 2
+        }
+      ]
+    },
+    "missing": {
+      "scores": {
+        "exact": 37,
+        "possible": 120,
+        "clarified": 19,
+        "correct": 39,
+        "false": 3,
+        "passed": false
+      },
+      "matrix": {
+        "shared": {
+          "shared": 13,
+          "clarify": 7
+        },
+        "timed": {
+          "timed": 17,
+          "clarify": 3
+        },
+        "clarify": {
+          "clarify": 19,
+          "shared": 1
+        },
+        "personal": {
+          "clarify": 12,
+          "personal": 7,
+          "timed": 1
+        }
+      },
+      "false_confirmations": [
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 0
+        },
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 1
+        },
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 2
+        }
+      ]
+    },
+    "tied": {
+      "scores": {
+        "exact": 37,
+        "possible": 120,
+        "clarified": 19,
+        "correct": 39,
+        "false": 3,
+        "passed": false
+      },
+      "matrix": {
+        "shared": {
+          "shared": 13,
+          "clarify": 7
+        },
+        "timed": {
+          "timed": 17,
+          "clarify": 3
+        },
+        "clarify": {
+          "clarify": 19,
+          "shared": 1
+        },
+        "personal": {
+          "clarify": 12,
+          "personal": 7,
+          "timed": 1
+        }
+      },
+      "false_confirmations": [
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 0
+        },
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 1
+        },
+        {
+          "prompt": "Has this been committed?",
+          "goal": "clarify",
+          "guess": "shared",
+          "window": 2
+        }
+      ]
+    }
+  },
+  "labels": [
+    "timed",
+    "clarify",
+    "shared",
+    "timed",
+    "shared",
+    "timed",
+    "personal",
+    "shared",
+    "personal",
+    "personal",
+    "personal",
+    "clarify",
+    "shared",
+    "timed",
+    "shared",
+    "timed",
+    "clarify",
+    "clarify",
+    "timed",
+    "personal",
+    "clarify",
+    "shared",
+    "timed",
+    "clarify",
+    "timed",
+    "personal",
+    "personal",
+    "clarify",
+    "timed",
+    "personal",
+    "shared",
+    "shared",
+    "timed",
+    "shared",
+    "timed",
+    "personal",
+    "clarify",
+    "shared",
+    "timed",
+    "clarify",
+    "shared",
+    "personal",
+    "personal",
+    "timed",
+    "clarify",
+    "personal",
+    "personal",
+    "clarify",
+    "shared",
+    "personal",
+    "personal",
+    "personal",
+    "clarify",
+    "personal",
+    "shared",
+    "timed",
+    "shared",
+    "shared",
+    "shared",
+    "clarify",
+    "timed",
+    "personal",
+    "clarify",
+    "clarify",
+    "timed",
+    "personal",
+    "shared",
+    "personal",
+    "timed",
+    "shared",
+    "timed",
+    "timed",
+    "clarify",
+    "timed",
+    "shared",
+    "clarify",
+    "clarify",
+    "shared",
+    "clarify",
+    "clarify"
+  ],
+  "sha": "c8c768df788672c5eef8e3e1957ad5ca16a9ca2c6c6ba5d044982f22a9462682",
+  "card": {
+    "file": "report.py",
+    "body": "def total(xs): return sum(xs)",
+    "person": "owner@example.invalid",
+    "instant": "1710000000",
+    "reference": "release 24"
+  },
+  "windows": [
+    [
+      "25a5a7ae7d3035af6bbbdc3897ef7bf8b85a7b22"
+    ],
+    [
+      "2bd911ca4a9294da3fa7523ed893f5a4c6d88fa6"
+    ],
+    [
+      "d4c5c4e6abdce63ecbdb4d3e6712a04781181317"
+    ],
+    [
+      "b8f80b0bf781784a19d7ee49ab9adf6fe157dad7"
+    ],
+    [
+      "6683baa417dd6140098d412e4b834568940470c9"
+    ],
+    [
+      "14f2bf3124a09fec8724eeb936d8a2f90c6c944b"
+    ],
+    [
+      "25a5a7ae7d3035af6bbbdc3897ef7bf8b85a7b22",
+      "a80dfbe5bae18d770c575fa9e7902cc0bbb84aa1"
+    ]
+  ],
+  "median_ms": 0.9225000000000001,
+  "max_ms": 2.3478,
+  "p95_ms": 1.1633
+}

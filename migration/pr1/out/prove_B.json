@@ -1,0 +1,78 @@
+{
+ "color-diff/xyzToLab": {
+  "verdict": "PROVEN",
+  "bounds": null,
+  "counterexample": null,
+  "why": null,
+  "tests": {
+   "n": 300,
+   "values": 300,
+   "diff": 0,
+   "ex": null
+  },
+  "seconds": 2.1,
+  "rs_sha16": "c7f0c7bc43c24055",
+  "types": [
+   "{X:num,Y:num,Z:num}"
+  ],
+  "ret": "{L:num,a:num,b:num}"
+ },
+ "suncalc/moonCoords": {
+  "verdict": "PROVEN",
+  "bounds": null,
+  "counterexample": null,
+  "why": null,
+  "tests": {
+   "n": 300,
+   "values": 300,
+   "diff": 0,
+   "ex": null
+  },
+  "seconds": 5.1,
+  "rs_sha16": "a6d957a23f3431a8",
+  "types": [
+   "num"
+  ],
+  "ret": "{ra:num,dec:num,dist:num,lon:num}"
+ },
+ "color-diff/normalize": {
+  "verdict": "UNKNOWN",
+  "bounds": null,
+  "counterexample": null,
+  "why": "unsupported: type {R:OptIn<num>,G:Option<num>,B:Option<num>,A:Option<num>,r:OptIn<num>,g:Option<num>,b:Option<num>,a:Option<num>}",
+  "tests": null,
+  "seconds": 0.8,
+  "rs_sha16": "03ae84d13dc787d6",
+  "types": [
+   "{R:OptIn<num>,G:Option<num>,B:Option<num>,A:Option<num>,r:OptIn<num>,g:Option<num>,b:Option<num>,a:Option<num>}"
+  ],
+  "ret": "{R:OptIn<num>,G:Option<num>,B:Option<num>,A:Option<num>}"
+ },
+ "fast-diff/remove_empty_tuples": {
+  "verdict": "UNKNOWN",
+  "bounds": null,
+  "counterexample": null,
+  "why": "unsupported: type Vec<Tup<num,str>>",
+  "tests": null,
+  "seconds": 0.8,
+  "rs_sha16": "217435f4e49f5cc6",
+  "types": [
+   "Vec<Tup<num,str>>"
+  ],
+  "ret": "Vec<Option<Tup<num,str>>>"
+ },
+ "fast-diff/diff_commonOverlap_": {
+  "verdict": "UNKNOWN",
+  "bounds": null,
+  "counterexample": null,
+  "why": "unsupported: time limit",
+  "tests": null,
+  "seconds": 121.3,
+  "rs_sha16": "7cb656fbc58839a5",
+  "types": [
+   "str",
+   "str"
+  ],
+  "ret": "num"
+ }
+}

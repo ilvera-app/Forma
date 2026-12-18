@@ -1,0 +1,39 @@
+{
+ "progs": [
+  {
+   "name": "trimEnd",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "str"
+    ]
+   ],
+   "out": "str",
+   "expr": [
+    "prim",
+    "s_trimEnd",
+    [
+     "fold",
+     [
+      "list",
+      "R{data:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,paramsMap:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,paramsRegexp:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,route:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,suffix:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,variants:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,rank:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>}"
+     ],
+     [
+      "var",
+      "p0"
+     ],
+     "q138a",
+     "q138e",
+     [
+      "lit",
+      "] === "
+     ]
+    ]
+   ],
+   "id": "mg1/word-wrap/index.js::trimEnd|f0@0",
+   "how": "dec",
+   "lib": "word-wrap"
+  }
+ ]
+}

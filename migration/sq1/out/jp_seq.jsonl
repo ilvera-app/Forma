@@ -1,0 +1,4 @@
+{"lib":"jsonpointer","form":"dyn","steps":[{"fn":"jsonpointer.js::set","args":[{"v":{"a":["x"]}},{"v":{"a":[781,2147483648]}},{"v":{"o":[["id",1]]}}]}],"want":[{"out":{"u":1},"after":{"a":[]}}]}
+{"lib":"jsonpointer","form":"dyn","steps":[{"fn":"jsonpointer.js::set","args":[{"v":{"o":[]}},{"v":{"a":[124,10,9007199254740992,7,-433]}},{"v":"v"}]}],"want":[{"out":{"u":1},"after":{"a":[]}}]}
+{"lib":"jsonpointer","form":"dyn","steps":[{"fn":"jsonpointer.js::set","args":[{"v":{"o":[]}},{"v":"/a/2147483648"},{"v":1}]}],"want":[{"out":{"u":1},"after":{"a":[]}}]}
+{"lib":"jsonpointer","form":"dyn","steps":[{"fn":"jsonpointer.js::set","args":[{"v":{"o":[]}},{"v":"/a/0/9007199254740992/x"},{"v":1}]}],"want":[{"out":{"u":1},"after":{"a":[]}}]}

@@ -1,0 +1,21 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun p0 () (Seq (_ BitVec 16)))
+(declare-fun uf_rxfn_ok_escape_replacer_1 ((Seq (_ BitVec 16)) (Seq (_ BitVec 16)) (Seq (_ BitVec 16))) Bool)
+(declare-fun uf_rx_~__3 ((Seq (_ BitVec 16))) Bool)
+(declare-fun uf_rx_test_0 ((Seq (_ BitVec 16)) (Seq (_ BitVec 16)) (Seq (_ BitVec 16))) Bool)
+(assert
+ (let ((?x22 (seq.len p0)))
+ (< ?x22 4294967296)))
+(assert
+ (let ((?x51 (seq.unit (_ bv103 16))))
+(let ((?x44 (seq.++ (seq.unit (_ bv91 16)) (seq.++ (seq.unit (_ bv48 16)) (seq.++ (seq.unit (_ bv49 16)) (seq.unit (_ bv93 16)))))))
+(let ((?x27 (seq.unit (_ bv126 16))))
+(let ((?x47 (seq.++ ?x27 ?x44)))
+(let (($x59 (uf_rxfn_ok_escape_replacer_1 ?x47 ?x51 p0)))
+(let (($x61 (not $x59)))
+(let (($x78 (uf_rx_~__3 p0)))
+(let (($x37 (uf_rx_test_0 ?x27 (as seq.empty (Seq (_ BitVec 16))) p0)))
+(let (($x39 (not $x37)))
+(and $x39 $x78 $x61)))))))))))
+(check-sat)

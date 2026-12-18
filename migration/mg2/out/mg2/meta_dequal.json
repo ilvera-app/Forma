@@ -1,0 +1,313 @@
+{
+ "lib": "dequal",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/index.js",
+   "name": "find",
+   "public": false,
+   "calls": [
+    "dequal"
+   ],
+   "deps": [],
+   "params": [
+    "iter",
+    "tar",
+    "key"
+   ],
+   "types": [
+    "any",
+    "any",
+    "any"
+   ],
+   "why": "iter:any[.keys()]; tar:any[callee dequal callee dequal callee dequal]; key:any[callee dequal callee dequal callee dequal]",
+   "nProbe": 185,
+   "nGood": 46,
+   "nThrow": 139,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/index.js",
+   "name": "dequal",
+   "public": true,
+   "calls": [
+    "find"
+   ],
+   "deps": [],
+   "params": [
+    "foo",
+    "bar"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "foo:any[.constructor method .getTime .length [i] .size for-in/of]; bar:any[.constructor method .getTime .length [i] .size callee find]",
+   "nProbe": 175,
+   "nGood": 175,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/lite.js",
+   "name": "dequal",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "foo",
+    "bar"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "foo:any[.constructor method .getTime .length [i] typeof==object for-in/of]; bar:any[.constructor method .getTime .length [i] [i] Object.keys]",
+   "nProbe": 150,
+   "nGood": 150,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/alts.js",
+   "name": "v227",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "foo",
+    "bar"
+   ],
+   "types": [
+    {
+     "list": "any"
+    },
+    {
+     "list": "any"
+    }
+   ],
+   "why": "foo:{\"list\":\"any\"}[.constructor method .getTime .length .every() Object.keys [i]]; bar:{\"list\":\"any\"}[.constructor method .getTime .length [i] Object.keys [i]]",
+   "nProbe": 261,
+   "nGood": 261,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 28,
+   "goodRows": 28,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/alts.js",
+   "name": "v255",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "foo",
+    "bar"
+   ],
+   "types": [
+    {
+     "rec": []
+    },
+    {
+     "rec": []
+    }
+   ],
+   "why": "foo:{\"rec\":[]}[.constructor method .getTime .length [i] Object.keys for-in/of]; bar:{\"rec\":[]}[.constructor method .getTime .length [i] Object.keys [i]]",
+   "nProbe": 407,
+   "nGood": 407,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 22,
+   "goodRows": 22,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/alts.js",
+   "name": "v246",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "foo",
+    "bar"
+   ],
+   "types": [
+    {
+     "rec": []
+    },
+    {
+     "rec": []
+    }
+   ],
+   "why": "foo:{\"rec\":[]}[.constructor method .getTime .length .length [i] Object.keys]; bar:{\"rec\":[]}[.constructor method .getTime .length [i] Object.keys [i]]",
+   "nProbe": 410,
+   "nGood": 410,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 23,
+   "goodRows": 23,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/alts.js",
+   "name": "v225",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "foo",
+    "bar"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "foo:any[.constructor method .getTime typeof==object Object.keys for-in/of [i]]; bar:any[.constructor method .getTime Object.keys [i]]",
+   "nProbe": 152,
+   "nGood": 152,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

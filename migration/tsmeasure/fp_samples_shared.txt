@@ -1,0 +1,161 @@
+MID-shared pairs: one random pair from each of 1247 blocks, 40 kept
+
+#1 [trpc] packages/upgrade/src/transforms/provider.ts:204   (kind: heap)
+   A: const names = factoryNames(oldName);
+   B: root .find(j.ImportDeclaration, { source: { value: from } }) .filter(() => !stillUsed) .forEach((path) => { path.node.specifiers = (path.node.specifiers ?? []).filter( (s) => !(j.ImportSpecifier.check(s) && s.imported.name === oldName), ); if (path.node.specif
+
+#2 [zod] packages/zod/src/v4/mini/schemas.ts:2013   (kind: heap)
+   A: core.$ZodFunction.init(inst, def);
+   B: ZodMiniType.init(inst, def);
+
+#3 [date-fns] pkgs/core/src/locale/se/_lib/formatDistance/index.ts:90   (kind: mutable-local)
+   A: let result;
+   B: if (typeof tokenValue === "string") { result = tokenValue; } else if (count === 1) { result = tokenValue.one; } else { result = tokenValue.other.replace("{{count}}", String(count)); }
+
+#4 [trpc] packages/server/src/vendor/unpromise/unpromise.ts:86   (kind: heap)
+   A: if (typeof arg === "function") { this.promise = new Promise(arg); } else { this.promise = arg; }
+   B: if ("catch" in thenReturn) { thenReturn.catch((reason) => { // atomically record rejection and detach subscriber list const { subscribers } = this; this.subscribers = null; this.settlement = { status: "rejected", reason, }; // notify rejection to subscriber li
+
+#5 [date-fns] pkgs/core/src/tp/differenceInMonths/index.ts:18   (kind: heap)
+   A: if (workingLaterDate.month === 2 && workingLaterDate.day > 27) workingLaterDate = tpSetDate(workingLaterDate, 30);
+   B: workingLaterDate = tpShiftMonthsWithOverflow( workingLaterDate, -sign * difference, );
+
+#6 [zod] packages/zod/src/v4/classic/schemas.ts:1401   (kind: heap)
+   A: ZodType.init(inst, def);
+   B: inst._zod.processJSONSchema = (ctx, json, params) => processors.undefinedProcessor(inst, ctx, json, params);
+
+#7 [zod] packages/zod/src/v4/core/schemas.ts:1382   (kind: heap)
+   A: checks.$ZodCheckNumberFormat.init(inst, def);
+   B: $ZodNumber.init(inst, def);
+
+#8 [date-fns] pkgs/core/src/locale/he/_lib/formatDistance/index.ts:115   (kind: mutable-local)
+   A: let result;
+   B: if (typeof tokenValue === "string") { result = tokenValue; } else if (count === 1) { result = tokenValue.one; } else if (count === 2) { result = tokenValue.two; } else { result = tokenValue.other.replace("{{count}}", String(count)); }
+
+#9 [date-fns] pkgs/core/src/lastDayOfYear/index.ts:42   (kind: heap)
+   A: date_.setFullYear(year + 1, 0, 0);
+   B: date_.setHours(0, 0, 0, 0);
+
+#10 [trpc] packages/openapi/src/schemaExtraction.ts:98   (kind: mutable-local)
+   A: let current: $ZodType = schema;
+   B: while (!seen.has(current)) { seen.add(current); const def = current._zod.def; if (!wrapperDefTypes.has(def.type)) break; const inner = getWrappedInner(def); if (!inner) break; current = inner; }
+
+#11 [trpc] packages/tanstack-react-query/src/unstable-handles/handles.ts:549   (kind: heap)
+   A: if ( globalThis.process?.env?.['NODE_ENV'] !== 'production' && typeof options.queryFn === 'function' ) { options.queryFn = warnIfNotHydrated( opts.handle.path, options.queryFn as QueryFunction<any, any, any>, ); }
+   B: refetchRejectedHydration(opts.queryClient, opts.handle.type, options);
+
+#12 [zod] packages/zod/src/v4/classic/schemas.ts:695   (kind: heap)
+   A: core.$ZodISODuration.init(inst, def);
+   B: ZodStringFormat.init(inst, def);
+
+#13 [trpc] www/src/sentry-client.ts:106   (kind: heap)
+   A: window.removeEventListener('error', onError);
+   B: window.removeEventListener('unhandledrejection', onRejection);
+
+#14 [zod] packages/zod/src/v4/core/schemas.ts:3986   (kind: heap)
+   A: $ZodOptional.init(inst, def);
+   B: inst._zod.parse = (payload, ctx) => { return def.innerType._zod.run(payload, ctx); };
+
+#15 [zod] packages/zod/src/v4/mini/schemas.ts:241   (kind: heap)
+   A: core.$ZodEmoji.init(inst, def);
+   B: ZodMiniStringFormat.init(inst, def);
+
+#16 [zod] packages/zod/src/v4/core/compile.ts:1996   (kind: heap)
+   A: doc.write(`const ${outputVar} = {};`);
+   B: emitOwnKeys( doc, ctx, accessor, kVar, (d) => { d.write(`if (${kVar} === "__proto__") continue;`); d.write(`const ${valVar} = ${accessor}[${kVar}];`); const valOutput = compileChild(d, ctx, def.valueType, valVar); d.write(`${outputVar}[${kVar}] = ${valOutput};
+
+#17 [trpc] packages/server/src/unstable-core-do-not-import/http/resolveResponse.ts:293   (kind: heap)
+   A: const allowMethodOverride = (opts.allowMethodOverride ?? false) && req.method === 'POST';
+   B: const infoTuple: ResultTuple<TRPCRequestInfo> = await run(async () => { try { return [ undefined, await getRequestInfo({ req, path: urlPathToProcedurePath( decodePath(opts.path), config.pathSeparator, ), router, searchParams: url.searchParams, headers: opts.re
+
+#18 [trpc] packages/server/src/unstable-core-do-not-import/stream/utils/mergeAsyncIterables.ts:124   (kind: heap)
+   A: iterators.add(iterator);
+   B: iterator.pull();
+
+#19 [zod] packages/zod/src/v4/core/schemas.ts:1468   (kind: heap)
+   A: inst._zod.pattern = regexes.bigint;
+   B: inst._zod.parse = (payload, _ctx) => { if (def.coerce) try { payload.value = BigInt(payload.value); } catch (_) {} if (typeof payload.value === "bigint") return payload; payload.issues.push({ expected: "bigint", code: "invalid_type", input: payload.value, inst
+
+#20 [trpc] www/src/components/github-stars-button.tsx:36   (kind: mutable-local)
+   A: let live = true;
+   B: void fetchStars().then((count) => { if (live) { setStars(count); } });
+
+#21 [zod] packages/zod/src/v4/core/checks.ts:121   (kind: heap)
+   A: $ZodCheck.init(inst, def);
+   B: inst._zod.check = (payload) => { if (def.inclusive ? payload.value >= def.value : payload.value > def.value) { return; } payload.issues.push({ origin: numericOriginMap[typeof payload.value as "number" | "bigint" | "object"] ?? origin, code: "too_small", minimu
+
+#22 [zod] packages/zod/src/v4/classic/schemas.ts:2253   (kind: heap)
+   A: core.$ZodTransform.init(inst, def);
+   B: inst._zod.parse = (payload, _ctx) => { if (_ctx.direction === "backward") { throw new core.$ZodEncodeError(inst.constructor.name); } (payload as core.$RefinementCtx).addIssue = (issue) => { if (typeof issue === "string") { payload.issues.push(util.issue(issue,
+
+#23 [zod] packages/zod/src/v4/core/to-json-schema.ts:169   (kind: mutable-local)
+   A: let target: ToJSONSchemaContext["target"] = params?.target ?? "draft-2020-12";
+   B: if (target === "draft-4") target = "draft-04";
+
+#24 [zod] packages/zod/src/v4/mini/schemas.ts:1280   (kind: heap)
+   A: core.$ZodRecord.init(inst, def);
+   B: ZodMiniType.init(inst, def);
+
+#25 [zod] packages/zod/src/v4/mini/schemas.ts:408   (kind: heap)
+   A: core.$ZodCIDRv4.init(inst, def);
+   B: ZodMiniStringFormat.init(inst, def);
+
+#26 [zod] packages/zod/src/v4/core/schemas.ts:500   (kind: heap)
+   A: def.pattern ??= regexes.email;
+   B: $ZodStringFormat.init(inst, def);
+
+#27 [zod] packages/tsc/generate.ts:218   (kind: heap)
+   A: file = file.concat(imports);
+   B: if (schemaType === "arktype") { file.push(`export const ${initialName}_0 = type({`); } else if (schemaType === "valibot") { // throw new Error("Not supported yet.") file.push(`export const ${initialName}_0 = v.object({`); } else { file.push(`export const ${ini
+
+#28 [trpc] tooling/release/src/release.ts:307   (kind: mutable-local)
+   A: const version = bumpVersion(latest, opts.bump);
+   B: const tag = `v${version}`;
+
+#29 [zod] packages/zod/src/v4/core/schemas.ts:1277   (kind: heap)
+   A: $ZodStringFormat.init(inst, def);
+   B: inst._zod.check = (payload) => { if (def.fn(payload.value)) return; payload.issues.push({ code: "invalid_format", format: def.format, input: payload.value, inst, continue: !def.abort, }); };
+
+#30 [date-fns] pkgs/core/src/locale/zh-CN/_lib/formatDistance/index.ts:90   (kind: mutable-local)
+   A: let result;
+   B: if (typeof tokenValue === "string") { result = tokenValue; } else if (count === 1) { result = tokenValue.one; } else { result = tokenValue.other.replace("{{count}}", String(count)); }
+
+#31 [date-fns] pkgs/core/src/addBusinessDays/index.ts:56   (kind: heap)
+   A: const hours = _date.getHours();
+   B: if (startedOnWeekend && isWeekend(_date, options) && amount !== 0) { // If we're reducing days, we want to add days until we land on a weekday // If we're adding days we want to reduce days until we land on a weekday if (isSaturday(_date, options)) _date.setDa
+
+#32 [zod] packages/zod/src/v4/core/schemas.ts:5067   (kind: heap)
+   A: $ZodType.init(inst, def);
+   B: inst._zod.parse = (payload, ctx) => { return Promise.resolve(payload.value).then((inner) => def.innerType._zod.run({ value: inner, issues: [] }, ctx)); };
+
+#33 [date-fns] pkgs/core/src/locale/zh-HK/_lib/formatDistance/index.ts:90   (kind: mutable-local)
+   A: let result;
+   B: if (typeof tokenValue === "string") { result = tokenValue; } else if (count === 1) { result = tokenValue.one; } else { result = tokenValue.other.replace("{{count}}", String(count)); }
+
+#34 [trpc] packages/openapi/src/generate.ts:1694   (kind: heap)
+   A: const responses: Record<string, ResponseObject> = { Error: buildErrorResponse(routerErrorSchema), };
+   B: const refByShape = new Map<string, string>([ [shapeKey(routerErrorSchema), '#/components/responses/Error'], ]);
+
+#35 [zod] packages/zod/src/v4/core/compile.ts:1608   (kind: heap)
+   A: d.write(`const ${elemVar} = ${accessor}[${iVar}];`);
+   B: const elemOutput = compileChild(d, ctx, def.element, elemVar, buildsValue);
+
+#36 [date-fns] pkgs/core/src/startOfTomorrow/index.ts:41   (kind: heap)
+   A: date.setFullYear(year, month, day + 1);
+   B: date.setHours(0, 0, 0, 0);
+
+#37 [ky] source/utils/delay.ts:14   (kind: heap)
+   A: if (signal) { signal.throwIfAborted(); signal.addEventListener('abort', abortHandler, {once: true}); }
+   B: const timeoutId = setTimeout(() => { signal?.removeEventListener('abort', abortHandler); resolve(); }, ms);
+
+#38 [trpc] packages/client/src/links/wsLink/wsClient/utils.ts:67   (kind: heap)
+   A: clearTimeout(this.timeout);
+   B: this.timeout = undefined;
+
+#39 [zod] packages/resolution/test-resolution.ts:65   (kind: heap)
+   A: console.log("🧪 Testing ES Module build...");
+   B: try { await execa("nub", ["--node", "./dist/index.js"], { cwd: __dirname, stdio: "inherit", }); console.log("✅ ES Module test passed!"); } catch (error) { console.error("❌ ES Module test failed:", error); process.exit(1); }
+
+#40 [zod] packages/zod/src/v4/classic/schemas.ts:824   (kind: heap)
+   A: core.$ZodCUID.init(inst, def);
+   B: ZodStringFormat.init(inst, def);

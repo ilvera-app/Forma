@@ -1,0 +1,10 @@
+cases 209 possible partitions 4140 prediction checks across resolved runs 80896
+adaptive [32, 135, 195] median 11 worst 17 (17 means >16)
+single then pair [17, 28, 68] median 17 worst 17 (17 means >16)
+random [7, 31, 53] median 17 worst 17 (17 means >16)
+synchronized survivors 4140
+OR survivors after search 1 [(1, True, 877), (2, True, 203), (4, True, 52), (8, True, 15), (16, True, 5), (32, True, 2), (64, True, 1)]
+OR rejected by sweep at 3
+model forecast withdrawn on changed SQL, replay preserved unknown, gate rejected
+example {'sql': 'select 1 from t where d=?1 AND c=?2 AND b=?3 AND a=?4', 'perm': [0, 2, 3, 5, 4, 7, 6, 1], 'logs': {'adaptive': [(1, False, 3263), (2, False, 2589), (4, False, 2066), (8, False, 1657), (16, False, 1335), (32, False, 1080), (64, False, 877), (127, False, 715), (3, True, 41), (12, False, 37), (20, False, 33), (24, False, 29), (36, False, 26), (40, False, 23), (48, True, 3), (68, True, 1)], 'single then pair': [(1, False, 3263), (2, False, 2589), (4, False, 2066), (8, False, 1657), (16, False, 1335), (32, False, 1080), (64, False, 877), (127, False, 715), (3, True, 41), (5, False, 41), (6, False, 41), (9, False, 41), (10, False, 41), (12, False, 37), (17, False, 37), (18, False, 37)], 'random': [(31, False, 3880), (68, True, 376), (98, False, 351), (27, False, 321), (58, False, 277), (61, False, 255), (23, False, 245), (32, False, 197), (55, False, 185), (43, False, 158), (29, False, 153), (24, False, 138), (102, False, 130), (15, False, 124), (11, False, 116), (103, False, 110)]}, 'groups': (3, 68, 136, 48)}
+adaptive target False

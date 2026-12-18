@@ -1,0 +1,706 @@
+
+===== MID:barrier  (329 pairs seen, 12 kept)
+[trpc] packages/openapi/src/schemaExtraction.ts:120
+   A: const map: DescriptionMap = { properties: new Map() };
+   B: return hasAny ? map : null;
+[trpc] tooling/subtree/src/standalone.ts:195
+   A: const exact = exports[subpath];
+   B: return undefined;
+[zod] packages/bench/compile-wrapper-cost.ts:110
+   A: if (typeof input.longString !== "string") return ERROR;
+   B: if (typeof dn.num !== "number") return ERROR;
+[trpc] packages/server/src/vendor/unpromise/unpromise.ts:147
+   A: let promise: Promise<T>;
+   B: if (settlement === null) { // not yet settled - subscribe new promise. Expect eventual settlement if (this.subscribers === null) {
+[date-fns] pkgs/core/src/_lib/tp/index.ts:13
+   A: let temporal: Temporal.ZonedDateTime | null;
+   B: return [temporal, invalidDate(date, options)];
+[trpc] packages/client/src/links/wsLink/wsClient/wsClient.ts:756
+   A: if (!request) return;
+   B: if (result?.type === 'started' && this.started.has(request.message)) { return; }
+[trpc] www/src/og/serve.ts:29
+   A: const now = new Date();
+   B: if (redirect !== undefined) { return redirect; }
+[zod] packages/zod/src/v4/core/util.ts:817
+   A: if (!isPlainObject(shape)) { throw new Error("Invalid input to extend: expected a plain object"); }
+   B: if (hasChecks) { // Only throw if new shape overlaps with existing shape. Use getOwnPropertyDescriptor to check key existence with
+[trpc] tooling/subtree/src/standalone.ts:520
+   A: for (const file of used) { const destination = copyOf(file); yield* fs.makeDirectory(path.dirname(destination), { recursive: true 
+   B: return dependencies;
+[trpc] packages/upgrade/src/transforms/hooksToOptions.ts:473
+   A: const [callback, ...rest] = path.node.arguments;
+   B: if (!scope || !param || !body || rest.length > 0) { todo( path, `rewrite \`trpc.${hook}\` as \`${hook}({ queries: [trpc.x.queryOpt
+[zod] packages/bench/compile-object-build.ts:147
+   A: if (typeof input.g !== "string") return undefined;
+   B: if (typeof input.p !== "string") return undefined;
+[trpc] packages/openapi/src/schemaExtraction.ts:118
+   A: if (!registry) return null;
+   B: if (topMeta?.description) { map.self = topMeta.description; hasAny = true; }
+
+===== MID:dataflow  (103 pairs seen, 12 kept)
+[trpc] www/src/components/sponsors/jelly.ts:91
+   A: const zeros = () => homes.map(() => 0);
+   B: this.qx = zeros();
+[trpc] packages/server/src/unstable-core-do-not-import/router.ts:344
+   A: function createLazyLoader(opts: { ref: Lazy<AnyRouter>; path: readonly string[]; key: string; aggregate: RouterRecord; }): LazyLoa
+   B: const record = step(input);
+[zod] packages/bench/memory/leaks.ts:119
+   A: const afterSmall = heapAfter(s.run, SMALL, 1_000_000);
+   B: const slope = (afterLarge - afterSmall) / LARGE;
+[trpc] www/api-reference/convert.ts:147
+   A: const out = join(options.to, `${slug.slice('typedoc/'.length)}.md`);
+   B: writeFileSync(out, `---\n${yaml}\n---\n\n${linked}`);
+[trpc] packages/next/src/app-dir/links/nextHttp.ts:65
+   A: const _fetch: NonNullable<HTTPLinkOptions<AnyRootTypes>['fetch']> = ( url, fetchOpts, ) => { return fetch(url, { ...fetchOpts, // 
+   B: const link = opts.batch ? httpBatchLink({ ...(opts as any), fetch: _fetch, }) : httpLink({ ...(opts as any), fetch: _fetch, });
+[trpc] www/src/components/sponsors/jelly.ts:150
+   A: const pointer = this.pointer;
+   B: for (let i = 0; i < count; i++) { const home = this.homes[i]; if (home === undefined || this.held[i] !== undefined) { continue; } 
+[trpc] www/src/og/fake-avatars.ts:50
+   A: const path = request.url ?? '/';
+   B: const given = routes[path];
+[trpc] packages/upgrade/src/transforms/hooksToOptions.ts:119
+   A: const trpcName = setup.name;
+   B: function useTRPCIn(scope: ASTPath<FunctionNode>) { ensureDeclaredAtTop(j, scope, { name: trpcName, init: 'useTRPC' }); fromTRPCMod
+[trpc] packages/server/src/unstable-core-do-not-import/procedureBuilder.ts:682
+   A: const callerOverride = finalBuilder._def.caller;
+   B: const callerWrapper = async (...args: unknown[]) => { return await callerOverride({ args, invoke, _def: _def, }); };
+[date-fns] pkgs/core/src/formatRelative/index.ts:66
+   A: const weekStartsOn = options?.weekStartsOn ?? options?.locale?.options?.weekStartsOn ?? defaultOptions.weekStartsOn ?? defaultOpti
+   B: const formatStr = locale.formatRelative(token, date_, baseDate_, { locale, weekStartsOn, });
+[trpc] www/src/components/toc.tsx:25
+   A: const atEnd = window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+   B: for (const heading of headings) { const element = document.getElementById(heading.id); if ( element && (atEnd || element.getBoundi
+[trpc] www/src/components/search.tsx:72
+   A: const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
+   B: useEffect(() => () => clearTimeout(timer.current), []);
+
+===== MID:independent  (258 pairs seen, 12 kept)
+[ky] source/core/Ky.ts:465
+   A: const { maxResponseSize = Number.POSITIVE_INFINITY, totalTimeout = false, } = options;
+   B: if ( input instanceof globalThis.Request && ((supportsFormData && this.#options.body instanceof globalThis.FormData) || this.#opti
+[trpc] packages/server/src/unstable-core-do-not-import/stream/jsonl.ts:185
+   A: const error = checkMaxDepth(path);
+   B: await using iterator = iteratorResource(iterable);
+[trpc] packages/openapi/src/generate.ts:817
+   A: const stringIndexType = type.getStringIndexType();
+   B: if (required.length > 0) { result.required = required; }
+[zod] packages/bench/compile-object-build.ts:75
+   A: out.b = input.b;
+   B: out.x = input.x;
+[zod] packages/zod/src/v4/core/memoizer.ts:337
+   A: if (ctx.skipChecks) state.unchecked ??= new WeakMap();
+   B: const hit = bucket.get(input);
+[zod] packages/zod/src/v4/core/api.ts:1797
+   A: let truthyArray = params.truthy ?? ["true", "1", "yes", "on", "y", "enabled"];
+   B: let falsyArray = params.falsy ?? ["false", "0", "no", "off", "n", "disabled"];
+[swr] src/index/use-swr.ts:465
+   A: const defaultValidatingState = isInitialMount && shouldDoInitialRevalidation
+   B: const swrResponse: SWRResponse<Data, Error> = { mutate: boundMutate, get data() { stateDependencies.data = true return returnedDat
+[swr] src/index/use-swr.ts:252
+   A: const isEqual = (prev: State<Data, any>, current: State<Data, any>) => { for (const _ in stateDependencies) { const t = _ as keyof
+   B: const shouldDoInitialRevalidation = (() => { if (!key || !fetcher) return false // If it's paused, we skip revalidation. if (getCo
+[trpc] packages/react-query/src/shared/hooks/createHooksInternal.tsx:410
+   A: const prev = resultRef.current;
+   B: if (shouldUpdate) { setState(trackResult(next, addTrackedProp)); }
+[zod] packages/zod/src/v3/ZodError.ts:211
+   A: this.name = "ZodError";
+   B: this.issues = issues;
+[zod] packages/zod/src/v4/locales/de.ts:14
+   A: function getSizing(origin: string): { unit: string; verb: string } | null { return Sizable[origin] ?? null; }
+   B: const TypeDictionary: { [k in errors.$ZodInvalidTypeExpected | (string & {})]?: string; } = { nan: "NaN", number: "Zahl", array: "
+[swr] src/infinite/index.ts:146
+   A: const pageSize = resolvePageSize()
+   B: if (!unloadedDuringRequest()) { set({ _i: UNDEFINED }) }
+
+===== MID:shared:global  (11 pairs seen, 11 kept)
+[trpc] packages/react-query/src/shared/hooks/createHooksInternal.tsx:556
+   A: const ssrOpts = useSSRQueryOptionsIfNeeded(queryKey, { ...defaultOpts, ...opts, });
+   B: hook.trpc = useHookResult({ path, });
+[trpc] www/src/components/search.tsx:223
+   A: const [active, setActive] = useState(0);
+   B: const listRef = useRef<HTMLUListElement>(null);
+[trpc] www/src/components/search.tsx:236
+   A: const inputRef = useRef<HTMLInputElement>(null);
+   B: const listRef = useRef<HTMLUListElement>(null);
+[trpc] www/src/components/sponsors/jelly.ts:465
+   A: const vx = lastMove && seconds > 0 ? (at.x - lastMove.x) / seconds : 0;
+   B: lastMove = { t, ...at };
+[trpc] www/src/demos/kit/browser.tsx:123
+   A: const canGoBack = useCanGoBack();
+   B: const href = useRouterState({ select: (state) => state.location.href });
+[trpc] www/src/demos/kit/frame.tsx:83
+   A: const [latency, setLatency] = useState(initialLatency);
+   B: const [run, setRun] = useState<Run>({ id: 0, location: undefined, session: undefined, });
+[trpc] www/src/demos/request-timeline.tsx:141
+   A: const [roundTrip, setRoundTrip] = useState<number>(200);
+   B: const roundTripLabel = useId();
+[trpc] www/src/demos/url-input.tsx:56
+   A: const [sortLivesIn, setSortLivesIn] = useState<SortLivesIn>('url');
+   B: const [typed, setTyped] = useState<string | null>(null);
+[swr] src/index/use-swr.ts:220
+   A: const fetcherRef = useRef(fetcher)
+   B: const consumedCacheDataRef = useRef<ConsumedCacheData | undefined>(UNDEFINED)
+[swr] src/index/use-swr.ts:221
+   A: const configRef = useRef(config)
+   B: const hydrationRef = useRef<boolean | null>(null)
+[swr] src/index/use-swr.ts:273
+   A: const getSnapshot = useMemo(() => { const cachedData = getCache() const initialData = getInitialCache() const getSelectedCache = (
+   B: const hydrationRef = useRef<boolean | null>(null)
+
+===== MID:shared:heap  (100 pairs seen, 12 kept)
+[zod] packages/zod/src/v3/types.ts:421
+   A: this.optional = this.optional.bind(this);
+   B: this.isNullable = this.isNullable.bind(this);
+[trpc] packages/server/src/adapters/ws.ts:869
+   A: for (const sub of clientSubscriptions.values()) { sub.abort(); }
+   B: clientSubscriptions.clear();
+[zod] packages/zod/src/v4/core/json-schema-processors.ts:118
+   A: if (bag.maximum !== undefined) narrowMax(agg, "maximum", bag.maximum);
+   B: for (const pattern of bag.patterns ?? []) addPattern(agg, pattern);
+[trpc] www/src/components/sponsors/jelly.ts:451
+   A: const hover = (target: EventTarget | null) => { const over = bubbleOf(target); if (over === hovered) { return; } hovered = over; r
+   B: const view = new IntersectionObserver(([entry]) => { visible = entry?.isIntersecting ?? true; for (const float of floats) { if (vi
+[swr] src/index/use-swr.ts:371
+   A: let data = isUndefined(cachedData) ? fallback && isPromiseLike(fallback) ? use(fallback) : fallback : cachedData
+   B: let returnedData = keepPreviousData ? isUndefined(cachedData) ? // checking undefined to avoid null being fallback as well isUndef
+[zod] packages/bench/validate-vs-safeparse.ts:157
+   A: for (let i = 0; i < 3; i++) for (const op of ops) op();
+   B: for (let r = 0; r < ROUNDS; r++) for (let i = 0; i < ops.length; i++) best[i] = Math.min(best[i], timed(ops[i], iters));
+[zod] packages/zod/src/v3/types.ts:417
+   A: this.spa = this.spa.bind(this);
+   B: this.nullable = this.nullable.bind(this);
+[trpc] packages/server/src/adapters/node-http/writeResponse.ts:47
+   A: await writeResponseBodyChunk(res, chunk);
+   B: res.flush?.();
+[ky] source/core/Ky.ts:500
+   A: validateCallbackOptions(this.#options);
+   B: if (supportsAbortController && supportsAbortSignal) { this.#userProvidedAbortSignal = this.#options.signal ?? this.#requestInput?.
+[zod] packages/zod/src/v4/core/compile.ts:2078
+   A: if (isLoose && !keyFn.bails) { // A loose record keeps a key its schema rejects, copying the value across unvalidated rather than 
+   B: const valOutput = compileChild(d, ctx, def.valueType, valueVar);
+[zod] packages/zod/src/v4/core/schemas.ts:3033
+   A: $ZodType.init(inst, def);
+   B: memo?.attach(inst);
+[trpc] packages/server/src/adapters/node-http/incomingMessageToRequest.ts:104
+   A: const onStreamError = (cause: Error | undefined) => { if (hasClosed) { return; } hasClosed = true; cleanup(); controller.error( ne
+   B: source.on('close', onClose);
+
+===== MID:shared:mutable-local  (25 pairs seen, 12 kept)
+[date-fns] pkgs/core/src/tp/differenceInMonths/index.ts:8
+   A: let workingLaterDate = laterDate;
+   B: if (workingLaterDate.month === 2 && workingLaterDate.day > 27) workingLaterDate = tpSetDate(workingLaterDate, 30);
+[zod] packages/zod/src/v3/types.ts:1310
+   A: let min: number | null = null;
+   B: for (const ch of this._def.checks) { if (ch.kind === "min") { if (min === null || ch.value > min) min = ch.value; } }
+[date-fns] pkgs/core/src/locale/ht/_lib/formatDistance/index.ts:90
+   A: let result;
+   B: if (typeof tokenValue === "string") { result = tokenValue; } else if (count === 1) { result = tokenValue.one; } else { result = to
+[zod] packages/zod/src/v4/core/memoizer.ts:330
+   A: let state = (ctx as WithState)[STATE];
+   B: if (ctx.skipChecks) state.unchecked ??= new WeakMap();
+[date-fns] pkgs/core/src/tp/eachYearOfInterval/index.ts:10
+   A: let step = stepOption ?? 1;
+   B: if (step < 0) { step = -step; reversed = !reversed; }
+[trpc] packages/upgrade/src/transforms/provider.ts:70
+   A: let routerType: TSTypeParameterInstantiation | null = null;
+   B: migrateCreateTRPCReact(root);
+[zod] packages/zod/src/v4/core/schemas.ts:3084
+   A: let itemAborted = false;
+   B: if (def.rest && !itemAborted) { let seen = payload.issues.length; // the loop's own `let i` gives each async element its own index
+[date-fns] pkgs/core/src/differenceInMonths/index.ts:60
+   A: if ( isLastDayOfMonth(laterDate_) && difference === 1 && compareAsc(laterDate_, earlierDate_) === 1 ) { isLastMonthNotFull = false
+   B: const result = sign * (difference - +isLastMonthNotFull);
+[trpc] packages/server/src/unstable-core-do-not-import/stream/jsonl.ts:547
+   A: let source = createConsumerStream<Head>(opts.from);
+   B: if (deserialize) { source = source.pipeThrough( new TransformStream({ transform(chunk, controller) { controller.enqueue(deserializ
+[trpc] packages/upgrade/src/transforms/provider.ts:57
+   A: let changed = false;
+   B: for (const path of setup.ambiguous) { addTodo( j, path, `more than one import looks like your tRPC setup \`${trpcName}\`, migrate 
+[date-fns] pkgs/core/src/locale/be-tarask/_lib/localize/index.ts:163
+   A: let suffix;
+   B: if (unit === "date") { suffix = "-га"; } else if (unit === "hour" || unit === "minute" || unit === "second") { suffix = "-я"; } el
+[date-fns] pkgs/core/src/locale/lt/_lib/formatDistance/index.ts:162
+   A: if (typeof tokenValue === "string") { result = tokenValue; } else if (count === 1) { result = tokenValue.one( count, options?.addS
+   B: if (adverb) { const key = adverb[0].toLowerCase() as TranslationKey; result = translations[key] + " " + result; }
+
+===== MID:shared:mutable-local:commSure  (1 pairs seen, 1 kept)
+[date-fns] pkgs/core/src/milliseconds/index.ts:44
+   A: if (years) totalDays += years * daysInYear;
+   B: if (months) totalDays += months * (daysInYear / 12);
+
+===== OPT:barrier  (367 pairs seen, 12 kept)
+[ky] source/core/Ky.ts:332
+   A: if ( !isObject(standardSchema) || typeof standardSchema.validate !== 'function' ) { throw new TypeError(invalidSchemaMessage); }
+   B: if (validationResult.issues) { throw new SchemaValidationError(validationResult.issues); }
+[trpc] www/src/demos/kit/network.ts:99
+   A: const now = () => (pausedAt ?? performance.now()) - createdAt - pausedFor;
+   B: return network;
+[trpc] tooling/subtree/src/standalone.ts:426
+   A: const sharedSource = (css: string, source: string) => { const resolved = path.resolve( path.dirname(path.join(original, path.relat
+   B: for (const name of [...packages].sort()) { const version = ui.pkg.dependencies?.[name] ?? ui.pkg.devDependencies?.[name] ?? ui.pkg
+[trpc] www/src/analytics.ts:65
+   A: let last: string | undefined;
+   B: return (page: Page) => { if (page.location === last) { return; } last = page.location; gtag('event', 'page_view', { page_location:
+[date-fns] pkgs/core/src/lastDayOfMonth/index.ts:41
+   A: const month = _date.getMonth();
+   B: return toDate(_date, options?.in) as ResultDate;
+[trpc] tooling/release/src/changes.ts:224
+   A: for (const pkg of packages) { for (const sha of yield* firstParentLog(root, range, { format: '%H', paths: publishedPathspecs([pkg]
+   B: const commits: Array<ReleasableCommit> = [];
+[zod] packages/zod/src/v4/core/memoizer.ts:111
+   A: if (cached !== undefined) return cached ? PROVEN : NONE;
+   B: const kind = def.type as $ZodTypeDef["type"];
+[zod] packages/zod/src/v4/core/memoizer.ts:328
+   A: if (!isRef(input)) return base(payload, ctx);
+   B: if (ctx.skipChecks) state.unchecked ??= new WeakMap();
+[date-fns] pkgs/core/src/startOfDecade/index.ts:42
+   A: const _date = toDate(date, options?.in);
+   B: return _date;
+[trpc] tooling/oxlint-plugin/noSymbolDispose.ts:27
+   A: if (node.object.type !== 'Identifier' || node.object.name !== 'Symbol') return;
+   B: context.report({ node, messageId: 'banned', data: { name, replacement }, });
+[zod] packages/zod/src/v4/core/compile.ts:1919
+   A: doc.write(`let ${outputVar};`);
+   B: for (const option of def.options) { const values = option._zod.propValues?.[def.discriminator]; if (!values || values.size === 0) 
+[zod] packages/bench/compile-object-build.ts:176
+   A: if (typeof input.g !== "string") return undefined;
+   B: if (typeof input.u !== "string") return undefined;
+
+===== OPT:dataflow  (105 pairs seen, 12 kept)
+[trpc] www/src/components/search.tsx:220
+   A: const version = useSearchedDocs();
+   B: const saveRecent = (ids: ReadonlyArray<string>) => { writeRecent(version.id, ids); setRecent({ ids, version: version.id }); };
+[swr] src/_internal/utils/config.ts:28
+   A: const currentRetryCount = opts.retryCount
+   B: const timeout = ~~( (Math.random() + 0.5) * (1 << (currentRetryCount < 8 ? currentRetryCount : 8)) ) * config.errorRetryInterval
+[swr] src/index/use-swr.ts:380
+   A: const consumedCacheDataRef = useRef<ConsumedCacheData | undefined>(UNDEFINED)
+   B: if (!consumedCacheData) { consumedCacheData = new WeakMap() consumedCacheDataRef.current = consumedCacheData }
+[zod] packages/zod/src/v4/core/compile.ts:1735
+   A: const items = def.items;
+   B: if (rest) { const iVar = newVar(ctx); const elemVar = newVar(ctx); doc.write(`for (let ${iVar} = ${items.length}; ${iVar} < ${acce
+[zod] packages/bench/memory/indent-leak.ts:57
+   A: const before = heapUsed();
+   B: const per = (heapUsed() - before) / n;
+[trpc] tooling/release/src/notes.ts:88
+   A: const trimmed = subject.trim();
+   B: const match = /\(#(\d+)\)$/.exec(trimmed) ?? /^Merge pull request #(\d+) from /.exec(trimmed);
+[zod] packages/bench/metabench.ts:165
+   A: const suite = event.currentTarget as Benchmark.Suite;
+   B: const results: { name: string; hz: number; mean: number; rme: number; samples: number; }[] = suite.map((benchmark: Benchmark) => (
+[zod] packages/zod/src/v4/locales/pt-BR.ts:7
+   A: const Sizable: Record<string, { unit: string }> = { string: { unit: "caracteres" }, file: { unit: "bytes" }, array: { unit: "eleme
+   B: function getSizing(origin: string): { unit: string } | null { return Sizable[origin] ?? null; }
+[trpc] tooling/ui/src/lib/highlighter.tsx:76
+   A: const shiki = await getHighlighter();
+   B: if (lang !== 'ansi' && !shiki.getLoadedLanguages().includes(lang)) { await shiki.loadLanguage(languages[lang]); }
+[trpc] packages/next/src/app-dir/create-action-hook.tsx:193
+   A: const actionOptsRef = useRef(useActionOpts);
+   B: const mutateAsync = useCallback( (input: any, requestOptions?: TRPCRequestOptions) => { const idx = ++count.current; const context
+[date-fns] pkgs/core/src/endOfDecade/index.ts:49
+   A: const _date = toDate(date, options?.in);
+   B: _date.setFullYear(decade, 11, 31);
+[date-fns] pkgs/core/src/intervalToDuration/index.ts:63
+   A: const remainingSeconds = add(remainingMinutes, { minutes: duration.minutes });
+   B: const seconds = differenceInSeconds(end, remainingSeconds);
+
+===== OPT:independent  (317 pairs seen, 12 kept)
+[trpc] packages/server/src/adapters/node-http/incomingMessageToRequest.ts:201
+   A: const ac = new AbortController();
+   B: const url = createURL(req);
+[swr] src/_internal/utils/config-context.ts:25
+   A: const { value } = props
+   B: if (provider && !cacheContextRef.current) { cacheContextRef.current = initCache( provider((extendedConfig as any).cache || default
+[zod] packages/zod/src/v3/ZodError.ts:309
+   A: const fieldErrors: any = Object.create(null);
+   B: const formErrors: U[] = [];
+[zod] packages/zod/src/v4/locales/tg.ts:15
+   A: function getSizing(origin: string): { unit: string; verb: string } | null { return Sizable[origin] ?? null; }
+   B: const TypeDictionary: { [k in errors.$ZodInvalidTypeExpected | (string & {})]?: string; } = { nan: "NaN", number: "рақам", string:
+[trpc] www/src/twoslash-hovers.ts:122
+   A: let loading: Promise<ReadonlyArray<string> | null> | null = null;
+   B: root.addEventListener('pointerover', onPointerOver);
+[trpc] packages/upgrade/src/transforms/hooksToOptions.ts:120
+   A: let changed = false;
+   B: const migratedSuspenseCalls = new Set<unknown>();
+[trpc] www/src/components/doc-body.tsx:64
+   A: const button = target.closest('button[data-collapse]');
+   B: const body = region?.querySelector(':scope > .code-collapse-body');
+[zod] packages/zod/src/v4/core/to-json-schema.ts:220
+   A: const def = schema._zod.def as schemas.$ZodTypes["_zod"]["def"];
+   B: if (meta) assignProps(result.schema, meta);
+[date-fns] pkgs/core/src/setWeekYear/index.ts:86
+   A: firstWeek.setFullYear(weekYear, 0, firstWeekContainsDate);
+   B: date_.setDate(date_.getDate() + diff);
+[zod] packages/zod/src/v4/core/schemas.ts:2312
+   A: doc.write(memo ? `const newResult = memo.alloc(inst, payload, {}, ctx);` : `const newResult = {};`);
+   B: for (const key of normalized.allKeys) { if (key === "__proto__") continue; const id = ids[key]; const k = typeof key === "symbol" 
+[zod] packages/zod/src/v4/core/checks.ts:1090
+   A: entries ??= Reflect.ownKeys(def.shape).map((key) => [key, (def.shape as any)[key] as schemas.$ZodType]);
+   B: let proms: Promise<any>[] | undefined;
+[zod] packages/zod/src/v4/core/compile.ts:2133
+   A: doc.write(`for (let ${iVar} = 0; ${iVar} < ${keysVar}.length; ${iVar}++) {`);
+   B: doc.indented((d) => { d.write(`const ${kVar} = ${keysVar}[${iVar}];`); d.write(`if (!${propIsEnumerableConst}.call(${accessor}, ${
+
+===== OPT:shared:global  (12 pairs seen, 12 kept)
+[trpc] packages/react-query/src/shared/hooks/createHooksInternal.tsx:391
+   A: React.useEffect(() => { optsRef.current = opts; });
+   B: React.useEffect(() => { reset(); return () => { currentSubscriptionRef.current?.unsubscribe(); }; }, [reset]);
+[trpc] packages/tanstack-react-query/src/internals/subscriptionOptions.ts:242
+   A: const trackedProps = React.useRef(new Set<keyof $Result>([]));
+   B: React.useEffect(() => { if (!opts.enabled) { return; } reset(); return () => { currentSubscriptionRef.current?.(); }; }, [reset, o
+[trpc] www/src/components/search.tsx:220
+   A: const version = useSearchedDocs();
+   B: const query = useDeferredValue(search.query);
+[trpc] www/src/components/sponsors/tap-tooltips.ts:66
+   A: const [shown, setShown] = useState<string | null>(null);
+   B: const held = useRef(false);
+[trpc] www/src/demos/kit/frame.tsx:82
+   A: const [variant, setVariant] = useState(first.value);
+   B: const variantsLabel = useId();
+[trpc] www/src/demos/loader-handles.tsx:170
+   A: const reduced = usePrefersReducedMotion();
+   B: const [onScreen, onScreenRef] = useOnScreen();
+[trpc] www/src/demos/request-timeline.tsx:144
+   A: const [seed, setSeed] = useState(0);
+   B: const roundTripLabel = useId();
+[trpc] www/src/flags.ts:188
+   A: const param = useSearch({ select: (search) => search.flags, strict: false, });
+   B: const setFlags = useSetFlags();
+[swr] src/index/use-swr.ts:216
+   A: const unmountedRef = useRef(false)
+   B: const configRef = useRef(config)
+[swr] src/index/use-swr.ts:380
+   A: const consumedCacheDataRef = useRef<ConsumedCacheData | undefined>(UNDEFINED)
+   B: const boundMutate: SWRResponse<Data, Error>['mutate'] = useCallback( // Use callback to make sure `keyRef.current` returns latest 
+[swr] src/index/use-swr.ts:386
+   A: const preloadCacheRef = useRef<{ data: Data | undefined _k: Key key: string cacheData?: CacheData } | null>(null)
+   B: const boundMutate: SWRResponse<Data, Error>['mutate'] = useCallback( // Use callback to make sure `keyRef.current` returns latest 
+[swr] src/index/use-swr.ts:403
+   A: const hydrationRef = useRef<boolean | null>(null)
+   B: useIsomorphicLayoutEffect(() => { fetcherRef.current = fetcher configRef.current = config // Handle laggy data updates. If there's
+
+===== OPT:shared:heap  (27 pairs seen, 12 kept)
+[trpc] packages/client/src/TRPCClientError.ts:102
+   A: this.data = opts?.result?.error.data;
+   B: Object.setPrototypeOf(this, TRPCClientError.prototype);
+[zod] packages/zod/src/v4/core/schemas.ts:3824
+   A: $ZodType.init(inst, def);
+   B: inst._zod.parse = (payload, _ctx) => { const input = payload.value; // @ts-ignore if (input instanceof File) return payload; paylo
+[date-fns] pkgs/core/src/intervalToDuration/index.ts:61
+   A: if (minutes) duration.minutes = minutes;
+   B: const remainingSeconds = add(remainingMinutes, { minutes: duration.minutes });
+[zod] packages/zod/src/v3/types.ts:431
+   A: this.catch = this.catch.bind(this);
+   B: this.describe = this.describe.bind(this);
+[zod] packages/zod/src/v4/core/schemas.ts:3655
+   A: $ZodType.init(inst, def);
+   B: inst._zod.parse = (payload, _ctx) => { const input = payload.value; if (valuesSet.has(input)) { return payload; } payload.issues.p
+[zod] packages/zod/src/v3/types.ts:426
+   A: this.or = this.or.bind(this);
+   B: this.isOptional = this.isOptional.bind(this);
+[zod] packages/zod/src/v4/classic/from-json-schema.ts:828
+   A: if (schema.oneOf && Array.isArray(schema.oneOf)) { const options = schema.oneOf.map((s) => convertSchema(s, ctx)); const oneOfUnio
+   B: if (Object.keys(extraMeta).length > 0) { ctx.registry.add(baseSchema, extraMeta); }
+[zod] packages/zod/src/v4/mini/schemas.ts:50
+   A: core.$ZodType.init(inst, def);
+   B: inst.type = def.type;
+[zod] packages/zod/src/v4/classic/schemas.ts:1779
+   A: core.$ZodUnion.init(inst, def);
+   B: inst._zod.processJSONSchema = (ctx, json, params) => processors.unionProcessor(inst, ctx, json, params);
+[date-fns] pkgs/core/src/getOverlappingDaysInIntervals/index.ts:46
+   A: const [leftStart, leftEnd] = [ +toDate(intervalLeft.start), +toDate(intervalLeft.end), ].sort((a, b) => a - b);
+   B: const [rightStart, rightEnd] = [ +toDate(intervalRight.start), +toDate(intervalRight.end), ].sort((a, b) => a - b);
+[zod] packages/zod/src/v4/core/checks.ts:780
+   A: $ZodCheckStringFormat.init(inst, def);
+   B: inst._zod.check = (payload) => { def.pattern.lastIndex = 0; if (def.pattern.test(payload.value)) return; payload.issues.push({ ori
+[trpc] packages/client/src/links/wsLink/wsClient/wsConnection.ts:193
+   A: this.ws = ws;
+   B: ws.addEventListener('close', () => { if (this.ws === ws) { this.ws = null; } });
+
+===== OPT:shared:mutable-local  (27 pairs seen, 12 kept)
+[trpc] packages/server/src/adapters/standalone.ts:77
+   A: let path = '';
+   B: run(async () => { const url = createURL(req); // get procedure(s) path and remove the slashes around it path = trimSlashes(trimSla
+[zod] packages/zod/src/v4/core/api.ts:1799
+   A: if (params.case !== "sensitive") { truthyArray = truthyArray.map((v) => (typeof v === "string" ? v.toLowerCase() : v)); falsyArray
+   B: const truthySet = new Set(truthyArray);
+[date-fns] pkgs/core/src/locale/zh-CN/_lib/formatDistance/index.ts:90
+   A: let result;
+   B: if (typeof tokenValue === "string") { result = tokenValue; } else if (count === 1) { result = tokenValue.one; } else { result = to
+[trpc] packages/server/src/unstable-core-do-not-import/stream/utils/mergeAsyncIterables.ts:79
+   A: let flushSignal = createDeferred();
+   B: function initIterable(iterable: AsyncIterable<TYield, void, unknown>) { if (state !== 'pending') { // shouldn't happen return; } c
+[date-fns] pkgs/core/src/tp/eachHourOfInterval/index.ts:7
+   A: const endDate = reversed ? start : end;
+   B: if (step < 0) { step = -step; reversed = !reversed; }
+[trpc] www/src/components/sponsors/jelly.ts:336
+   A: let width = container.clientWidth;
+   B: const floats = bubbles.map((bubble, index) => { const link = bubble.querySelector<HTMLElement>('a'); if (link === null || typeof l
+[date-fns] pkgs/core/src/eachYearOfInterval/index.ts:75
+   A: const endTime = reversed ? +start : +end;
+   B: if (step < 0) { step = -step; reversed = !reversed; }
+[date-fns] pkgs/core/src/formatISO/index.ts:59
+   A: let result = "";
+   B: if (representation !== "date") { // Add the timezone. const offset = date_.getTimezoneOffset(); if (offset !== 0) { const absolute
+[trpc] packages/server/src/adapters/ws.ts:888
+   A: let ping: NodeJS.Timeout | undefined = undefined;
+   B: schedulePing();
+[trpc] packages/server/src/observable/operators.ts:46
+   A: let isConnecting = false;
+   B: function startIfNeeded() { if (subscription || isConnecting) { return; } isConnecting = true; let isDone = false; let sourceSubscr
+[trpc] www/src/components/sponsors/jelly.ts:346
+   A: let visible = true;
+   B: const onMove = (event: PointerEvent) => { const at = toCloud(event); const t = event.timeStamp; const seconds = lastMove === undef
+[date-fns] pkgs/core/src/locale/sl/_lib/formatDistance/index.ts:330
+   A: let result = "";
+   B: if (options?.addSuffix) { if (options.comparison && options.comparison > 0) { tense = "future"; result = "čez "; } else { tense = 
+
+===== PES:barrier  (341 pairs seen, 12 kept)
+[swr] src/index/use-swr.ts:497
+   A: if ( tagsRegistered || !requestStarted || globalState[8] !== unloadGeneration ) { return }
+   B: tagsRegistered = true
+[trpc] packages/tanstack-react-query/src/internals/createOptionsProxy.ts:420
+   A: const callIt = (type: TRPCProcedureType): any => { return (path: string, input: unknown, trpcOpts: TRPCRequestOptions) => { if ('r
+   B: return createTRPCRecursiveProxy(({ args, path: _path }) => { const path = [..._path]; const utilName = path.pop() as UtilsMethods;
+[zod] packages/zod/src/v3/types.ts:749
+   A: let ctx: undefined | ParseContext = undefined;
+   B: return { status: status.value, value: input.data };
+[trpc] packages/client/src/links/httpBatchLink.ts:32
+   A: const maxItems = opts.maxItems ?? Infinity;
+   B: return () => { const batchLoader = ( type: ProcedureType, ): BatchLoader<Operation, HTTPResult> => { return { validate(batchOps) {
+[swr] src/index/use-swr.ts:445
+   A: if (!key || !fetcher) return false
+   B: if (hasRevalidator && !isUndefined(error)) return false
+[trpc] packages/upgrade/src/transforms/hooksToOptions.ts:832
+   A: if (util.kind === 'options') { if (procedurePath.length === 0) { todo(reference, `\`utils.${method}\` needs a procedure, see ${doc
+   B: return { ...none, usesTRPC: true };
+[date-fns] pkgs/core/src/tp/eachQuarterOfInterval/index.ts:13
+   A: if (!step) return [];
+   B: if (step < 0) { step = -step; reversed = !reversed; }
+[date-fns] pkgs/core/src/locale/_lib/buildMatchPatternFn/index.ts:17
+   A: const parseResult = string.match(args.parsePattern);
+   B: if (!parseResult) return null;
+[date-fns] pkgs/core/src/tp/eachHourOfInterval/index.ts:7
+   A: const endDate = reversed ? start : end;
+   B: if (!step) return [];
+[date-fns] pkgs/core/src/_lib/addLeadingZeros/index.ts:3
+   A: const output = Math.abs(number).toString().padStart(targetLength, "0");
+   B: return sign + output;
+[date-fns] pkgs/core/src/_lib/format/formatters/index.ts:125
+   A: if (token === "YY") { const twoDigitYear = weekYear % 100; return addLeadingZeros(twoDigitYear, 2); }
+   B: return addLeadingZeros(weekYear, token.length);
+[zod] packages/bench/compile-passthrough.ts:183
+   A: if (typeof input.name !== "string") return undefined;
+   B: if (typeof input.verified !== "boolean") return undefined;
+
+===== PES:dataflow  (114 pairs seen, 12 kept)
+[date-fns] pkgs/core/src/closestIndexTo/index.ts:48
+   A: const date_ = toDate(date);
+   B: const distance = Math.abs(timeToCompare - +date_);
+[trpc] www/src/demos/url-state.ts:36
+   A: const search = new URLSearchParams();
+   B: if (input.sort !== undefined) { search.set('sort', input.sort); }
+[trpc] www/src/components/doc-body.tsx:147
+   A: const copy = isElement(target) ? target.closest('button[data-copy]') : null;
+   B: if (code) { void navigator.clipboard.writeText(code).then(() => { copy.textContent = 'Copied'; setTimeout(() => { copy.textContent
+[trpc] www/src/demos/request-timeline.tsx:145
+   A: const plan = timeline( strategy, roundTrip, seed === 0 ? undefined : createRandom(seed), );
+   B: const [post, comments] = plan.requests;
+[trpc] packages/react-query/src/shared/hooks/createHooksInternal.tsx:244
+   A: const context = useContext();
+   B: _usePrefetchQuery({ ...opts, queryKey: queryKey as any, // usePrefetchQuery's types exclude skipToken, but query-core handles it a
+[zod] packages/zod/src/v4/classic/errors.ts:54
+   A: const proto = Object.getPrototypeOf(inst);
+   B: _installedErrorProtos.add(proto);
+[zod] packages/zod/src/v4/classic/from-json-schema.ts:864
+   A: const extraMeta: Record<string, unknown> = {};
+   B: if (schema.type === "object" && schema.$ref === undefined) { if (schema.propertyNames !== undefined && !containsRef(schema.propert
+[date-fns] pkgs/core/src/intervalToDuration/index.ts:47
+   A: const remainingMonths = add(start, { years: duration.years });
+   B: const months = differenceInMonths(end, remainingMonths);
+[trpc] packages/upgrade/src/transforms/provider.ts:192
+   A: function createContextCall(call: CallExpression) { const typeArgs = routerTypeArguments(call); const next = j.callExpression(j.ide
+   B: function migrateCreateTRPCReact(collection: Collection) { for (const path of trpcDeclarations(collection, 'createTRPCReact')) { co
+[trpc] tooling/ui/src/components/sidebar.tsx:73
+   A: const open = openProp ?? _open;
+   B: const state = open ? 'expanded' : 'collapsed';
+[date-fns] pkgs/core/src/startOfWeek/index.ts:56
+   A: const defaultOptions = getDefaultOptions();
+   B: const weekStartsOn = options?.weekStartsOn ?? options?.locale?.options?.weekStartsOn ?? defaultOptions.weekStartsOn ?? defaultOpti
+[trpc] packages/openapi/src/generate.ts:721
+   A: const properties: Record<string, SchemaObject> = {};
+   B: for (const s of schemas) { if (s.properties) { Object.assign(properties, s.properties); } if (s.required) { required.push(...s.req
+
+===== PES:independent  (122 pairs seen, 12 kept)
+[trpc] packages/openapi/src/generate.ts:1860
+   A: const runtimeDescriptions = new Map<string, RuntimeDescriptions>();
+   B: const pathSeparator = options.pathSeparator ?? router?._def._config.pathSeparator ?? '.';
+[zod] packages/zod/src/v4/core/compile.ts:243
+   A: let recursive = true;
+   B: doc.write(outputAccessor === null ? `return true;` : `return ${outputAccessor};`);
+[ky] source/core/retry-timing.ts:55
+   A: const minutesNumber = Number(minutes);
+   B: const timestamp = date.getTime();
+[trpc] www/src/components/sponsors/jelly.ts:336
+   A: let width = container.clientWidth;
+   B: let lastMove: | { readonly t: number; readonly x: number; readonly y: number } | undefined;
+[trpc] packages/next/src/app-dir/client.ts:34
+   A: const client = createTRPCUntypedClient<TRouter>(opts.config());
+   B: const cache = new Map<string, QueryResult>();
+[trpc] packages/tanstack-react-query/src/internals/subscriptionOptions.ts:265
+   A: let isEnded = false;
+   B: currentSubscriptionRef.current = () => { isUnsubscribed = true; subscription.unsubscribe(); };
+[date-fns] pkgs/core/src/_lib/format/formatters/index.ts:792
+   A: const sign = offset > 0 ? "-" : "+";
+   B: const absOffset = Math.abs(offset);
+[trpc] www/src/twoslash-hovers.ts:138
+   A: let pending: Element | null = null;
+   B: let openTimer: ReturnType<typeof setTimeout> | undefined;
+[swr] src/index/use-swr.ts:478
+   A: const currentFetcher = fetcherRef.current
+   B: const cleanupState = () => { // Check if it's still the same request before deleting it. const requestInfo = FETCH[key] if (reques
+[zod] packages/zod/src/v4/core/compile.ts:265
+   A: const constantNames = ["INVALID", ...ctx.constants.keys()];
+   B: if (options?.debug) { fn.code = fullCode; }
+[zod] packages/tsc/generate.ts:214
+   A: const path = "src/index.ts";
+   B: if (schemaType === "arktype") { file.push(`export const ${initialName}_0 = type({`); } else if (schemaType === "valibot") { // thr
+[date-fns] pkgs/core/src/locale/_lib/buildMatchFn/index.ts:74
+   A: const width = options.width;
+   B: const matchResult = string.match(matchPattern);
+
+===== PES:opaque  (34 pairs seen, 12 kept)
+[zod] packages/bench/metabench.ts:83
+   A: const bench = new Bench({ time: 1500 });
+   B: const table = new Table({ columns: [ { name: "name", color: "white" }, { name: "summary", alignment: "left" }, { name: "ops/sec", 
+[zod] packages/bench/metabench.ts:84
+   A: for (const [name, fn] of Object.entries(this.benchmarks)) { bench.add(name, fn as any); }
+   B: const table = new Table({ columns: [ { name: "name", color: "white" }, { name: "summary", alignment: "left" }, { name: "ops/sec", 
+[trpc] packages/tanstack-react-query/src/unstable-handles/handles.ts:414
+   A: const { queryClient, entries } = opts;
+   B: const handles = Object.fromEntries( loads.map((load) => [ load.key, toHandle(load.state.options, load.state.type), ]), );
+[trpc] packages/upgrade/src/lib/ast/scanners.ts:43
+   A: const configFile = findConfigFile(cwd);
+   B: using api = new API({ cwd });
+[date-fns] pkgs/core/src/format/index.ts:354
+   A: const firstWeekContainsDate = options?.firstWeekContainsDate ?? options?.locale?.options?.firstWeekContainsDate ?? defaultOptions.
+   B: let parts: FormatPart[] = formatStr .match(longFormattingTokensRegExp)! .map((substring) => { const firstCharacter = substring[0];
+[date-fns] pkgs/core/src/formatDistanceStrict/index.ts:128
+   A: const defaultOptions = getDefaultOptions();
+   B: const timezoneOffset = getTimezoneOffsetInMilliseconds(earlierDate_) - getTimezoneOffsetInMilliseconds(laterDate_);
+[date-fns] pkgs/core/src/formatDistanceStrict/index.ts:128
+   A: const defaultOptions = getDefaultOptions();
+   B: const dstNormalizedMinutes = (milliseconds - timezoneOffset) / millisecondsInMinute;
+[trpc] www/src/components/sponsors/sponsor-cloud.tsx:200
+   A: cloud.stop();
+   B: stop = undefined;
+[trpc] packages/upgrade/src/transforms/hooksToOptions.ts:633
+   A: const declaringBlock = declaringBlockOf(path, scope);
+   B: changed = true;
+[trpc] packages/upgrade/src/transforms/hooksToOptions.ts:167
+   A: addTodo(j, path, message);
+   B: changed = true;
+[date-fns] pkgs/core/src/setMonth/index.ts:51
+   A: const day = _date.getDate();
+   B: const midMonth = constructFrom(options?.in || date, 0);
+[trpc] www/src/content/search.ts:333
+   A: const queried = wordsOf(query);
+   B: const foundIds = new Set(found.map((hit) => hit.entry.id));
+
+===== PES:shared:global  (6 pairs seen, 6 kept)
+[trpc] www/src/components/search.tsx:386
+   A: const first = start;
+   B: start += group.hits.length;
+[trpc] www/src/demos/request-timeline.tsx:141
+   A: const [roundTrip, setRoundTrip] = useState<number>(200);
+   B: const [onScreen, onScreenRef] = useOnScreen();
+[trpc] www/src/demos/url-input.tsx:60
+   A: const [position, setPosition] = useState(0);
+   B: const nextId = useRef(1);
+[trpc] www/src/demos/use-playback.ts:79
+   A: const reduced = usePrefersReducedMotion();
+   B: const [started, setStarted] = useState(false);
+[swr] src/index/use-swr.ts:403
+   A: const hydrationRef = useRef<boolean | null>(null)
+   B: const revalidate = useCallback( async (revalidateOpts?: RevalidatorOptions): Promise<boolean> => { const currentFetcher = fetcherR
+[swr] src/index/use-swr.ts:403
+   A: const hydrationRef = useRef<boolean | null>(null)
+   B: useIsomorphicLayoutEffect(() => { const preloaded = preloadCacheRef.current if (!preloaded) return preloadCacheRef.current = null 
+
+===== PES:shared:heap  (198 pairs seen, 12 kept)
+[trpc] www/src/components/sponsors/pack.ts:167
+   A: for (const r of rs) { let best: Spot | undefined; let bestRoom = Number.NEGATIVE_INFINITY; for (const spot of heartSpots()) { let 
+   B: while (rounds < 2000 && sweep(xs, ys, rs) > 1e-3) { rounds++; }
+[trpc] www/src/components/sponsors/jelly.ts:90
+   A: this.homes = homes;
+   B: this.vy = zeros();
+[trpc] www/src/twoslash-hovers.ts:125
+   A: const load = () => (loading ??= loadPopups().then( (loaded) => { popups = loaded; return loaded; }, (error: unknown) => { console.
+   B: document.addEventListener('scroll', follow, { capture: true, passive: true });
+[trpc] packages/next/src/ssrPrepass.ts:79
+   A: const ssrEnabled = await shouldSsr();
+   B: while (true) { // render full tree reactDomServer.renderToString(createElement(AppTree, prepassProps)); if (!queryClient.isFetchin
+[date-fns] pkgs/core/src/getISOWeekYear/index.ts:35
+   A: const _date = toDate(date, options?.in);
+   B: const startOfNextYear = startOfISOWeek(fourthOfJanuaryOfNextYear);
+[trpc] packages/openapi/src/generate.ts:1110
+   A: const callee = expr.expression;
+   B: const typesSym = standardType.getProperty('types');
+[zod] packages/zod/src/v4/core/core.ts:88
+   A: initializer(inst, def);
+   B: const proto = _.prototype;
+[date-fns] pkgs/core/src/getISOWeekYear/index.ts:36
+   A: const year = _date.getFullYear();
+   B: const startOfNextYear = startOfISOWeek(fourthOfJanuaryOfNextYear);
+[swr] src/_internal/utils/cache.ts:137
+   A: for (const tag in tagKeys) delete tagKeys[tag]
+   B: for (const key in EVENT_REVALIDATORS) { const revalidators = EVENT_REVALIDATORS[key] for (let i = 0; i < revalidators.length; i++)
+[trpc] packages/client/src/links/wsLink/wsClient/wsClient.ts:93
+   A: this.inactivityTimeout = new ResettableTimeout(() => { if (this.requestManager.hasRequestsInFlight()) { this.inactivityTimeout.sto
+   B: this.connectionOptions = { WebSocketPonyfill: opts.WebSocket, urlOptions: opts, keepAlive: { ...keepAliveDefaults, ...opts.keepAli
+[trpc] www/src/components/sponsors/jelly.ts:515
+   A: const onBlur = () => { focused = undefined; regrow(); schedule(); };
+   B: container.addEventListener('pointerdown', onDown, { passive: true });
+[trpc] packages/client/src/TRPCClientError.ts:96
+   A: super(message, { cause });
+   B: this.name = 'TRPCClientError';
+
+===== PES:shared:mutable-local  (19 pairs seen, 12 kept)
+[swr] src/index/use-swr.ts:493
+   A: let tagsRegistered = false
+   B: const registerSettledTags = () => { if ( tagsRegistered || !requestStarted || globalState[8] !== unloadGeneration ) { return } tag
+[zod] packages/zod/src/v4/core/api.ts:1799
+   A: if (params.case !== "sensitive") { truthyArray = truthyArray.map((v) => (typeof v === "string" ? v.toLowerCase() : v)); falsyArray
+   B: const falsySet = new Set(falsyArray);
+[date-fns] pkgs/core/src/_lib/format/formatters/index.ts:634
+   A: let hours = date.getHours();
+   B: if (hours === 0) hours = 24;
+[date-fns] pkgs/core/src/intlFormatDistance/index.ts:148
+   A: let unit: Intl.RelativeTimeFormatUnit;
+   B: if (!options?.unit) { // Get the unit based on diffInSeconds calculations if no unit is specified const diffInSeconds = difference
+[date-fns] pkgs/core/src/locale/el/_lib/formatDistance/index.ts:90
+   A: let result;
+   B: if (typeof tokenValue === "string") { result = tokenValue; } else if (count === 1) { result = tokenValue.one; } else { result = to
+[swr] src/index/use-swr.ts:812
+   A: let nextFocusRevalidatedAt = 0
+   B: const onRevalidate = ( type: RevalidateEvent, opts: { retryCount?: number dedupe?: boolean revalidate?: boolean } = {} ) => { if (
+[trpc] www/src/components/theme-toggle.tsx:16
+   A: let stored: string | null = null;
+   B: try { stored = localStorage.getItem(key); } catch { // Storage is blocked: follow the system setting. }
+[trpc] packages/client/src/links/retryLink.ts:57
+   A: let lastEventId: string | undefined = undefined;
+   B: function attempt(attempts: number) { if (disposed) { return; } currentAttempt = attempts; const op = opWithLastEventId(); const su
+[trpc] packages/server/src/adapters/ws.ts:888
+   A: let ping: NodeJS.Timeout | undefined = undefined;
+   B: schedulePing();
+[trpc] www/src/content/search.ts:477
+   A: let at = 0;
+   B: for (const [start, end] of ranges) { if (start > at) { runs.push({ marked: false, text: text.slice(at, start) }); } runs.push({ ma
+[trpc] packages/upgrade/src/lib/ast/codemod.ts:645
+   A: let statement: ASTPath | null = path;
+   B: const target = (statement ?? path).node as { comments?: Array<{ value: string }>; };
+[trpc] www/src/components/sponsors/jelly.ts:346
+   A: let visible = true;
+   B: const hover = (target: EventTarget | null) => { const over = bubbleOf(target); if (over === hovered) { return; } hovered = over; r

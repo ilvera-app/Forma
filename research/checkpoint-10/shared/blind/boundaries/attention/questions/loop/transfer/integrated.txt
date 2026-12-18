@@ -1,0 +1,9 @@
+cold session setup including archive panel and transfer index 3.580234599998221
+original median seconds 0.3788225499993132 ms/case 9.969014473666137 times [0.36175640000146814, 0.3719688999990467, 0.3792637000005925, 0.3783813999980339, 0.4087599999984377, 0.41321709999465384]
+empty median seconds 0.22307110000110697 ms/case 5.870292105292289 times [0.2139817999996012, 0.2212377000032575, 0.22325210000417428, 0.22420150000107242, 0.22289009999803966, 0.23836740000115242]
+wide-nearest median seconds 0.2976768499975151 ms/case 7.833601315724081 times [0.2899098000052618, 0.29320279999956256, 0.2956512999953702, 0.372657200001413, 0.29970239999966, 0.3385448999979417]
+integrated warm speedup vs unoptimized same starting library 1.2725966093852292
+case 26 losses [('empty', 0.10021688924386157), ('wide-nearest', 0.015175596113222415)]
+first 3 selected expressions [['Or', ['GtE', 'v1', ['Mult', 3, 'v2']], ['And', ['GtE', 'v1', ['Mult', 2, 'v2']], ['Not', 'v0']]], ['And', 'v0', ['Lt', 'v2', ['Div', 'v1', 4]]], ['Gt', ['Sub', 'v1', 'v0'], ['Mult', 5, 'v2']]] proposal ['And', ['Not', ['Gt', 'v2', 2]], ['Gt', ['Sub', 'v1', 'v0'], ['Mult', 5, 'v2']]] accepted False
+case 9 losses [('empty', 0.2775156496984604), ('wide-nearest', 0.32491154752637064)]
+first 3 selected expressions [['Gt', 'v3', ['Sub', 'v2', ['Mult', 'v0', 'v1']]], ['And', 'v3', ['Or', ['Lt', 'v0', 0], ['GtE', 'v1', 'v2']]], ['Gt', ['Add', ['Mult', ['Sub', 'v1', 1], 'v0'], 'v3'], 'v2']] proposal ['Or', ['And', ['Gt', 'v3', 2], ['Lt', 'v0', 0]], ['And', ['Not', ['Gt', 'v3', 2]], ['And', 'v3', ['Gt', ['Mult', 'v0', 'v1'], 'v2']]]] accepted False

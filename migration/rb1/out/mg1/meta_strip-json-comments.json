@@ -1,0 +1,158 @@
+{
+ "lib": "strip-json-comments",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "strip-json-comments",
+   "file": "index.js",
+   "name": "stripWithoutWhitespace",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "status": "no-params",
+   "why": "no parameters"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "strip-json-comments",
+   "file": "index.js",
+   "name": "stripWithWhitespace",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "string",
+    "start",
+    "end"
+   ],
+   "types": [
+    "str",
+    "any",
+    "any"
+   ],
+   "why": "string:str[.slice()]; start:any[]; end:any[]",
+   "nProbe": 500,
+   "nGood": 493,
+   "nThrow": 7,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 37,
+   "goodRows": 30,
+   "badRows": 7,
+   "goodShare": 0.81,
+   "distinctOut": 9,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "strip-json-comments",
+   "file": "index.js",
+   "name": "isEscaped",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "jsonString",
+    "quotePosition"
+   ],
+   "types": [
+    "str",
+    "num"
+   ],
+   "why": "jsonString:str[[i]]; quotePosition:num[arith]",
+   "nProbe": 288,
+   "nGood": 288,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 17,
+   "goodRows": 17,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": true,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "strip-json-comments",
+   "file": "index.js",
+   "name": "stripJsonComments",
+   "public": true,
+   "calls": [
+    "isEscaped"
+   ],
+   "deps": [],
+   "params": [
+    "jsonString",
+    "p1"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "jsonString:any[typeof==string .length [i] [i] callee isEscaped .slice()]; p1:any[]",
+   "nProbe": 500,
+   "nGood": 401,
+   "nThrow": 99,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 104,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

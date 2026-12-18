@@ -1,0 +1,16 @@
+(set-logic ALL)
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun x () (_ FloatingPoint 11 53))
+(assert
+ (let (($x36 (= (fp.isNegative (fp.roundToIntegral roundTowardNegative x)) (fp.isNegative x))))
+(let ((?x28 (fp.roundToIntegral roundTowardNegative x)))
+(let (($x33 (fp.isZero ?x28)))
+(let ((?x31 (to_real (to_int (fp.to_real x)))))
+(let ((?x29 (fp.to_real ?x28)))
+(let (($x32 (= ?x29 ?x31)))
+(let (($x25 (not (fp.isInfinite x))))
+(let (($x23 (not (fp.isNaN x))))
+(let (($x26 (and $x23 $x25)))
+(and $x26 (not (and $x32 (=> $x33 $x36))))))))))))))
+(check-sat)

@@ -1,0 +1,97 @@
+{
+ "tinyduration/r": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::r",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str",
+   "str"
+  ],
+  "ret": "str",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/tinyduration__r.exe",
+  "recorded": 924,
+  "lock": true,
+  "n": 64,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 860
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "tinyduration/parseNum": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::parseNum",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str"
+  ],
+  "ret": "Option<num>",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/tinyduration__parseNum.exe",
+  "recorded": 455,
+  "lock": true,
+  "n": 438,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 17
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "tinyduration/parse": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::parse",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "regex method exec (stateful regex)",
+  "recorded": 573,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "tinyduration/s": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::s",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "Option<num>",
+   "str"
+  ],
+  "ret": "Option<str>",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/tinyduration__s.exe",
+  "recorded": 855,
+  "lock": true,
+  "n": 64,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 791
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "tinyduration/serialize": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::serialize",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "{years:Option<num>,months:Option<num>,weeks:Option<num>,days:Option<num>,hours:Option<num>,minutes:Option<num>,seconds:Option<num>,negative:Option<bool>}"
+  ],
+  "ret": "str",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/tinyduration__serialize.exe",
+  "recorded": 549,
+  "lock": true,
+  "n": 26,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 523
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ }
+}

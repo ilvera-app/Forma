@@ -1,0 +1,279 @@
+[
+ {
+  "name": "String.trimStart",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14250
+ },
+ {
+  "name": "String.includes",
+  "status": "built",
+  "prog": "lt(-1, sindex(p0, p1))",
+  "ast": [
+   "lt",
+   [
+    "c",
+    -1
+   ],
+   [
+    "sindex",
+    [
+     "v",
+     "p0"
+    ],
+    [
+     "v",
+     "p1"
+    ]
+   ]
+  ],
+  "repairs": 1,
+  "wrong1": 1,
+  "size": 5,
+  "checked": 3432,
+  "firstWrong": "lts(p1, \"\\t\")   (cex [s\"0x\\t\",s\"\\t\"] want T got F)",
+  "ms": 3113
+ },
+ {
+  "name": "String.endsWith",
+  "status": "cant",
+  "why": "time",
+  "repairs": 5,
+  "wrong1": 5,
+  "nprobe": 33,
+  "ms": 38793
+ },
+ {
+  "name": "String.toLowerCase",
+  "status": "cant",
+  "why": "time",
+  "repairs": 1,
+  "wrong1": 1,
+  "nprobe": 29,
+  "ms": 16327
+ },
+ {
+  "name": "String.padStart",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14119
+ },
+ {
+  "name": "Array.join",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14072
+ },
+ {
+  "name": "String.at(i)",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14020
+ },
+ {
+  "name": "Array.indexOf",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14095
+ },
+ {
+  "name": "Array.reverse(copy)",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14047
+ },
+ {
+  "name": "Math.max(2)",
+  "status": "cant",
+  "why": "time",
+  "repairs": 1,
+  "wrong1": 1,
+  "nprobe": 29,
+  "ms": 16746
+ },
+ {
+  "name": "Math.max(...list)",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14070
+ },
+ {
+  "name": "Math.abs",
+  "status": "built",
+  "prog": "ifn(lt(0, p0), p0, sub(0, p0))",
+  "ast": [
+   "ifn",
+   [
+    "lt",
+    [
+     "c",
+     0
+    ],
+    [
+     "v",
+     "p0"
+    ]
+   ],
+   [
+    "v",
+    "p0"
+   ],
+   [
+    "sub",
+    [
+     "c",
+     0
+    ],
+    [
+     "v",
+     "p0"
+    ]
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 8,
+  "checked": 3108,
+  "firstWrong": null,
+  "ms": 6321
+ },
+ {
+  "name": "Math.ceil",
+  "status": "built",
+  "prog": "neg(floor(neg(p0)))",
+  "ast": [
+   "neg",
+   [
+    "floor",
+    [
+     "neg",
+     [
+      "v",
+      "p0"
+     ]
+    ]
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 4,
+  "checked": 3108,
+  "firstWrong": null,
+  "ms": 623
+ },
+ {
+  "name": "Math.round",
+  "status": "cant",
+  "why": "time",
+  "repairs": 1,
+  "wrong1": 1,
+  "nprobe": 29,
+  "ms": 16834
+ },
+ {
+  "name": "Math.pow",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14018
+ },
+ {
+  "name": "Number.isFinite",
+  "status": "built",
+  "prog": "lt(p0, add(p0, Infinity))",
+  "ast": [
+   "lt",
+   [
+    "v",
+    "p0"
+   ],
+   [
+    "add",
+    [
+     "v",
+     "p0"
+    ],
+    [
+     "c",
+     null
+    ]
+   ]
+  ],
+  "repairs": 3,
+  "wrong1": 3,
+  "size": 5,
+  "checked": 3108,
+  "firstWrong": "lt(p0, Infinity)   (cex [n-Infinity] want F got T)",
+  "ms": 4544
+ },
+ {
+  "name": "parseInt",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14005
+ },
+ {
+  "name": "Object.keys",
+  "status": "cant",
+  "why": "time",
+  "repairs": 0,
+  "wrong1": 0,
+  "nprobe": 28,
+  "ms": 14009
+ },
+ {
+  "name": "Object.hasOwn",
+  "status": "built",
+  "prog": "any(p0, eqs(p1, x))",
+  "ast": [
+   "any",
+   [
+    "v",
+    "p0"
+   ],
+   [
+    "eqs",
+    [
+     "v",
+     "p1"
+    ],
+    [
+     "v",
+     "x"
+    ]
+   ]
+  ],
+  "repairs": 0,
+  "wrong1": 0,
+  "size": 5,
+  "checked": 3078,
+  "firstWrong": null,
+  "ms": 772
+ }
+]

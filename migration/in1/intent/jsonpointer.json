@@ -1,0 +1,127 @@
+{
+ "library": "jsonpointer",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "object paths with string keys",
+  "valid",
+  "object docs",
+  "outside (null document)",
+  "any pointer"
+ ],
+ "facts": [
+  {
+   "id": "jp.set_get",
+   "function": "get/set",
+   "fact": "after set(o,p,v), get(o,p)===v; escapes ~0 ~1 honoured",
+   "source": "RFC 6901 + README",
+   "confidence": "high",
+   "domain": "object paths with string keys",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "jp.rfc",
+   "function": "get",
+   "fact": "RFC 6901 section 5 example document and pointers",
+   "source": "RFC 6901",
+   "confidence": "high",
+   "domain": "valid",
+   "trials": 12,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "jp.compile",
+   "function": "compile",
+   "fact": "compile(p).get(o)==get(o,p) and compile(p).set equals set",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "jp.missing",
+   "function": "get",
+   "fact": "get on missing path returns undefined and never throws on object docs (incl null values on path)",
+   "source": "README",
+   "confidence": "high",
+   "domain": "object docs",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "jp.nulldoc",
+   "function": "get",
+   "fact": "get(null,\"/a\") returns undefined or throws a clear error, not TypeError from property access",
+   "source": "source guard typeof obj !== object (null passes!)",
+   "confidence": "medium",
+   "domain": "outside (null document)",
+   "trials": 1,
+   "violations": 1,
+   "status": "REAL-OUTSIDE"
+  },
+  {
+   "id": "jp.proto",
+   "function": "get",
+   "fact": "get does not return inherited properties (constructor, __proto__, toString) for missing keys",
+   "source": "security law; set() already blocks these names",
+   "confidence": "medium",
+   "domain": "object docs",
+   "trials": 4,
+   "violations": 4,
+   "status": "REAL-INSIDE"
+  },
+  {
+   "id": "jp.set_arr",
+   "function": "set",
+   "fact": "set(arr,\"/-\",v) appends; set creates arrays for numeric next keys",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid",
+   "trials": 3,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "jp.set_proto",
+   "function": "set",
+   "fact": "set can never modify Object.prototype (any pointer spelling)",
+   "source": "security law",
+   "confidence": "high",
+   "domain": "any pointer",
+   "trials": 7,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [
+  {
+   "fact": "jp.nulldoc",
+   "verdict": "REAL-OUTSIDE",
+   "function": "get",
+   "input": "get(null,\"/a\")",
+   "original_output": "Cannot read properties of null (reading 'a')",
+   "why_unintended": "typeof null === \"object\" passes the guard, then obj[x] throws a raw TypeError.",
+   "proposed_fix": "Reject null with the same \"Invalid input object.\" error.",
+   "reported_reason": "null passes the object guard then crashes with raw TypeError",
+   "inside_intended_domain": false
+  },
+  {
+   "fact": "jp.proto",
+   "verdict": "REAL-INSIDE",
+   "function": "get",
+   "input": "get({}, \"/constructor\")",
+   "original_output": "function",
+   "why_unintended": "get({}, \"/constructor\") returns Object. set() refuses constructor/prototype/__proto__ but get() has no guard (no hasOwnProperty).",
+   "proposed_fix": "Return undefined for non-own properties.",
+   "reported_reason": "returns inherited constructor (set() refuses these names, get does not)",
+   "inside_intended_domain": true
+  }
+ ],
+ "own_tests": null
+}

@@ -1,0 +1,17 @@
+# Chapter 4 · Three views of a real request
+
+Freeze before scoring. The question is whether a request, the actual project at its base commit and earlier experience together identify files worth opening. This is localization, not a repair or a test of authentic multi-turn human direction. No automatic action.
+
+## Data
+
+Use all 500 SWE-bench Verified issues in 12 previously studied Python projects. This is exposed development data. Cross-fit by repository, never by row. As the primary transfer test use all 202 issues from the 18 SWE-bench Multilingual repositories with at least eight cases. These repositories were not used for fitting or previous experiments. No target issue, fix or grade from this cohort may be used for training or model selection. Choose the cohort by repository count only. Print denominators and missing snapshots. Do not execute repository code. Exclude no difficult issue. Rank every tracked regular file in the exact base revision, including tests and documentation. Verify object IDs. For binary files and blobs above 512 KiB retain path features alone. Include additions and renames in grading, count any touched path as a hit. Unreachable cases count as misses.
+
+Use raw request text with links and long hexadecimal IDs removed, a versioned tree of files with identifier and declaration features, and the most recent 31 first-parent changes available at that revision. Use commit messages and touched files from recorded ancestors. Do not provide the solution or future test names. As a secondary Python-only view add the previous experiment's 90-day history ranking, a date proxy without guaranteed ancestry. Keep this separate from ancestry-based history. Score independently of any project-specific adapter.
+
+## Comparisons
+
+Measure exact current path ranking, source BM25, recent history only, learned source ranking, learned source plus recent history, the latter with history assigned to wrong files and a separate Python-only history extension. Use the same candidate set and training negatives for learned variants. Fit gradient-boosted shared file scorers on other projects. Cross-fitted Python ranking uses only the other 11 repositories. Freeze a single scorer on the 12 Python projects before transfer. Use no repository identities as features. Preserve rankings before opening the fresh solution fields. Recompute summary from disk. Compare first, top five, top ten, repository macro, improvements and regressions, and the share of cases where the old archive could not reach any file. Report exact input sizes, times and memory. Estimate paired 95% resampled-project intervals using 10,000 draws with seed 4417. Report project results even for very small cohorts.
+
+## Promotion rules
+
+Current-source view earns a place if the learned source-only reader finds a relevant file among five on at least 70% of all 500 Python requests and 60% of the 202 transfer requests, and beats path-only ranking in each cohort. For a learned advantage compare with source BM25 separately. Keep recent history as a default ranking input only if it improves top five by at least 3 percentage points over learned source alone on both cohorts, improves over misaligned history on both, and has a positive lower bound against learned source alone on the transfer cohort. No post hoc changes to thresholds. Failure does not remove historical recall as a separate channel. Preserve the earlier missing-answer regression and leave Gate B open. No model is licensed to act by a high rank.

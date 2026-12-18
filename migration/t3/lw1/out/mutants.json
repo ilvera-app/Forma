@@ -1,0 +1,22 @@
+{
+ "mutants": 226,
+ "caught": 210,
+ "missed": [
+  "regex/exec-loop-global:ctl",
+  "strbuild/concat-number-format:num",
+  "object/optional-chain-nullish:num",
+  "object/array-sort-compare:cond",
+  "object/instanceof-typeof:op",
+  "object/prototype-chain-create:num",
+  "closure/var-shared-iteration:method",
+  "closure/recursion-fn-expr:num",
+  "throw/finally-order:method",
+  "throw/engine-error-uncaught:op",
+  "loop/labelled-block-break:num",
+  "loop/switch-fallthrough:ctl",
+  "loop/nested-return-in-loop:op",
+  "loop/loop-var-hoisting:num",
+  "math/date-parse-fields:num",
+  "math/pow-and-exponent-op:num"
+ ]
+}

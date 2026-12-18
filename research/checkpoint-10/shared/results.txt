@@ -1,0 +1,48 @@
+distinct test snapshots 149 previously observed 118
+goal receipt
+shared 0.1173 0.11111 0.09414 2.0
+choices Counter({'wait': 741, 'deduplicate': 273, 'resend': 186})
+fixed 0.1173 0.11111 0.09414 2.0
+one 0.15149 0.16386 0.11023 1.0
+none 0.16601 0.19497 0.13355 0.0
+full 0.14067 0.11224 0.08554 8.8425
+independent 0.1173 0.11114 0.09414 2.0
+specialist 0.1173 0.11905 0.10416 2.0
+regret shared minus none [-0.04871 -0.08693 -0.00948]
+regret shared minus fixed [0. 0. 0.]
+regret shared minus independent [0. 0. 0.]
+regret shared minus specialist [0. 0. 0.]
+goal display
+shared 0.05836 0.19804 0.09414 2.0
+choices Counter({'resend': 1200})
+fixed 0.05836 0.19804 0.09414 2.0
+one 0.05836 0.20268 0.11023 1.0
+none 0.05836 0.20738 0.13355 0.0
+full 0.0649 0.18849 0.08554 8.8425
+independent 0.05836 0.19804 0.09414 2.0
+specialist 0.05836 0.20438 0.12749 2.0
+regret shared minus none [0. 0. 0.]
+regret shared minus fixed [0. 0. 0.]
+regret shared minus independent [0. 0. 0.]
+regret shared minus specialist [0. 0. 0.]
+goal preserve
+shared 0.03458 0.171 0.09414 2.0
+choices Counter({'wait': 1014, 'compare_revision': 186})
+fixed 0.03458 0.171 0.09414 2.0
+one 0.04152 0.19434 0.11023 1.0
+none 0.06297 0.2619 0.13355 0.0
+full 0.04262 0.07567 0.08554 8.8425
+independent 0.03458 0.17162 0.09414 2.0
+specialist 0.03458 0.1491 0.09257 2.0
+regret shared minus none [-0.02839 -0.04742 -0.01007]
+regret shared minus fixed [0. 0. 0.]
+regret shared minus independent [0. 0. 0.]
+regret shared minus specialist [0. 0. 0.]
+switches receipt display 1014
+switches receipt preserve 459
+switches display preserve 1200
+preference switches 273
+observation-equivalent triples with different visible results for resend 400
+mean regret {'shared': 0.070078, 'fixed': 0.070078, 'one': 0.083788, 'none': 0.095779, 'full': 0.082732, 'independent': 0.070078, 'specialist': 0.070078}
+trace 0 {'current_author': 'B', 'dispatch': '0'} {'receipt': {'action': 'deduplicate', 'estimated': [0.2091, 0.7559, 0.1791, 0.873]}, 'display': {'action': 'resend', 'estimated': [0.1303, 0.6108, 0.1003, 0.4905]}, 'preserve': {'action': 'wait', 'estimated': [0.1, -0.235, 0.07, -0.1489]}}
+seconds 1.048

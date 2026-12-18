@@ -1,0 +1,46 @@
+{
+ "made": 45,
+ "trulyDifferent": 45,
+ "caught": 42,
+ "proven_equal_mutants": 0,
+ "unknown": 0,
+ "missed": [
+  {
+   "id": 15,
+   "mutant": "[\"lt\",[\"lit\",1],[\"div\",[\"lit\",58.00000000000001],[\"call\",9,[\"var\",\"p1\"]]]]",
+   "witness": "{\"$num\":\"NaN\"} ; 59"
+  },
+  {
+   "id": 15,
+   "mutant": "[\"lt\",[\"lit\",1],[\"div\",[\"lit\",60.00000000000001],[\"call\",9,[\"var\",\"p1\"]]]]",
+   "witness": "{\"$num\":\"NaN\"} ; 60"
+  },
+  {
+   "id": 15,
+   "mutant": "[\"lt\",[\"lit\",1],[\"div\",[\"lit\",60.00000000000001],[\"call\",9,[\"var\",\"p1\"]]]]",
+   "witness": "{\"$num\":\"NaN\"} ; 60"
+  }
+ ],
+ "samples": [
+  {
+   "id": 0,
+   "mutant": "[\"sub\",[\"var\",\"p0\"],[\"lit\",-1]]"
+  },
+  {
+   "id": 0,
+   "mutant": "[\"add\",[\"var\",\"p0\"],[\"lit\",0]]"
+  },
+  {
+   "id": 0,
+   "mutant": "[\"add\",[\"var\",\"p0\"],[\"lit\",-2]]"
+  },
+  {
+   "id": 1,
+   "mutant": "[\"add\",[\"var\",\"p0\"],[\"lit\",0]]"
+  },
+  {
+   "id": 1,
+   "mutant": "[\"add\",[\"var\",\"p0\"],[\"lit\",2]]"
+  }
+ ]
+}

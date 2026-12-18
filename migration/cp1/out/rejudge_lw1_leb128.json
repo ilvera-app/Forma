@@ -1,0 +1,8778 @@
+{
+ "leb128/unsigned.js::read": {
+  "lib": "leb128",
+  "fn": "unsigned.js::read",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 545,
+  "lock": true,
+  "n": 545,
+  "bad": 131,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "ba0800e017",
+    "sig": "8f9af5c7",
+    "id": "6ce0033ada69",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           123,
+           72,
+           11
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "123"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "7031cc1ade",
+    "sig": "8f9af5c7",
+    "id": "21ae74a92153",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           236,
+           22
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "2924"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "477894a903",
+    "sig": "8f9af5c7",
+    "id": "e881b319dc68",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           220,
+           176
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "6236"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "db5062d4d0",
+    "sig": "8f9af5c7",
+    "id": "5769827b9de7",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           102
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "102"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "0a725873ee",
+    "sig": "8f9af5c7",
+    "id": "7f33e976fa6b",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "0"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "28bea28ae0",
+    "sig": "8f9af5c7",
+    "id": "fb14ecfb214a",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           161,
+           87,
+           238,
+           97
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "11169"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "77af7dc496",
+    "sig": "8f9af5c7",
+    "id": "3bbe8f7c672f",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           9
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "9"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "fbeb204862",
+    "sig": "8f9af5c7",
+    "id": "76a363d68cdb",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           152,
+           180,
+           43
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "711192"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "f7d8bce192",
+    "sig": "8f9af5c7",
+    "id": "e7aca81b224e",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           79
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "79"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "7e541a7703",
+    "sig": "8f9af5c7",
+    "id": "745d92be86f0",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           141,
+           201,
+           26
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "435341"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "eb3a228749",
+    "sig": "8f9af5c7",
+    "id": "48e0e0f68e22",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           13,
+           151,
+           194
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "13"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "e849935b2d",
+    "sig": "8f9af5c7",
+    "id": "8eb3d69a216a",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           26,
+           84,
+           213,
+           167
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "26"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "6b954c2a30",
+    "sig": "8f9af5c7",
+    "id": "30b188b5314f",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           138,
+           59
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "7562"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "1f9d9f2c72",
+    "sig": "8f9af5c7",
+    "id": "582679a0548e",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           133
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "5"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "ccfe2e51b3",
+    "sig": "8f9af5c7",
+    "id": "18497c5dc151",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           158,
+           224,
+           206
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "1290270"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "d2abcded6a",
+    "sig": "8f9af5c7",
+    "id": "d2aa4048a38a",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           245,
+           67,
+           90
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "8693"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "3211dd69ba",
+    "sig": "8f9af5c7",
+    "id": "61d42ec3b61e",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           123,
+           240,
+           4
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "123"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "60d07cf503",
+    "sig": "8f9af5c7",
+    "id": "10c8e0fcb2cb",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           44,
+           77
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "44"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "827f0389dc",
+    "sig": "8f9af5c7",
+    "id": "026c34431afd",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           6
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "6"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "91e9bb8259",
+    "sig": "8f9af5c7",
+    "id": "d0c715b43085",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           136
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "8"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "3b6c43bd17",
+    "sig": "8f9af5c7",
+    "id": "1014c1124cd6",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           221
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "93"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "35019f0be6",
+    "sig": "8f9af5c7",
+    "id": "22aba0f15ec5",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           217,
+           164,
+           161
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "545369"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "8c0724ce85",
+    "sig": "8f9af5c7",
+    "id": "db4b5ece08fa",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           135
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "7"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "23388e7c48",
+    "sig": "8f9af5c7",
+    "id": "09ae2a472841",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           251,
+           16
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "2171"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "4ae46db497",
+    "sig": "8f9af5c7",
+    "id": "e6f2a04ebd7c",
+    "fn": "unsigned.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           74,
+           101,
+           44
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "74"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   }
+  ],
+  "candidate": "ok"
+ },
+ "leb128/unsigned.js::readBn": {
+  "lib": "leb128",
+  "fn": "unsigned.js::readBn",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 509,
+  "lock": true,
+  "n": 509,
+  "bad": 120,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "2ed8409536",
+    "sig": "b3245cfe",
+    "id": "3c232dcb0a5f",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           123,
+           72,
+           11
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         123
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "584f518fa1",
+    "sig": "b3245cfe",
+    "id": "375f140fe3d5",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           236,
+           22
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         2924
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "7d1ce0e4d1",
+    "sig": "b3245cfe",
+    "id": "f4e0058164e5",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           220,
+           176
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         6236
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "a3d7d25302",
+    "sig": "b3245cfe",
+    "id": "71b91f53f6a1",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           162,
+           148
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         2594
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "8fa1761e58",
+    "sig": "b3245cfe",
+    "id": "41b4316e0580",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           99
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         99
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "28aae3144b",
+    "sig": "b3245cfe",
+    "id": "718f1798fa5d",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           179,
+           72,
+           225,
+           59
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         9267
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "71e243c2cb",
+    "sig": "b3245cfe",
+    "id": "de51db3ffc21",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         0
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "1e1a5c23e9",
+    "sig": "b3245cfe",
+    "id": "9b314f970b8e",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           213
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         85
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "31b78e738e",
+    "sig": "b3245cfe",
+    "id": "4ed30dded729",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           120,
+           138
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         120
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "f61c47949b",
+    "sig": "b3245cfe",
+    "id": "6dfcd6026ed6",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           209,
+           219,
+           101,
+           12
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         1666513
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "9888ae9073",
+    "sig": "b3245cfe",
+    "id": "8398d69a62f5",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           19,
+           194
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         19
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "fa217d8aa4",
+    "sig": "b3245cfe",
+    "id": "d4efc4b320e8",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           206,
+           230,
+           181,
+           166
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         13464398,
+         1
+        ]
+       ],
+       [
+        "length",
+        2
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "b1c99237c3",
+    "sig": "b3245cfe",
+    "id": "a34a528b7462",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           224,
+           28,
+           83,
+           38
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         3680
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "5e63dabf94",
+    "sig": "b3245cfe",
+    "id": "6ef6368cc8d2",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           22,
+           190,
+           32
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         22
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "bb6512d7d6",
+    "sig": "b3245cfe",
+    "id": "c0c2a03e5d38",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           15,
+           89
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         15
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "87561ae2d8",
+    "sig": "b3245cfe",
+    "id": "e237738890db",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           181
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         53
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "6b8182ec6c",
+    "sig": "b3245cfe",
+    "id": "6bc4bfbdf1f7",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           16,
+           230,
+           99,
+           234
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         16
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "bd0414a8ee",
+    "sig": "b3245cfe",
+    "id": "c2cd84b137e1",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           177,
+           56,
+           212
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         7217
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "3df45af184",
+    "sig": "b3245cfe",
+    "id": "05b4a3effc79",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           109,
+           42
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         109
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "b88d5dfadb",
+    "sig": "b3245cfe",
+    "id": "ac5690f62044",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           83,
+           168,
+           98,
+           148
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         83
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "f1616776fa",
+    "sig": "b3245cfe",
+    "id": "5b92b6027b15",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           148,
+           173,
+           31,
+           168
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         513684
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "20a88ba0f6",
+    "sig": "b3245cfe",
+    "id": "85db2748283b",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           195,
+           172,
+           185,
+           140
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         26105411
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "5e2af3fb31",
+    "sig": "b3245cfe",
+    "id": "f3821b4b59a0",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           228,
+           207,
+           149
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         354276
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "360289c049",
+    "sig": "b3245cfe",
+    "id": "29e7fdd92200",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           240,
+           153,
+           178,
+           2
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         5016816
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "fde543062b",
+    "sig": "b3245cfe",
+    "id": "2c44f051824f",
+    "fn": "unsigned.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           130
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         2
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   }
+  ],
+  "candidate": "ok"
+ },
+ "leb128/unsigned.js::write": {
+  "lib": "leb128",
+  "fn": "unsigned.js::write",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 570,
+  "lock": true,
+  "n": 570,
+  "bad": 133,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "0f4d87b37a",
+    "sig": "077ec294",
+    "id": "ddd3d4406974",
+    "fn": "unsigned.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "gen",
+    "in": [
+     -64,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     -64,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     -64,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "b1f826f823",
+    "sig": "e3d7c93f",
+    "id": "4e922fecf593",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     16384,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "7ff38d54e6",
+    "sig": "e3d7c93f",
+    "id": "bc4c6395294e",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     64,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "ef421826e3",
+    "sig": "e3d7c93f",
+    "id": "80735486e0b2",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     8191,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "84fdf58322",
+    "sig": "e3d7c93f",
+    "id": "811167250601",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     127,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "bfd7be0107",
+    "sig": "077ec294",
+    "id": "6ecd5d8ebdfd",
+    "fn": "unsigned.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "gen",
+    "in": [
+     -65,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     -65,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     -65,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "79a1754156",
+    "sig": "e3d7c93f",
+    "id": "2078f0bb3cf4",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     128,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "0ada431872",
+    "sig": "077ec294",
+    "id": "176ec830a5d7",
+    "fn": "unsigned.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "gen",
+    "in": [
+     -8192,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     -8192,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     -8192,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "ce67cafb77",
+    "sig": "077ec294",
+    "id": "09603a506e06",
+    "fn": "unsigned.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "gen",
+    "in": [
+     -129,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     -129,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     -129,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "84b2361687",
+    "sig": "e3d7c93f",
+    "id": "cb74cdb8b52f",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     1,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "54a0be0b7e",
+    "sig": "e3d7c93f",
+    "id": "60bdfec15096",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     2147483648,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "6be113c9ee",
+    "sig": "e3d7c93f",
+    "id": "7e92cbfd42eb",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     300,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "26932b0da2",
+    "sig": "e3d7c93f",
+    "id": "653a8b8cfc66",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     "999999999999",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "a430360549",
+    "sig": "077ec294",
+    "id": "2f764aea9459",
+    "fn": "unsigned.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "gen",
+    "in": [
+     -1,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     -1,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     -1,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "3c8f2a8c4a",
+    "sig": "e3d7c93f",
+    "id": "4b39f002d5fe",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     0,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "9a3f48bf44",
+    "sig": "e3d7c93f",
+    "id": "5e385c9e0d86",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     123456789,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "9da96270e9",
+    "sig": "077ec294",
+    "id": "c9e5e1d23da4",
+    "fn": "unsigned.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "gen",
+    "in": [
+     -128,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     -128,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     -128,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "93e52bd6f8",
+    "sig": "e3d7c93f",
+    "id": "1ccfa683aa5e",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     63,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "4d1ac35e80",
+    "sig": "e3d7c93f",
+    "id": "964d076bc823",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "aimed",
+    "in": [
+     47,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "3e24c1be8c",
+    "sig": "077ec294",
+    "id": "5debbd11ba16",
+    "fn": "unsigned.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "aimed",
+    "in": [
+     "\\",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     "\\",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     "\\",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "839c4e140e",
+    "sig": "e3d7c93f",
+    "id": "679e9a0611d4",
+    "fn": "unsigned.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "aimed",
+    "in": [
+     8202,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "bc945397de",
+    "sig": "077ec294",
+    "id": "d403bcd7731c",
+    "fn": "unsigned.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "aimed",
+    "in": [
+     "😀",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     "😀",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     "😀",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "47bfbbbd26",
+    "sig": "077ec294",
+    "id": "27155cf3f976",
+    "fn": "unsigned.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "aimed",
+    "in": [
+     {
+      "$s": [
+       57343
+      ]
+     },
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     {
+      "$s": [
+       57343
+      ]
+     },
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     {
+      "$s": [
+       57343
+      ]
+     },
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "c6b392fcd5",
+    "sig": "077ec294",
+    "id": "bddb62d0ddc8",
+    "fn": "unsigned.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "aimed",
+    "in": [
+     "]",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     "]",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     "]",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "7cd71440a3",
+    "sig": "077ec294",
+    "id": "14e015bde105",
+    "fn": "unsigned.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "aimed",
+    "in": [
+     "​",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     "​",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     "​",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "candidate": "ok"
+ },
+ "leb128/unsigned.js::encode": {
+  "lib": "leb128",
+  "fn": "unsigned.js::encode",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 460,
+  "lock": true,
+  "n": 460,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "leb128/unsigned.js::decode": {
+  "lib": "leb128",
+  "fn": "unsigned.js::decode",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 458,
+  "lock": true,
+  "n": 458,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "leb128/signed.js::read": {
+  "lib": "leb128",
+  "fn": "signed.js::read",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 544,
+  "lock": true,
+  "n": 544,
+  "bad": 131,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "72aa4b3c51",
+    "sig": "8a523601",
+    "id": "bf8d3bf8ead8",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           123,
+           72,
+           11
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "-5"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "e8e6ef93c6",
+    "sig": "8a523601",
+    "id": "10764e041ae1",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           236,
+           22
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "2924"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "fbdfa09b6a",
+    "sig": "8a523601",
+    "id": "ddcbfba00beb",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           220,
+           176
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "6236"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "6fd79eaae3",
+    "sig": "8a523601",
+    "id": "1f62b3c29962",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           102
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "-26"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "42528e0ef2",
+    "sig": "8a523601",
+    "id": "2c4d3a3af727",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "0"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "1dd5f1ff5a",
+    "sig": "8a523601",
+    "id": "b8cb0d30226e",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           161,
+           87,
+           238,
+           97
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "-5215"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "bfc960d1b8",
+    "sig": "8a523601",
+    "id": "0f2d6a0ab252",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           9
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "9"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "0d2b04db29",
+    "sig": "8a523601",
+    "id": "8a61a989ced3",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           152,
+           180,
+           43
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "711192"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "98921deec7",
+    "sig": "8a523601",
+    "id": "68dc57a940f9",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           79
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "-49"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "6aacae6820",
+    "sig": "8a523601",
+    "id": "910a56fece8b",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           141,
+           201,
+           26
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "435341"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "fbf8688bca",
+    "sig": "8a523601",
+    "id": "58409446d329",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           13,
+           151,
+           194
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "13"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "609f87d80d",
+    "sig": "8a523601",
+    "id": "fa9d380b2715",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           26,
+           84,
+           213,
+           167
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "26"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "95c164c4d4",
+    "sig": "8a523601",
+    "id": "412cdd8db054",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           138,
+           59
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "7562"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "0287671862",
+    "sig": "8a523601",
+    "id": "a4bb47be3bd5",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           133
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "5"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "f725c5eda3",
+    "sig": "8a523601",
+    "id": "d06408864d6e",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           158,
+           224,
+           206
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "1290270"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "e7e9d33605",
+    "sig": "8a523601",
+    "id": "2709b2093a1e",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           245,
+           67,
+           90
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "-7691"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "6e1b4c5e24",
+    "sig": "8a523601",
+    "id": "b3740f80c2f8",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           123,
+           240,
+           4
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "-5"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "885bb79a65",
+    "sig": "8a523601",
+    "id": "34fdbeb28f98",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           44,
+           77
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "44"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "ba4a78b585",
+    "sig": "8a523601",
+    "id": "13433dd6df72",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           6
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "6"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "86a9b64fc9",
+    "sig": "8a523601",
+    "id": "2a06be4bbb2a",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           136
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "8"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "044e577bdb",
+    "sig": "8a523601",
+    "id": "55e1e87bc34e",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           221
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "93"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "81685fa195",
+    "sig": "8a523601",
+    "id": "a05743bd9954",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           217,
+           164,
+           161
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "545369"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "372df7bfe7",
+    "sig": "8a523601",
+    "id": "17711b277a9e",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           135
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "7"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "98d3293078",
+    "sig": "8a523601",
+    "id": "3531eb3efe52",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           251,
+           16
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "2171"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "db52eff8d9",
+    "sig": "8a523601",
+    "id": "e7216f228b37",
+    "fn": "signed.js::read",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           74,
+           101,
+           44
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": "-54"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   }
+  ],
+  "candidate": "ok"
+ },
+ "leb128/signed.js::readBn": {
+  "lib": "leb128",
+  "fn": "signed.js::readBn",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 515,
+  "lock": true,
+  "n": 515,
+  "bad": 120,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "d82a6468a1",
+    "sig": "b5752fe4",
+    "id": "64cf74be371e",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           123,
+           72,
+           11
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        1
+       ],
+       [
+        "words",
+        [
+         5
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "4a001ecfdc",
+    "sig": "b5752fe4",
+    "id": "1077cd10a724",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           236,
+           22
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         2924
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "733c54be7f",
+    "sig": "b5752fe4",
+    "id": "05c824b015f8",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           220,
+           176
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         6236
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "d375dd4ee8",
+    "sig": "b5752fe4",
+    "id": "9355c5df4531",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           162,
+           148
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         2594
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "668df9a934",
+    "sig": "b5752fe4",
+    "id": "d6e79bc0f7a1",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           99
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        1
+       ],
+       [
+        "words",
+        [
+         29
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "9d0e2f4c5e",
+    "sig": "b5752fe4",
+    "id": "33da6e80039f",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           179,
+           72,
+           225,
+           59
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        1
+       ],
+       [
+        "words",
+        [
+         7117
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "9a398e42eb",
+    "sig": "b5752fe4",
+    "id": "35b1b4671bd6",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         0
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "37f8a8c34b",
+    "sig": "b5752fe4",
+    "id": "1cdbe2acc061",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           213
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         85
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "2f61eab076",
+    "sig": "b5752fe4",
+    "id": "c2d827891a39",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           120,
+           138
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        1
+       ],
+       [
+        "words",
+        [
+         8
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "f2547c71ef",
+    "sig": "b5752fe4",
+    "id": "d256e4bb5cc9",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           209,
+           219,
+           101,
+           12
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        1
+       ],
+       [
+        "words",
+        [
+         430639
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "cd70b1bfb9",
+    "sig": "b5752fe4",
+    "id": "d14d60df0563",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           19,
+           194
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         19
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "88f2010b5f",
+    "sig": "b5752fe4",
+    "id": "d7138e4ff4c4",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           206,
+           230,
+           181,
+           166
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         13464398,
+         1
+        ]
+       ],
+       [
+        "length",
+        2
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "39018493b4",
+    "sig": "b5752fe4",
+    "id": "ed478d1dc20b",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           224,
+           28,
+           83,
+           38
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         3680
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "3e52a9713e",
+    "sig": "b5752fe4",
+    "id": "b93e30722f9c",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           22,
+           190,
+           32
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         22
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "d5625044fc",
+    "sig": "b5752fe4",
+    "id": "d67641ee9453",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           15,
+           89
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         15
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "4ee7517e17",
+    "sig": "b5752fe4",
+    "id": "45cd31ceeb9b",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           181
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         53
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "e46dfe030a",
+    "sig": "b5752fe4",
+    "id": "b146e2034484",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           16,
+           230,
+           99,
+           234
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         16
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "af034d450d",
+    "sig": "b5752fe4",
+    "id": "1bfb73f826ab",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           177,
+           56,
+           212
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         7217
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "3a081a8ac4",
+    "sig": "b5752fe4",
+    "id": "197c78908f33",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           109,
+           42
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        1
+       ],
+       [
+        "words",
+        [
+         19
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "12daee96f3",
+    "sig": "b5752fe4",
+    "id": "b5c4413b258b",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           83,
+           168,
+           98,
+           148
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        1
+       ],
+       [
+        "words",
+        [
+         45
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "3e48e502b1",
+    "sig": "b5752fe4",
+    "id": "d7663f02b4df",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           148,
+           173,
+           31,
+           168
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         513684
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "f513f9aaf6",
+    "sig": "b5752fe4",
+    "id": "0ad14ac78e02",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           195,
+           172,
+           185,
+           140
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         26105411
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "5eed01edd0",
+    "sig": "b5752fe4",
+    "id": "3a4637baf8c9",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           228,
+           207,
+           149
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         354276
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "3cd0f3eb01",
+    "sig": "b5752fe4",
+    "id": "e678d5172f3c",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           240,
+           153,
+           178,
+           2
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         5016816
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "a6ee205d43",
+    "sig": "b5752fe4",
+    "id": "e5445e761bbd",
+    "fn": "signed.js::readBn",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          [
+           130
+          ]
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$o": [
+       [
+        "negative",
+        0
+       ],
+       [
+        "words",
+        [
+         2
+        ]
+       ],
+       [
+        "length",
+        1
+       ],
+       [
+        "red",
+        null
+       ]
+      ],
+      "$p": "BN"
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.read is not a function",
+      "engine": true
+     }
+    }
+   }
+  ],
+  "candidate": "ok"
+ },
+ "leb128/signed.js::write": {
+  "lib": "leb128",
+  "fn": "signed.js::write",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 566,
+  "lock": true,
+  "n": 566,
+  "bad": 129,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "ded271420c",
+    "sig": "7dbad5d6",
+    "id": "606f06cb7798",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     -64,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "cc1d96214d",
+    "sig": "7dbad5d6",
+    "id": "2cb2e00b21f5",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     16384,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "cae0a77ccf",
+    "sig": "7dbad5d6",
+    "id": "2a3036d9c0ea",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     64,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "1529fe98ee",
+    "sig": "7dbad5d6",
+    "id": "53575f9a904f",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     8191,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "870ce99e3f",
+    "sig": "7dbad5d6",
+    "id": "5bd378c5f59a",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     127,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "13dcd5f8a4",
+    "sig": "7dbad5d6",
+    "id": "b3167f3ec568",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     -65,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "50b726b236",
+    "sig": "7dbad5d6",
+    "id": "a742aba4b250",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     128,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "2c745f09fa",
+    "sig": "7dbad5d6",
+    "id": "5dddfbc6377c",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     -8192,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "0a590235c7",
+    "sig": "7dbad5d6",
+    "id": "f90f418e5f93",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     -129,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "d932ebd049",
+    "sig": "7dbad5d6",
+    "id": "93836218385a",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     1,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "767a1d1909",
+    "sig": "7dbad5d6",
+    "id": "c2e13896f170",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     2147483648,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "7956351704",
+    "sig": "7dbad5d6",
+    "id": "14a963407656",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     300,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "8bfbd8fe34",
+    "sig": "7dbad5d6",
+    "id": "703659557ee7",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     "999999999999",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "fe54f70629",
+    "sig": "7dbad5d6",
+    "id": "63b44dbc4361",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     -1,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "9ae8fb9dfb",
+    "sig": "7dbad5d6",
+    "id": "37bbbf5c1518",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     0,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "9f35a1ef0a",
+    "sig": "7dbad5d6",
+    "id": "7ddf8d2952bc",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     123456789,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "f220254a5d",
+    "sig": "7dbad5d6",
+    "id": "8afc5bc71aae",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     -128,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "80026ffd6b",
+    "sig": "7dbad5d6",
+    "id": "db1bfb703174",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     63,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "f5fe4b546f",
+    "sig": "7dbad5d6",
+    "id": "cfefaf38b3f5",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "aimed",
+    "in": [
+     47,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "7791f9a26d",
+    "sig": "d2fca73d",
+    "id": "1d0e60bfdf73",
+    "fn": "signed.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "aimed",
+    "in": [
+     "^",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     "^",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     "^",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "9258efd8a2",
+    "sig": "7dbad5d6",
+    "id": "acc6a33bbff5",
+    "fn": "signed.js::write",
+    "path": "out",
+    "kind": "out",
+    "src": "aimed",
+    "in": [
+     8202,
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": {
+     "ok": {
+      "$u": 1
+     }
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "stream.write is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "a2c3f03524",
+    "sig": "d2fca73d",
+    "id": "c5cbff048f93",
+    "fn": "signed.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "aimed",
+    "in": [
+     "+1",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     "+1",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     "+1",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "805caad1e6",
+    "sig": "d2fca73d",
+    "id": "b9089598fb50",
+    "fn": "signed.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "aimed",
+    "in": [
+     "\r\n",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     "\r\n",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     "\r\n",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "f3b279d540",
+    "sig": "d2fca73d",
+    "id": "86ca7bba0160",
+    "fn": "signed.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "aimed",
+    "in": [
+     "_",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     "_",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     "_",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "mid": "760f1f9b15",
+    "sig": "d2fca73d",
+    "id": "46993caf5b6e",
+    "fn": "signed.js::write",
+    "path": "after[1].$p",
+    "kind": "after",
+    "src": "aimed",
+    "in": [
+     "K",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "want": [
+     "K",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ],
+      "$p": "BufferPipe"
+     }
+    ],
+    "got": [
+     "K",
+     {
+      "$o": [
+       [
+        "buffer",
+        {
+         "$t": [
+          "Buffer",
+          []
+         ]
+        }
+       ],
+       [
+        "_bytesRead",
+        0
+       ],
+       [
+        "_bytesWrote",
+        0
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "candidate": "ok"
+ },
+ "leb128/signed.js::encode": {
+  "lib": "leb128",
+  "fn": "signed.js::encode",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 470,
+  "lock": true,
+  "n": 470,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "leb128/signed.js::decode": {
+  "lib": "leb128",
+  "fn": "signed.js::decode",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 468,
+  "lock": true,
+  "n": 468,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ }
+}

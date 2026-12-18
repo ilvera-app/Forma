@@ -1,0 +1,963 @@
+{
+  "data": [
+    {
+      "attention": null,
+      "evidence": {
+        "average": {
+          "old": 0.12558557775580564,
+          "random": 0.12538363323145818,
+          "student": 0.12678597770578248
+        },
+        "error": {
+          "old": {
+            "compose": 0.021613280472054647,
+            "investigate": 0.05131923937880261,
+            "locate": 0.020073834293725668,
+            "prefer/arena": 0.24447000943697417,
+            "prefer/code": 0.2167254489119209,
+            "prefer/visual": 0.237519617912767,
+            "prefer/writing": 0.23080463636162568,
+            "preserve": 0.056219844325178674,
+            "repair": 0.007915017298253908,
+            "works": 0.16919484916675304
+          },
+          "random": {
+            "compose": 0.022364406182184524,
+            "investigate": 0.04998693923460283,
+            "locate": 0.019519722002062027,
+            "prefer/arena": 0.24888597486110833,
+            "prefer/code": 0.21381881871748537,
+            "prefer/visual": 0.23478657005762216,
+            "prefer/writing": 0.23040587300747828,
+            "preserve": 0.05559926540991962,
+            "repair": 0.008845557781713163,
+            "works": 0.16962320506040537
+          },
+          "student": {
+            "compose": 0.022331126315952927,
+            "investigate": 0.051934911842135605,
+            "locate": 0.02049780916937986,
+            "prefer/arena": 0.24285417031019163,
+            "prefer/code": 0.22315903400736195,
+            "prefer/visual": 0.2383319681393914,
+            "prefer/writing": 0.23597917660472018,
+            "preserve": 0.05607565601696968,
+            "repair": 0.008732753054195816,
+            "works": 0.16796317159752583
+          }
+        },
+        "groups": {
+          "compose": 28,
+          "investigate": 17,
+          "locate": 9,
+          "prefer/arena": 39,
+          "prefer/code": 140,
+          "prefer/visual": 256,
+          "prefer/writing": 2,
+          "preserve": 28,
+          "repair": 28,
+          "works": 20
+        },
+        "improvement": {
+          "old": {
+            "average": -0.0012003999499768606,
+            "by_question": {
+              "compose": -0.0007178458438982826,
+              "investigate": -0.0006156724633330099,
+              "locate": -0.00042397487565419095,
+              "prefer/arena": 0.0016158391267825395,
+              "prefer/code": -0.006433585095441058,
+              "prefer/visual": -0.0008123502266244031,
+              "prefer/writing": -0.005174540243094508,
+              "preserve": 0.00014418830820900973,
+              "repair": -0.0008177357559419081,
+              "works": 0.0012316775692272062
+            },
+            "interval": [
+              -0.002865911939830181,
+              0.0005809557414084499
+            ]
+          },
+          "random": {
+            "average": -0.0014023444743243162,
+            "by_question": {
+              "compose": 3.327986623160036e-05,
+              "investigate": -0.0019479726075327826,
+              "locate": -0.0009780871673178303,
+              "prefer/arena": 0.006031804550916721,
+              "prefer/code": -0.009340215289876575,
+              "prefer/visual": -0.0035453980817692354,
+              "prefer/writing": -0.005573303597241924,
+              "preserve": -0.0004763906070500459,
+              "repair": 0.00011280472751734819,
+              "works": 0.0016600334628795621
+            },
+            "interval": [
+              -0.003187258770089523,
+              0.00025237200587122717
+            ]
+          }
+        }
+      },
+      "exposures": "development. Reuse never constitutes independent qualification",
+      "id": "0c183dd7bf28cd3e8648cfdafef9a8e0c0fa481df5fc02d2ae61720388cc151f",
+      "incumbent": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+      "query": 0,
+      "seconds": 16.563,
+      "seed": 2202,
+      "separation": {
+        "judge": "ea0530ab7c6ab4ac5199b0da2f7a6d336b903c6dbd9f43190f1bff08ac736b31",
+        "judge_groups": 1950,
+        "judge_receipts": {
+          "arena": "4f613cdf982878c9298752cd4e161448f3fa6782236a022135d284081ff37781",
+          "behavior": "2e83557b9445af3eef3ac082736b8c09fc29c5406bf1e110df7ecbbe2bfd5b0f",
+          "code": "95dcffcdd262d02be6080bcf69c58793b984f46322f63ffa008639097e44ae28",
+          "investigate": "eaef53714f8856406782335a3d2213726943001b569ec05dad85b798f0e95e8b",
+          "locate": "d5b2981d5b7e02668b8897a60ea6400dbc2dd0b518b4cdf6243166551d1df722",
+          "visual": "d649e328124c1a7a1cb16e03fc25dafc9153e0ce64f2b249b3d4a69f4b9489b4",
+          "writing": "5cf4542c5dc6ff68f6ef1a80d251f306b7fe0c0bc144e14fa3c7e474ec7c76cf"
+        },
+        "overlap": 0,
+        "partition": "f8bd291773d637060746a450f4c170bc71b5689b27bf319438f550e5e8826b10",
+        "train": "8c1dabc09b6c3e20ebb7d85e10767ff22fa91834895d31fe1bb39c3947b6be32",
+        "train_groups": 6551,
+        "training_receipts": {
+          "arena": "e4bcdeaba06d33b8e8c7a85bf395638f7a5739e1d5033904cd1edc5f3cde6d84",
+          "behavior": "b75432337105ed0b459c2a8d1dd13a8b33cbbf029ec974ce365519a56a0f0d58",
+          "code": "c64698e0810b47cc0f9686492df861151858d42bc70b9414993f3a82581618fc",
+          "investigate": "4bb027549477ee2146cdafd3bd883e0fa6ffc3b2510bfc464e1a7af498427583",
+          "locate": "1f2128a9bf81a6c7dd337edc2efdbaf0781cbbd61e85e948dde72e24ac8fa868",
+          "visual": "85c096049db06ec967a45a8539ff677b278f3e6c60322e67594d8435135dca0c",
+          "writing": "6ef72d9c2677ed6f96b8e2d926946513a170dd6942f3a50f4db9ebbdd895bfdf"
+        }
+      },
+      "steps": 144,
+      "students": {
+        "random": {
+          "alternatives": 306751,
+          "architecture": "shared",
+          "batch": 48,
+          "checksum": "eb379c008a42f4b0a697dcc03512a9a54c5468a8c8267344f258d07e4b469b6b",
+          "decisions": 17991,
+          "families": {
+            "compose": 1801,
+            "investigate": 350,
+            "locate": 438,
+            "prefer": 10782,
+            "preserve": 2164,
+            "repair": 1801,
+            "works": 655
+          },
+          "first_loss": 0.8258124893903732,
+          "groups": 6551,
+          "last_loss": 0.8530455195903778,
+          "output_error": 2.384185791015625e-06,
+          "parameters": 20497,
+          "seed": 2202,
+          "steps": 144
+        },
+        "student": {
+          "alternatives": 306751,
+          "architecture": "shared",
+          "batch": 48,
+          "checksum": "8ab2886558dbf1d15445f1593d6f00263bd71ff811f5d57cd698f165695e04db",
+          "decisions": 17991,
+          "families": {
+            "compose": 1801,
+            "investigate": 350,
+            "locate": 438,
+            "prefer": 10782,
+            "preserve": 2164,
+            "repair": 1801,
+            "works": 655
+          },
+          "first_loss": 1.060120583176613,
+          "groups": 6551,
+          "last_loss": 1.068972806930542,
+          "output_error": 2.86102294921875e-06,
+          "parameters": 20497,
+          "seed": 2202,
+          "steps": 144
+        }
+      },
+      "teacher": [
+        {
+          "group": "18a8a614bf1a87e9d7e7fd5e164e2bdcc77ea77efafed1ebfe2733ea8255723e",
+          "question": "prefer",
+          "source": "88eefcfdabab333be7ce6222d06f50fa8b02df3ced9351077eeceff0e3cc4506",
+          "urgency": 3.0
+        },
+        {
+          "group": "55bb9f43b1ce5d0e853b2270c00ca13d65b8121ece6fafa6a7aea6e20c7975a9",
+          "question": "prefer",
+          "source": "edba0e79d28145dfd7eaa386c4d8fa3efea7bfc25378e4ea31f39ee0e168a0f8",
+          "urgency": 3.0
+        },
+        {
+          "group": "3c5254b979274c150aa2d04c25c01ebc475325b9b62b80b123bddec21b813e42",
+          "question": "prefer",
+          "source": "aa10961bb543f07d01d01f61e38c16d4b4cb8762de5af12da62f5d71d4a59552",
+          "urgency": 3.0
+        },
+        {
+          "group": "c21fa25a64344fa49e51027308d975c241ccc85a9bbf5e8e6e2a9918e9f48f1a",
+          "question": "prefer",
+          "source": "6ccde9e6a13df802f44e66cbe64eb549586afe9fae31675af2d5515e34d2466f",
+          "urgency": 3.0
+        },
+        {
+          "group": "212679e016ce7c3bf6e98dfcd62728ddb3e421aa10c24242862ffdca5f38ea1b",
+          "question": "prefer",
+          "source": "91ef95e9e97104e018cef779eba1bb047b2130a8a69e0441e68d8411c43fcfb4",
+          "urgency": 3.0
+        },
+        {
+          "group": "da5ff0f12f900fd9359d29013f2914566841949ff5bb76488b9e150be9a33d27",
+          "question": "prefer",
+          "source": "2090aeb7e9fd134a9b1a98e865449a5a9115349dc41da80069342cf7a306d3e1",
+          "urgency": 3.0
+        }
+      ],
+      "verdict": {
+        "automatic_release": false,
+        "decision": "keep incumbent",
+        "permission": null,
+        "reasons": [
+          "No clear gain over old",
+          "No clear gain over random",
+          "Higher error on compose",
+          "Higher error on investigate",
+          "Higher error on locate",
+          "Higher error on prefer/code",
+          "Higher error on prefer/visual",
+          "Higher error on prefer/writing",
+          "Higher error on repair"
+        ]
+      },
+      "weights": {
+        "old": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+        "random": "eb379c008a42f4b0a697dcc03512a9a54c5468a8c8267344f258d07e4b469b6b",
+        "student": "8ab2886558dbf1d15445f1593d6f00263bd71ff811f5d57cd698f165695e04db"
+      }
+    },
+    {
+      "attention": null,
+      "evidence": {
+        "average": {
+          "old": 0.1307404174917824,
+          "random": 0.1301230392915631,
+          "student": 0.1317625564073035
+        },
+        "error": {
+          "old": {
+            "compose": 0.02204090925311877,
+            "investigate": 0.06119344630836768,
+            "locate": 0.025473475870158937,
+            "prefer/arena": 0.24838735163211823,
+            "prefer/code": 0.20735150834308752,
+            "prefer/visual": 0.23675792254167996,
+            "prefer/writing": 0.2402577760936091,
+            "preserve": 0.0693792361738095,
+            "repair": 0.0069583400974277615,
+            "works": 0.18960420860444618
+          },
+          "random": {
+            "compose": 0.021050161238812832,
+            "investigate": 0.059771359524022835,
+            "locate": 0.02515711086905665,
+            "prefer/arena": 0.24920964623108888,
+            "prefer/code": 0.21053545048518432,
+            "prefer/visual": 0.23521432166550463,
+            "prefer/writing": 0.24386637834786593,
+            "preserve": 0.0685168301114446,
+            "repair": 0.007040760168594445,
+            "works": 0.1808683742740561
+          },
+          "student": {
+            "compose": 0.02016561116917751,
+            "investigate": 0.06336165959835074,
+            "locate": 0.022781727732055716,
+            "prefer/arena": 0.24429438511530557,
+            "prefer/code": 0.22074871057246945,
+            "prefer/visual": 0.24129372220098352,
+            "prefer/writing": 0.24547665181266054,
+            "preserve": 0.0675149394916602,
+            "repair": 0.007556623615469612,
+            "works": 0.184431532764902
+          }
+        },
+        "groups": {
+          "compose": 28,
+          "investigate": 16,
+          "locate": 9,
+          "prefer/arena": 39,
+          "prefer/code": 139,
+          "prefer/visual": 256,
+          "prefer/writing": 2,
+          "preserve": 28,
+          "repair": 28,
+          "works": 21
+        },
+        "improvement": {
+          "old": {
+            "average": -0.001022138915521118,
+            "by_question": {
+              "compose": 0.00187529808394126,
+              "investigate": -0.0021682132899830497,
+              "locate": 0.00269174813810322,
+              "prefer/arena": 0.004092966516812642,
+              "prefer/code": -0.013397202229381894,
+              "prefer/visual": -0.004535799659303545,
+              "prefer/writing": -0.005218875719051427,
+              "preserve": 0.0018642966821493076,
+              "repair": -0.0005982835180418502,
+              "works": 0.005172675839544156
+            },
+            "interval": [
+              -0.00297705613537289,
+              0.0009173532229954013
+            ]
+          },
+          "random": {
+            "average": -0.0016395171157403611,
+            "by_question": {
+              "compose": 0.0008845500696353214,
+              "investigate": -0.0035903000743279056,
+              "locate": 0.0023753831370009314,
+              "prefer/arena": 0.0049152611157833,
+              "prefer/code": -0.01021326008728511,
+              "prefer/visual": -0.006079400535478878,
+              "prefer/writing": -0.001610273464794601,
+              "preserve": 0.0010018906197844187,
+              "repair": -0.0005158634468751671,
+              "works": -0.0035631584908459215
+            },
+            "interval": [
+              -0.0034450175393693034,
+              0.00014134320871870117
+            ]
+          }
+        }
+      },
+      "exposures": "development. Reuse never constitutes independent qualification",
+      "id": "2ca06ec7f4ae626096d5057aa990db4bc943d3d702b51a643727e5594238db3a",
+      "incumbent": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+      "query": 1,
+      "seconds": 8.906,
+      "seed": 2203,
+      "separation": {
+        "judge": "ea0530ab7c6ab4ac5199b0da2f7a6d336b903c6dbd9f43190f1bff08ac736b31",
+        "judge_groups": 1950,
+        "judge_receipts": {
+          "arena": "4f613cdf982878c9298752cd4e161448f3fa6782236a022135d284081ff37781",
+          "behavior": "2e83557b9445af3eef3ac082736b8c09fc29c5406bf1e110df7ecbbe2bfd5b0f",
+          "code": "95dcffcdd262d02be6080bcf69c58793b984f46322f63ffa008639097e44ae28",
+          "investigate": "eaef53714f8856406782335a3d2213726943001b569ec05dad85b798f0e95e8b",
+          "locate": "d5b2981d5b7e02668b8897a60ea6400dbc2dd0b518b4cdf6243166551d1df722",
+          "visual": "d649e328124c1a7a1cb16e03fc25dafc9153e0ce64f2b249b3d4a69f4b9489b4",
+          "writing": "5cf4542c5dc6ff68f6ef1a80d251f306b7fe0c0bc144e14fa3c7e474ec7c76cf"
+        },
+        "overlap": 0,
+        "partition": "f8bd291773d637060746a450f4c170bc71b5689b27bf319438f550e5e8826b10",
+        "train": "8c1dabc09b6c3e20ebb7d85e10767ff22fa91834895d31fe1bb39c3947b6be32",
+        "train_groups": 6551,
+        "training_receipts": {
+          "arena": "e4bcdeaba06d33b8e8c7a85bf395638f7a5739e1d5033904cd1edc5f3cde6d84",
+          "behavior": "b75432337105ed0b459c2a8d1dd13a8b33cbbf029ec974ce365519a56a0f0d58",
+          "code": "c64698e0810b47cc0f9686492df861151858d42bc70b9414993f3a82581618fc",
+          "investigate": "4bb027549477ee2146cdafd3bd883e0fa6ffc3b2510bfc464e1a7af498427583",
+          "locate": "1f2128a9bf81a6c7dd337edc2efdbaf0781cbbd61e85e948dde72e24ac8fa868",
+          "visual": "85c096049db06ec967a45a8539ff677b278f3e6c60322e67594d8435135dca0c",
+          "writing": "6ef72d9c2677ed6f96b8e2d926946513a170dd6942f3a50f4db9ebbdd895bfdf"
+        }
+      },
+      "steps": 144,
+      "students": {
+        "random": {
+          "alternatives": 306751,
+          "architecture": "shared",
+          "batch": 48,
+          "checksum": "9291e8744aaf80b84b58ec604907f4359a3030e4da23cb3f24d96580ee610fea",
+          "decisions": 17991,
+          "families": {
+            "compose": 1801,
+            "investigate": 350,
+            "locate": 438,
+            "prefer": 10782,
+            "preserve": 2164,
+            "repair": 1801,
+            "works": 655
+          },
+          "first_loss": 0.8326056587696076,
+          "groups": 6551,
+          "last_loss": 0.8523585855960846,
+          "output_error": 1.9073486328125e-06,
+          "parameters": 20497,
+          "seed": 2203,
+          "steps": 144
+        },
+        "student": {
+          "alternatives": 306751,
+          "architecture": "shared",
+          "batch": 48,
+          "checksum": "39881469d0871d651fb3a6ee8bdab89ca5edd20ef7053b39940fad00f0f5d0e4",
+          "decisions": 17991,
+          "families": {
+            "compose": 1801,
+            "investigate": 350,
+            "locate": 438,
+            "prefer": 10782,
+            "preserve": 2164,
+            "repair": 1801,
+            "works": 655
+          },
+          "first_loss": 1.0581105756759643,
+          "groups": 6551,
+          "last_loss": 1.0590760433673858,
+          "output_error": 1.9073486328125e-06,
+          "parameters": 20497,
+          "seed": 2203,
+          "steps": 144
+        }
+      },
+      "teacher": [
+        {
+          "group": "18a8a614bf1a87e9d7e7fd5e164e2bdcc77ea77efafed1ebfe2733ea8255723e",
+          "question": "prefer",
+          "source": "88eefcfdabab333be7ce6222d06f50fa8b02df3ced9351077eeceff0e3cc4506",
+          "urgency": 3.0
+        },
+        {
+          "group": "55bb9f43b1ce5d0e853b2270c00ca13d65b8121ece6fafa6a7aea6e20c7975a9",
+          "question": "prefer",
+          "source": "edba0e79d28145dfd7eaa386c4d8fa3efea7bfc25378e4ea31f39ee0e168a0f8",
+          "urgency": 3.0
+        },
+        {
+          "group": "3c5254b979274c150aa2d04c25c01ebc475325b9b62b80b123bddec21b813e42",
+          "question": "prefer",
+          "source": "aa10961bb543f07d01d01f61e38c16d4b4cb8762de5af12da62f5d71d4a59552",
+          "urgency": 3.0
+        },
+        {
+          "group": "c21fa25a64344fa49e51027308d975c241ccc85a9bbf5e8e6e2a9918e9f48f1a",
+          "question": "prefer",
+          "source": "6ccde9e6a13df802f44e66cbe64eb549586afe9fae31675af2d5515e34d2466f",
+          "urgency": 3.0
+        },
+        {
+          "group": "212679e016ce7c3bf6e98dfcd62728ddb3e421aa10c24242862ffdca5f38ea1b",
+          "question": "prefer",
+          "source": "91ef95e9e97104e018cef779eba1bb047b2130a8a69e0441e68d8411c43fcfb4",
+          "urgency": 3.0
+        },
+        {
+          "group": "da5ff0f12f900fd9359d29013f2914566841949ff5bb76488b9e150be9a33d27",
+          "question": "prefer",
+          "source": "2090aeb7e9fd134a9b1a98e865449a5a9115349dc41da80069342cf7a306d3e1",
+          "urgency": 3.0
+        }
+      ],
+      "verdict": {
+        "automatic_release": false,
+        "decision": "keep incumbent",
+        "permission": null,
+        "reasons": [
+          "No clear gain over old",
+          "No clear gain over random",
+          "Higher error on investigate",
+          "Higher error on prefer/code",
+          "Higher error on prefer/visual",
+          "Higher error on prefer/writing",
+          "Higher error on repair"
+        ]
+      },
+      "weights": {
+        "old": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+        "random": "9291e8744aaf80b84b58ec604907f4359a3030e4da23cb3f24d96580ee610fea",
+        "student": "39881469d0871d651fb3a6ee8bdab89ca5edd20ef7053b39940fad00f0f5d0e4"
+      }
+    },
+    {
+      "attention": null,
+      "evidence": {
+        "average": {
+          "old": 0.13011623379977727,
+          "random": 0.12803700738309998,
+          "student": 0.12970250198704963
+        },
+        "error": {
+          "old": {
+            "compose": 0.020662117021260324,
+            "investigate": 0.041167160526664956,
+            "locate": 0.022677899205258915,
+            "prefer/arena": 0.2457279356626364,
+            "prefer/code": 0.21982539558975245,
+            "prefer/visual": 0.23156820420990698,
+            "prefer/writing": 0.2648151310051189,
+            "preserve": 0.050609171603697045,
+            "repair": 0.0082223258354726,
+            "works": 0.1958869973380041
+          },
+          "random": {
+            "compose": 0.01950131909341115,
+            "investigate": 0.04386331658923025,
+            "locate": 0.022850912330406054,
+            "prefer/arena": 0.24019287220942667,
+            "prefer/code": 0.21993594900470415,
+            "prefer/visual": 0.23051874607335776,
+            "prefer/writing": 0.2540948589935022,
+            "preserve": 0.04996682344148024,
+            "repair": 0.008050803828294645,
+            "works": 0.1913944722671865
+          },
+          "student": {
+            "compose": 0.019831057191598334,
+            "investigate": 0.044784214528850244,
+            "locate": 0.020704688022046218,
+            "prefer/arena": 0.2432826360066732,
+            "prefer/code": 0.23106392497817674,
+            "prefer/visual": 0.23696177219001888,
+            "prefer/writing": 0.2473428314223009,
+            "preserve": 0.05016809614540202,
+            "repair": 0.008797893707790865,
+            "works": 0.19408790567763906
+          }
+        },
+        "groups": {
+          "compose": 28,
+          "investigate": 16,
+          "locate": 7,
+          "prefer/arena": 39,
+          "prefer/code": 139,
+          "prefer/visual": 256,
+          "prefer/writing": 1,
+          "preserve": 28,
+          "repair": 28,
+          "works": 26
+        },
+        "improvement": {
+          "old": {
+            "average": 0.0004137318127276246,
+            "by_question": {
+              "compose": 0.0008310598296619915,
+              "investigate": -0.003617054002185277,
+              "locate": 0.0019732111832126975,
+              "prefer/arena": 0.002445299655963213,
+              "prefer/code": -0.011238529388424304,
+              "prefer/visual": -0.005393567980111887,
+              "prefer/writing": 0.017472299582817985,
+              "preserve": 0.00044107545829501877,
+              "repair": -0.0005755678723182654,
+              "works": 0.0017990916603650713
+            },
+            "interval": [
+              -0.0019168853078071991,
+              0.0027895313058372635
+            ]
+          },
+          "random": {
+            "average": -0.0016654946039496809,
+            "by_question": {
+              "compose": -0.00032973809818718163,
+              "investigate": -0.0009208979396199941,
+              "locate": 0.002146224308359836,
+              "prefer/arena": -0.003089763797246493,
+              "prefer/code": -0.011127975973472606,
+              "prefer/visual": -0.006443026116661107,
+              "prefer/writing": 0.006752027571201302,
+              "preserve": -0.00020127270392177602,
+              "repair": -0.0007470898794962208,
+              "works": -0.002693433410452569
+            },
+            "interval": [
+              -0.0036744666278205767,
+              0.00015238876073916385
+            ]
+          }
+        }
+      },
+      "exposures": "development. Reuse never constitutes independent qualification",
+      "id": "870390b1292741971eecd0138a4eb9c03d806a68ed5582912aec419449d6f8d0",
+      "incumbent": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+      "query": 2,
+      "seconds": 8.953,
+      "seed": 2204,
+      "separation": {
+        "judge": "ea0530ab7c6ab4ac5199b0da2f7a6d336b903c6dbd9f43190f1bff08ac736b31",
+        "judge_groups": 1950,
+        "judge_receipts": {
+          "arena": "4f613cdf982878c9298752cd4e161448f3fa6782236a022135d284081ff37781",
+          "behavior": "2e83557b9445af3eef3ac082736b8c09fc29c5406bf1e110df7ecbbe2bfd5b0f",
+          "code": "95dcffcdd262d02be6080bcf69c58793b984f46322f63ffa008639097e44ae28",
+          "investigate": "eaef53714f8856406782335a3d2213726943001b569ec05dad85b798f0e95e8b",
+          "locate": "d5b2981d5b7e02668b8897a60ea6400dbc2dd0b518b4cdf6243166551d1df722",
+          "visual": "d649e328124c1a7a1cb16e03fc25dafc9153e0ce64f2b249b3d4a69f4b9489b4",
+          "writing": "5cf4542c5dc6ff68f6ef1a80d251f306b7fe0c0bc144e14fa3c7e474ec7c76cf"
+        },
+        "overlap": 0,
+        "partition": "f8bd291773d637060746a450f4c170bc71b5689b27bf319438f550e5e8826b10",
+        "train": "8c1dabc09b6c3e20ebb7d85e10767ff22fa91834895d31fe1bb39c3947b6be32",
+        "train_groups": 6551,
+        "training_receipts": {
+          "arena": "e4bcdeaba06d33b8e8c7a85bf395638f7a5739e1d5033904cd1edc5f3cde6d84",
+          "behavior": "b75432337105ed0b459c2a8d1dd13a8b33cbbf029ec974ce365519a56a0f0d58",
+          "code": "c64698e0810b47cc0f9686492df861151858d42bc70b9414993f3a82581618fc",
+          "investigate": "4bb027549477ee2146cdafd3bd883e0fa6ffc3b2510bfc464e1a7af498427583",
+          "locate": "1f2128a9bf81a6c7dd337edc2efdbaf0781cbbd61e85e948dde72e24ac8fa868",
+          "visual": "85c096049db06ec967a45a8539ff677b278f3e6c60322e67594d8435135dca0c",
+          "writing": "6ef72d9c2677ed6f96b8e2d926946513a170dd6942f3a50f4db9ebbdd895bfdf"
+        }
+      },
+      "steps": 144,
+      "students": {
+        "random": {
+          "alternatives": 306751,
+          "architecture": "shared",
+          "batch": 48,
+          "checksum": "7d18e670da43ab3b735201c4c31326384cd93041b8836ab756fe04eba5da489e",
+          "decisions": 17991,
+          "families": {
+            "compose": 1801,
+            "investigate": 350,
+            "locate": 438,
+            "prefer": 10782,
+            "preserve": 2164,
+            "repair": 1801,
+            "works": 655
+          },
+          "first_loss": 0.8539601248502732,
+          "groups": 6551,
+          "last_loss": 0.8294310891628265,
+          "output_error": 1.9073486328125e-06,
+          "parameters": 20497,
+          "seed": 2204,
+          "steps": 144
+        },
+        "student": {
+          "alternatives": 306751,
+          "architecture": "shared",
+          "batch": 48,
+          "checksum": "5b2ace79710bdbd1a82dfc3c3f0fb7a4f03c508a6a662b510ed50d0b9ba823ce",
+          "decisions": 17991,
+          "families": {
+            "compose": 1801,
+            "investigate": 350,
+            "locate": 438,
+            "prefer": 10782,
+            "preserve": 2164,
+            "repair": 1801,
+            "works": 655
+          },
+          "first_loss": 1.066519203186035,
+          "groups": 6551,
+          "last_loss": 1.0062448465824128,
+          "output_error": 2.86102294921875e-06,
+          "parameters": 20497,
+          "seed": 2204,
+          "steps": 144
+        }
+      },
+      "teacher": [
+        {
+          "group": "18a8a614bf1a87e9d7e7fd5e164e2bdcc77ea77efafed1ebfe2733ea8255723e",
+          "question": "prefer",
+          "source": "88eefcfdabab333be7ce6222d06f50fa8b02df3ced9351077eeceff0e3cc4506",
+          "urgency": 3.0
+        },
+        {
+          "group": "55bb9f43b1ce5d0e853b2270c00ca13d65b8121ece6fafa6a7aea6e20c7975a9",
+          "question": "prefer",
+          "source": "edba0e79d28145dfd7eaa386c4d8fa3efea7bfc25378e4ea31f39ee0e168a0f8",
+          "urgency": 3.0
+        },
+        {
+          "group": "3c5254b979274c150aa2d04c25c01ebc475325b9b62b80b123bddec21b813e42",
+          "question": "prefer",
+          "source": "aa10961bb543f07d01d01f61e38c16d4b4cb8762de5af12da62f5d71d4a59552",
+          "urgency": 3.0
+        },
+        {
+          "group": "c21fa25a64344fa49e51027308d975c241ccc85a9bbf5e8e6e2a9918e9f48f1a",
+          "question": "prefer",
+          "source": "6ccde9e6a13df802f44e66cbe64eb549586afe9fae31675af2d5515e34d2466f",
+          "urgency": 3.0
+        },
+        {
+          "group": "212679e016ce7c3bf6e98dfcd62728ddb3e421aa10c24242862ffdca5f38ea1b",
+          "question": "prefer",
+          "source": "91ef95e9e97104e018cef779eba1bb047b2130a8a69e0441e68d8411c43fcfb4",
+          "urgency": 3.0
+        },
+        {
+          "group": "da5ff0f12f900fd9359d29013f2914566841949ff5bb76488b9e150be9a33d27",
+          "question": "prefer",
+          "source": "2090aeb7e9fd134a9b1a98e865449a5a9115349dc41da80069342cf7a306d3e1",
+          "urgency": 3.0
+        }
+      ],
+      "verdict": {
+        "automatic_release": false,
+        "decision": "keep incumbent",
+        "permission": null,
+        "reasons": [
+          "No clear gain over old",
+          "No clear gain over random",
+          "Higher error on investigate",
+          "Higher error on prefer/code",
+          "Higher error on prefer/visual",
+          "Higher error on repair"
+        ]
+      },
+      "weights": {
+        "old": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+        "random": "7d18e670da43ab3b735201c4c31326384cd93041b8836ab756fe04eba5da489e",
+        "student": "5b2ace79710bdbd1a82dfc3c3f0fb7a4f03c508a6a662b510ed50d0b9ba823ce"
+      }
+    },
+    {
+      "attention": null,
+      "evidence": {
+        "average": {
+          "old": 0.12769741737289814,
+          "random": 0.12595332887578148,
+          "student": 0.1273318100013995
+        },
+        "error": {
+          "old": {
+            "compose": 0.01578448482038594,
+            "investigate": 0.050660982277447274,
+            "locate": 0.019710480235517025,
+            "prefer/arena": 0.2436226860452921,
+            "prefer/code": 0.23886701464876356,
+            "prefer/visual": 0.2423991411486093,
+            "prefer/writing": 0.2363787251849507,
+            "preserve": 0.058057238525805056,
+            "repair": 0.006408069744951866,
+            "works": 0.16508535109725864
+          },
+          "random": {
+            "compose": 0.01610426305126205,
+            "investigate": 0.050388562220835605,
+            "locate": 0.01907378594790186,
+            "prefer/arena": 0.2367118558822534,
+            "prefer/code": 0.23833321394037,
+            "prefer/visual": 0.24182412268386946,
+            "prefer/writing": 0.23642486541770225,
+            "preserve": 0.05695364448988309,
+            "repair": 0.006493056583923286,
+            "works": 0.15722591853981405
+          },
+          "student": {
+            "compose": 0.016670302456901827,
+            "investigate": 0.050538935961705125,
+            "locate": 0.018323049481425966,
+            "prefer/arena": 0.2448705025972464,
+            "prefer/code": 0.23457403799487678,
+            "prefer/visual": 0.24338340501185335,
+            "prefer/writing": 0.24252910288267357,
+            "preserve": 0.057864698305882714,
+            "repair": 0.0069949148870592495,
+            "works": 0.15756915043436986
+          }
+        },
+        "groups": {
+          "compose": 27,
+          "investigate": 16,
+          "locate": 7,
+          "prefer/arena": 39,
+          "prefer/code": 139,
+          "prefer/visual": 255,
+          "prefer/writing": 1,
+          "preserve": 27,
+          "repair": 27,
+          "works": 19
+        },
+        "improvement": {
+          "old": {
+            "average": 0.0003656073714986539,
+            "by_question": {
+              "compose": -0.0008858176365158867,
+              "investigate": 0.00012204631574214901,
+              "locate": 0.0013874307540910585,
+              "prefer/arena": -0.0012478165519543183,
+              "prefer/code": 0.004292976653886785,
+              "prefer/visual": -0.0009842638632440877,
+              "prefer/writing": -0.006150377697722864,
+              "preserve": 0.0001925402199223384,
+              "repair": -0.0005868451421073847,
+              "works": 0.007516200662888749
+            },
+            "interval": [
+              -0.002141544065720567,
+              0.0033083871884278552
+            ]
+          },
+          "random": {
+            "average": -0.0013784811256179808,
+            "by_question": {
+              "compose": -0.0005660394056397762,
+              "investigate": -0.00015037374086952228,
+              "locate": 0.0007507364664758955,
+              "prefer/arena": -0.008158646714993013,
+              "prefer/code": 0.003759175945493242,
+              "prefer/visual": -0.0015592823279838937,
+              "prefer/writing": -0.006104237464971324,
+              "preserve": -0.000911053815999625,
+              "repair": -0.0005018583031359639,
+              "works": -0.00034323189455582795
+            },
+            "interval": [
+              -0.0032730459836867866,
+              0.00048770571464530485
+            ]
+          }
+        }
+      },
+      "exposures": "development. Reuse never constitutes independent qualification",
+      "id": "49f775517e27f4619c64bbd0a8320ea7ef9bc7fb6b6e810dcfbfb913b6317571",
+      "incumbent": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+      "query": 3,
+      "seconds": 10.687,
+      "seed": 2205,
+      "separation": {
+        "judge": "ea0530ab7c6ab4ac5199b0da2f7a6d336b903c6dbd9f43190f1bff08ac736b31",
+        "judge_groups": 1950,
+        "judge_receipts": {
+          "arena": "4f613cdf982878c9298752cd4e161448f3fa6782236a022135d284081ff37781",
+          "behavior": "2e83557b9445af3eef3ac082736b8c09fc29c5406bf1e110df7ecbbe2bfd5b0f",
+          "code": "95dcffcdd262d02be6080bcf69c58793b984f46322f63ffa008639097e44ae28",
+          "investigate": "eaef53714f8856406782335a3d2213726943001b569ec05dad85b798f0e95e8b",
+          "locate": "d5b2981d5b7e02668b8897a60ea6400dbc2dd0b518b4cdf6243166551d1df722",
+          "visual": "d649e328124c1a7a1cb16e03fc25dafc9153e0ce64f2b249b3d4a69f4b9489b4",
+          "writing": "5cf4542c5dc6ff68f6ef1a80d251f306b7fe0c0bc144e14fa3c7e474ec7c76cf"
+        },
+        "overlap": 0,
+        "partition": "f8bd291773d637060746a450f4c170bc71b5689b27bf319438f550e5e8826b10",
+        "train": "8c1dabc09b6c3e20ebb7d85e10767ff22fa91834895d31fe1bb39c3947b6be32",
+        "train_groups": 6551,
+        "training_receipts": {
+          "arena": "e4bcdeaba06d33b8e8c7a85bf395638f7a5739e1d5033904cd1edc5f3cde6d84",
+          "behavior": "b75432337105ed0b459c2a8d1dd13a8b33cbbf029ec974ce365519a56a0f0d58",
+          "code": "c64698e0810b47cc0f9686492df861151858d42bc70b9414993f3a82581618fc",
+          "investigate": "4bb027549477ee2146cdafd3bd883e0fa6ffc3b2510bfc464e1a7af498427583",
+          "locate": "1f2128a9bf81a6c7dd337edc2efdbaf0781cbbd61e85e948dde72e24ac8fa868",
+          "visual": "85c096049db06ec967a45a8539ff677b278f3e6c60322e67594d8435135dca0c",
+          "writing": "6ef72d9c2677ed6f96b8e2d926946513a170dd6942f3a50f4db9ebbdd895bfdf"
+        }
+      },
+      "steps": 144,
+      "students": {
+        "random": {
+          "alternatives": 306751,
+          "architecture": "shared",
+          "batch": 48,
+          "checksum": "643c42073c4745377ce9a3365dfbf6ac7fdb52c3cba154d3216d8b21b75f9c21",
+          "decisions": 17991,
+          "families": {
+            "compose": 1801,
+            "investigate": 350,
+            "locate": 438,
+            "prefer": 10782,
+            "preserve": 2164,
+            "repair": 1801,
+            "works": 655
+          },
+          "first_loss": 0.8519851246476173,
+          "groups": 6551,
+          "last_loss": 0.8652781116962432,
+          "output_error": 3.814697265625e-06,
+          "parameters": 20497,
+          "seed": 2205,
+          "steps": 144
+        },
+        "student": {
+          "alternatives": 306751,
+          "architecture": "shared",
+          "batch": 48,
+          "checksum": "d2f94dbadbaa159cfbfb32b79558042d9b91038197860bb463eb2b1530f7c1a4",
+          "decisions": 17991,
+          "families": {
+            "compose": 1801,
+            "investigate": 350,
+            "locate": 438,
+            "prefer": 10782,
+            "preserve": 2164,
+            "repair": 1801,
+            "works": 655
+          },
+          "first_loss": 1.0465800845623017,
+          "groups": 6551,
+          "last_loss": 1.0739339977502822,
+          "output_error": 2.86102294921875e-06,
+          "parameters": 20497,
+          "seed": 2205,
+          "steps": 144
+        }
+      },
+      "teacher": [
+        {
+          "group": "18a8a614bf1a87e9d7e7fd5e164e2bdcc77ea77efafed1ebfe2733ea8255723e",
+          "question": "prefer",
+          "source": "88eefcfdabab333be7ce6222d06f50fa8b02df3ced9351077eeceff0e3cc4506",
+          "urgency": 3.0
+        },
+        {
+          "group": "55bb9f43b1ce5d0e853b2270c00ca13d65b8121ece6fafa6a7aea6e20c7975a9",
+          "question": "prefer",
+          "source": "edba0e79d28145dfd7eaa386c4d8fa3efea7bfc25378e4ea31f39ee0e168a0f8",
+          "urgency": 3.0
+        },
+        {
+          "group": "3c5254b979274c150aa2d04c25c01ebc475325b9b62b80b123bddec21b813e42",
+          "question": "prefer",
+          "source": "aa10961bb543f07d01d01f61e38c16d4b4cb8762de5af12da62f5d71d4a59552",
+          "urgency": 3.0
+        },
+        {
+          "group": "c21fa25a64344fa49e51027308d975c241ccc85a9bbf5e8e6e2a9918e9f48f1a",
+          "question": "prefer",
+          "source": "6ccde9e6a13df802f44e66cbe64eb549586afe9fae31675af2d5515e34d2466f",
+          "urgency": 3.0
+        },
+        {
+          "group": "212679e016ce7c3bf6e98dfcd62728ddb3e421aa10c24242862ffdca5f38ea1b",
+          "question": "prefer",
+          "source": "91ef95e9e97104e018cef779eba1bb047b2130a8a69e0441e68d8411c43fcfb4",
+          "urgency": 3.0
+        },
+        {
+          "group": "da5ff0f12f900fd9359d29013f2914566841949ff5bb76488b9e150be9a33d27",
+          "question": "prefer",
+          "source": "2090aeb7e9fd134a9b1a98e865449a5a9115349dc41da80069342cf7a306d3e1",
+          "urgency": 3.0
+        }
+      ],
+      "verdict": {
+        "automatic_release": false,
+        "decision": "keep incumbent",
+        "permission": null,
+        "reasons": [
+          "No clear gain over old",
+          "No clear gain over random",
+          "Higher error on compose",
+          "Higher error on prefer/arena",
+          "Higher error on prefer/visual",
+          "Higher error on prefer/writing",
+          "Higher error on repair"
+        ]
+      },
+      "weights": {
+        "old": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+        "random": "643c42073c4745377ce9a3365dfbf6ac7fdb52c3cba154d3216d8b21b75f9c21",
+        "student": "d2f94dbadbaa159cfbfb32b79558042d9b91038197860bb463eb2b1530f7c1a4"
+      }
+    }
+  ],
+  "files": {
+    "initial": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256"
+  },
+  "lock": "d9c939e658121be5ce9a0f114a366b69375f18a49c1a57ad6bdc10ded4d9e6d5",
+  "origin": "improvement.py",
+  "script": "2bdb5dafe4edeb488c0820359019dedfc6dd4c676e177fe6c783f8d13abeadf7"
+}

@@ -1,0 +1,91 @@
+{
+ "library": "color-diff",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "valid rgb",
+  "valid Lab",
+  "valid"
+ ],
+ "facts": [
+  {
+   "id": "cd.metric",
+   "function": "diff",
+   "fact": "diff(x,x)=0; diff>=0; symmetric; finite",
+   "source": "README (CIEDE2000) + metric law",
+   "confidence": "high",
+   "domain": "valid rgb",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cd.sharma",
+   "function": "diff",
+   "fact": "CIEDE2000 test data of Sharma et al. 2005 (pairs 1,2,3,4,18?,25) within 1e-4",
+   "source": "published reference dataset (CIEDE2000 spec)",
+   "confidence": "high",
+   "domain": "valid Lab",
+   "trials": 12,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cd.known",
+   "function": "rgb_to_lab",
+   "fact": "rgb_to_lab(white)=L100 a0 b0; black=0; red ~ (53.24,80.09,67.20)",
+   "source": "sRGB D65 standard values",
+   "confidence": "high",
+   "domain": "valid rgb",
+   "trials": 5,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cd.hue_edge",
+   "function": "diff",
+   "fact": "diff finite for achromatic / near-gray pairs (hue undefined case)",
+   "source": "law: no NaN on valid numbers",
+   "confidence": "high",
+   "domain": "valid Lab",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cd.closest",
+   "function": "closest",
+   "fact": "closest(target,palette) is a palette member with minimal diff; matches brute force",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid rgb",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cd.palette",
+   "function": "closest/furthest/map_palette",
+   "fact": "furthest is a palette member with maximal diff; map_palette maps each colour to a palette colour",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid rgb",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cd.alpha",
+   "function": "rgbaToLab",
+   "fact": "rgba_to_lab with alpha 255 equals rgb_to_lab; alpha 0 blends to background (white by default per README?)",
+   "source": "README",
+   "confidence": "low",
+   "domain": "valid",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [],
+ "own_tests": null
+}

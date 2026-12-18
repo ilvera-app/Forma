@@ -1,0 +1,3 @@
+# Supplementary comparison after original scoring
+
+Keep the original report unchanged. Add uniqueness to the strongest simple check. On 24 new pairs of numeric IDs usable as both actors and objects, insert only a wrong row with swapped roles and then a genuine row. Separately swap payload and comment with the same actor and object. Every expected value occurs on the wrong record. Run both methods on these 96 probes. Independently require positive native API witnesses for the right target and exact field, and absence for the swapped case. Count per-role errors. Check whether supplying an unrelated sixth control or never varying a control invalidates discovery. No tuning. Data is deliberately adversarial, not estimates of prevalence.

@@ -1,0 +1,15 @@
+# Does disagreement find a better second option?
+
+[Earlier question](perspectives.md) · [Direct rating experiments](perspectives-results.md) · [Optimal recommendation sets](https://proceedings.neurips.cc/paper/2010/hash/550a141f12de6341fba65b0ad0433500-Abstract.html) · [Limits of novelty metrics](https://aclanthology.org/2026.eacl-long.297/)
+
+An engineer with a vague brief can preserve a strong default and consider another direction. For a first choice $a$ and second choice $b$ with predicted utility $u_k$ under perspective $k$, the expected gain when a person can choose is
+
+$$G(b\mid a)=\sum_k w_k \max(0,u_k(b)-u_k(a)).$$
+
+This is zero for a duplicate and can be positive for a polarizing second option even when its mean is lower. The default maximizes expected utility. Keep it fixed. Maximize the improvement for the second. Compare the next highest mean, the most distant option in measured content, a uniformly random alternative, and the same computation using the unconditioned starting distribution. Include a variant that selects the two initial options together, without guaranteeing the default. Compare that variant separately. Verify the pair optimizer against exact enumeration on small inputs.
+
+**Tests planned before computing these scores.** Reuse the frozen fifty directions on the two cross-fitted websites and within-language readability studies, subject to the same support and grouping. Use the actual set of held items each person happened to rate. Never read those responses to select. Drop slates with fewer than four distinct families. Choose one item per family, deterministically, before reading any rating. Measure whether the set of two includes a maximum rated option, the best available human score, the cost of the second option alone and the distance between the choices. Report true ties. An existing set of unrelated items tests the mathematics of preference coverage. They are not possible implementations of one request.
+
+**Same-brief test.** Fit a fresh fifty-view estimator on the old website rating observations from training people only. Freeze before testing. Transfer to the four designs for each of the 150 preference rankings on the fifteen already exposed TASTE groups. Use DINO observations alone. No TASTE preference labels for fitting. Compare with the preexisting personal, population and popularity rankings as additional controls. Reverse every slate. Hold raw preference scores separate from the planning algorithm. This is a new selection experiment on previously opened judgments. It does not introduce new independent evidence for qualification.
+
+Resample by person or by brief group. Primary measure is the inclusion of a top-rated choice versus two highest means at equal cost. Report any gain in predicted or measured variety along with any loss. Require positive lower 95% bound for a benefit and do not infer originality, craft or creation from distance. “Best of two” describes access to a preferred option under a rational human selection assumption. Also keep the expected utility of each proposal alone. Count every decision made before the grader sees its response.

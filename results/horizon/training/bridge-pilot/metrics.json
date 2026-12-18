@@ -1,0 +1,146 @@
+{
+  "best": 0.6915386915206909,
+  "best_file": "checkpoint-00004126.npz",
+  "best_step": 4126,
+  "exposures": {
+    "behaviors": 120064,
+    "grounded": 41088,
+    "pairs": 426752,
+    "paths": 98560,
+    "proposals": 120064,
+    "sites": 328704
+  },
+  "records": [
+    {
+      "exposures": {
+        "behaviors": 0,
+        "grounded": 0,
+        "pairs": 0,
+        "paths": 0,
+        "proposals": 0,
+        "sites": 0
+      },
+      "file": "checkpoint-00000000.npz",
+      "metrics": {
+        "candidate_acc": 0.5602087378501892,
+        "candidate_brier": 0.24785856902599335,
+        "path_5": 0.0364583320915699,
+        "score": 0.20311092890799046,
+        "search_1": 0.0358072929084301,
+        "search_10": 0.1184895858168602,
+        "site_1": 0.080078125,
+        "site_4": 0.29150390625
+      },
+      "phase": "initial",
+      "seconds": 0,
+      "sha": "fa1fbbe619cc21d25552b71e2d434751ea29a8ab21f67ad350cb54e8d202396f",
+      "step": 0,
+      "utc": "2026-12-16T00:01:19+00:00"
+    },
+    {
+      "exposures": {
+        "behaviors": 6912,
+        "grounded": 6912,
+        "pairs": 140032,
+        "paths": 11264,
+        "proposals": 6912,
+        "sites": 76800
+      },
+      "file": "checkpoint-00000972.npz",
+      "metrics": {
+        "candidate_acc": 0.7737768888473511,
+        "candidate_brier": 0.16220764815807343,
+        "path_5": 0.2526041567325592,
+        "score": 0.6409699629247188,
+        "search_1": 0.3736979067325592,
+        "search_10": 0.6686198115348816,
+        "site_1": 0.6630859375,
+        "site_4": 0.922119140625
+      },
+      "phase": "alignment",
+      "seconds": 30.011,
+      "sha": "0058c1a9123b3d2fbaa705f64de90060e976a87511fcf28f3583f529b4d8254f",
+      "step": 972,
+      "utc": "2026-12-16T00:01:49+00:00"
+    },
+    {
+      "exposures": {
+        "behaviors": 29440,
+        "grounded": 17792,
+        "pairs": 251648,
+        "paths": 38912,
+        "proposals": 29440,
+        "sites": 156416
+      },
+      "file": "checkpoint-00002000.npz",
+      "metrics": {
+        "candidate_acc": 0.7946510314941406,
+        "candidate_brier": 0.14663802087306976,
+        "path_5": 0.3190104067325592,
+        "score": 0.6712977485358715,
+        "search_1": 0.4055989682674408,
+        "search_10": 0.7024739384651184,
+        "site_1": 0.689208984375,
+        "site_4": 0.937255859375
+      },
+      "phase": "joint",
+      "seconds": 60.371,
+      "sha": "d944b3a7b26c9df1354e540907550e4b96d71c236e71ce8f293e065cbcc151a7",
+      "step": 2000,
+      "utc": "2026-12-16T00:02:20+00:00"
+    },
+    {
+      "exposures": {
+        "behaviors": 69632,
+        "grounded": 30976,
+        "pairs": 344320,
+        "paths": 71168,
+        "proposals": 69632,
+        "sites": 244224
+      },
+      "file": "checkpoint-00003091.npz",
+      "metrics": {
+        "candidate_acc": 0.8041748404502869,
+        "candidate_brier": 0.14155079424381256,
+        "path_5": 0.3268229067325592,
+        "score": 0.6827444238960743,
+        "search_1": 0.4361979067325592,
+        "search_10": 0.7180989384651184,
+        "site_1": 0.695068359375,
+        "site_4": 0.941162109375
+      },
+      "phase": "counterexamples",
+      "seconds": 90.742,
+      "sha": "4fa53fb40ace277dd0fb6a7ae1b9b9fe5b7891ecbbac237d9975c1a2f54f7295",
+      "step": 3091,
+      "utc": "2026-12-16T00:02:50+00:00"
+    },
+    {
+      "exposures": {
+        "behaviors": 120064,
+        "grounded": 41088,
+        "pairs": 426752,
+        "paths": 98560,
+        "proposals": 120064,
+        "sites": 328704
+      },
+      "file": "checkpoint-00004126.npz",
+      "metrics": {
+        "candidate_acc": 0.8030006289482117,
+        "candidate_brier": 0.13954675197601318,
+        "path_5": 0.35546875,
+        "score": 0.6915386915206909,
+        "search_1": 0.4427083432674408,
+        "search_10": 0.7265625,
+        "site_1": 0.703125,
+        "site_4": 0.94580078125
+      },
+      "phase": "final",
+      "seconds": 120.017,
+      "sha": "6577b8c77e7a4b0bab9b3caeb66c58fe68db70a3fe479919b0a334a79cf328de",
+      "step": 4126,
+      "utc": "2026-12-16T00:03:19+00:00"
+    }
+  ],
+  "training_start": "2026-12-16T00:01:19+00:00"
+}

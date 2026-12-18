@@ -1,0 +1,2214 @@
+{
+ "funcs": {
+  "0": {
+   "lib": "word-wrap",
+   "name": "trimEnd",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "solver: timeout"
+  },
+  "1": {
+   "lib": "word-wrap",
+   "name": "trimTabAndSpaces",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method split"
+  },
+  "2": {
+   "lib": "word-wrap",
+   "name": "identity",
+   "A": "ok",
+   "simp": "identical",
+   "why": "simplifier made no change"
+  },
+  "3": {
+   "lib": "word-wrap",
+   "name": "module.exports",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "function value identity"
+  },
+  "4": {
+   "lib": "compare-versions",
+   "name": "validateAndParse",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "regex value"
+  },
+  "5": {
+   "lib": "compare-versions",
+   "name": "isWildcard",
+   "A": "ok",
+   "simp": "identical",
+   "why": "simplifier made no change"
+  },
+  "6": {
+   "lib": "compare-versions",
+   "name": "tryParse",
+   "A": "ok",
+   "simp": "identical",
+   "why": "simplifier made no change"
+  },
+  "7": {
+   "lib": "compare-versions",
+   "name": "forceType",
+   "A": "ok",
+   "simp": "identical",
+   "why": "simplifier made no change"
+  },
+  "8": {
+   "lib": "compare-versions",
+   "name": "compareStrings",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "destructuring"
+  },
+  "9": {
+   "lib": "compare-versions",
+   "name": "compareSegments",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "destructuring"
+  },
+  "10": {
+   "lib": "compare-versions",
+   "name": "compare",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "Object.keys"
+  },
+  "11": {
+   "lib": "compare-versions",
+   "name": "assertValidOperator",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "Object.keys"
+  },
+  "12": {
+   "lib": "compare-versions",
+   "name": "validate",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable semver"
+  },
+  "13": {
+   "lib": "compare-versions",
+   "name": "validateStrict",
+   "A": "ok",
+   "simp": "identical",
+   "why": "simplifier made no change"
+  },
+  "14": {
+   "lib": "compare-versions",
+   "name": "satisfies",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "regex value"
+  },
+  "15": {
+   "lib": "content-type",
+   "name": "isTypeValid",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "param default throws"
+  },
+  "16": {
+   "lib": "content-type",
+   "name": "isTokenValid",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "param default throws"
+  },
+  "17": {
+   "lib": "content-type",
+   "name": "isTokenCode",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Uint8Array"
+  },
+  "18": {
+   "lib": "content-type",
+   "name": "parameterValue",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Uint8Array"
+  },
+  "19": {
+   "lib": "content-type",
+   "name": "format",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "destructuring"
+  },
+  "20": {
+   "lib": "content-type",
+   "name": "parse",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Uint8Array"
+  },
+  "21": {
+   "lib": "content-type",
+   "name": "parseParameters",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new NullObject"
+  },
+  "22": {
+   "lib": "content-type",
+   "name": "unescapeQuotedPairs",
+   "A": "ok",
+   "simp": "identical",
+   "why": "simplifier made no change"
+  },
+  "23": {
+   "lib": "range-parser",
+   "name": "format",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "destructuring"
+  },
+  "24": {
+   "lib": "range-parser",
+   "name": "parse",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "time limit"
+  },
+  "25": {
+   "lib": "range-parser",
+   "name": "parsePos",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "solver: timeout"
+  },
+  "26": {
+   "lib": "range-parser",
+   "name": "combineRanges",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "closure value"
+  },
+  "27": {
+   "lib": "parse-link-header",
+   "name": "hasRel",
+   "A": "ok",
+   "simp": "identical",
+   "why": "simplifier made no change"
+  },
+  "28": {
+   "lib": "parse-link-header",
+   "name": "intoRels",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "local function declaration"
+  },
+  "29": {
+   "lib": "parse-link-header",
+   "name": "createObjects",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "regex value"
+  },
+  "30": {
+   "lib": "parse-link-header",
+   "name": "parseLink",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "regex value"
+  },
+  "31": {
+   "lib": "parse-link-header",
+   "name": "checkHeader",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "module const is not simple: PARSE_LINK_HEADER_MAXLEN"
+  },
+  "32": {
+   "lib": "parse-link-header",
+   "name": "module.exports",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "module const is not simple: PARSE_LINK_HEADER_MAXLEN"
+  },
+  "33": {
+   "lib": "querystringify",
+   "name": "decode",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "call of free function decodeURIComponent"
+  },
+  "34": {
+   "lib": "querystringify",
+   "name": "encode",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "call of free function encodeURIComponent"
+  },
+  "35": {
+   "lib": "querystringify",
+   "name": "querystring",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "regex value"
+  },
+  "36": {
+   "lib": "querystringify",
+   "name": "querystringify",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "for-in"
+  },
+  "37": {
+   "lib": "tinyduration",
+   "name": "r",
+   "A": "ok",
+   "simp": "identical",
+   "why": "simplifier made no change"
+  },
+  "38": {
+   "lib": "tinyduration",
+   "name": "parseNum",
+   "A": "ok",
+   "simp": "proven",
+   "why": ""
+  },
+  "39": {
+   "lib": "tinyduration",
+   "name": "parse",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new RegExp"
+  },
+  "40": {
+   "lib": "tinyduration",
+   "name": "s",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method toFixed"
+  },
+  "41": {
+   "lib": "tinyduration",
+   "name": "serialize",
+   "A": "ok",
+   "simp": "proven",
+   "why": ""
+  },
+  "42": {
+   "lib": "fast-diff",
+   "name": "diff_main",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "time limit"
+  },
+  "43": {
+   "lib": "fast-diff",
+   "name": "diff_compute_",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "local function declaration"
+  },
+  "44": {
+   "lib": "fast-diff",
+   "name": "diff_bisect_",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Array"
+  },
+  "45": {
+   "lib": "fast-diff",
+   "name": "diff_bisectSplit_",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "time limit"
+  },
+  "46": {
+   "lib": "fast-diff",
+   "name": "diff_commonPrefix",
+   "A": "ok",
+   "simp": "identical",
+   "why": "simplifier made no change"
+  },
+  "47": {
+   "lib": "fast-diff",
+   "name": "diff_commonOverlap_",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "48": {
+   "lib": "fast-diff",
+   "name": "diff_commonSuffix",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "time limit"
+  },
+  "49": {
+   "lib": "fast-diff",
+   "name": "diff_halfMatch_",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "local function declaration"
+  },
+  "50": {
+   "lib": "fast-diff",
+   "name": "diff_cleanupSemantic",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method splice"
+  },
+  "51": {
+   "lib": "fast-diff",
+   "name": "diff_cleanupSemanticLossless",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "local function declaration"
+  },
+  "52": {
+   "lib": "fast-diff",
+   "name": "diff_cleanupMerge",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method push"
+  },
+  "53": {
+   "lib": "fast-diff",
+   "name": "is_surrogate_pair_start",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "54": {
+   "lib": "fast-diff",
+   "name": "is_surrogate_pair_end",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "55": {
+   "lib": "fast-diff",
+   "name": "starts_with_pair_end",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "56": {
+   "lib": "fast-diff",
+   "name": "ends_with_pair_start",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "57": {
+   "lib": "fast-diff",
+   "name": "remove_empty_tuples",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "58": {
+   "lib": "fast-diff",
+   "name": "make_edit_splice",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "59": {
+   "lib": "fast-diff",
+   "name": "find_cursor_edit_diff",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "time limit"
+  },
+  "60": {
+   "lib": "fast-diff",
+   "name": "diff",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "time limit"
+  },
+  "61": {
+   "lib": "minimist",
+   "name": "hasKey",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "closure value"
+  },
+  "62": {
+   "lib": "minimist",
+   "name": "isNumber",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "63": {
+   "lib": "minimist",
+   "name": "isConstructorOrProto",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string with dynamic key"
+  },
+  "64": {
+   "lib": "minimist",
+   "name": "module.exports",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable Boolean"
+  },
+  "65": {
+   "lib": "strip-json-comments",
+   "name": "stripWithoutWhitespace",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "66": {
+   "lib": "strip-json-comments",
+   "name": "stripWithWhitespace",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "regex value"
+  },
+  "67": {
+   "lib": "strip-json-comments",
+   "name": "isEscaped",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "68": {
+   "lib": "strip-json-comments",
+   "name": "stripJsonComments",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "param pattern"
+  },
+  "69": {
+   "lib": "shell-quote",
+   "name": "matchAll",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method exec"
+  },
+  "70": {
+   "lib": "shell-quote",
+   "name": "getVar",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "call of local value env"
+  },
+  "71": {
+   "lib": "shell-quote",
+   "name": "expandAnsiCEscape",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable String"
+  },
+  "72": {
+   "lib": "shell-quote",
+   "name": "expandAnsiC",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "regex value"
+  },
+  "73": {
+   "lib": "shell-quote",
+   "name": "closesAnsiC",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new RegExp"
+  },
+  "74": {
+   "lib": "shell-quote",
+   "name": "parseInternal",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new RegExp"
+  },
+  "75": {
+   "lib": "shell-quote",
+   "name": "module.exports",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new RegExp"
+  },
+  "76": {
+   "lib": "shell-quote",
+   "name": "module.exports",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "closure value"
+  },
+  "77": {
+   "lib": "jsesc",
+   "name": "forOwn",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "for-in"
+  },
+  "78": {
+   "lib": "jsesc",
+   "name": "extend",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "closure value"
+  },
+  "79": {
+   "lib": "jsesc",
+   "name": "forEach",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "call of local value callback"
+  },
+  "80": {
+   "lib": "jsesc",
+   "name": "fourHexEscape",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "81": {
+   "lib": "jsesc",
+   "name": "hexadecimal",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method toString"
+  },
+  "82": {
+   "lib": "jsesc",
+   "name": "isBuffer",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "typeof free var"
+  },
+  "83": {
+   "lib": "jsesc",
+   "name": "isObject",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "inherited member toString"
+  },
+  "84": {
+   "lib": "jsesc",
+   "name": "isString",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "inherited member toString"
+  },
+  "85": {
+   "lib": "jsesc",
+   "name": "isNumber",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "inherited member toString"
+  },
+  "86": {
+   "lib": "jsesc",
+   "name": "isBigInt",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "87": {
+   "lib": "jsesc",
+   "name": "isFunction",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "88": {
+   "lib": "jsesc",
+   "name": "isMap",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "inherited member toString"
+  },
+  "89": {
+   "lib": "jsesc",
+   "name": "isSet",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "inherited member toString"
+  },
+  "90": {
+   "lib": "jsesc",
+   "name": "jsesc",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "closure value"
+  },
+  "91": {
+   "lib": "color-diff",
+   "name": "ciede2000",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "bin in"
+  },
+  "92": {
+   "lib": "color-diff",
+   "name": "degrees",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "93": {
+   "lib": "color-diff",
+   "name": "radians",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "94": {
+   "lib": "color-diff",
+   "name": "hpF",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "95": {
+   "lib": "color-diff",
+   "name": "dhpF",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "96": {
+   "lib": "color-diff",
+   "name": "aHpF",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "97": {
+   "lib": "color-diff",
+   "name": "rgbaToLab",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "bin in"
+  },
+  "98": {
+   "lib": "color-diff",
+   "name": "rgbToXyz",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "99": {
+   "lib": "color-diff",
+   "name": "xyzToLab",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "100": {
+   "lib": "color-diff",
+   "name": "normalize",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "bin in"
+  },
+  "101": {
+   "lib": "markdown-table",
+   "name": "defaultStringLength",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "102": {
+   "lib": "markdown-table",
+   "name": "markdownTable",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "function value defaultStringLength"
+  },
+  "103": {
+   "lib": "markdown-table",
+   "name": "serialize",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "104": {
+   "lib": "markdown-table",
+   "name": "toAlignment",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method codePointAt"
+  },
+  "105": {
+   "lib": "jsonpointer",
+   "name": "escapeReplacer",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "106": {
+   "lib": "jsonpointer",
+   "name": "untilde",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "regex value"
+  },
+  "107": {
+   "lib": "jsonpointer",
+   "name": "setter",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "regex value"
+  },
+  "108": {
+   "lib": "jsonpointer",
+   "name": "compilePointer",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method split"
+  },
+  "109": {
+   "lib": "jsonpointer",
+   "name": "get",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method split"
+  },
+  "110": {
+   "lib": "jsonpointer",
+   "name": "set",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method split"
+  },
+  "111": {
+   "lib": "jsonpointer",
+   "name": "compile",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method split"
+  },
+  "112": {
+   "lib": "ngeohash",
+   "name": "encode",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method split"
+  },
+  "113": {
+   "lib": "ngeohash",
+   "name": "encode_int",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "114": {
+   "lib": "ngeohash",
+   "name": "decode_bbox",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "object with dynamic key"
+  },
+  "115": {
+   "lib": "ngeohash",
+   "name": "decode_bbox_int",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "116": {
+   "lib": "ngeohash",
+   "name": "get_bit",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "117": {
+   "lib": "ngeohash",
+   "name": "decode",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "object with dynamic key"
+  },
+  "118": {
+   "lib": "ngeohash",
+   "name": "decode_int",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "119": {
+   "lib": "ngeohash",
+   "name": "neighbor",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "object with dynamic key"
+  },
+  "120": {
+   "lib": "ngeohash",
+   "name": "neighbor_int",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "121": {
+   "lib": "ngeohash",
+   "name": "neighbors",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "object with dynamic key"
+  },
+  "122": {
+   "lib": "ngeohash",
+   "name": "neighbors_int",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "call of free function encodeNeighbor_int"
+  },
+  "123": {
+   "lib": "ngeohash",
+   "name": "bboxes",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string method split"
+  },
+  "124": {
+   "lib": "ngeohash",
+   "name": "bboxes_int",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "time limit"
+  },
+  "125": {
+   "lib": "ngeohash",
+   "name": "ensure_valid_lon",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "126": {
+   "lib": "ngeohash",
+   "name": "ensure_valid_lat",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "127": {
+   "lib": "suncalc",
+   "name": "fromJulian",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Date"
+  },
+  "128": {
+   "lib": "suncalc",
+   "name": "toDays",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "129": {
+   "lib": "suncalc",
+   "name": "deltaT",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "130": {
+   "lib": "suncalc",
+   "name": "toDaysTT",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "131": {
+   "lib": "suncalc",
+   "name": "azimuth",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "132": {
+   "lib": "suncalc",
+   "name": "altitude",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "133": {
+   "lib": "suncalc",
+   "name": "siderealTime",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "134": {
+   "lib": "suncalc",
+   "name": "astroRefraction",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "135": {
+   "lib": "suncalc",
+   "name": "sunCoords",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "136": {
+   "lib": "suncalc",
+   "name": "getPosition",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "137": {
+   "lib": "suncalc",
+   "name": "addTime",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "138": {
+   "lib": "suncalc",
+   "name": "observerAngle",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "139": {
+   "lib": "suncalc",
+   "name": "wrapPi",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "140": {
+   "lib": "suncalc",
+   "name": "solarTransit",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable PI"
+  },
+  "141": {
+   "lib": "suncalc",
+   "name": "getSetJ",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "call of free function sin"
+  },
+  "142": {
+   "lib": "suncalc",
+   "name": "civilMidnight",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "call of free function floor"
+  },
+  "143": {
+   "lib": "suncalc",
+   "name": "solarDayTransit",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "call of free function floor"
+  },
+  "144": {
+   "lib": "suncalc",
+   "name": "getTimes",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable PI"
+  },
+  "145": {
+   "lib": "suncalc",
+   "name": "nutationObliquity",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable PI"
+  },
+  "146": {
+   "lib": "suncalc",
+   "name": "moonCoords",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable PI"
+  },
+  "147": {
+   "lib": "suncalc",
+   "name": "getMoonPosition",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable PI"
+  },
+  "148": {
+   "lib": "suncalc",
+   "name": "getMoonIllumination",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Date"
+  },
+  "149": {
+   "lib": "suncalc",
+   "name": "hoursLater",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Date"
+  },
+  "150": {
+   "lib": "suncalc",
+   "name": "moonHeight",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable PI"
+  },
+  "151": {
+   "lib": "suncalc",
+   "name": "refineMoonCross",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Date"
+  },
+  "152": {
+   "lib": "suncalc",
+   "name": "moonHourAngle",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable PI"
+  },
+  "153": {
+   "lib": "suncalc",
+   "name": "moonTransit",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable PI"
+  },
+  "154": {
+   "lib": "suncalc",
+   "name": "getMoonTimes",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable PI"
+  },
+  "155": {
+   "lib": "leb128",
+   "name": "read",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Bn"
+  },
+  "156": {
+   "lib": "leb128",
+   "name": "readBn",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Bn"
+  },
+  "157": {
+   "lib": "leb128",
+   "name": "write",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Bn"
+  },
+  "158": {
+   "lib": "leb128",
+   "name": "encode",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Pipe"
+  },
+  "159": {
+   "lib": "leb128",
+   "name": "decode",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Pipe"
+  },
+  "160": {
+   "lib": "leb128",
+   "name": "read",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Bn"
+  },
+  "161": {
+   "lib": "leb128",
+   "name": "readBn",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Bn"
+  },
+  "162": {
+   "lib": "leb128",
+   "name": "write",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Bn"
+  },
+  "163": {
+   "lib": "leb128",
+   "name": "encode",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Pipe"
+  },
+  "164": {
+   "lib": "leb128",
+   "name": "decode",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "new Pipe"
+  },
+  "165": {
+   "lib": "kind-of",
+   "name": "ctorName",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string member constructor"
+  },
+  "166": {
+   "lib": "kind-of",
+   "name": "isArray",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "free variable Array"
+  },
+  "167": {
+   "lib": "kind-of",
+   "name": "isError",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "bin instanceof"
+  },
+  "168": {
+   "lib": "kind-of",
+   "name": "isDate",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "bin instanceof"
+  },
+  "169": {
+   "lib": "kind-of",
+   "name": "isRegexp",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "bin instanceof"
+  },
+  "170": {
+   "lib": "kind-of",
+   "name": "isGeneratorFn",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string member constructor"
+  },
+  "171": {
+   "lib": "kind-of",
+   "name": "isGeneratorObj",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "172": {
+   "lib": "kind-of",
+   "name": "isArguments",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "error member message"
+  },
+  "173": {
+   "lib": "kind-of",
+   "name": "isBuffer",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "string member constructor"
+  },
+  "174": {
+   "lib": "kind-of",
+   "name": "module.exports",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "175": {
+   "lib": "percentile",
+   "name": "lessThanZeroError",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "176": {
+   "lib": "percentile",
+   "name": "greaterThanHundredError",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "177": {
+   "lib": "percentile",
+   "name": "nanError",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "178": {
+   "lib": "percentile",
+   "name": "validateInput",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "closure value"
+  },
+  "179": {
+   "lib": "percentile",
+   "name": "getPsValue",
+   "A": "ok",
+   "simp": "unknown",
+   "why": "A runs symbolically; variants not run in the time budget"
+  },
+  "180": {
+   "lib": "percentile",
+   "name": "percentile",
+   "A": "unsupported",
+   "simp": "unknown",
+   "why": "closure value"
+  }
+ },
+ "control": {
+  "mut:total": 32,
+  "mut:not-tested": 8,
+  "mut:truth-different": 21,
+  "mut:refuted": 13,
+  "mut:no-difference-found": 3,
+  "mut:no-diff:UNKNOWN": 2,
+  "mut:FALSE-PROOF": 7,
+  "mut:no-diff:PROVEN": 1,
+  "mut:missed-unknown": 1,
+  "unsafe:total": 10,
+  "unsafe:not-tested": 6,
+  "unsafe:no-difference-found": 4,
+  "unsafe:no-diff:PROVEN": 3,
+  "unsafe:no-diff:BOUNDED": 1
+ },
+ "rust": {
+  "5": {
+   "i": 5,
+   "lib": "compare-versions",
+   "name": "isWildcard",
+   "params": [
+    "S"
+   ],
+   "ret": "bool",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "equal",
+   "domain": "all",
+   "secs": 0.7,
+   "paths": [
+    3,
+    3
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "PROVEN"
+  },
+  "25": {
+   "i": 25,
+   "lib": "range-parser",
+   "name": "parsePos",
+   "params": [
+    "S",
+    "f64",
+    "f64"
+   ],
+   "ret": "f64",
+   "cuts": [
+    "loop-bound"
+   ],
+   "ufs": [],
+   "active_cuts": [
+    "loop-bound"
+   ],
+   "status": "unknown",
+   "why": "solver: timeout",
+   "secs": 185.2,
+   "paths": [
+    7,
+    7
+   ],
+   "test_real_vs_rust": {
+    "n": 218,
+    "values": 218,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 111,
+    "match": 111,
+    "mismatch": 0,
+    "undet": 53,
+    "ex": []
+   },
+   "final": "UNKNOWN"
+  },
+  "37": {
+   "i": 37,
+   "lib": "tinyduration",
+   "name": "r",
+   "params": [
+    "S",
+    "S"
+   ],
+   "ret": "S",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "equal",
+   "domain": "all",
+   "secs": 2.0,
+   "paths": [
+    1,
+    1
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "PROVEN"
+  },
+  "46": {
+   "i": 46,
+   "lib": "fast-diff",
+   "name": "diff_commonPrefix",
+   "params": [
+    "S",
+    "S"
+   ],
+   "ret": "f64",
+   "cuts": [
+    "loop-bound"
+   ],
+   "ufs": [],
+   "active_cuts": [
+    "loop-bound"
+   ],
+   "status": "unknown",
+   "why": "solver: timeout",
+   "secs": 76.5,
+   "paths": [
+    4,
+    4
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 199,
+    "match": 199,
+    "mismatch": 0,
+    "undet": 1,
+    "ex": []
+   },
+   "final": "UNKNOWN"
+  },
+  "48": {
+   "i": 48,
+   "lib": "fast-diff",
+   "name": "diff_commonSuffix",
+   "params": [
+    "S",
+    "S"
+   ],
+   "ret": "f64",
+   "cuts": [
+    "loop-bound"
+   ],
+   "ufs": [],
+   "active_cuts": [
+    "loop-bound"
+   ],
+   "status": "unknown",
+   "why": "solver: timeout",
+   "secs": 74.3,
+   "paths": [
+    4,
+    4
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 198,
+    "match": 198,
+    "mismatch": 0,
+    "undet": 2,
+    "ex": []
+   },
+   "final": "UNKNOWN"
+  },
+  "53": {
+   "i": 53,
+   "lib": "fast-diff",
+   "name": "is_surrogate_pair_start",
+   "params": [
+    "f64"
+   ],
+   "ret": "bool",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "equal",
+   "domain": "all",
+   "secs": 3.9,
+   "paths": [
+    2,
+    2
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "PROVEN"
+  },
+  "54": {
+   "i": 54,
+   "lib": "fast-diff",
+   "name": "is_surrogate_pair_end",
+   "params": [
+    "f64"
+   ],
+   "ret": "bool",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "equal",
+   "domain": "all",
+   "secs": 3.6,
+   "paths": [
+    2,
+    2
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "PROVEN"
+  },
+  "55": {
+   "i": 55,
+   "lib": "fast-diff",
+   "name": "starts_with_pair_end",
+   "params": [
+    "S"
+   ],
+   "ret": "bool",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "unknown",
+   "why": "solver: timeout",
+   "secs": 42.0,
+   "paths": [
+    2,
+    2
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "UNKNOWN"
+  },
+  "56": {
+   "i": 56,
+   "lib": "fast-diff",
+   "name": "ends_with_pair_start",
+   "params": [
+    "S"
+   ],
+   "ret": "bool",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "unknown",
+   "why": "solver: timeout",
+   "secs": 42.4,
+   "paths": [
+    2,
+    2
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "UNKNOWN"
+  },
+  "65": {
+   "i": 65,
+   "lib": "strip-json-comments",
+   "name": "stripWithoutWhitespace",
+   "params": [],
+   "ret": "S",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "equal",
+   "domain": "all",
+   "secs": 1.0,
+   "paths": [
+    1,
+    1
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "PROVEN"
+  },
+  "80": {
+   "i": 80,
+   "lib": "jsesc",
+   "name": "fourHexEscape",
+   "params": [
+    "S"
+   ],
+   "ret": "S",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "unknown",
+   "why": "solver: timeout",
+   "secs": 41.4,
+   "paths": [
+    1,
+    1
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "UNKNOWN"
+  },
+  "92": {
+   "i": 92,
+   "lib": "color-diff",
+   "name": "degrees",
+   "params": [
+    "f64"
+   ],
+   "ret": "f64",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "equal",
+   "domain": "all",
+   "secs": 0.7,
+   "paths": [
+    1,
+    1
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "PROVEN"
+  },
+  "93": {
+   "i": 93,
+   "lib": "color-diff",
+   "name": "radians",
+   "params": [
+    "f64"
+   ],
+   "ret": "f64",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "equal",
+   "domain": "all",
+   "secs": 1.1,
+   "paths": [
+    1,
+    1
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "PROVEN"
+  },
+  "95": {
+   "i": 95,
+   "lib": "color-diff",
+   "name": "dhpF",
+   "params": [
+    "f64",
+    "f64",
+    "f64",
+    "f64"
+   ],
+   "ret": "f64",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "equal",
+   "domain": "all",
+   "secs": 4.0,
+   "paths": [
+    5,
+    5
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 257,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "PROVEN"
+  },
+  "96": {
+   "i": 96,
+   "lib": "color-diff",
+   "name": "aHpF",
+   "params": [
+    "f64",
+    "f64",
+    "f64",
+    "f64"
+   ],
+   "ret": "f64",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "equal",
+   "domain": "all",
+   "secs": 6.4,
+   "paths": [
+    6,
+    6
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "PROVEN"
+  },
+  "101": {
+   "i": 101,
+   "lib": "markdown-table",
+   "name": "defaultStringLength",
+   "params": [
+    "S"
+   ],
+   "ret": "f64",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "equal",
+   "domain": "all",
+   "secs": 1.5,
+   "paths": [
+    1,
+    1
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "PROVEN"
+  },
+  "125": {
+   "i": 125,
+   "lib": "ngeohash",
+   "name": "ensure_valid_lon",
+   "params": [
+    "f64"
+   ],
+   "ret": "f64",
+   "final": "UNKNOWN",
+   "why": "unsupported: rust parse: expected ; got ('op', '}')"
+  },
+  "126": {
+   "i": 126,
+   "lib": "ngeohash",
+   "name": "ensure_valid_lat",
+   "params": [
+    "f64"
+   ],
+   "ret": "f64",
+   "final": "UNKNOWN",
+   "why": "unsupported: rust parse: expected ; got ('op', '}')"
+  },
+  "133": {
+   "i": 133,
+   "lib": "suncalc",
+   "name": "siderealTime",
+   "params": [
+    "f64",
+    "f64"
+   ],
+   "ret": "f64",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "equal",
+   "domain": "all",
+   "secs": 1.2,
+   "paths": [
+    1,
+    1
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "PROVEN"
+  },
+  "138": {
+   "i": 138,
+   "lib": "suncalc",
+   "name": "observerAngle",
+   "params": [
+    "f64"
+   ],
+   "ret": "f64",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "equal",
+   "domain": "all",
+   "secs": 1.1,
+   "paths": [
+    1,
+    1
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "PROVEN"
+  },
+  "139": {
+   "i": 139,
+   "lib": "suncalc",
+   "name": "wrapPi",
+   "params": [
+    "f64"
+   ],
+   "ret": "f64",
+   "cuts": [],
+   "ufs": [],
+   "active_cuts": [],
+   "status": "unknown",
+   "why": "solver: timeout",
+   "secs": 41.4,
+   "paths": [
+    1,
+    1
+   ],
+   "test_real_vs_rust": {
+    "n": 260,
+    "values": 260,
+    "diff": 0,
+    "ex": null
+   },
+   "model_vs_exe": {
+    "n": 200,
+    "match": 200,
+    "mismatch": 0,
+    "undet": 0,
+    "ex": []
+   },
+   "final": "UNKNOWN"
+  }
+ },
+ "table_simp": {
+  "word-wrap": {
+   "unknown": 3,
+   "identical": 1
+  },
+  "ALL": {
+   "unknown": 170,
+   "identical": 9,
+   "proven": 2
+  },
+  "compare-versions": {
+   "unknown": 7,
+   "identical": 4
+  },
+  "content-type": {
+   "unknown": 7,
+   "identical": 1
+  },
+  "range-parser": {
+   "unknown": 4
+  },
+  "parse-link-header": {
+   "identical": 1,
+   "unknown": 5
+  },
+  "querystringify": {
+   "unknown": 4
+  },
+  "tinyduration": {
+   "identical": 1,
+   "proven": 2,
+   "unknown": 2
+  },
+  "fast-diff": {
+   "unknown": 18,
+   "identical": 1
+  },
+  "minimist": {
+   "unknown": 4
+  },
+  "strip-json-comments": {
+   "unknown": 4
+  },
+  "shell-quote": {
+   "unknown": 8
+  },
+  "jsesc": {
+   "unknown": 14
+  },
+  "color-diff": {
+   "unknown": 10
+  },
+  "markdown-table": {
+   "unknown": 4
+  },
+  "jsonpointer": {
+   "unknown": 7
+  },
+  "ngeohash": {
+   "unknown": 15
+  },
+  "suncalc": {
+   "unknown": 28
+  },
+  "leb128": {
+   "unknown": 10
+  },
+  "kind-of": {
+   "unknown": 10
+  },
+  "percentile": {
+   "unknown": 6
+  }
+ },
+ "unsupported_reasons": [
+  [
+   "string method",
+   13
+  ],
+  [
+   "free variable",
+   13
+  ],
+  [
+   "regex value",
+   9
+  ],
+  [
+   "call of",
+   8
+  ],
+  [
+   "time limit",
+   7
+  ],
+  [
+   "closure value",
+   7
+  ],
+  [
+   "new Bn",
+   6
+  ],
+  [
+   "inherited member",
+   5
+  ],
+  [
+   "destructuring ",
+   4
+  ],
+  [
+   "local function",
+   4
+  ],
+  [
+   "new RegExp",
+   4
+  ],
+  [
+   "object with",
+   4
+  ],
+  [
+   "new Date",
+   4
+  ],
+  [
+   "new Pipe",
+   4
+  ],
+  [
+   "new Uint8Array",
+   3
+  ],
+  [
+   "bin in",
+   3
+  ],
+  [
+   "string member",
+   3
+  ],
+  [
+   "bin instanceof",
+   3
+  ],
+  [
+   "function value",
+   2
+  ],
+  [
+   "Object.keys ",
+   2
+  ],
+  [
+   "param default",
+   2
+  ],
+  [
+   "module const",
+   2
+  ],
+  [
+   "for-in ",
+   2
+  ],
+  [
+   "new NullObject",
+   1
+  ],
+  [
+   "new Array",
+   1
+  ],
+  [
+   "string with",
+   1
+  ],
+  [
+   "param pattern",
+   1
+  ],
+  [
+   "typeof free",
+   1
+  ],
+  [
+   "error member",
+   1
+  ]
+ ],
+ "model_check": {
+  "n": 3019,
+  "match": 2613,
+  "mismatch": 0,
+  "undet": 781,
+  "cut": 251,
+  "funcs": 61
+ },
+ "model_mismatch_funcs": [],
+ "false_proofs": [
+  [
+   27,
+   "hasRel",
+   "string+x",
+   "FALSE-PROOF"
+  ],
+  [
+   38,
+   "parseNum",
+   "op-swap",
+   "FALSE-PROOF"
+  ],
+  [
+   38,
+   "parseNum",
+   "drop-operand",
+   "FALSE-PROOF"
+  ],
+  [
+   41,
+   "serialize",
+   "string+x",
+   "FALSE-PROOF"
+  ],
+  [
+   41,
+   "serialize",
+   "drop-operand",
+   "FALSE-PROOF"
+  ],
+  [
+   41,
+   "serialize",
+   "and-or",
+   "FALSE-PROOF"
+  ],
+  [
+   41,
+   "serialize",
+   "if-negate",
+   "FALSE-PROOF"
+  ]
+ ],
+ "simp_recheck": {
+  "pairs": 4,
+  "tests": 1597,
+  "test_diff": 0
+ },
+ "table_rust": {
+  "PROVEN": 12,
+  "UNKNOWN": 9
+ }
+}

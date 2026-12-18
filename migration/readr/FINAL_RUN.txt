@@ -1,0 +1,114 @@
+m16_cart: recorded 3 functions, 1439 cases; refused 0; self-replay mismatches 0
+m17_text: recorded 4 functions, 1113 cases; refused 0; self-replay mismatches 0
+   refused r01_console.ts:logged: outside world: not handled yet: global "console" [static scan]
+r01_console.ts: recorded 1 functions, 573 cases; refused 1; self-replay mismatches 0
+   refused r02_date.ts:ageFrom: outside world: not handled yet: global "Date" [static scan]
+   refused r02_date.ts:stamp: outside world: not handled yet: global "Date" [static scan]
+r02_date.ts: recorded 0 functions, 0 cases; refused 2; self-replay mismatches 0
+   refused r03_random.ts:shuffle: outside world: not handled yet: Math.random [static scan]
+   refused r03_random.ts:rollDie: outside world: not handled yet: Math.random [static scan]
+r03_random.ts: recorded 0 functions, 0 cases; refused 2; self-replay mismatches 0
+   refused r04_fs.ts:configValue: outside world: not handled yet: import of "fs" (library or file outside the module) [static scan]
+r04_fs.ts: recorded 0 functions, 0 cases; refused 1; self-replay mismatches 0
+   refused r05_fetch.ts:getUserName: outside world: not handled yet: global "fetch" [static scan]
+r05_fetch.ts: recorded 1 functions, 228 cases; refused 1; self-replay mismatches 0
+   refused r06_locale.ts:sortNames: outside world: not handled yet: localeCompare (locale) [static scan]
+   refused r06_locale.ts:formatCount: outside world: not handled yet: toLocaleString (locale) [static scan]
+   refused r06_locale.ts:upperTr: outside world: not handled yet: toLocaleUpperCase (locale) [static scan]
+r06_locale.ts: recorded 0 functions, 0 cases; refused 3; self-replay mismatches 0
+   refused r07_process.ts:homeDir: outside world: not handled yet: declared-only name "process" (provided by the outside world) [static scan]
+   refused r07_process.ts:later: outside world: not handled yet: declared-only name "setTimeout" (provided by the outside world) [static scan]
+r07_process.ts: recorded 0 functions, 0 cases; refused 2; self-replay mismatches 0
+   refused r08_state.ts:nextId: outside world: not handled yet: module state: "counter" is changed by a function [static scan]
+   refused r08_state.ts:tagged: hidden state: 943 answers changed when the same inputs were run again in another order [run]
+   refused r08_state.ts:isFirstTime: hidden state: 271 answers changed when the same inputs were run again in another order [run]
+r08_state.ts: recorded 0 functions, 0 cases; refused 3; self-replay mismatches 0
+   refused r09_sneaky.ts:sneakyNow: code made from text (eval / Function) not handled yet [run]
+   refused r09_sneaky.ts:viaGlobal: outside world: not handled yet: unknown name "globalThis" [static scan]
+r09_sneaky.ts: recorded 0 functions, 0 cases; refused 2; self-replay mismatches 0
+   refused r10_lib.ts:pairs: outside world: not handled yet: import of "lodash" (library or file outside the module) [static scan]
+   refused r10_lib.ts:baseName: outside world: not handled yet: import of "path" (library or file outside the module) [static scan]
+r10_lib.ts: recorded 0 functions, 0 cases; refused 2; self-replay mismatches 0
+t01_strutil.ts: recorded 4 functions, 1501 cases; refused 0; self-replay mismatches 0
+t02_listutil.ts: recorded 6 functions, 2696 cases; refused 0; self-replay mismatches 0
+t03_record.ts: recorded 5 functions, 2123 cases; refused 0; self-replay mismatches 0
+t04_numeric.ts: recorded 6 functions, 3736 cases; refused 0; self-replay mismatches 0
+t05_stats.ts: recorded 5 functions, 1980 cases; refused 0; self-replay mismatches 0
+t06_parse.ts: recorded 4 functions, 1092 cases; refused 0; self-replay mismatches 0
+t07_case.ts: recorded 3 functions, 777 cases; refused 0; self-replay mismatches 0
+t08_unicode.ts: recorded 7 functions, 2406 cases; refused 0; self-replay mismatches 0
+t09_validate.ts: recorded 4 functions, 1036 cases; refused 0; self-replay mismatches 0
+t10_mutate.ts: recorded 5 functions, 2412 cases; refused 0; self-replay mismatches 0
+t11_errors.ts: recorded 5 functions, 1741 cases; refused 0; self-replay mismatches 0
+t12_format.ts: recorded 5 functions, 1081 cases; refused 0; self-replay mismatches 0
+t13_tuple.ts: recorded 4 functions, 1910 cases; refused 0; self-replay mismatches 0
+t14_literals.ts: recorded 4 functions, 697 cases; refused 0; self-replay mismatches 0
+t15_search.ts: recorded 4 functions, 2502 cases; refused 0; self-replay mismatches 0
+t18_template.ts: recorded 3 functions, 1625 cases; refused 0; self-replay mismatches 0
+t19_json.ts: recorded 3 functions, 1291 cases; refused 0; self-replay mismatches 0
+t20_bits.ts: recorded 5 functions, 1521 cases; refused 0; self-replay mismatches 0
+t21_nullish.ts: recorded 4 functions, 1747 cases; refused 0; self-replay mismatches 0
+t22_matrix.ts: recorded 3 functions, 1239 cases; refused 0; self-replay mismatches 0
+   refused t23_memo.ts:fib: hidden state: 1 answers changed when the same inputs were run again in another order [run]
+t23_memo.ts: recorded 0 functions, 0 cases; refused 1; self-replay mismatches 0
+t24_echo.ts: recorded 5 functions, 1464 cases; refused 0; self-replay mismatches 0
+t25_memo2.ts: recorded 1 functions, 240 cases; refused 0; self-replay mismatches 0
+TOTAL recorded functions 104, cases 40170, refused 20
+port m16_cart.py: functions 4, cases 1440, mismatches 0, missing 0
+port t01_strutil.py: functions 4, cases 1501, mismatches 0, missing 0
+port t02_listutil.py: functions 6, cases 2696, mismatches 0, missing 0
+port t03_record.py: functions 5, cases 2123, mismatches 0, missing 0
+port t04_numeric.py: functions 6, cases 3736, mismatches 0, missing 0
+port t11_errors.py: functions 5, cases 1741, mismatches 0, missing 0
+port t12_format.py: functions 5, cases 1081, mismatches 0, missing 0
+port t13_tuple.py: functions 4, cases 1910, mismatches 0, missing 0
+port t14_literals.py: functions 4, cases 697, mismatches 0, missing 0
+port t20_bits.py: functions 5, cases 1521, mismatches 0, missing 0
+port t24_echo.py: functions 5, cases 1464, mismatches 0, missing 0
+naive t01_strutil.py: mismatches 29 (capitalize:1, titleCase:1, truncate:27)
+naive t02_listutil.py: mismatches 50 (chunk:29, uniq:1, sum:20)
+naive t03_record.py: mismatches 3 (displayName:2, normalizeUser:1)
+naive t04_numeric.py: mismatches 306 (clamp:60, roundTo:244, sign3:2)
+naive t11_errors.py: mismatches 224 (parsePositive:12, checkAge:12, repeatText:200)
+naive t12_format.py: mismatches 326 (formatMoney:21, pad2:104, formatDuration:17, formatBytes:80, numToText:104)
+naive t13_tuple.py: mismatches 47 (minMax:9, splitAt:38)
+naive t20_bits.py: mismatches 37 (toInt32:34, isPowerOfTwo:3)
+naive t24_echo.py: mismatches 54 (echoStr:53, negate:1)
+tests\m16_cart: mutants 58, caught 53, survived 5
+tests\m17_text: mutants 39, caught 30, survived 9
+tests\t01_strutil.ts: mutants 63, caught 54, survived 9
+tests\t02_listutil.ts: mutants 36, caught 32, survived 4
+tests\t03_record.ts: mutants 15, caught 13, survived 2
+tests\t04_numeric.ts: mutants 75, caught 63, survived 12
+tests\t05_stats.ts: mutants 41, caught 32, survived 9
+tests\t06_parse.ts: mutants 61, caught 61, survived 0
+tests\t07_case.ts: mutants 42, caught 38, survived 4
+tests\t08_unicode.ts: mutants 27, caught 23, survived 4
+tests\t09_validate.ts: mutants 18, caught 15, survived 3
+tests\t10_mutate.ts: mutants 23, caught 17, survived 6
+tests\t11_errors.ts: mutants 37, caught 36, survived 1
+tests\t12_format.ts: mutants 80, caught 76, survived 4
+tests\t13_tuple.ts: mutants 19, caught 16, survived 3
+tests\t14_literals.ts: mutants 41, caught 38, survived 3
+tests\t15_search.ts: mutants 55, caught 45, survived 10
+tests\t18_template.ts: mutants 43, caught 41, survived 2
+tests\t19_json.ts: mutants 4, caught 4, survived 0
+tests\t20_bits.ts: mutants 47, caught 40, survived 7
+tests\t21_nullish.ts: mutants 8, caught 8, survived 0
+tests\t22_matrix.ts: mutants 39, caught 38, survived 1
+tests\t23_memo.ts: mutants 33, caught 4, survived 29
+tests\t24_echo.ts: mutants 2, caught 2, survived 0
+tests\t25_memo2.ts: mutants 13, caught 13, survived 0
+mutants by kind (made, caught): strlit 91/91, offby1 363/325, logic 47/44, nullish 21/18, compare 95/91, method 60/52, neg0 55/19, arith 97/89, strmethod 55/40, surrogate 19/7, bool 16/16
+
+P1 PASS: every exported function recorded or refused with a reason; missing: 0 
+P2 PASS: must-refuse functions refused: 20 of 20; run silently: 0 
+P3 PASS: false refusals: 0 
+P4 PASS: original vs itself: 40172 cases, 0 mismatches
+P5 PASS: two fresh recordings byte-identical: 35 of 35 
+P6 PASS: hand Python ports: 53 functions in 11 files, 19910 cases, 0 mismatches
+P7 FAIL: mutants caught 792 of 919 (86.2%); 127 survivors listed in out/survivors.txt (looked at by hand in REPORT)
+P8 PASS: trap kinds caught at least once: offby1 325/363, strmethod 40/55, compare 91/95, surrogate 7/19, neg0 19/55
+P9 PASS: naive Python controls all fail: t01_strutil.py=29 t02_listutil.py=50 t03_record.py=3 t04_numeric.py=306 t11_errors.py=224 t12_format.py=326 t13_tuple.py=47 t20_bits.py=37 t24_echo.py=54
+P10 PASS: host JSON round trip of 16 special values: 0 wrong; Python round trip via t24_echo port (in P6): included
+P11 PASS: final run wall time 15.7 minutes

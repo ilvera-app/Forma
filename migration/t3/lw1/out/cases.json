@@ -1,0 +1,2866 @@
+[
+ {
+  "family": "regex",
+  "id": "test-simple",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 2
+  },
+  "used": [
+   "regexp.test"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "test-flags-i",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 2
+  },
+  "used": [
+   "regexp.test"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "test-global-state",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 16
+  },
+  "used": [
+   "regexp.test"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "exec-groups",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 14
+  },
+  "used": [
+   "regexp.exec"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "exec-loop-global",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 69
+  },
+  "used": [
+   "array.push",
+   "regexp.exec"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "exec-sticky",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 29
+  },
+  "used": [
+   "regexp.exec"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "match-global",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 45
+  },
+  "used": [
+   "string.match"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "match-nonglobal",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 16
+  },
+  "used": [
+   "string.match"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "matchAll",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 13,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 15
+  },
+  "used": [
+   "array.map",
+   "string.matchAll"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "replace-regex-global",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 210
+  },
+  "used": [
+   "string.replace"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "replace-dollar-groups",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 214
+  },
+  "used": [
+   "string.replace"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "replace-fn",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 213
+  },
+  "used": [
+   "string.replace"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "replace-named",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 217
+  },
+  "used": [
+   "string.replace"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "named-groups",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 6
+  },
+  "used": [
+   "regexp.exec"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "split-regex",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 177
+  },
+  "used": [
+   "string.split"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "split-capture",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 209
+  },
+  "used": [
+   "string.split"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "split-limit",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 369,
+   "bothThrow": 31,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 101
+  },
+  "used": [
+   "string.split"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "search",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 12
+  },
+  "used": [
+   "string.search"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "new-RegExp-dynamic",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 337,
+   "bothThrow": 63,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 219
+  },
+  "used": [
+   "new.RegExp",
+   "string.replace"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "unicode-flag",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 204
+  },
+  "used": [
+   "string.match"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "lookahead",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 198
+  },
+  "used": [
+   "string.replace"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "backreference",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 2
+  },
+  "used": [
+   "regexp.test"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "multiline-dotall",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 5
+  },
+  "used": [
+   "regexp.test"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "regex",
+  "id": "regex-source-flags",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 13
+  },
+  "used": [
+   "regexp.test"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "plus-equals-loop",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 127
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "template",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 258
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "array-push-join",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 369,
+   "bothThrow": 31,
+   "mismatches": [],
+   "errMsgDiff": 31,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 284
+  },
+  "used": [
+   "array.join",
+   "array.push"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "repeat-pad",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 357,
+   "bothThrow": 43,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 233
+  },
+  "used": [
+   "string.padEnd",
+   "string.padStart",
+   "string.repeat"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "char-codes",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 245,
+   "bothThrow": 155,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 123
+  },
+  "used": [
+   "array.join",
+   "array.push",
+   "number.toString",
+   "string.charCodeAt"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "fromCharCode",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 289,
+   "bothThrow": 111,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 126
+  },
+  "used": [
+   "function.fromCharCode",
+   "function.fromCodePoint",
+   "object.abs"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "concat-number-format",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 6,
+   "bothThrow": 394,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 2
+  },
+  "used": [
+   "number.toFixed",
+   "number.toString"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "escape-builder",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 191,
+   "bothThrow": 209,
+   "mismatches": [],
+   "errMsgDiff": 33,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 117
+  },
+  "used": [
+   "number.toString",
+   "string.charCodeAt",
+   "string.slice"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "substring-slice-substr",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 177,
+   "bothThrow": 223,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 95
+  },
+  "used": [
+   "array.slice",
+   "string.at",
+   "string.codePointAt",
+   "string.slice",
+   "string.substr",
+   "string.substring"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "upper-lower-trim",
+  "unsupported": [],
+  "cmp": {
+   "n": 399,
+   "ok": 399,
+   "bothValue": 366,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 1,
+   "distinct": 208
+  },
+  "used": [
+   "string.localeCompare",
+   "string.toLowerCase",
+   "string.toUpperCase",
+   "string.trim",
+   "string.trimEnd",
+   "string.trimStart"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "split-join-reverse",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 202
+  },
+  "used": [
+   "array.join",
+   "array.reverse",
+   "string.split"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "string-compare-sort",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 364,
+   "bothThrow": 36,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 259
+  },
+  "used": [
+   "array.map",
+   "array.sort"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "strbuild",
+  "id": "str-index-ops",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 165,
+   "bothThrow": 235,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 158
+  },
+  "used": [
+   "array.includes",
+   "array.indexOf",
+   "array.lastIndexOf",
+   "string.concat",
+   "string.endsWith",
+   "string.includes",
+   "string.indexOf",
+   "string.lastIndexOf",
+   "string.startsWith"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "literal-get-set",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 278
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "keys-values-entries",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 301,
+   "bothThrow": 99,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 86
+  },
+  "used": [
+   "function.entries",
+   "function.keys",
+   "function.values"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "spread-merge",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 145
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "delete-prop",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 112
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "hasOwn-in",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 231,
+   "bothThrow": 169,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 3
+  },
+  "used": [
+   "function.call"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "for-in-loop",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 216
+  },
+  "used": [
+   "array.push"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "computed-keys",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 372
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "object-assign",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 154
+  },
+  "used": [
+   "function.assign",
+   "function.keys"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "getter-setter-literal",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 51
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "object-as-map-count",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 33,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 276
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "destructure-object",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 80
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "destructure-array-swap",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 255,
+   "bothThrow": 145,
+   "mismatches": [],
+   "errMsgDiff": 145,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 50
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "destructure-param",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 384,
+   "bothThrow": 16,
+   "mismatches": [],
+   "errMsgDiff": 16,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 277
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "optional-chain-nullish",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 368,
+   "bothThrow": 32,
+   "mismatches": [],
+   "errMsgDiff": 32,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 39
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "array-mutation-methods",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 165,
+   "bothThrow": 235,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 129
+  },
+  "used": [
+   "array.pop",
+   "array.push",
+   "array.reverse",
+   "array.shift",
+   "array.slice",
+   "array.splice",
+   "array.unshift",
+   "string.slice"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "array-index-assign-length",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 126,
+   "bothThrow": 274,
+   "mismatches": [],
+   "errMsgDiff": 274,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 51
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "array-hof",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 195,
+   "bothThrow": 205,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 151
+  },
+  "used": [
+   "array.every",
+   "array.filter",
+   "array.find",
+   "array.findIndex",
+   "array.flat",
+   "array.includes",
+   "array.indexOf",
+   "array.join",
+   "array.map",
+   "array.reduce",
+   "array.some"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "array-sort-compare",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 180,
+   "bothThrow": 220,
+   "mismatches": [],
+   "errMsgDiff": 185,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 127
+  },
+  "used": [
+   "array.concat",
+   "array.slice",
+   "array.sort",
+   "string.slice"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "array-from-isArray",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 149
+  },
+  "used": [
+   "array.fill",
+   "function.from",
+   "function.isArray",
+   "new.Array"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "Map-Set",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 33,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 251
+  },
+  "used": [
+   "map.get",
+   "map.has",
+   "map.set",
+   "new.Map",
+   "new.Set",
+   "set.add",
+   "set.has"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "instanceof-typeof",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 6
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "new-constructor-fn",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 98
+  },
+  "used": [
+   "function.keys",
+   "new.P",
+   "object.sum"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "prototype-chain-create",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 2
+  },
+  "used": [
+   "array.push",
+   "function.create",
+   "object.hasOwnProperty"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "JSON",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 137
+  },
+  "used": [
+   "object.parse",
+   "object.stringify"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "object",
+  "id": "JSON-parse-error",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 68
+  },
+  "used": [
+   "object.parse"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "counter",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 135
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "curry",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 194
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "let-per-iteration",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 99
+  },
+  "used": [
+   "array.map",
+   "array.push"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "var-shared-iteration",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 99
+  },
+  "used": [
+   "array.map",
+   "array.push"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "iife-hoist",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 98
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "callback-argument",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 365,
+   "bothThrow": 35,
+   "mismatches": [],
+   "errMsgDiff": 35,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 89
+  },
+  "used": [
+   "array.push"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "this-call-apply",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 283
+  },
+  "used": [
+   "function.apply",
+   "function.bind",
+   "function.call"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "arguments-object",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 1
+  },
+  "used": [
+   "array.join",
+   "function.apply",
+   "function.call"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "rest-spread-call",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 2
+  },
+  "used": [
+   "array.filter",
+   "object.max"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "default-param-closure",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 383,
+   "bothThrow": 17,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 325
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "recursion-fn-expr",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 19
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "recursion-self",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 344,
+   "bothThrow": 56,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 80
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "memoise",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 364,
+   "bothThrow": 36,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 259
+  },
+  "used": [
+   "array.concat",
+   "array.map",
+   "function.keys"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "closure",
+  "id": "fn-in-object-method",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 73
+  },
+  "used": [
+   "object.get",
+   "object.inc"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "throw",
+  "id": "throw-catch-class",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 5
+  },
+  "used": [
+   "new.RangeError",
+   "new.TypeError"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "throw",
+  "id": "finally-order",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 2
+  },
+  "used": [
+   "array.push",
+   "new.Error"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "throw",
+  "id": "finally-overrides-return",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 2
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "throw",
+  "id": "finally-in-loop-continue",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 4
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "throw",
+  "id": "rethrow-nested",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 138
+  },
+  "used": [
+   "new.Error",
+   "new.RangeError"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "throw",
+  "id": "uncaught-throws",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 260,
+   "bothThrow": 140,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 96
+  },
+  "used": [
+   "new.RangeError",
+   "new.TypeError",
+   "object.sqrt"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "throw",
+  "id": "engine-errors-caught",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 2
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "throw",
+  "id": "engine-error-uncaught",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 127,
+   "bothThrow": 273,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 1
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "throw",
+  "id": "throw-in-callback",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 155
+  },
+  "used": [
+   "array.map",
+   "new.Error"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "throw",
+  "id": "error-props",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 101
+  },
+  "used": [
+   "function.keys",
+   "new.Error"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "throw",
+  "id": "catch-without-binding",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 67
+  },
+  "used": [
+   "object.parse"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "while-break",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 27
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "for-continue",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 376,
+   "bothThrow": 24,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 24
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "do-while",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 21
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "labelled-break",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 11
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "labelled-continue",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 6
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "labelled-block-break",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 2
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "for-of-break",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 367,
+   "bothThrow": 33,
+   "mismatches": [],
+   "errMsgDiff": 33,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 251
+  },
+  "used": [
+   "array.push"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "for-of-string-unicode",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 343,
+   "bothThrow": 57,
+   "mismatches": [],
+   "errMsgDiff": 31,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 122
+  },
+  "used": [
+   "array.push"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "for-in-array",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 31
+  },
+  "used": [
+   "array.push"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "comma-for",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 1
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "switch-fallthrough",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 5
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "switch-in-loop-continue",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 373,
+   "bothThrow": 27,
+   "mismatches": [],
+   "errMsgDiff": 27,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 12
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "nested-return-in-loop",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 378,
+   "bothThrow": 22,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 2
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "while-assign-cond",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 10
+  },
+  "used": [
+   "regexp.exec"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "loop",
+  "id": "loop-var-hoisting",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 159
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "and-or-xor-not",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 374
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "shifts",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 277
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "toInt32-wrap",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 164
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "compound-bit-assign",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 210
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "popcount-loop",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 18
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "hash-mix",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 245,
+   "bothThrow": 155,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 122
+  },
+  "used": [
+   "object.imul",
+   "string.charCodeAt"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "int-div-mod",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 307
+  },
+  "used": [
+   "object.floor",
+   "object.trunc"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "number-coercions",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 166
+  },
+  "used": [
+   "function.isInteger",
+   "function.isNaN",
+   "function.isSafeInteger"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "loose-equality",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 7
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "plus-mixed-types",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 365
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "increment-decrement",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 71
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "compound-assign-members",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 1
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "bit",
+  "id": "bigint",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 353,
+   "bothThrow": 47,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 150
+  },
+  "used": [
+   "object.trunc"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "math-basic",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 343
+  },
+  "used": [
+   "object.abs",
+   "object.cbrt",
+   "object.ceil",
+   "object.floor",
+   "object.hypot",
+   "object.max",
+   "object.min",
+   "object.round",
+   "object.sign",
+   "object.sqrt",
+   "object.trunc"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "math-trig",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 167
+  },
+  "used": [
+   "object.acos",
+   "object.asin",
+   "object.atan",
+   "object.atan2",
+   "object.cos",
+   "object.exp",
+   "object.log",
+   "object.log10",
+   "object.log2",
+   "object.pow",
+   "object.sin",
+   "object.tan"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "math-imul-clz-fround",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 274
+  },
+  "used": [
+   "object.clz32",
+   "object.expm1",
+   "object.fround",
+   "object.imul",
+   "object.sinh"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "number-statics",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 1,
+   "bothThrow": 399,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 1
+  },
+  "used": [
+   "number.toFixed",
+   "number.toPrecision",
+   "number.toString"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "Date-utc",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 164
+  },
+  "used": [
+   "date.getTime",
+   "date.getUTCDay",
+   "date.getUTCFullYear",
+   "date.toISOString",
+   "function.UTC",
+   "new.FDate"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "Date-valueOf-arith",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 164
+  },
+  "used": [
+   "date.valueOf",
+   "function.UTC",
+   "new.FDate"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "uri-codec",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 141
+  },
+  "used": [],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "math-rounding-edge",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 164
+  },
+  "used": [
+   "object.ceil",
+   "object.floor",
+   "object.round",
+   "object.trunc"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "json-nested-roundtrip",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 175
+  },
+  "used": [
+   "object.parse",
+   "object.stringify"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "json-parse-reviver",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 51
+  },
+  "used": [
+   "object.parse"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "parse-radix",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 221
+  },
+  "used": [
+   "function.parseFloat"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "date-parse-fields",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 90
+  },
+  "used": [
+   "date.getFullYear",
+   "date.getTime",
+   "date.getUTCDate",
+   "date.getUTCMonth",
+   "function.UTC",
+   "function.parse",
+   "new.FDate"
+  ],
+  "status": "pass"
+ },
+ {
+  "family": "math",
+  "id": "pow-and-exponent-op",
+  "unsupported": [],
+  "cmp": {
+   "n": 400,
+   "ok": 400,
+   "bothValue": 400,
+   "bothThrow": 0,
+   "mismatches": [],
+   "errMsgDiff": 0,
+   "realHang": 0,
+   "lwCap": 0,
+   "mutOK": 0,
+   "heavy": 0,
+   "distinct": 258
+  },
+  "used": [
+   "object.pow",
+   "object.sqrt"
+  ],
+  "status": "pass"
+ }
+]

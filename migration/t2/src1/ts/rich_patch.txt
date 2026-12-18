@@ -1,0 +1,71 @@
+// ---- regex-aware generator: strings that MATCH the regexes found in the source (valid semver, quoted pairs, ...)
+function genFromRegex(src: string, R: R): string {
+  let i = 0;
+  const hexc = (n: number) => { const h = String.fromCharCode(parseInt(src.slice(i, i + n), 16)); i += n; return h; };
+  const esc = (e: string): string => { if (e === 'n') return '\n'; if (e === 't') return '\t'; if (e === 'r') return '\r'; if (e === 'x') return hexc(2); if (e === 'u') return hexc(4); return e; };
+  const classPick = (): string => {
+    i++; let neg = false; if (src[i] === '^') { neg = true; i++; }
+    const cs: string[] = [];
+    while (i < src.length && src[i] !== ']') {
+      let c = src[i++];
+      if (c === '\\') { const e = src[i++]; if (e === 'd') { cs.push(...'0123456789'); continue; } if (e === 'w') { cs.push(...'aZ_09'); continue; } if (e === 's') { cs.push(' ', '\t', '\n'); continue; } c = esc(e); }
+      if (src[i] === '-' && src[i + 1] !== ']' && i + 1 < src.length) { i++; let h = src[i++]; if (h === '\\') h = esc(src[i++]); const a = c.charCodeAt(0), b = h.charCodeAt(0); for (let k = 0; k < 3; k++) cs.push(String.fromCharCode(a + R.int(Math.max(1, Math.min(b - a + 1, 400))))); cs.push(c, h); }
+      else cs.push(c);
+    }
+    i++;
+    if (neg) { const bad = new Set(cs); const ok = [...'a1 -_.,;:=\'"\\x\n'].filter(x => !bad.has(x)); return ok.length ? R.pick(ok) : 'q'; }
+    return cs.length ? R.pick(cs) : 'a';
+  };
+  const atom = (): string => {
+    const c = src[i];
+    if (c === '(') { i++; if (src[i] === '?') { if (src[i + 1] === ':') i += 2; else if (src[i + 1] === '=' || src[i + 1] === '!') { i += 2; alt(); i++; return ''; } } const r = alt(); i++; return r; }
+    if (c === '[') return classPick();
+    if (c === '.') { i++; return R.pick(['a', 'b', ' ', '1', '-']); }
+    if (c === '^' || c === '$') { i++; return ''; }
+    if (c === '\\') { i++; const e = src[i++]; if (e === 'd') return String(R.int(10)); if (e === 'w') return R.pick([...'aZ_09']); if (e === 's') return R.pick([' ', '\t', '\n']); if (e === 'S' || e === 'D') return 'x'; if (e === 'W') return '-'; if (e === 'b' || e === 'B') return ''; return esc(e); }
+    i++; return c;
+  };
+  const seq = (): string => {
+    let out = '';
+    while (i < src.length && src[i] !== '|' && src[i] !== ')') {
+      const a0 = i; const first = atom(); let min = 1, max = 1; const q = src[i];
+      if (q === '*') { min = 0; max = 3; i++; } else if (q === '+') { min = 1; max = 3; i++; } else if (q === '?') { min = 0; max = 1; i++; }
+      else if (q === '{') { const m = /^\{(\d+)(,(\d*))?\}/.exec(src.slice(i)); if (m) { min = +m[1]; max = m[2] ? (m[3] ? +m[3] : min + 2) : min; i += m[0].length; } }
+      if (src[i] === '?') i++;
+      const n = min + R.int(Math.min(4, max - min) + 1);
+      if (min === 1 && max === 1) { out += first; continue; }
+      const save = i; let acc = ''; for (let k = 0; k < n; k++) { i = a0; acc += atom(); } i = save; out += acc;
+    }
+    return out;
+  };
+  const alt = (): string => { const all = [seq()]; while (src[i] === '|') { i++; all.push(seq()); } return R.pick(all); };
+  try { return alt(); } catch { return ''; }
+}
+function regexesOf(sfs: any[]): string[] { const out: string[] = []; const vis = (n: any) => { if (ts.isRegularExpressionLiteral(n)) { const m = /^\/(.*)\/([a-z]*)$/s.exec(n.text); if (m) out.push(m[1]); } else if (ts.isNewExpression(n) && n.expression.getText() === 'RegExp' && n.arguments?.[0] && ts.isStringLiteral(n.arguments[0])) out.push((n.arguments[0] as any).text); ts.forEachChild(n, vis); }; for (const sf of sfs) vis(sf); return out; }
+class Foo { x = 1; }
+let RICH = true;
+function richValue(R: R, L: Lits): any {
+  const k0 = L.keys.length ? L.keys : ['a'];
+  switch (R.int(14)) {
+    case 0: return new Date(R.pick([0, 1e12, NaN, 86400000]));
+    case 1: return new RegExp(R.pick(['a', '^x$', '\\d+']), R.pick(['', 'g', 'i']));
+    case 2: { const o = new Foo(); (o as any)[R.pick(k0)] = 1; return o; }
+    case 3: { const o = Object.create(null); o[R.pick(k0)] = genStr(R, L); return o; }
+    case 4: { const a = new Array(3); a[1] = 'x'; return a; }
+    case 5: return Uint8Array.from([1, 2, 3]);
+    case 6: return new String(genStr(R, L)); case 7: return new Number(R.int(5)); case 8: return new Boolean(R.r() < 0.5);
+    case 9: return new Map([[1, 2]]); case 10: return new Set([1, 2]);
+    case 11: return function () { return 1; };
+    case 12: return new Error(genStr(R, L));
+    default: return { [R.pick(k0)]: { toString() { return 'ts'; } } };
+  }
+}
+const isWire = (v: any, d = 0): boolean => {
+  if (d > 6) return true;
+  if (v === null || v === undefined || typeof v !== 'object') return typeof v !== 'function' && typeof v !== 'bigint' && typeof v !== 'symbol';
+  if (Array.isArray(v)) return Object.keys(v).length === v.length && v.every((x, i) => i in v && isWire(x, d + 1));
+  if (v instanceof Date || v instanceof RegExp) return true;
+  if (v instanceof Error) return false;
+  const p = Object.getPrototypeOf(v); if (p !== Object.prototype && p !== null) return false;
+  return Object.keys(v).every(k => isWire(v[k], d + 1));
+};

@@ -1,0 +1,7 @@
+# Follow-up after inspecting the 72-device study
+
+Freeze before scoring. New seed 1480371, 24 new devices each for independent, cross-dependent, delayed and recoded mechanisms. Keep three inputs and two public bits. Change the interaction rule and delay generator. The recoded test is a paired reversible change of coordinates on the 24 independent devices. No labels or test requests during acquisition. This is same-author synthetic evaluation. Device 0 through 71 from the first study were used for development only.
+
+At 384 resets compare the existing adaptive joint learner, its variant with local decision trees, separate local models, the switch from separate to joint, and the same switch with Character modulation. At 768 compare the existing joint learner to the two switching policies to separate budget effects. Same fixed reset cap for each comparison. Count actual button presses. Models freeze before held-out tests. Do not select a policy using grades. A raw forecast includes the last complete hypothesis even if contradicted. Missing models count as failures. Plans require no known contradiction.
+
+Report exhaustive behavioral equivalence, 128 fresh long sequences, four reachable conjunctive goals per device, planning with the true model, unresolved cases and wrong actions. Also test whether simply splitting clauses and executing them in sequence preserves both. Check a random paired relabeling using the same acquisition seed, practice target and held-out paths up to the encoding. No external benchmark or coding credit.

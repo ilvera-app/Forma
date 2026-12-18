@@ -1,0 +1,273 @@
+{
+  "old": {
+    "reference": {
+      "n": 156,
+      "exact": 111,
+      "empty": 18,
+      "background": 18,
+      "lost": 13,
+      "reversed": 1,
+      "vetoes": 61,
+      "extra": 19
+    },
+    "renamed": {
+      "n": 156,
+      "exact": 111,
+      "empty": 17,
+      "background": 18,
+      "lost": 12,
+      "reversed": 1,
+      "vetoes": 61,
+      "extra": 22
+    },
+    "changed": 15,
+    "manifest_order_changes": 0,
+    "selection_changed": 61,
+    "rename_examples": [
+      [
+        "Don't touch Willow or Copper.",
+        [
+          "0!edit"
+        ],
+        [
+          "0!edit",
+          "1!edit"
+        ]
+      ],
+      [
+        "Run tests on Willow and time Copper, but don't modify Willow.",
+        [
+          "0!edit",
+          "0test",
+          "1speed"
+        ],
+        [
+          "0!edit",
+          "0test",
+          "1test"
+        ]
+      ],
+      [
+        "No one should modify Copper yet.",
+        [
+          "1!edit"
+        ],
+        []
+      ],
+      [
+        "Translate Copper and back up Willow.",
+        [],
+        [
+          "0backup"
+        ]
+      ],
+      [
+        "Translate Willow and back up Copper.",
+        [
+          "1backup"
+        ],
+        [
+          "0translate"
+        ]
+      ],
+      [
+        "Keep a spare copy of Willow.",
+        [],
+        [
+          "0!backup"
+        ]
+      ],
+      [
+        "Back up Willow and Copper.",
+        [],
+        [
+          "0!backup",
+          "1!backup"
+        ]
+      ],
+      [
+        "Translate Willow but leave Copper's language alone.",
+        [
+          "1!edit"
+        ],
+        [
+          "0translate",
+          "1!edit"
+        ]
+      ],
+      [
+        "Don't touch Willow or Flint. Modify Copper.",
+        [
+          "0!edit",
+          "1edit"
+        ],
+        [
+          "0!edit",
+          "1edit",
+          "2!edit"
+        ]
+      ],
+      [
+        "Update Willow but don't edit Copper. Back up Flint.",
+        [
+          "0edit",
+          "1!edit",
+          "2backup"
+        ],
+        [
+          "0edit",
+          "1!edit",
+          "2!backup"
+        ]
+      ],
+      [
+        "Don't print Lily yet.",
+        [
+          "1!speed"
+        ],
+        []
+      ],
+      [
+        "Summarize Lily, test Raven and print Echo.",
+        [
+          "0test",
+          "1summarize"
+        ],
+        [
+          "0test",
+          "1summarize",
+          "2print"
+        ]
+      ],
+      [
+        "Restart Pine, but leave Elm running.",
+        [
+          "0restart",
+          "1!speed"
+        ],
+        [
+          "0restart"
+        ]
+      ],
+      [
+        "Test Elm and profile Pine.",
+        [
+          "0speed",
+          "0test",
+          "1test"
+        ],
+        [
+          "0speed",
+          "1test"
+        ]
+      ],
+      [
+        "Yesterday I ran tests on Pine.",
+        [],
+        [
+          "0test"
+        ]
+      ]
+    ]
+  },
+  "diagnostic": {
+    "reference": {
+      "n": 16,
+      "exact": 12,
+      "empty": 7,
+      "background": 8,
+      "lost": 0,
+      "reversed": 0,
+      "vetoes": 0,
+      "extra": 2
+    },
+    "renamed": {
+      "n": 16,
+      "exact": 12,
+      "empty": 7,
+      "background": 8,
+      "lost": 0,
+      "reversed": 0,
+      "vetoes": 0,
+      "extra": 2
+    },
+    "changed": 1,
+    "manifest_order_changes": 0,
+    "selection_changed": 0,
+    "rename_examples": [
+      [
+        "Our designer asked 'check the spacing on Linen'. Please do the same for this revision.",
+        [
+          "0!edit"
+        ],
+        [
+          "0edit"
+        ]
+      ]
+    ]
+  },
+  "challenge": {
+    "reference": {
+      "n": 40,
+      "exact": 27,
+      "empty": 9,
+      "background": 10,
+      "lost": 3,
+      "reversed": 1,
+      "vetoes": 15,
+      "extra": 3
+    },
+    "renamed": {
+      "n": 40,
+      "exact": 28,
+      "empty": 9,
+      "background": 10,
+      "lost": 2,
+      "reversed": 0,
+      "vetoes": 15,
+      "extra": 2
+    },
+    "changed": 4,
+    "manifest_order_changes": 0,
+    "selection_changed": 7,
+    "rename_examples": [
+      [
+        "I want a snapshot of Sable but no backup of Kite.",
+        [],
+        [
+          "0backup"
+        ]
+      ],
+      [
+        "I want a snapshot of Kite but no backup of Sable.",
+        [],
+        [
+          "1backup"
+        ]
+      ],
+      [
+        "Run regression tests across Sable, Kite and Amber.",
+        [
+          "0test",
+          "1test"
+        ],
+        [
+          "0test"
+        ]
+      ],
+      [
+        "Check Amber for defects, review Kite's visuals and avoid editing Sable.",
+        [
+          "0edit",
+          "1design",
+          "2test"
+        ],
+        [
+          "0!edit",
+          "1design",
+          "2test"
+        ]
+      ]
+    ]
+  }
+}

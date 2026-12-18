@@ -1,0 +1,51 @@
+{
+ "library": "parse-link-header",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "well-formed header",
+  "strings"
+ ],
+ "facts": [
+  {
+   "id": "pl.basic",
+   "function": "parse",
+   "fact": "each <url>; rel=\"x\" gives result[x].url==url",
+   "source": "README / own test",
+   "confidence": "high",
+   "domain": "well-formed header",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "pl.nothrow",
+   "function": "parse",
+   "fact": "parse(any string) returns null or an object, never throws",
+   "source": "law + README",
+   "confidence": "medium",
+   "domain": "strings",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "pl.protopollute",
+   "function": "parse",
+   "fact": "rel named __proto__/constructor must not pollute or crash",
+   "source": "security law",
+   "confidence": "medium",
+   "domain": "strings",
+   "trials": 4,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [],
+ "own_tests": {
+  "lib": "parse-link-header",
+  "files": 1,
+  "assertions": 10,
+  "failed": []
+ }
+}

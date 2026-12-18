@@ -1,0 +1,49 @@
+{
+ "lib": "fast-json-stable-stringify",
+ "mode": "mg2",
+ "fns": [
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": true,
+    "strbuild": true,
+    "objects": true,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-json-stable-stringify",
+   "file": "index.js",
+   "name": "module.exports",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "data",
+    "opts"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "data:any[]; opts:any[typeof==function .cycles .cycles .cmp .cmp]",
+   "nProbe": 464,
+   "nGood": 459,
+   "nThrow": 5,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 35,
+   "goodRows": 30,
+   "badRows": 5,
+   "goodShare": 0.86,
+   "distinctOut": 66,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

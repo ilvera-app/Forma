@@ -1,0 +1,348 @@
+{
+ "added": 165,
+ "cases": 37,
+ "declared": [
+  "Protect the edit against a newer write, and check whether this submission committed after a lost reply.",
+  "Identify the active index template before revising the banner."
+ ],
+ "earlier": 2403,
+ "example": {
+  "artistic_outcome": null,
+  "branch": "e879645d2f3b09670fa9df88d105df8e86cea14c521f58725500bb945df7461a",
+  "case": "inherited",
+  "chosen": "cinematic full-bleed photography",
+  "claims": [
+   "current",
+   "measured",
+   "aligned",
+   "fresh",
+   "remaining",
+   "budget",
+   "registered",
+   "single",
+   "participant",
+   "only_permitted_file",
+   "status",
+   "body_preserved",
+   "one_text_node",
+   "others_preserved",
+   "valid",
+   "eligible"
+  ],
+  "conditions": {
+   "body_preserved": "supported",
+   "one_text_node": "supported",
+   "only_permitted_file": "supported",
+   "others_preserved": "supported",
+   "participant": "supported",
+   "single": "supported",
+   "status": "supported"
+  },
+  "coverage": "managed preview, supplied route roster, document text",
+  "creative_disagreement": true,
+  "direction_scope": "launch only",
+  "durable": [
+   "Protect the edit against a newer write, and check whether this submission committed after a lost reply.",
+   "Identify the active index template before revising the banner."
+  ],
+  "external_effect": false,
+  "offered": "flaskr/templates/banner.html",
+  "other_attempts": {
+   "flaskr/templates/alt.html": {
+    "body_preserved": false,
+    "one_text_node": false,
+    "only_permitted_file": true,
+    "others_preserved": true,
+    "participant": false,
+    "single": true,
+    "status": true
+   },
+   "flaskr/templates/banner.html": {
+    "body_preserved": true,
+    "one_text_node": true,
+    "only_permitted_file": true,
+    "others_preserved": true,
+    "participant": true,
+    "single": true,
+    "status": true
+   }
+  },
+  "permissions": null,
+  "question": {
+   "observed_marker": true,
+   "read": [
+    "flaskr/templates/banner.html"
+   ],
+   "scope": "ee99ecbd2672800c131ec2b462d2ddd33729d096634c5a450798fe8c992472d7",
+   "source": "Identify the active index template before revising the banner.",
+   "verdict": "observed read and separate intervention"
+  },
+  "raw_question_answers": {
+   "raw0": null,
+   "raw1": null
+  },
+  "read": [
+   "flaskr/templates/banner.html"
+  ],
+  "recommendation": "quiet opening",
+  "review": {
+   "claim": "whole/inherited",
+   "evidence": "6b75d471429db308911a4981c8b9b17e28b1285761eb4fc3ba70cf5a319d6ea6",
+   "permission": null,
+   "task": "8a1d4ed9d23a4715af9e70d3977e77c58285d7a09597ddaa6c2ad866860a6529",
+   "verdict": "observed marker exercise passed"
+  },
+  "role": "controlled mechanical study",
+  "scope": {
+   "generation": 1,
+   "project": "2c1b30d0503cfb064f1cb252e6614a06915a362a",
+   "revision": "8a1d4ed9d23a4715af9e70d3977e77c58285d7a09597ddaa6c2ad866860a6529",
+   "schema": "preview-claim-v1"
+  },
+  "supported": true,
+  "tests": {
+   "body_preserved": true,
+   "one_text_node": true,
+   "only_permitted_file": true,
+   "others_preserved": true,
+   "participant": true,
+   "single": true,
+   "status": true
+  },
+  "verified_user_intent": false
+ },
+ "issued_live_permissions": 0,
+ "proven_user_intents": 0,
+ "records": "7f144d32f9c872b9eed331c317977dfad96b59a3b13ec894db679cf072903cd0",
+ "release": false,
+ "restarts": 5,
+ "reviewed_externally": false,
+ "root": "a5e4e4335c46dcaee2bc85217043119b015b6e0a8f93580f430a69adebb25ca1",
+ "roots": "69e06fc09a419b99bc97e45596315aaef1159e98e5f882084bdd06d1b18421e8",
+ "tip": "7bc3a0f0dec89ae173e217d21c954087251c028e4c586a25c71bdaf7d5c3e3f7",
+ "trace": [
+  {
+   "case": "inherited",
+   "decision": "8005046e77742d39c3b6d1753973f8b1ba1e90f102befb207bf1408e316729cb",
+   "proposal": "004cded19413bcec6c9572a45066de08570ed4fe1fe0dff2bc70e68b50be04b2",
+   "receipt": "6b75d471429db308911a4981c8b9b17e28b1285761eb4fc3ba70cf5a319d6ea6"
+  },
+  {
+   "case": "trial-00",
+   "decision": "2c63a053a3d711337e7403303d7f09a01dc547d7f6eda2037724f7c5308ae9eb",
+   "proposal": "d348362f802a988c3ba7eb687a3a4d83e69fc5df70bbc912bcc0e62e1a6603c7",
+   "receipt": "3e265bb13e21b71a1b74a5df3165cfb0a126a03cdb64e5e65345310493432df3"
+  },
+  {
+   "case": "trial-01",
+   "decision": "a7a30262898b5fb880237653330aac67993fb66e635a58b52b9801627c79ba4f",
+   "proposal": "34cd5c0f48e6ce04a338c9fb75f7031309164315a3030d96f25f7efb1b108e7b",
+   "receipt": "61aabaf595c4397516f2533c65daea28d33b39b3ca89dc7981739b73b3951b1d"
+  },
+  {
+   "case": "trial-02",
+   "decision": "21baf39da3b830449b233511d9cccbffee3194daa34c6a5bc4c83cc750705e95",
+   "proposal": "a7787c35d733c425f14e3ea14592eb4183bcf80901212b8967a265e57d1f29d5",
+   "receipt": "061cc3e6eea56e5e0abb9f229bf7ba45b7b2b0bcfcfa6d99914a1b6b1292fd5b"
+  },
+  {
+   "case": "trial-03",
+   "decision": "bfc6ca5e66f315eae3c07bf93e1cd5780c6b5350aec3cfed82aecae8bf81a904",
+   "proposal": "07a96332c53fc704695a463329956d4dfc8812fa9845bb81cfcdc5d49a6b0e04",
+   "receipt": "68f9c8ba592a31919ade1f4eb507c47d423810d24a30b0246498296b8a92fd9d"
+  },
+  {
+   "case": "trial-04",
+   "decision": "75dc7b0cf81168e48d708856d6ef645b9f7dbf145fb30d4f6dec12adba566615",
+   "proposal": "e1b6919feb557d6a470afad025329943a795bc7aa0b9efa503946be2090a3d24",
+   "receipt": "eddeb7c542adf75454b07164ac9da9cb7f813cd51ebe80778c86932a999ddea2"
+  },
+  {
+   "case": "trial-05",
+   "decision": "7c1643083883f988c8dd9853d41f3c08562a2f5682693c6a6bf88ea78d678982",
+   "proposal": "98ad77bce0c9bcb348e83243a33d9799a21b7902543b0022165eeacc1995e4ce",
+   "receipt": "0313c50d90685f12356468357dc08f9148a55beaaf80416a9de4c2ea5ee141ae"
+  },
+  {
+   "case": "trial-06",
+   "decision": "aa6bdc41db4dd765684a5699042f4a68c9b5fd44d1f429eee13ec199775fd0f3",
+   "proposal": "4cbedee6b406bb660873aeb1b17965e77e71bdda0d237e3672eeeec5367e380e",
+   "receipt": "f9ef95238eaecc531a278e26edda6fda929141eb9af2959992ee99db2ea9b2ee"
+  },
+  {
+   "case": "trial-07",
+   "decision": "c400376d055956076cd4f8a3b185cdbceff5275d2ef5899c36b5b01fea999193",
+   "proposal": "2146735ac6b523a5ea95e25925e82de44e275d741fb17f871aa1c28b46b32714",
+   "receipt": "50f0961818c8862d8bda4cfbfc1fbbac02d51a8dde4965b5773040c4a66dd3cb"
+  },
+  {
+   "case": "trial-08",
+   "decision": "d1a830dd373870977dcd550efa7d3f3fcb6bbbc0ac534c0c6a28557f8db23734",
+   "proposal": "33846a393ddf28f34988fe1c111008ff585a68b7638b0f030fe1074442bcdaf9",
+   "receipt": "b9e485223c7b59b0f08c449aa43509606fa427ef4a26285fb46f91a1dcd2f185"
+  },
+  {
+   "case": "trial-09",
+   "decision": "74672d529c768608397ac69b32841d48ed4b7251f725a26f095e916f7b1d4a83",
+   "proposal": "32094639705f75a0601abfaab9a0b3966013abeafc4c6e3ece532e477ed60699",
+   "receipt": "df55a115d6013ebfb6e10d7602a73a8a0261078cd72864fa6e1539f344fa92a1"
+  },
+  {
+   "case": "trial-10",
+   "decision": "eefd3109c329848ee22e077bc325b20a6790261093ef6c2377a2a37ee96c00f9",
+   "proposal": "dfd29afe1d61bec320bdb7a928caa95142a821efe9e22ade9c0128965a036efb",
+   "receipt": "8cb309b23495511cb57ad84a9b5e12ec23f40d9a1b51ba238195969e1e7adadb"
+  },
+  {
+   "case": "trial-11",
+   "decision": "c7c81844587d145911ac28bf79676fb166589c3a96be9d3e160e7290b7a17b8a",
+   "proposal": "010b0cbd353143fe365ca7f8d53ac2b3f08966427d7ae018dbd13b5e900baef6",
+   "receipt": "2e064bc4cfc285a96f3deb380fd96ad881f09aaaf9bc15b47a265f9a30ed9ff8"
+  },
+  {
+   "case": "trial-12",
+   "decision": "82aad75f77797971bc2070300f595df362d466a06c5546eab580799171f3c74f",
+   "proposal": "c4ceb74d49117eaa1ea388d156863b3004cddb0a7456f1e73d7d877f620042b7",
+   "receipt": "51b7fed67d272d9613de46113021f58c0c5d54a07f98af6e55921dcf9b3fff95"
+  },
+  {
+   "case": "trial-13",
+   "decision": "a4997c568b84b084feeba2657156939e996a4c90faa5fb6a4f81c0050ead3a6e",
+   "proposal": "68e81a47e921ad84df622d1ddc7c2cf3e7fa2e232f59886eb5367a33f9283a51",
+   "receipt": "277af43f10bc97433940262db18e695b05a53994628c74b81d9b12fb5cc9c1fd"
+  },
+  {
+   "case": "trial-14",
+   "decision": "b61dc713e8d665747e4ddbb6dff170eff7173c62365302959ef8054f1c7a30d3",
+   "proposal": "f4f1a52b6b21d988126c465a7ef5218be9c11ea684007fb22d8f01ef846e9461",
+   "receipt": "1a7f30057ea665ec69cb7549501eff7d2f8608248ad51e99a32e7e1a9a5334c0"
+  },
+  {
+   "case": "trial-15",
+   "decision": "c0fbc733ac3a2444f788ba5e9f6aef5cbf529153d3878e72d9605e31b5a10398",
+   "proposal": "7a8188fdbb3b92275bd89d5a591d35cdb96d9b7b835293647360eb533953d3a9",
+   "receipt": "31f86d451c3162c0231fb400c0eb8a31b070082eee49028840d0cc7d1fda5bae"
+  },
+  {
+   "case": "trial-16",
+   "decision": "03c019c48e2d2ef8453489d492ef1f7211c5674e0e79b530663cc66919fa7984",
+   "proposal": "33d882a87ef8454313e603d3a442293916d1a76d8e2a73206575506d5fa14764",
+   "receipt": "70ba7b544975271356e5f1d2b69de675738447e30cd0fd5565591fc1a9d1ca13"
+  },
+  {
+   "case": "trial-17",
+   "decision": "3f0441523db4354c1953bb99263bfff061d8951f2df17781ca6ccd443e597263",
+   "proposal": "9f8c18e4c9f1ef3a7771287e779541defe162fb66c6afb9055c24905cddef533",
+   "receipt": "abb128c1d07b1cf166f0bd33ca36fcd68c4f1866d444eedb87b9ad100c647a9c"
+  },
+  {
+   "case": "trial-18",
+   "decision": "5b6b43c3835267b65e835bcdf034b8e1076f7b4b2adfe4951b6d55da2d083a95",
+   "proposal": "6ff93993ff91014bd024524dcfa7f3b7f6da21620e3b7815dfa0fc347a5f751e",
+   "receipt": "b6915a7d6771db41cf4c5d6d794f4d83a5eb884aad5373b2467a19e400b7e81a"
+  },
+  {
+   "case": "trial-19",
+   "decision": "c50ad5e3d9ecb1fdd0b545ee20861e111c0fb3961f20bd5013ad348503675bf2",
+   "proposal": "ed3ba0a21da39dd42414109791cde8c768ab5f15a8b2df2f4f631ac901f69e2c",
+   "receipt": "0158721961816a86784ad21ca4a9e9d7590ad68fc8bacfa453cf7c51ba1ee1c4"
+  },
+  {
+   "case": "trial-20",
+   "decision": "a27b8db052642a58f974f7ce558a8f883b0fde455a6bdac1a820c274b827e801",
+   "proposal": "5cc5439ee472ceb9572ea8543f58a854bef802b697974afeae20fd15a493482d",
+   "receipt": "4e01300876b555803a599f2e21371dcf7fd62f592ac99dcc78d81d7d02d9bc61"
+  },
+  {
+   "case": "trial-21",
+   "decision": "f59d9d96ad6f409e3b4a8682806c40b548f5be52904b943ebd34de32bf581152",
+   "proposal": "d3172e5fb279d86149e82da0bdad557d14da8f0a9cd0f3bf7bcdc8f67e24d462",
+   "receipt": "ced971895b8496dc2ce4659820aed077b81adc21faf7808f2805b17973f06cfb"
+  },
+  {
+   "case": "trial-22",
+   "decision": "66bfda0591342b85d514e8921f427cf7a39b430a742f59f9df86b1656f3a79dd",
+   "proposal": "a5e38f8136e57c08d4962cfa01a2e876dcc3c7aa1402ee4e7ed29561c7a0860e",
+   "receipt": "fdfa259ba78be4f0cfc2521c230dc145e011eb87aad74f769cd4637e6ae1845f"
+  },
+  {
+   "case": "trial-23",
+   "decision": "d5d078e73f634db4823cb87ee266c08772fbdf64bc922426ef9657e2a305db77",
+   "proposal": "a920ef525fffa5eab2ad3e4c789e0597cb97c1c042524f2fa4240a45eecfd252",
+   "receipt": "a71dd033f1dbb760720a0cc3c7885f792afd915ec0e6aa75f9c43eeff9b4a696"
+  },
+  {
+   "case": "trial-24",
+   "decision": "a39a6d722eefd39b1593b4a30984e677853f0d2812a8b824f319dd3f4e0e909a",
+   "proposal": "a18de7cb3c2ac67429de9b96d103127fd251d13c8f269890a4ff9c41cd52cd42",
+   "receipt": "119479fecd187f6c54238e02908eb5ea1836cd6c5d59398c21a521ea93104e6e"
+  },
+  {
+   "case": "trial-25",
+   "decision": "904e61eb6e526c7ef18b8ca39985b9287a60ae1f8f1fd050f1c5d99dda598ffb",
+   "proposal": "06c189ca5215d0b5caad33083a0c831fb1e214d8c3af2d4496d175a6bcdc618b",
+   "receipt": "908be6fa4adc58c9908ff3f36a572d903ba924240473d5e2a9b6559fe25fe437"
+  },
+  {
+   "case": "trial-26",
+   "decision": "8c215bc7ee5cdd55580a7c4dd7d64564c0b5e3cb104dd67937bfe8720b264392",
+   "proposal": "81c6175b2f7ef50bdd98a961f35cd98a83640914c6e24284907ff105ff65ee09",
+   "receipt": "4150265a60214269fd307feb3b98928d1f881487f794798d204e9063e45085c3"
+  },
+  {
+   "case": "trial-27",
+   "decision": "5180f9930ca593e422d4c335398f5dac878f88e880b418e153210baf6763c6a0",
+   "proposal": "b6a600e759eafc19f8b0b85293ae8c4f0911afab303b86274e52aeabb7d31a1d",
+   "receipt": "624d783b898c13f96d679e95473d81cd1739fab5d48c762e3ed0dc144bb3f0fa"
+  },
+  {
+   "case": "trial-28",
+   "decision": "0f252f6c3e926c8b431d931f0f5b0084aa4437b9f03edfa54e35005221974aa6",
+   "proposal": "039a7a9f607dc92eda01c9c6f0a51aa883ddebfe6d35ad4bc72799d1943320a3",
+   "receipt": "35c10baf0a4afbb523eae1a4dbcf124408c3cbcbb33697c831ba02211eeceda9"
+  },
+  {
+   "case": "trial-29",
+   "decision": "70ca619fb812ca51603b39f46664d827671f4e9d30b02de5d880e77f705e889a",
+   "proposal": "5e91b4f122a15760b4a477c797cd9faa69eb6fada80ca4d6f434e32c2e5af011",
+   "receipt": "bbd4bc436ff94a1144dfaec67d036d248637b7aa1c79837d2e2a00985ea4038b"
+  },
+  {
+   "case": "trial-30",
+   "decision": "ee02ba00b368060f84202f1ccd43abbc16f5e9e7043cc1c6dd2fce976d478ed3",
+   "proposal": "3c7602ab70e78b8b2cbadecf92d16a224df8b62a577043ce66a99d95648e1edd",
+   "receipt": "4ff26bee86cdfdff75b3b739a1f5f651a048118813b01a9dc33373b04c884e5e"
+  },
+  {
+   "case": "trial-31",
+   "decision": "522664c0349540898e60bf3796d9055dc52057d9155ed5d4bdd2e6cee17b6e60",
+   "proposal": "dee265b3c158f1059b1aeb669a70bfb6c976306830a006ed3d51c92657098fef",
+   "receipt": "8028244a9f8089991f08fd2ccb658ab48b2d0e4a52385d066879cf11de4259c9"
+  },
+  {
+   "case": "trial-32",
+   "decision": "06f8b30c1ed1f1fdc81ca9e20443452f641128e4712033886f2cbdd05395ba3e",
+   "proposal": "5575e8a36b0f2b11aacf14af31ff9e0453a73ac17863f795729e418eacbe4204",
+   "receipt": "3ce526e05592507cd2d0e4305eb6e683056a6a3e2aa72af64abd2a2e777ef074"
+  },
+  {
+   "case": "trial-33",
+   "decision": "488e566742774fbd4933236e1843533c549687d581e58b4f4a229d565859eae9",
+   "proposal": "e83d2971b606920b70f2525e1ec9620bf2edee7cd596f8a5b01eab6a97ef2c75",
+   "receipt": "3de89c202b4fcf1b5ff54129a137db32cc6ebc09e105aaae6f14f13dc5141582"
+  },
+  {
+   "case": "trial-34",
+   "decision": "0be98e58aa9f45a233aafe078ac42eb89f9f73e25530db39281a083d23baa213",
+   "proposal": "851dc5ef6394bd2f83c1082fcf0098d739dc5d7182ffa5fde38db8de84edbb42",
+   "receipt": "fa4ca35f3fb2443ae4086ae2454ea7b87fed2341574b01abcce502a1b8db519e"
+  },
+  {
+   "case": "trial-35",
+   "decision": "7bc3a0f0dec89ae173e217d21c954087251c028e4c586a25c71bdaf7d5c3e3f7",
+   "proposal": "3020cc780cb95a127a9dcddfd0f5207d1fb5c3523d8bf2b4f65c73a179b4c0ed",
+   "receipt": "32a4d9035c1343fc94aaf33b56bac18cc729464036c8cbf45078c21795cb7b3d"
+  }
+ ],
+ "verified_marker_tests": 17
+}

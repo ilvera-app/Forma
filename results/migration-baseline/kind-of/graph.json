@@ -1,0 +1,1017 @@
+{
+ "kind-of/index.js::ctorName": {
+  "id": "kind-of/index.js::ctorName",
+  "lib": "kind-of",
+  "kind": "fn",
+  "fn": "index.js::ctorName",
+  "file": "index.js",
+  "name": "ctorName",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 534,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type not determined"
+  },
+  "dyn": {
+   "status": "refuted",
+   "why": null,
+   "unit": "u0",
+   "rname": "ctor_name",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_kind_of",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 527,
+   "bad": 2,
+   "state": "refuted",
+   "skipped": 7,
+   "rows": [
+    {
+     "input": [
+      {
+       "$r": [
+        "a",
+        "g"
+       ]
+      }
+     ],
+     "expected": "s\"RegExp\"",
+     "got": "N",
+     "where": "out|after",
+     "id": "a93c7f39e6"
+    }
+   ],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": null,
+  "form": "none",
+  "gate": {
+   "passed": false,
+   "why": "no candidate: typed: type not determined; translator: refuted; translator replay refuted (2 of 527 differ)",
+   "rules": {}
+  },
+  "level": "REFUTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "kind-of/index.js::isArray": {
+  "id": "kind-of/index.js::isArray",
+  "lib": "kind-of",
+  "kind": "fn",
+  "fn": "index.js::isArray",
+  "file": "index.js",
+  "name": "isArray",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 520,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "module value Array not a printable constant"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_array",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_kind_of",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 513,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 8,
+     "cap": 62
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "kind-of/index.js::isError": {
+  "id": "kind-of/index.js::isError",
+  "lib": "kind-of",
+  "kind": "fn",
+  "fn": "index.js::isError",
+  "file": "index.js",
+  "name": "isError",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 526,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "module value Error not a printable constant"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_error",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_kind_of",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 519,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 35,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "kind-of/index.js::isDate": {
+  "id": "kind-of/index.js::isDate",
+  "lib": "kind-of",
+  "kind": "fn",
+  "fn": "index.js::isDate",
+  "file": "index.js",
+  "name": "isDate",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 537,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "module value Date not a printable constant"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_date",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_kind_of",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 530,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 31,
+     "cap": 68
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "kind-of/index.js::isRegexp": {
+  "id": "kind-of/index.js::isRegexp",
+  "lib": "kind-of",
+  "kind": "fn",
+  "fn": "index.js::isRegexp",
+  "file": "index.js",
+  "name": "isRegexp",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 537,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "module value RegExp not a printable constant"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_regexp",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_kind_of",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 530,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 41,
+     "cap": 71
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "kind-of/index.js::isGeneratorFn": {
+  "id": "kind-of/index.js::isGeneratorFn",
+  "lib": "kind-of",
+  "kind": "fn",
+  "fn": "index.js::isGeneratorFn",
+  "file": "index.js",
+  "name": "isGeneratorFn",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 927,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type not determined"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_generator_fn",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_kind_of",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 899,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 9,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "kind-of/index.js::isGeneratorObj": {
+  "id": "kind-of/index.js::isGeneratorObj",
+  "lib": "kind-of",
+  "kind": "fn",
+  "fn": "index.js::isGeneratorObj",
+  "file": "index.js",
+  "name": "isGeneratorObj",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 537,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type not determined"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_generator_obj",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_kind_of",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 530,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 28,
+     "cap": 65
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "kind-of/index.js::isArguments": {
+  "id": "kind-of/index.js::isArguments",
+  "lib": "kind-of",
+  "kind": "fn",
+  "fn": "index.js::isArguments",
+  "file": "index.js",
+  "name": "isArguments",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 533,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type clash str vs {callee:?}"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_arguments",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_kind_of",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 526,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 61,
+     "cap": 86
+    },
+    "G6": {
+     "ok": false,
+     "why": "3 error paths but no recorded failing case"
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "kind-of/index.js::isBuffer": {
+  "id": "kind-of/index.js::isBuffer",
+  "lib": "kind-of",
+  "kind": "fn",
+  "fn": "index.js::isBuffer",
+  "file": "index.js",
+  "name": "isBuffer",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 499,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type clash {isBuffer:?} vs bool"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_buffer",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_kind_of",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 492,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 27,
+     "cap": 68
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "kind-of/index.js::module.exports": {
+  "id": "kind-of/index.js::module.exports",
+  "lib": "kind-of",
+  "kind": "fn",
+  "fn": "index.js::module.exports",
+  "file": "index.js",
+  "name": "module.exports",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 503,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "void"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "module_exports",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_kind_of",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 496,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": false,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 189,
+     "cap": 191
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: 2 clippy warnings in this function",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: 2 clippy warnings in this function"
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "LIB:kind-of": {
+  "id": "LIB:kind-of",
+  "lib": "kind-of",
+  "kind": "lib",
+  "assembled": 2,
+  "built": 2,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/kind-of/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "kind-of/index.js::ctorName": "none",
+   "kind-of/index.js::isArray": "dynamic",
+   "kind-of/index.js::isError": "dynamic",
+   "kind-of/index.js::isDate": "dynamic",
+   "kind-of/index.js::isRegexp": "dynamic",
+   "kind-of/index.js::isGeneratorFn": "dynamic",
+   "kind-of/index.js::isGeneratorObj": "dynamic",
+   "kind-of/index.js::isArguments": "dynamic",
+   "kind-of/index.js::isBuffer": "dynamic",
+   "kind-of/index.js::module.exports": "dynamic"
+  },
+  "test_result": null,
+  "crate_name": "kind_of_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/kind-of/crate/",
+  "mods": {
+   "index": [
+    "kind-of/index.js::ctorName",
+    "kind-of/index.js::isArray",
+    "kind-of/index.js::isError",
+    "kind-of/index.js::isDate",
+    "kind-of/index.js::isRegexp",
+    "kind-of/index.js::isGeneratorFn",
+    "kind-of/index.js::isGeneratorObj",
+    "kind-of/index.js::isArguments",
+    "kind-of/index.js::isBuffer",
+    "kind-of/index.js::module.exports"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/kind_of_rs_check.exe",
+  "clippy_dirty": {
+   "src/dynamic.rs": [
+    [
+     117,
+     "this comparison involving the minimum or maximum element for this type contains a case that is alway"
+    ],
+    [
+     188,
+     "this comparison involving the minimum or maximum element for this type contains a case that is alway"
+    ]
+   ]
+  },
+  "clippy_counts": {
+   "src/dynamic.rs": 2
+  },
+  "clippy_lines": {
+   "src/dynamic.rs": [
+    117,
+    188
+   ]
+  }
+ }
+}

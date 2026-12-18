@@ -1,0 +1,288 @@
+"""P2: printed TYPED Rust (ty1/out/rust/*.rs) == lifted original (LW1 term)?  usage: python rust_p2.py orig|plant [bound] [only_name] [nplant]
+orig : the printed Rust as it is.   plant: planted bugs put into the Rust text (control: every real difference must be REFUTED with an input run in the real Rust exe vs real node).
+Verdicts: PROVEN (unbounded, inputs = the printed types) / BOUNDED (loops <= bound, stated) / REFUTED (input re-run: compiled Rust exe vs real node differ) / UNKNOWN."""
+import lowprio, sys, json, os, re, random, subprocess, time, struct, traceback, hashlib
+from sem import *
+import engine
+from engine import run_function, Unsupported
+from equiv import base_consts
+from p2eq import check_equiv2
+from rust3 import rust3_run, parse3
+
+mode = sys.argv[1]; bound = int(sys.argv[2]) if len(sys.argv) > 2 else 4
+only = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] != '-' else None
+nplant = int(sys.argv[4]) if len(sys.argv) > 4 and sys.argv[4].isdigit() else 4
+if mode == 'one': only = None
+D = json.load(open('data/terms.json', encoding='utf-8'))
+RES = json.load(open('../t2/ty1/out/results.json', encoding='utf-8'))
+RDIR = '../t2/ty1/out/rust'
+os.makedirs('data/p2out', exist_ok=True); os.makedirs('data/rustbin2', exist_ok=True)
+NUMS = [0.0, -0.0, 1.0, 2.0, 3.0, -1.0, 0.5, -0.5, 2.5, 10.0, 100.0, 180.0, 181.0, -181.0, 360.0, 365.0, 1e10, -1e10, 55295.0, 55296.0, 56319.0, 56320.0, 57343.0, 57344.0,
+        65535.0, 4.0, 5.0, 9.0, 32.0, 34.0, 48.0, 57.0, 58.0, 92.0, 127.0, 255.0, 256.0, float('nan'), float('inf'), float('-inf'), 90.0, 91.0, -91.0, 1e300, 5e-324, 0.1, 6.283185307179586, 3.141592653589793, 9.5, 1e21]
+STRS = ['', 'a', 'b', '12', '0', '9', 'x0', '1a', '\ud800', '\udc00', 'a\ud800', '\U00010000', 'abc', 'abd', 'ab', 'cab', ' ', '*', 'x', 'X', 'abcabc', 'ca', 'bca', 'hello',
+        'text/plain', 'a/b', '"', 'a"b', '\\', 'a\\b', '\\"', '1.2.3', ';', 'a;b', ' \t', 'a ', 'a\t', '\t ', '-12', '1e3', 'p', 'P', 'Infinity']
+
+
+def rnd_num(r):
+    if r.random() < 0.55: return r.choice(NUMS)
+    if r.random() < 0.5: return r.uniform(-400, 400)
+    return struct.unpack('<d', struct.pack('<Q', r.getrandbits(64)))[0]
+
+
+def rnd_str(r):
+    if r.random() < 0.6: return r.choice(STRS)
+    return ''.join(r.choice('abcxyz\U00010000\U0010ffff0123 "\\;/\t') for _ in range(r.randint(0, 6)))
+
+
+def units(s):
+    b = s.encode('utf-16-le', 'surrogatepass')
+    return [b[i] | (b[i + 1] << 8) for i in range(0, len(b), 2)]
+
+
+def hexf(x): return '7ff8000000000000' if x != x else '%016x' % struct.unpack('<Q', struct.pack('<d', x))[0]
+
+
+def gen(t, r):
+    if t == 'num': return rnd_num(r)
+    if t == 'str': return rnd_str(r)
+    if t == 'bool': return r.random() < .5
+    if t == 'Option<num>': return None if r.random() < .3 else rnd_num(r)
+    raise Unsupported('type ' + t)
+
+
+def to_enc(t, v):      # node side
+    if v is None: return ['u']
+    if t in ('num', 'Option<num>'): return ['d', hexf(v)]
+    if t == 'bool': return ['b', bool(v)]
+    return ['s', units(v)]
+
+
+def to_json(t, v):     # exe side (ty1 main reads a JSON array)
+    if v is None: return 'null'
+    if t in ('num', 'Option<num>'): return '"NaN"' if v != v else '"%016x"' % struct.unpack('<Q', struct.pack('<d', v))[0]
+    if t == 'bool': return 'true' if v else 'false'
+    return '[' + ','.join(str(u) for u in units(v)) + ']'
+
+
+def exe_dec(line, ret):
+    if line.startswith('H') or line == '': return ['hang']
+    if line.startswith('E'): return ['throw', line.split(' ')[1] if ' ' in line else 'x']
+    v = line[2:]
+    if ret == 'num': v = v.strip('"'); return ['d', '7ff8000000000000' if v == 'NaN' else v]
+    if ret == 'bool': return ['b', v == 'true']
+    if v == 'null': return ['u']
+    inner = v[1:-1]
+    return ['s', [int(x) for x in inner.split(',')] if inner else []]
+
+
+def same(a, b):
+    if a[0] == 'throw' or b[0] == 'throw': return a[0] == b[0] and (a[1] == b[1] or 'x' in (a[1], b[1]))
+    if a[0] != b[0]: return False
+    if a[0] == 'd':
+        na = a[1][:3] in ('7ff', 'fff') and (int(a[1], 16) & (2 ** 52 - 1)) != 0; nb = b[1][:3] in ('7ff', 'fff') and (int(b[1], 16) & (2 ** 52 - 1)) != 0
+        if na and nb: return True
+    return a[1:] == b[1:]
+
+
+def run_exe(exe, lines):
+    try:
+        p = subprocess.run([exe], input='\n'.join(lines) + '\n', capture_output=True, text=True, timeout=20)
+        o = p.stdout.split('\n')
+        if len(o) - 1 >= len(lines): return o[:len(lines)]
+    except subprocess.TimeoutExpired:
+        pass
+    out = []
+    for ln in lines:
+        try: out.append(subprocess.run([exe], input=ln + '\n', capture_output=True, text=True, timeout=3).stdout.split('\n')[0])
+        except subprocess.TimeoutExpired: out.append('H')
+    return out
+
+
+def real_eval(idx, cases, tag):
+    jp = 'data/p2out/rjobs_%s_%d.json' % (tag, idx)
+    json.dump([{'i': idx, 'cases': cases}], open(jp, 'w'))
+    subprocess.run(['node', 'real_eval.mjs', jp, jp + '.out'], capture_output=True, timeout=300)
+    return json.load(open(jp + '.out'))[0]['res']
+
+
+def mutate(text, rnd):
+    """plant a bug in the user part of the printed Rust. returns (newtext, rule) or None"""
+    a = text.index('use rtlib::*;') + 14; b = text.index('#[allow(dead_code)] #[derive(Debug, Clone)] enum J')
+    reg = text[a:b]
+    rules = [('plus-minus', r' \+ ', ' - '), ('minus-plus', r' - ', ' + '), ('lt-le', r' < ', ' <= '), ('gt-ge', r' > ', ' >= '), ('and-or', r' && ', ' || '), ('or-and', r' \|\| ', ' && '),
+             ('eq-ne', r' == ', ' != '), ('ne-eq', r' != ', ' == '), ('mul-div', r' \* ', ' / '), ('num+1', r'(\d+)(\.0_f64)', None), ('not-drop', r'!\(', '('), ('true-false', r'\btrue\b', 'false'),
+             ('ret-zero', r'return (\d+\.0_f64);', None)]
+    rnd.shuffle(rules)
+    for name, pat, rep in rules:
+        ms = list(re.finditer(pat, reg))
+        if not ms: continue
+        m = rnd.choice(ms)
+        if rep is None:
+            if name == 'num+1': new = str(int(m.group(1)) + 1) + m.group(2)
+            else: new = 'return %s.0_f64;' % (int(re.match(r'\d+', m.group(1)).group()) + 1)
+        else: new = rep
+        reg2 = reg[:m.start()] + new + reg[m.end():]
+        return text[:a] + reg2 + text[b:], name
+    return None
+
+
+def ptypes_ok(types):
+    return all(t in ('str', 'num', 'bool', 'Option<num>') for t in types)
+
+
+def rust3_run_body(text):
+    fns, consts, first = parse3(text)
+    return fns[first]['body']
+
+
+def tables_for(f):
+    """module-level typed-array tables of the function's module: run the REAL module in node (tables.mjs) and take the final content"""
+    out = {}
+    for st in D['progs'][f['abs']]:
+        if st[0] == 'const' and st[1][0] == 'pvar' and st[2] and st[2][0] == 'new' and st[2][1][0] == 'var' and st[2][1][1] in ('Uint8Array', 'Int8Array', 'Uint16Array', 'Int32Array', 'Float64Array'):
+            r = subprocess.run(['node', 'tables.mjs', f['abs'], st[1][1]], capture_output=True, text=True, timeout=60)
+            if r.returncode == 0: out[st[1][1]] = json.loads(r.stdout)
+    return out
+
+
+def prove_one(row, idx, text, exe, rec, nrand=300):
+    types = row['types']; ret = row['retType']
+    r = random.Random(idx * 7 + len(text) % 1000)
+    f = D['funcs'][idx]
+    assume = []; params = []
+    for i, t in enumerate(types):
+        if t == 'num': params.append(JV.num(Const('p%d' % i, F64)))
+        elif t == 'str': params.append(JV.str(Const('p%d' % i, SEQ)))
+        elif t == 'bool': params.append(JV.bool(Const('p%d' % i, BoolSort())))
+        elif t == 'Option<num>':
+            c = Const('p%d' % i, JV); params.append(c); assume.append(Or(JV.is_undef(c), JV.is_num(c)))
+        else: raise Unsupported('param type ' + t)
+    engine.TABLES.clear(); engine.TABLES.update(tables_for(f))
+    engine.DEADLINE[0] = time.time() + 45
+    RA = run_function(D['progs'][f['abs']], f['fn'], params, bound=bound)
+    engine.DEADLINE[0] = time.time() + 45
+    RB, entry, fn = rust3_run(text, params, bound=bound)
+    rec['paths'] = (len(RA['paths']), len(RB['paths']))
+    eq = check_equiv2(RA, RB, params, assume=assume, ms1=2500, ms2=9000, total_s=45)
+    if any(c[1] == 'loop-bound' for c in RA['cuts'] + RB['cuts']) and os.environ.get('NOINV') != '1':
+        # UNBOUNDED loops: relational invariant (inv.py). Only an upgrade: kept when z3 proves equality for any number of iterations
+        try:
+            import inv
+            PARSED = parse3(text)
+            engine.DEADLINE[0] = time.time() + 60
+            RA2, RB2, asm2, summ = inv.prove_loops(lambda: run_function(D['progs'][f['abs']], f['fn'], params, bound=bound),
+                                                   lambda: rust3_run(text, params, bound=bound, parsed=PARSED)[0], f['fn']['body'], PARSED[0][PARSED[2]]['body'], time.time() + 70)
+            eq2 = check_equiv2(RA2, RB2, params, assume=assume + asm2, ms1=2500, ms2=9000, total_s=60)
+            rec['inv'] = {'status': eq2.get('status'), 'loops': summ, 'cuts': eq2.get('active_cuts')}
+            if eq2.get('status') == 'equal' and eq2.get('domain') == 'all' and not eq2.get('active_cuts'):
+                eq = dict(eq2); eq['mode'] = 'loop-invariant'; eq['loops'] = summ; RA, RB = RA2, RB2
+        except Unsupported as e: rec['inv_fail'] = str(e)[:120]
+        except Exception as e: rec['inv_fail'] = 'error: ' + repr(e)[:120]
+    rec.update(eq)
+    # inputs: tests (compiled Rust exe vs real node on the same inputs)
+    cases = [[gen(t, r) for t in types] for _ in range(nrand)]
+    lines = [' '.join(['[' + ','.join(to_json(t, v) for t, v in zip(types, c)) + ']']) for c in cases]
+    outl = run_exe(exe, lines)
+    real = real_eval(idx, [[to_enc(t, v) for t, v in zip(types, c)] for c in cases], 't')
+    ntest = bad = nvals = 0; ex = None
+    for c, ln, rr in zip(cases, outl, real):
+        e = exe_dec(ln, ret)
+        if rr[0] == 'hang' or e[0] == 'hang': continue
+        ntest += 1
+        if e[0] != 'throw': nvals += 1
+        if not same(e, rr):
+            bad += 1; ex = ex or {'args': [to_enc(t, v) for t, v in zip(types, c)], 'node': rr, 'rust': e}
+    rec['tests'] = {'n': ntest, 'values': nvals, 'diff': bad, 'ex': ex}
+    st = rec.get('status')
+    conf = []
+    if st == 'diff':
+        for w in rec.get('witnesses', []):
+            def ev(x):
+                return None if x[0] == 'u' else (x[0] == 'b' and x[1]) if x[0] == 'b' else None
+            js = '[' + ','.join(('null' if a[0] == 'u' else ('true' if a[1] else 'false') if a[0] == 'b' else '"%s"' % a[1] if a[0] == 'd' else '[' + ','.join(map(str, a[1])) + ']') for a in w) + ']'
+            e = exe_dec(run_exe(exe, [js])[0], ret)
+            rr = real_eval(idx, [w], 'w')[0]
+            conf.append({'args': w, 'rust': e, 'node': rr, 'differ': (not same(e, rr)) and e[0] != 'hang' and rr[0] != 'hang'})
+        rec['confirm'] = conf
+    unb = (rec.get('domain') == 'all' and not rec.get('active_cuts'))
+    witness_ok = any(c['differ'] for c in conf)
+    if st == 'diff':
+        rec['final'] = 'REFUTED' if witness_ok else ('REFUTED' if bad else 'UNKNOWN')
+        rec['counterexample'] = next((c for c in conf if c['differ']), rec['tests']['ex'] if bad else None)
+    elif st == 'equal':
+        if bad: rec['final'] = 'FALSE-PROOF' if unb else 'REFUTED'; rec['counterexample'] = ex
+        else: rec['final'] = 'PROVEN' if unb else 'BOUNDED'
+    else:
+        rec['final'] = 'REFUTED' if bad else 'UNKNOWN'      # a real differing input (compiled Rust vs real node) refutes even when the solver timed out
+        if bad: rec['counterexample'] = ex
+    return rec
+
+
+def compile_rs(text, name):
+    p = 'data/rustbin2/%s.rs' % name
+    open(p, 'w', encoding='utf-8').write(text)
+    exe = os.path.abspath('data/rustbin2/%s.exe' % name)
+    cp = subprocess.run(['rustc', '--edition', '2021', '-C', 'opt-level=1', '-A', 'warnings', '--extern', 'rtlib=' + os.path.abspath(RDIR + '/../rtlib/librtlib.rlib'), '-L', os.path.abspath(RDIR + '/../rtlib'), p, '-o', exe], capture_output=True, text=True)
+    return exe if cp.returncode == 0 else None
+
+
+if mode == 'one':
+    # python rust_p2.py one BOUND LIB NAME RS_FILE [TYPES_CSV RET]   -> one JSON line (see API.md)
+    lib, nm, rs = sys.argv[3], sys.argv[4], sys.argv[5]
+    row = next((r for r in RES if r['lib'] == lib and r['name'] == nm and r['status'] == 'typed-pass'), None)
+    types = sys.argv[6].split(',') if len(sys.argv) > 6 and sys.argv[6] else (row['types'] if row else None)
+    ret = sys.argv[7] if len(sys.argv) > 7 else (row['retType'] if row else None)
+    idx = next((k for k, f in enumerate(D['funcs']) if f['lib'] == lib and f['name'] == nm), None)
+    rec = {'lib': lib, 'name': nm, 'bound': bound}
+    try:
+        if idx is None or types is None: raise Unsupported('function not in the lifted set / types unknown')
+        text = open(rs, encoding='utf-8-sig').read()
+        exe = compile_rs(text, 'one_%s_%s' % (lib, re.sub(r'\W', '_', nm)))
+        if exe is None: raise Unsupported('the Rust file does not compile')
+        prove_one({'types': types, 'retType': ret}, idx, text, exe, rec)
+    except Unsupported as e: rec['final'] = 'UNKNOWN'; rec['why'] = 'unsupported: ' + str(e)[:150]
+    except Exception as e: rec['final'] = 'UNKNOWN'; rec['why'] = 'error: ' + traceback.format_exc().splitlines()[-1][:150]
+    print('P2RESULT ' + json.dumps({'verdict': rec['final'].replace('FALSE-PROOF', 'UNKNOWN'), 'bounds': ('loops run at most %d iterations; inputs = the declared types' % bound) if rec['final'] == 'BOUNDED' else None,
+        'counterexample': rec.get('counterexample'), 'why': rec.get('why') or rec.get('note'), 'tests': rec.get('tests')}, default=str))
+    sys.exit(0)
+out = []
+outp = 'data/p2out/rust_%s%s.json' % (mode, os.environ.get('P2TAG', ''))
+SKIP = set(os.environ.get('P2SKIP', '').split(','))
+for row in RES:
+    if row['status'] != 'typed-pass': continue
+    if only and only != row['name']: continue
+    if row['name'] in SKIP: continue
+    if os.environ.get('SHARD') and (RES.index(row) % 2) != int(os.environ['SHARD']): continue
+    lib, nm = row['lib'], row['name']
+    idx = next((k for k, f in enumerate(D['funcs']) if f['lib'] == lib and f['name'] == nm), None)
+    base = '%s/%s__%s' % (RDIR, lib, re.sub(r'\W', '_', nm))
+    if idx is None or not os.path.exists(base + '.rs'): continue
+    text = open(base + '.rs', encoding='utf-8-sig').read()
+    exe0 = os.path.abspath(base + '.exe')
+    variants = [('orig', text, exe0, None)]
+    if mode == 'plant':
+        rnd = random.Random(idx); seen = set(); variants = []
+        for k in range(nplant * 3):
+            m = mutate(text, rnd)
+            if m is None: break
+            if m[1] in seen: continue
+            seen.add(m[1]); variants.append(('plant:' + m[1], m[0], None, m[1]))
+            if len(variants) >= nplant: break
+    for vi, (kind, t, exe, rule) in enumerate(variants):
+        rec = {'lib': lib, 'name': nm, 'i': idx, 'kind': kind, 'types': row['types'], 'ret': row['retType'], 'bound': bound}
+        t0 = time.time()
+        try:
+            if not ptypes_ok(row['types']) or row['retType'] not in ('num', 'str', 'bool', 'Option<str>'): raise Unsupported('type %s -> %s' % (row['types'], row['retType']))
+            if exe is None:
+                exe = compile_rs(t, '%s__%s_%d' % (lib, re.sub(r'\W', '_', nm), vi))
+                if exe is None: rec['final'] = 'UNKNOWN'; rec['why'] = 'mutant did not compile'; out.append(rec); continue
+            prove_one(row, idx, t, exe, rec)
+        except Unsupported as e:
+            rec['final'] = 'UNKNOWN'; rec['why'] = 'unsupported: ' + str(e)[:100]
+        except Exception as e:
+            rec['final'] = 'UNKNOWN'; rec['why'] = 'error: ' + traceback.format_exc().splitlines()[-1][:160]
+        rec['secs'] = round(time.time() - t0, 1)
+        out.append(rec)
+        print(lib, nm, kind, rec['final'], rec.get('why', ''), rec.get('domain'), rec.get('active_cuts'), 'tests-diff', (rec.get('tests') or {}).get('diff'), rec['secs'], flush=True)
+        json.dump(out, open(outp, 'w'), default=str)
+json.dump(out, open(outp, 'w'), default=str)

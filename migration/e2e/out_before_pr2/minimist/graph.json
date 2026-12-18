@@ -1,0 +1,420 @@
+{
+ "minimist/index.js::hasKey": {
+  "id": "minimist/index.js::hasKey",
+  "lib": "minimist",
+  "kind": "fn",
+  "fn": "index.js::hasKey",
+  "file": "index.js",
+  "name": "hasKey",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 891,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "number expected, found str"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "has_key",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_minimist",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 863,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 43,
+     "cap": 74
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "minimist/index.js::isNumber": {
+  "id": "minimist/index.js::isNumber",
+  "lib": "minimist",
+  "kind": "fn",
+  "fn": "index.js::isNumber",
+  "file": "index.js",
+  "name": "isNumber",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 454,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/minimist__isNumber.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/minimist__isNumber.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "bool",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_number",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_minimist",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 80,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 374,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 454,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 24,
+     "cap": 65
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "minimist/index.js::isConstructorOrProto": {
+  "id": "minimist/index.js::isConstructorOrProto",
+  "lib": "minimist",
+  "kind": "fn",
+  "fn": "index.js::isConstructorOrProto",
+  "file": "index.js",
+  "name": "isConstructorOrProto",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 856,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "number expected, found str"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_constructor_or_proto",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_minimist",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 842,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 14,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 23,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "minimist/index.js::module.exports": {
+  "id": "minimist/index.js::module.exports",
+  "lib": "minimist",
+  "kind": "fn",
+  "fn": "index.js::module.exports",
+  "file": "index.js",
+  "name": "module.exports",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 971,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "method concat"
+  },
+  "dyn": {
+   "status": "refuted",
+   "why": null,
+   "unit": "u0",
+   "rname": "module_exports",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_minimist",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 943,
+   "bad": 1,
+   "state": "refuted",
+   "skipped": 28,
+   "rows": [
+    {
+     "input": [
+      [
+       "--_.concat.constructor.prototype.y",
+       "123"
+      ]
+     ],
+     "expected": "{\"_\":[]}",
+     "got": "throw err(TypeError:Cannot read properties of undefined (reading 'prototype'))",
+     "where": "out(throw-vs-value)",
+     "id": "62bb8cbd0c"
+    }
+   ],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": null,
+  "form": "none",
+  "gate": {
+   "passed": false,
+   "why": "no candidate: typed: method concat; translator: refuted; translator replay refuted (1 of 943 differ)",
+   "rules": {}
+  },
+  "level": "REFUTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "LIB:minimist": {
+  "id": "LIB:minimist",
+  "lib": "minimist",
+  "kind": "lib",
+  "assembled": 2,
+  "built": 2,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/minimist/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "minimist/index.js::hasKey": "dynamic",
+   "minimist/index.js::isNumber": "typed",
+   "minimist/index.js::isConstructorOrProto": "dynamic",
+   "minimist/index.js::module.exports": "none"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 1,
+   "failed": 0,
+   "tail": "74a30489cabb.exe)\n     Running unittests src\\main.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\minimist_rs_check-4189935eb34c904e.exe)\n     Running tests\\t_index_is_number.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_index_is_number-f8db313c6aba53cf.exe)\n   Doc-tests minimist_rs\n"
+  },
+  "tests_written": "tests written 1, skipped 0",
+  "crate_name": "minimist_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/minimist/crate/",
+  "mods": {
+   "index": [
+    "minimist/index.js::hasKey",
+    "minimist/index.js::isNumber",
+    "minimist/index.js::isConstructorOrProto",
+    "minimist/index.js::module.exports"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/minimist_rs_check.exe",
+  "clippy_dirty": {},
+  "clippy_counts": {},
+  "clippy_lines": {}
+ }
+}

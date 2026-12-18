@@ -1,0 +1,5 @@
+# Active acquisition stress, design after primary public scores
+
+Use the 53 practice and 125 challenge subjects with two reproducing reference sources. These subjects have been evaluated already. Their earlier extra calls now form an evidence pool. The primary and six-observation policies remain unchanged. Let the student inspect possible inputs only, select up to six calls by disagreement of its own candidate programs, update beliefs using returned results and reopen search when contradicted. No fitting on these replies. Freeze decisions and query logs before checking any fresh reference outcomes. Charge multiple searches separately.
+
+Independently generate fresh calls with a new seed, excluding every input in the entire prior evidence pool and all supplied cases. Require at least four new calls on which the same reference sources agree. Compare unassisted, fixed assistance and active acquisition on the same initial examples and fresh calls. Separately count all historical evidence as well. Report missing support and differences in computation. These are exploratory new inputs on known problems. This cannot establish independent task generalization.

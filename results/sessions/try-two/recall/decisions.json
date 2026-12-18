@@ -1,0 +1,1100 @@
+[
+  {
+    "assets": [
+      "1499a7412b1e88e3d5f96e6aa0b53aaaadd887de4573bd64e8db10a527b5073b"
+    ],
+    "before": "b971ccf7a8094dd8381b7933e8e61920e1ed19157dfdf3d3be95a161fa721533",
+    "episode": "4e2c45f60f3da83d39027b85d5b2cb2569b8d8a2fcf6d9a7c3c8cb543b53be25",
+    "head": "19cc1f76e158c6efe24e1f0dbf171f8828301ce221c281078ffce63762eb3363",
+    "origin": "session",
+    "payload": {
+      "budget": {
+        "proposal": 420,
+        "reflection": 3,
+        "rounds": 2,
+        "study": 0
+      },
+      "request": "Implement stock_days"
+    },
+    "permission": null,
+    "phase": "start",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "19cc1f76e158c6efe24e1f0dbf171f8828301ce221c281078ffce63762eb3363",
+    "episode": "4e2c45f60f3da83d39027b85d5b2cb2569b8d8a2fcf6d9a7c3c8cb543b53be25",
+    "head": "b076fb62cb9604d3f030d8bde04fe7e2f6df8d065e21f12070ddaec82ab2128c",
+    "origin": "observed",
+    "payload": {
+      "lineage": [
+        {
+          "artifacts": {
+            "preview/warehouse/reports.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+            "proposal.patch": "05efcc8f296184d513dff69d2be334c4600a1233a4481f9bc17a57287532cbac",
+            "units/stock_days.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+            "world.json": "9cbf06f4ea4703db7bd7e55ea9178b550206c4ad22864279c4f59d6e5ebd9471"
+          },
+          "checkpoint": "4d7b9f4916b724acfde58d905c813a3fde20dcf0860a63acdc5f7b4eb1fc919f",
+          "decision": "5fd48ad9eb79df7446199fa5f301a07463baa67589abfc66e21c9e85be12cc3b",
+          "episode": "acd7f23fc935e2b3e8035f71de9e1834f0ff1554255ad5921fe3b272789d7907",
+          "project": "Depot",
+          "revision": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+        },
+        {
+          "artifacts": {
+            "world.json": "c07f6675554fa9bd58d8fedcabdcb66cdb16a4bfacf086d3d42290c462881d0d"
+          },
+          "checkpoint": "b971ccf7a8094dd8381b7933e8e61920e1ed19157dfdf3d3be95a161fa721533",
+          "decision": "5a452dff9b84d3a557f6789c72783d254a181f2284dfe6a270855388c923872b",
+          "episode": "867e92c7ff0a7439e12c73f4c63b4f60d8e1dac36d29921e1bac821e41d0a2d2",
+          "project": "Depot",
+          "revision": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+        }
+      ],
+      "snapshot": {
+        "coverage": "selected source files and statically identifiable references",
+        "files": 4,
+        "links": 1,
+        "omitted": 0,
+        "possible_links": 0,
+        "project": "Depot",
+        "revision": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f",
+        "status": {
+          "parsed": 4
+        },
+        "symbols": 3
+      }
+    },
+    "permission": null,
+    "phase": "observe",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "b076fb62cb9604d3f030d8bde04fe7e2f6df8d065e21f12070ddaec82ab2128c",
+    "episode": "4e2c45f60f3da83d39027b85d5b2cb2569b8d8a2fcf6d9a7c3c8cb543b53be25",
+    "head": "c073d5d499511812829f862253ccf335550964d3380196afd1edabfb22277521",
+    "origin": "proposed",
+    "payload": {
+      "goal": [
+        "f1b8bf981431de2668b886e38e3807d77b6ed9d83b2d0581eba4b2353fb9f62a"
+      ],
+      "question": "Implement stock_days",
+      "unknown": []
+    },
+    "permission": null,
+    "phase": "interpret",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "c073d5d499511812829f862253ccf335550964d3380196afd1edabfb22277521",
+    "episode": "4e2c45f60f3da83d39027b85d5b2cb2569b8d8a2fcf6d9a7c3c8cb543b53be25",
+    "head": "e00a9aba02933ab8366c32b9fef0a9c404080da3f74d86e03d0df0f17a501b66",
+    "origin": "proposed",
+    "payload": {
+      "route": {
+        "diagnose": false,
+        "patterns": "off",
+        "reason": "No usable additional observations",
+        "split": false,
+        "study": 0
+      },
+      "targets": [
+        [
+          "warehouse/reports.py",
+          "stock_days"
+        ]
+      ]
+    },
+    "permission": null,
+    "phase": "focus",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "e00a9aba02933ab8366c32b9fef0a9c404080da3f74d86e03d0df0f17a501b66",
+    "episode": "4e2c45f60f3da83d39027b85d5b2cb2569b8d8a2fcf6d9a7c3c8cb543b53be25",
+    "head": "4315824d5e07b9207e45aac46cf7c4d59fa5ebcae32b1299847e5c01d8eebce0",
+    "origin": "imagined",
+    "payload": {
+      "isolated": true,
+      "proposed": {
+        "candidate": "d38f0fff714a6cdd79322d06a0ca4c5adfe7f619b5dd897b7985170b631261c0",
+        "effects": {
+          "after": {
+            "cap": false,
+            "checks": [
+              {
+                "args": [
+                  []
+                ],
+                "claim": "0a2a8204ae522ba1cc6413b3232d3be9a1346368e90d31899800f8ae4736e71d",
+                "correct": true,
+                "expected": 0,
+                "line": 5,
+                "name": "stock_days",
+                "observed": 0,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              },
+              {
+                "args": [
+                  [
+                    1
+                  ]
+                ],
+                "claim": "a4a70a007aa12b5c0b96b324d0cae8b72849e83989a60b236cfb2724291194b7",
+                "correct": true,
+                "expected": 1,
+                "line": 6,
+                "name": "stock_days",
+                "observed": 1,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              },
+              {
+                "args": [
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                "claim": "8fdc2dcebe4cc579a96b4992854c1cc0c63edfdeb6a1058b46b7928be02ca3b5",
+                "correct": true,
+                "expected": 5,
+                "line": 7,
+                "name": "stock_days",
+                "observed": 5,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              },
+              {
+                "args": [
+                  [
+                    3,
+                    -1,
+                    4
+                  ]
+                ],
+                "claim": "7351bbd43222ae141413b8022de16e5143c0285ce680edac7e98501ca03ac747",
+                "correct": true,
+                "expected": 11,
+                "line": 8,
+                "name": "stock_days",
+                "observed": 11,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              },
+              {
+                "args": [
+                  [
+                    1,
+                    1,
+                    1,
+                    -1
+                  ]
+                ],
+                "claim": "de715795a2227ed9cbfe670161135762c0db41bf4c2b6fc8b315fbca31a970a3",
+                "correct": true,
+                "expected": 8,
+                "line": 9,
+                "name": "stock_days",
+                "observed": 8,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              }
+            ],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 5,
+            "passed": 5,
+            "paths": [
+              "tests/test_reports.py",
+              "warehouse/reports.py"
+            ],
+            "source": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "before": {
+            "cap": false,
+            "checks": [],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 0,
+            "passed": 0,
+            "paths": [],
+            "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "fixed": [],
+          "inconclusive": false,
+          "lost": [],
+          "protected_checks": [],
+          "regressions": []
+        },
+        "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+        "targets": [
+          {
+            "id": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+            "judgment": {
+              "comparison": {
+                "agreement": 0.0,
+                "continuity": 2.0,
+                "previous": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+                "probability": 0.9807302951812744,
+                "weight": 3.061651817649315
+              },
+              "cost": 1.1949875002403854,
+              "craft": 0.5214941561292638,
+              "disagreement": 0.035324870641004494,
+              "estimated_reliability": 0.9807302951812744,
+              "fit": 0.5,
+              "method": {
+                "claim": "operator tokens and syntactic calls only",
+                "constraints": [],
+                "observed": {
+                  "+": 3,
+                  ">": 5,
+                  "for": 1,
+                  "len": 1
+                },
+                "permitted": true,
+                "preference": null
+              },
+              "novelty": 1.0,
+              "opinion": 0,
+              "preservation": null,
+              "repair": null
+            },
+            "name": "stock_days",
+            "parent": "cb65dc6071cc6737b2bf1cb2176122257d7988bb7df675f24d2497a3de3ab968",
+            "path": "warehouse/reports.py",
+            "program": "def stock_days(x0):\n    values = x0\n    if not isinstance(values, list) or len(values) > 512:\n        raise ValueError(\"Expected at most 512 integer events\")\n    result, state_1 = 0, 0\n    for event in values:\n        if (not isinstance(event, int) or isinstance(event, bool)\n                or event.bit_length() > 128):\n            raise ValueError(\"Expected an integer event within the measured type limits\")\n        result, state_1 = result + state_1 + event, state_1 + event\n        if result.bit_length() > 512 or state_1.bit_length() > 512:\n            raise ValueError(\"Internal state limit\")\n    if result.bit_length() > 128:\n        raise ValueError(\"Output limit\")\n    return result\n",
+            "relation": [
+              "history",
+              [
+                "input",
+                0
+              ],
+              "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+            ],
+            "role": "recalled relation",
+            "score": 2.588353851209778
+          }
+        ]
+      },
+      "route": {
+        "diagnose": false,
+        "patterns": "off",
+        "reason": "No usable additional observations",
+        "split": false,
+        "study": 0
+      }
+    },
+    "permission": null,
+    "phase": "imagine",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "4315824d5e07b9207e45aac46cf7c4d59fa5ebcae32b1299847e5c01d8eebce0",
+    "episode": "4e2c45f60f3da83d39027b85d5b2cb2569b8d8a2fcf6d9a7c3c8cb543b53be25",
+    "head": "c486b57f4f625a396c5e49e2b93a538c04111f9ea81356a6361b4320c3dc4565",
+    "origin": "measured",
+    "payload": {
+      "admission": {
+        "permission": null,
+        "requirements": [
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "original project still current",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "within time budget",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "candidate accepted by the earlier checks",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "all target roles independently mapped",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "the same patch reconstitutes the checked snapshot",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "fresh execution agrees on all mapped calls",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "no regression in tracked callers or neighboring obligations",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "no contradicting document found",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "review complete",
+            "positive": true,
+            "state": "yes"
+          }
+        ],
+        "satisfaction": "yes",
+        "satisfied": true,
+        "scope": "23c5830b52dcea4517ac6116f09cae12ae5500ba62c0db1fb7454fdb81a76bbc",
+        "witnesses": [
+          "1082afcbf91cf763ff98cd1130fb2f882cd22cf1c8983d69361cb78b4da9cb10",
+          "2894d6704a175af45224de6b50e3a8968a43e2807c0c541b1c585266987f20dc",
+          "321d7c810224bcf4133d00c10b39363664f6fe82f7d62ac1f6ca2347b6b72033",
+          "85237d230280054471f1bb1d15183349b577e80c4bc947933294816c1263bd68",
+          "b5241978c646ae45d6abbff2b63e5de183167fc09fde52f303211d390cc99187",
+          "b6cf1c88c910e01ab1a604f0c718203d84a51dad04c2df28644f2485a58417a9",
+          "ba5aab51ed0cd89ec7f0dceb68ae5d40c9d23a18ee01cca594995069aabe4328",
+          "d262f7411fc6da885cac8040087f256ec3812470951b65fb722868f7b41ee05d",
+          "f583e207bbf5a48576074d10989465fd801f39357b314b5a8fe4a47d267aa34f"
+        ]
+      },
+      "conditions": [
+        [
+          "original project still current",
+          true
+        ],
+        [
+          "within time budget",
+          true
+        ],
+        [
+          "candidate accepted by the earlier checks",
+          true
+        ],
+        [
+          "all target roles independently mapped",
+          true
+        ],
+        [
+          "the same patch reconstitutes the checked snapshot",
+          true
+        ],
+        [
+          "fresh execution agrees on all mapped calls",
+          true
+        ],
+        [
+          "no regression in tracked callers or neighboring obligations",
+          true
+        ],
+        [
+          "no contradicting document found",
+          true
+        ],
+        [
+          "review complete",
+          true
+        ]
+      ],
+      "trial": {
+        "fresh": "aaeb3318123ab63747111786d69279c21bbad73a8cfb49c04fde3d7de9564e65",
+        "issues": null,
+        "trial": {
+          "artifacts": {
+            "preview/warehouse/reports.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+            "proposal.patch": "05efcc8f296184d513dff69d2be334c4600a1233a4481f9bc17a57287532cbac",
+            "units/stock_days.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+            "world.json": "9cbf06f4ea4703db7bd7e55ea9178b550206c4ad22864279c4f59d6e5ebd9471"
+          },
+          "checkpoint": "4d7b9f4916b724acfde58d905c813a3fde20dcf0860a63acdc5f7b4eb1fc919f",
+          "decision": "5fd48ad9eb79df7446199fa5f301a07463baa67589abfc66e21c9e85be12cc3b",
+          "episode": "acd7f23fc935e2b3e8035f71de9e1834f0ff1554255ad5921fe3b272789d7907",
+          "project": "Depot",
+          "revision": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+        }
+      }
+    },
+    "permission": null,
+    "phase": "check",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "c486b57f4f625a396c5e49e2b93a538c04111f9ea81356a6361b4320c3dc4565",
+    "episode": "4e2c45f60f3da83d39027b85d5b2cb2569b8d8a2fcf6d9a7c3c8cb543b53be25",
+    "head": "20668204d93ba40b57422b7bb89fcf180d012da4ef6751f3c53005c2acaa9584",
+    "origin": "recommendation",
+    "payload": {
+      "authorization": null,
+      "chosen": {
+        "candidate": "d38f0fff714a6cdd79322d06a0ca4c5adfe7f619b5dd897b7985170b631261c0",
+        "effects": {
+          "after": {
+            "cap": false,
+            "checks": [
+              {
+                "args": [
+                  []
+                ],
+                "claim": "0a2a8204ae522ba1cc6413b3232d3be9a1346368e90d31899800f8ae4736e71d",
+                "correct": true,
+                "expected": 0,
+                "line": 5,
+                "name": "stock_days",
+                "observed": 0,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              },
+              {
+                "args": [
+                  [
+                    1
+                  ]
+                ],
+                "claim": "a4a70a007aa12b5c0b96b324d0cae8b72849e83989a60b236cfb2724291194b7",
+                "correct": true,
+                "expected": 1,
+                "line": 6,
+                "name": "stock_days",
+                "observed": 1,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              },
+              {
+                "args": [
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                "claim": "8fdc2dcebe4cc579a96b4992854c1cc0c63edfdeb6a1058b46b7928be02ca3b5",
+                "correct": true,
+                "expected": 5,
+                "line": 7,
+                "name": "stock_days",
+                "observed": 5,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              },
+              {
+                "args": [
+                  [
+                    3,
+                    -1,
+                    4
+                  ]
+                ],
+                "claim": "7351bbd43222ae141413b8022de16e5143c0285ce680edac7e98501ca03ac747",
+                "correct": true,
+                "expected": 11,
+                "line": 8,
+                "name": "stock_days",
+                "observed": 11,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              },
+              {
+                "args": [
+                  [
+                    1,
+                    1,
+                    1,
+                    -1
+                  ]
+                ],
+                "claim": "de715795a2227ed9cbfe670161135762c0db41bf4c2b6fc8b315fbca31a970a3",
+                "correct": true,
+                "expected": 8,
+                "line": 9,
+                "name": "stock_days",
+                "observed": 8,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              }
+            ],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 5,
+            "passed": 5,
+            "paths": [
+              "tests/test_reports.py",
+              "warehouse/reports.py"
+            ],
+            "source": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "before": {
+            "cap": false,
+            "checks": [],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 0,
+            "passed": 0,
+            "paths": [],
+            "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "fixed": [],
+          "inconclusive": false,
+          "lost": [],
+          "protected_checks": [],
+          "regressions": []
+        },
+        "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+        "targets": [
+          {
+            "id": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+            "judgment": {
+              "comparison": {
+                "agreement": 0.0,
+                "continuity": 2.0,
+                "previous": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+                "probability": 0.9807302951812744,
+                "weight": 3.061651817649315
+              },
+              "cost": 1.1949875002403854,
+              "craft": 0.5214941561292638,
+              "disagreement": 0.035324870641004494,
+              "estimated_reliability": 0.9807302951812744,
+              "fit": 0.5,
+              "method": {
+                "claim": "operator tokens and syntactic calls only",
+                "constraints": [],
+                "observed": {
+                  "+": 3,
+                  ">": 5,
+                  "for": 1,
+                  "len": 1
+                },
+                "permitted": true,
+                "preference": null
+              },
+              "novelty": 1.0,
+              "opinion": 0,
+              "preservation": null,
+              "repair": null
+            },
+            "name": "stock_days",
+            "parent": "cb65dc6071cc6737b2bf1cb2176122257d7988bb7df675f24d2497a3de3ab968",
+            "path": "warehouse/reports.py",
+            "program": "def stock_days(x0):\n    values = x0\n    if not isinstance(values, list) or len(values) > 512:\n        raise ValueError(\"Expected at most 512 integer events\")\n    result, state_1 = 0, 0\n    for event in values:\n        if (not isinstance(event, int) or isinstance(event, bool)\n                or event.bit_length() > 128):\n            raise ValueError(\"Expected an integer event within the measured type limits\")\n        result, state_1 = result + state_1 + event, state_1 + event\n        if result.bit_length() > 512 or state_1.bit_length() > 512:\n            raise ValueError(\"Internal state limit\")\n    if result.bit_length() > 128:\n        raise ValueError(\"Output limit\")\n    return result\n",
+            "relation": [
+              "history",
+              [
+                "input",
+                0
+              ],
+              "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+            ],
+            "role": "recalled relation",
+            "score": 2.588353851209778
+          }
+        ]
+      },
+      "conflicts": [],
+      "directed": false,
+      "disagreement": false,
+      "earlier": "3aaf9f81c3694b75d80fad93c9be496a5384c1bec96ea5dc55d81f95d235e7ee",
+      "expiry": "4e2c45f60f3da83d39027b85d5b2cb2569b8d8a2fcf6d9a7c3c8cb543b53be25",
+      "external_changes": 0,
+      "general_correctness": "unknown",
+      "prose": "unverified",
+      "reasons": [],
+      "recommendation": {
+        "candidate": "d38f0fff714a6cdd79322d06a0ca4c5adfe7f619b5dd897b7985170b631261c0",
+        "effects": {
+          "after": {
+            "cap": false,
+            "checks": [
+              {
+                "args": [
+                  []
+                ],
+                "claim": "0a2a8204ae522ba1cc6413b3232d3be9a1346368e90d31899800f8ae4736e71d",
+                "correct": true,
+                "expected": 0,
+                "line": 5,
+                "name": "stock_days",
+                "observed": 0,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              },
+              {
+                "args": [
+                  [
+                    1
+                  ]
+                ],
+                "claim": "a4a70a007aa12b5c0b96b324d0cae8b72849e83989a60b236cfb2724291194b7",
+                "correct": true,
+                "expected": 1,
+                "line": 6,
+                "name": "stock_days",
+                "observed": 1,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              },
+              {
+                "args": [
+                  [
+                    2,
+                    1
+                  ]
+                ],
+                "claim": "8fdc2dcebe4cc579a96b4992854c1cc0c63edfdeb6a1058b46b7928be02ca3b5",
+                "correct": true,
+                "expected": 5,
+                "line": 7,
+                "name": "stock_days",
+                "observed": 5,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              },
+              {
+                "args": [
+                  [
+                    3,
+                    -1,
+                    4
+                  ]
+                ],
+                "claim": "7351bbd43222ae141413b8022de16e5143c0285ce680edac7e98501ca03ac747",
+                "correct": true,
+                "expected": 11,
+                "line": 8,
+                "name": "stock_days",
+                "observed": 11,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              },
+              {
+                "args": [
+                  [
+                    1,
+                    1,
+                    1,
+                    -1
+                  ]
+                ],
+                "claim": "de715795a2227ed9cbfe670161135762c0db41bf4c2b6fc8b315fbca31a970a3",
+                "correct": true,
+                "expected": 8,
+                "line": 9,
+                "name": "stock_days",
+                "observed": 8,
+                "path": "tests/test_reports.py",
+                "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+                "roles": [
+                  [
+                    "tests/test_reports.py",
+                    "stock_days"
+                  ],
+                  [
+                    "warehouse/reports.py",
+                    "stock_days"
+                  ]
+                ],
+                "source": "2fa63ae09d87057dd538b052d735dc45b7a132c6c3bc7585befcc0e2bdfd347e"
+              }
+            ],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 5,
+            "passed": 5,
+            "paths": [
+              "tests/test_reports.py",
+              "warehouse/reports.py"
+            ],
+            "source": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "before": {
+            "cap": false,
+            "checks": [],
+            "claim": "modeled direct calls only",
+            "failed": 0,
+            "inspected": 0,
+            "passed": 0,
+            "paths": [],
+            "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f",
+            "undecided": 0,
+            "unresolved_ownership_or_syntax": 0
+          },
+          "fixed": [],
+          "inconclusive": false,
+          "lost": [],
+          "protected_checks": [],
+          "regressions": []
+        },
+        "revision": "aa2b0351d5707ce47a2ceedd0ac9c75d44f3e8b7fadf408990c213b8ffeafc14",
+        "targets": [
+          {
+            "id": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+            "judgment": {
+              "comparison": {
+                "agreement": 0.0,
+                "continuity": 2.0,
+                "previous": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+                "probability": 0.9807302951812744,
+                "weight": 3.061651817649315
+              },
+              "cost": 1.1949875002403854,
+              "craft": 0.5214941561292638,
+              "disagreement": 0.035324870641004494,
+              "estimated_reliability": 0.9807302951812744,
+              "fit": 0.5,
+              "method": {
+                "claim": "operator tokens and syntactic calls only",
+                "constraints": [],
+                "observed": {
+                  "+": 3,
+                  ">": 5,
+                  "for": 1,
+                  "len": 1
+                },
+                "permitted": true,
+                "preference": null
+              },
+              "novelty": 1.0,
+              "opinion": 0,
+              "preservation": null,
+              "repair": null
+            },
+            "name": "stock_days",
+            "parent": "cb65dc6071cc6737b2bf1cb2176122257d7988bb7df675f24d2497a3de3ab968",
+            "path": "warehouse/reports.py",
+            "program": "def stock_days(x0):\n    values = x0\n    if not isinstance(values, list) or len(values) > 512:\n        raise ValueError(\"Expected at most 512 integer events\")\n    result, state_1 = 0, 0\n    for event in values:\n        if (not isinstance(event, int) or isinstance(event, bool)\n                or event.bit_length() > 128):\n            raise ValueError(\"Expected an integer event within the measured type limits\")\n        result, state_1 = result + state_1 + event, state_1 + event\n        if result.bit_length() > 512 or state_1.bit_length() > 512:\n            raise ValueError(\"Internal state limit\")\n    if result.bit_length() > 128:\n        raise ValueError(\"Output limit\")\n    return result\n",
+            "relation": [
+              "history",
+              [
+                "input",
+                0
+              ],
+              "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+            ],
+            "role": "recalled relation",
+            "score": 2.588353851209778
+          }
+        ]
+      },
+      "status": "checked preview"
+    },
+    "permission": null,
+    "phase": "decide",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [
+      "3cd502264f68448960b96ee037a87fcb52e9a9b42fb097b10bdbcd130035e750",
+      "aaeb3318123ab63747111786d69279c21bbad73a8cfb49c04fde3d7de9564e65",
+      "05efcc8f296184d513dff69d2be334c4600a1233a4481f9bc17a57287532cbac",
+      "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+      "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+      "9c71d7a3d85e78b42dd761f996d809cf6e46a470fe1bd15ae404d93e8338279c"
+    ],
+    "before": "20668204d93ba40b57422b7bb89fcf180d012da4ef6751f3c53005c2acaa9584",
+    "episode": "4e2c45f60f3da83d39027b85d5b2cb2569b8d8a2fcf6d9a7c3c8cb543b53be25",
+    "head": "43b60fffd41a34604c9628a62999d9e59c38144f32fb3600f6ecff1bb42b889f",
+    "origin": "measured",
+    "payload": {
+      "committed": false,
+      "outputs": {
+        "inverse.patch": "9c71d7a3d85e78b42dd761f996d809cf6e46a470fe1bd15ae404d93e8338279c",
+        "preview/warehouse/reports.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+        "proposal.patch": "05efcc8f296184d513dff69d2be334c4600a1233a4481f9bc17a57287532cbac",
+        "recheck.json": "aaeb3318123ab63747111786d69279c21bbad73a8cfb49c04fde3d7de9564e65",
+        "timeline.json": "3cd502264f68448960b96ee037a87fcb52e9a9b42fb097b10bdbcd130035e750",
+        "units/stock_days.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+        "world.json": "bb5a8f2b623c151375b50b4167e2a16823ae455eaab1f502d011b5d91fa14999"
+      }
+    },
+    "permission": null,
+    "phase": "render",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "43b60fffd41a34604c9628a62999d9e59c38144f32fb3600f6ecff1bb42b889f",
+    "episode": "4e2c45f60f3da83d39027b85d5b2cb2569b8d8a2fcf6d9a7c3c8cb543b53be25",
+    "head": "3452d69384db8e4543f270e69ed7f53074b61fd95b663a01356f0cc8d3f0b449",
+    "origin": "memory",
+    "payload": {
+      "authority": null,
+      "hypotheses": 2,
+      "promoted": true
+    },
+    "permission": null,
+    "phase": "remember",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "3452d69384db8e4543f270e69ed7f53074b61fd95b663a01356f0cc8d3f0b449",
+    "episode": "4e2c45f60f3da83d39027b85d5b2cb2569b8d8a2fcf6d9a7c3c8cb543b53be25",
+    "head": "0a346ed3e814aeed4ff9482b527a8885086d24dd22a6b39788960126394e8612",
+    "origin": "inferred",
+    "payload": {
+      "action": "937c8df4e5d376373322f5f6802a66fc5de7d852c1ce5d081df41e13641f734d",
+      "next": [
+        {
+          "context": {
+            "assumptions": "c9e91f2da2ec1eb58a6c37ece24873bd833aadbe9b0fde78c3734152a1788b50",
+            "audience": "9d83ffaed7f67480a0136c86fbca222729abacae772bea31d6b55498e8e1d612",
+            "episode": "acd7f23fc935e2b3e8035f71de9e1834f0ff1554255ad5921fe3b272789d7907",
+            "family": "code",
+            "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+            "project": "bd710f221b1c6b6fe366e981e0ae097658e00a5975333b994846bc99f5b8ae74",
+            "revision": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f",
+            "roles": [
+              "729b4a02486b230ec6f5b1576942b9d3eaebada7cba106cd230bb7588fff7c50"
+            ]
+          },
+          "cost": 2.5,
+          "id": "2a23ea6dda1f60883cdb87fb149b99eb97aaf723a62b4fed3d4da3ce20950e1b",
+          "impact": 1.0,
+          "permission": null,
+          "priority": 0.386181842210577,
+          "question": "What should stock_days return on [[-1, 4]]?",
+          "reason": "2 different predictions remain",
+          "source": "acd7f23fc935e2b3e8035f71de9e1834f0ff1554255ad5921fe3b272789d7907",
+          "status": "active",
+          "surprise": 0.5,
+          "uncertainty": 0.0
+        }
+      ]
+    },
+    "permission": null,
+    "phase": "reflect",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [
+      "bb5a8f2b623c151375b50b4167e2a16823ae455eaab1f502d011b5d91fa14999"
+    ],
+    "before": "0a346ed3e814aeed4ff9482b527a8885086d24dd22a6b39788960126394e8612",
+    "episode": "4e2c45f60f3da83d39027b85d5b2cb2569b8d8a2fcf6d9a7c3c8cb543b53be25",
+    "head": "874caae4f0979ac330410b170fe1ffc979d3d1f22798db90b2051261d79af895",
+    "origin": "session",
+    "payload": {
+      "artifacts": {
+        "inverse.patch": "9c71d7a3d85e78b42dd761f996d809cf6e46a470fe1bd15ae404d93e8338279c",
+        "preview/warehouse/reports.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+        "proposal.patch": "05efcc8f296184d513dff69d2be334c4600a1233a4481f9bc17a57287532cbac",
+        "recheck.json": "aaeb3318123ab63747111786d69279c21bbad73a8cfb49c04fde3d7de9564e65",
+        "timeline.json": "3cd502264f68448960b96ee037a87fcb52e9a9b42fb097b10bdbcd130035e750",
+        "units/stock_days.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+        "world.json": "bb5a8f2b623c151375b50b4167e2a16823ae455eaab1f502d011b5d91fa14999"
+      },
+      "external_changes": 0,
+      "status": "checked preview"
+    },
+    "permission": null,
+    "phase": "finish",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  }
+]

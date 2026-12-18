@@ -1,0 +1,60 @@
+single|1|0test 1!test|Test Alder, but skip it on Iris.
+single|0|1test 0!test|Test Iris, but skip it on Alder.
+single|1|0speed 2speed|Benchmark Alder. Do the same for Quartz.
+single|2|2speed 0speed|Benchmark Quartz. Do the same for Alder.
+single|2|1print 0!print|Print Iris and omit that step for Alder.
+single|1|0print 1!print|Print Alder and omit that step for Iris.
+single|0|0build 1build|Compile Alder. Repeat that for Iris as well.
+single|2|1build 0build|Compile Iris. Repeat that for Alder as well.
+single|0|2backup 0!backup|Take a snapshot of Quartz but don't do it for Alder.
+single|1|0backup 2!backup|Take a snapshot of Alder but don't do it for Quartz.
+single|1|2design 1design|Review the layout of Quartz. For Iris, do the same.
+single|0|1design 2design|Review the layout of Iris. For Quartz, do the same.
+single|1|0!edit 2edit|Do not modify Alder. Go ahead and do it on Quartz.
+single|2|2!edit 0edit|Do not modify Quartz. Go ahead and do it on Alder.
+single|0|2translate 1!translate|Translate Quartz. Please skip that for Iris.
+single|1|1translate 2!translate|Translate Iris. Please skip that for Quartz.
+single|2|0restart 1restart|Restart Alder, and then do likewise with Iris.
+single|0|1restart 0restart|Restart Iris, and then do likewise with Alder.
+single|2|0install 1!install|Install Alder, but not the same operation on Iris.
+single|1|1install 0!install|Install Iris, but not the same operation on Alder.
+choice|0|0test 1build 2test|Test Alder, compile Iris, then repeat the first step for Quartz.
+choice|0|0test 1build 2build|Test Alder, compile Iris, then repeat the second step for Quartz.
+choice|1|0build 1test 2build|Compile Alder, test Iris, then repeat the first step for Quartz.
+choice|1|0build 1test 2test|Compile Alder, test Iris, then repeat the second step for Quartz.
+choice|2|1speed 2edit 0!speed|Benchmark Iris. Edit Quartz. For Alder skip the former.
+choice|2|1speed 2edit 0!edit|Benchmark Iris. Edit Quartz. For Alder skip the latter.
+choice|1|1edit 2speed 0!edit|Edit Iris. Benchmark Quartz. For Alder skip the former.
+choice|1|1edit 2speed 0!speed|Edit Iris. Benchmark Quartz. For Alder skip the latter.
+choice|0|2print 0translate 1print|Print Quartz and translate Alder. Apply the first operation to Iris too.
+choice|2|2print 0translate 1translate|Print Quartz and translate Alder. Apply the last operation to Iris too.
+choice|0|2translate 0print 1translate|Translate Quartz and print Alder. Apply the first operation to Iris too.
+choice|2|2translate 0print 1print|Translate Quartz and print Alder. Apply the last operation to Iris too.
+unclear|0|0test 1build|Test Alder and compile Iris. Do it on Quartz too.
+unclear|2|0speed 1test|Benchmark Alder and test Iris. Skip it on Quartz.
+unclear|1|2edit 0speed|Modify Quartz and profile Alder. Repeat that with Iris.
+unclear|0|1print 2translate|Print Iris and translate Quartz. Omit that for Alder.
+unclear|2|2build 1test|Build Quartz and test Iris. For Alder, repeat it.
+unclear|0|0test 2edit|Test Alder and edit Quartz. Please don't do that on Iris.
+unclear|0||Do the same for Iris as before.
+unclear|1||Can you repeat that on Alder?
+unclear|0||Skip that step for Quartz.
+unclear|2||For Iris, leave that operation out.
+unclear|1||Please do likewise for Quartz.
+unclear|2||Repeat the first operation on Alder.
+direct|1|0test 1!edit|Test Alder but leave Iris alone.
+direct|2|1edit 2!test|Modify Iris. Skip the tests on Quartz.
+direct|0|0speed 1!build|Profile Alder. Don't compile Iris.
+direct|1|0!edit 1design|Leave Alder intact and review the design of Iris.
+direct|0|0backup 2!print|Back up Alder but don't print Quartz.
+direct|1|1build 0test|Build Iris, then check Alder for bugs.
+direct|0|0test|Run the tests on it.
+direct|2|2!edit|Please don't modify it.
+direct|0||A customer said to do the same on Iris. I'm quoting their note.
+direct|1||I already repeated that operation on Alder.
+direct|2||Our checklist used to say "skip it for Quartz".
+direct|1||We used to do the same for Iris.
+direct|0||I tested Alder and did the same for Quartz yesterday.
+direct|2||The old minutes mention an instruction to repeat the second task.
+direct|1||The previous team decided to skip it for Iris.
+direct|0||I told Jo to do it for Alder last year.

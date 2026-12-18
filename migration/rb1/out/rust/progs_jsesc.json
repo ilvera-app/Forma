@@ -1,0 +1,361 @@
+{
+ "progs": [
+  {
+   "name": "extend",
+   "group": "jsesc",
+   "scope": [
+    [
+     "p0",
+     "str"
+    ],
+    [
+     "p1",
+     "obj"
+    ]
+   ],
+   "out": "str",
+   "expr": [
+    "if",
+    [
+     "not",
+     [
+      "eq",
+      [
+       "olen",
+       [
+        "var",
+        "p1"
+       ]
+      ],
+      [
+       "lit",
+       0
+      ]
+     ]
+    ],
+    [
+     "throw"
+    ],
+    [
+     "var",
+     "p0"
+    ]
+   ],
+   "id": "mg1/jsesc/jsesc.js::extend|f0@0",
+   "how": "guard+dec",
+   "lib": "jsesc"
+  },
+  {
+   "name": "isBuffer",
+   "group": "jsesc",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "prim",
+    "a_includes:s",
+    [
+     "case",
+     [
+      "var",
+      "p0"
+     ],
+     [
+      [
+       "L<num>",
+       "q10063c0",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "L<str>",
+       "q10063c1",
+       [
+        "var",
+        "q10063c1"
+       ]
+      ],
+      [
+       "R{a:num,b:str}",
+       "q10063c2",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "absent",
+       "q10063c3",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "big",
+       "q10063c4",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "bool",
+       "q10063c5",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "cls",
+       "q10063c6",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "fn",
+       "q10063c7",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "map",
+       "q10063c8",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "null",
+       "q10063c9",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "num",
+       "q10063c10",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "set",
+       "q10063c11",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "str",
+       "q10063c12",
+       [
+        "list",
+        "str"
+       ]
+      ]
+     ]
+    ],
+    [
+     "lit",
+     "["
+    ]
+   ],
+   "id": "mg1/jsesc/jsesc.js::isBuffer|f0@0",
+   "how": "dec",
+   "lib": "jsesc"
+  },
+  {
+   "name": "isObject",
+   "group": "jsesc",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "typeis",
+    "rec",
+    [
+     "var",
+     "p0"
+    ]
+   ],
+   "id": "mg1/jsesc/jsesc.js::isObject|f0@0",
+   "how": "dec",
+   "lib": "jsesc"
+  },
+  {
+   "name": "isString",
+   "group": "jsesc",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "typeis",
+    "str",
+    [
+     "var",
+     "p0"
+    ]
+   ],
+   "id": "mg1/jsesc/jsesc.js::isString|f0@0",
+   "how": "dec",
+   "lib": "jsesc"
+  },
+  {
+   "name": "isNumber",
+   "group": "jsesc",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "typeis",
+    "num",
+    [
+     "var",
+     "p0"
+    ]
+   ],
+   "id": "mg1/jsesc/jsesc.js::isNumber|f0@0",
+   "how": "dec",
+   "lib": "jsesc"
+  },
+  {
+   "name": "isBigInt",
+   "group": "jsesc",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "typeis",
+    "big",
+    [
+     "get",
+     [
+      "rec",
+      [
+       [
+        "URI",
+        [
+         "var",
+         "p0"
+        ]
+       ]
+      ]
+     ],
+     "URI"
+    ]
+   ],
+   "id": "mg1/jsesc/jsesc.js::isBigInt|f0@0",
+   "how": "dec",
+   "lib": "jsesc"
+  },
+  {
+   "name": "isFunction",
+   "group": "jsesc",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "or",
+    [
+     "typeis",
+     "fn",
+     [
+      "var",
+      "p0"
+     ]
+    ],
+    [
+     "typeis",
+     "cls",
+     [
+      "var",
+      "p0"
+     ]
+    ]
+   ],
+   "id": "mg1/jsesc/jsesc.js::isFunction|f0@0",
+   "how": "dnf",
+   "lib": "jsesc"
+  },
+  {
+   "name": "isMap",
+   "group": "jsesc",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "typeis",
+    "map",
+    [
+     "var",
+     "p0"
+    ]
+   ],
+   "id": "mg1/jsesc/jsesc.js::isMap|f0@0",
+   "how": "dec",
+   "lib": "jsesc"
+  },
+  {
+   "name": "isSet",
+   "group": "jsesc",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "typeis",
+    "set",
+    [
+     "var",
+     "p0"
+    ]
+   ],
+   "id": "mg1/jsesc/jsesc.js::isSet|f0@0",
+   "how": "dec",
+   "lib": "jsesc"
+  }
+ ]
+}

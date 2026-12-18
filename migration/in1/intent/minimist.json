@@ -1,0 +1,88 @@
+{
+ "library": "minimist",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "any args",
+  "simple args",
+  "string arrays",
+  "outside",
+  "valid"
+ ],
+ "facts": [
+  {
+   "id": "mm.noproto",
+   "function": "parse",
+   "fact": "no argument vector can modify Object.prototype",
+   "source": "CHANGELOG security fixes",
+   "confidence": "high",
+   "domain": "any args",
+   "trials": 7,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "mm.basic",
+   "function": "parse",
+   "fact": "--k=v, --k v, -k v, positional to _, numbers parsed, -- stops options",
+   "source": "README",
+   "confidence": "high",
+   "domain": "simple args",
+   "trials": 10,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "mm.nothrow",
+   "function": "parse",
+   "fact": "parse never throws on string arrays; _ is array",
+   "source": "law",
+   "confidence": "high",
+   "domain": "string arrays",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "mm.bigint",
+   "function": "parse",
+   "fact": "numeric-looking arg beyond float precision keeps exact value",
+   "source": "law: no silent precision loss",
+   "confidence": "low",
+   "domain": "outside",
+   "trials": 1,
+   "violations": 1,
+   "status": "DESIGN"
+  },
+  {
+   "id": "mm.opts",
+   "function": "parse",
+   "fact": "boolean/string/alias/default/stopEarly/unknown options as in README",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid",
+   "trials": 12,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [
+  {
+   "fact": "mm.bigint",
+   "verdict": "DESIGN",
+   "function": "parse",
+   "input": "--a=12345678901234567890",
+   "original_output": "{\"_\":[],\"a\":12345678901234567000}",
+   "why_unintended": "Numbers beyond 2^53 are rounded to float: documented number parsing.",
+   "proposed_fix": "",
+   "reported_reason": "silently rounded to a float",
+   "inside_intended_domain": false
+  }
+ ],
+ "own_tests": {
+  "lib": "minimist",
+  "files": 15,
+  "assertions": 153,
+  "failed": []
+ }
+}

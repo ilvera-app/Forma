@@ -1,0 +1,55 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forma · Scope of change</title>
+<style>
+*{box-sizing:border-box}body{max-width:1100px;margin:auto;padding:5vw;background:#f4f3ed;color:#15332d;font:16px/1.5 system-ui}small{font-size:13px;font-weight:650;letter-spacing:1px}h1{font-size:clamp(30px,5vw,55px);line-height:1.04}p{max-width:78ch}nav{display:flex;flex-wrap:wrap;gap:8px}
+select,button{padding:9px 13px;border:1px solid #94aaa1;border-radius:6px;color:inherit;background:white;font:inherit;max-width:100%}button{cursor:pointer}
+.cards,article{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px;margin:20px 0}
+section{padding:16px;border-radius:10px;background:white;overflow-wrap:anywhere}strong{font-size:32px;display:block}code{display:block;font:14px/1.4 monospace;margin:5px 0;padding:7px;border-radius:3px;background:#f5f6f5}code.ok{background:#d8f1e4}code.miss{background:#ffe5d9}a{color:#165747}h3{margin:5px 0}
+</style>
+<small>FORMA / CHAPTER 4 · SCOPE OF CHANGE</small><h1>Did we find every file?</h1>
+<p>Each reader starts with the same two guesses. Green paths appeared in the subsequent solution. Orange paths were missed. A file outside the patch may still be useful for understanding the issue.</p>
+<nav><select id="group" aria-label="Cases"><option value="multi">Multiple files</option><option value="possible">Multiple files, feasible</option><option value="single">One file</option><option value="all">All requests</option></select>
+<select id="cohort" aria-label="Projects"><option value="all">All projects</option><option value="python">Python</option><option value="transfer">Transfer</option></select>
+<select id="budget" aria-label="File count"><option value="5">Five files</option><option value="10" selected>Ten files</option></select>
+<select id="method" aria-label="Method"></select></nav>
+<div class="cards" id="cards"></div>
+<nav><select id="change" aria-label="Example type"><option value="all">All examples</option><option value="win">Gained full coverage</option><option value="loss">Lost full coverage</option><option value="both">Both missed a file</option></select>
+<button id="back">Previous</button><button id="next">Next</button></nav>
+<p id="info"></p><a id="link">Inspect the base revision</a><article id="results"></article>
+<p id="note"></p>
+<p><a href="README.md">Methods and limits</a> · <a href="report.json">Measured results</a> · <a href="../focus.html">Previous reader</a></p>
+<script>
+const data=DATA;
+const el=k=>document.getElementById(k);
+const methods={learned:'Learned relationships',identifier:'Shared identifiers',folder:'Same directory',coedit:'Past co-edits',rotated:'Rotated scores',query:'Query only',aligned:'Query with relationships',misplaced:'Query with misplaced links',conservative:'Learned · protect five',keep1:'One co-edit · protect five',keep4:'Four co-edits · protect five'};
+let index=0;
+function node(tag,text){let e=document.createElement(tag);e.textContent=text;return e}
+function update(){
+const b=el('budget').value,prior=el('method').value;
+const available=k=>b==='10'||!['conservative','keep1','keep4'].includes(k);
+el('method').replaceChildren();for(const [k,v] of Object.entries(methods))if(available(k))el('method').append(new Option(v,k));
+el('method').value=prior&&available(prior)?prior:(b==='10'?'keep4':'learned');index=0;show()}
+function show(){
+const b=el('budget').value,m=el('method').value,filter=el('group').value,c=el('cohort').value;
+const rows=data.filter(r=>(c==='all'||r.group===c)&&({all:true,multi:r.targets.length>1,possible:r.targets.length>1&&r.targets.length<=+b&&r.unreachable===0,single:r.targets.length===1}[filter]));
+const get=(r,k)=>r.plans[b][k].map(i=>r.paths[i]);
+const complete=(r,k)=>r.targets.every(t=>get(r,k).includes(t));
+const cards=el('cards');cards.replaceChildren();
+for(const k of ['baseline',m]){let box=node('section','');box.append(node('small',k==='baseline'?'Original ranking':methods[k]),node('strong',rows.filter(r=>complete(r,k)).length+' / '+rows.length),node('div','Complete changes'));cards.append(box)}
+let wins=rows.filter(r=>!complete(r,'baseline')&&complete(r,m)).length,losses=rows.filter(r=>complete(r,'baseline')&&!complete(r,m)).length;
+let counts=node('section','');counts.append(node('small','Gained / lost'),node('strong',wins+' / '+losses),node('div','Compared with original'));cards.append(counts);
+const visible=rows.filter(r=>{let a=complete(r,'baseline'),z=complete(r,m);return {all:true,win:!a&&z,loss:a&&!z,both:!a&&!z}[el('change').value]});
+el('results').replaceChildren();el('link').hidden=!visible.length;el('note').textContent='';
+if(!visible.length){el('info').textContent='No matching examples.';return}
+index=(index+visible.length)%visible.length;const r=visible[index];
+el('info').textContent=(index+1)+' / '+visible.length+' · '+r.id+' · '+r.targets.length+' paths in the patch';
+el('link').href='https://github.com/'+r.repo+'/tree/'+r.base;
+for(const k of ['baseline',m]){
+let sec=node('section','');sec.append(node('h3',k==='baseline'?'Original ranking':methods[k]));
+let ls=get(r,k);for(const [i,path] of ls.entries()){let line=node('code',(i+1)+'  '+path);if(r.targets.includes(path))line.className='ok';sec.append(line)}
+for(const path of r.targets)if(!ls.includes(path)){let line=node('code','Missed · '+path);line.className='miss';sec.append(line)}
+el('results').append(sec)}
+el('note').textContent=r.targets.includes(get(r,'baseline')[0])?'The first suggestion was in the patch.':'The first suggestion was outside the patch.'}
+el('budget').onchange=update;for(const k of ['method','cohort','group','change'])el(k).onchange=()=>{index=0;show()};
+el('next').onclick=()=>{index++;show()};el('back').onclick=()=>{index--;show()};update()
+</script>

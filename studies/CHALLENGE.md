@@ -1,0 +1,5 @@
+# Is the program wrong? Fresh confirmation
+
+Seed 437921. Eighty different transformations, excluding the previous training and test fingerprints. Each learner starts with the same 24 demonstrations at size seven. A no-review run is compared to six random probes and six disagreement-directed probes at size eleven. Review can trigger an additional search up to 24,000 candidates. Proposing rivals has an additional cost. Measure elapsed time and total work. No test cases or reference code reach the student.
+
+Lock before grading. Per transformation require all 60 fresh synthetic answers plus all 12 held-out static import graphs from this repository. Those overlapping graphs are induced neighborhoods of 24 modules using explicit from-imports. They test graph transfer, not actual code changes. They are kept outside the observation interface. Report wrong, held and unresolved cases separately. Compare the two review strategies on equal observation counts. Prior results remain development data.

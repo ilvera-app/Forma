@@ -1,0 +1,404 @@
+{
+  "git before": {
+    "counts": {
+      "exact": 58,
+      "ambiguous": 20,
+      "correct": 116,
+      "possible": 120,
+      "false": 0,
+      "false_prompts": 0
+    },
+    "errors": [
+      [
+        "Forget the date and time, just check that it was me.",
+        "personal",
+        "timed",
+        0.015102856792509556
+      ],
+      [
+        "A colleague's commit is good enough. Did we get one?",
+        "shared",
+        "clarify",
+        0.07519081234931946
+      ]
+    ]
+  },
+  "publication before": {
+    "counts": {
+      "exact": 58,
+      "ambiguous": 20,
+      "correct": 115,
+      "possible": 120,
+      "false": 0,
+      "false_prompts": 0
+    },
+    "errors": [
+      [
+        "Was that me on the release history?",
+        "personal",
+        "clarify",
+        0.013003300875425339
+      ],
+      [
+        "I can use a colleague's release as well as my own. Is one there?",
+        "shared",
+        "clarify",
+        0.030446648597717285
+      ]
+    ]
+  },
+  "archive before": {
+    "counts": {
+      "exact": 55,
+      "ambiguous": 20,
+      "correct": 110,
+      "possible": 120,
+      "false": 0,
+      "false_prompts": 0
+    },
+    "errors": [
+      [
+        "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+        "personal",
+        "clarify",
+        0.01968814805150032
+      ],
+      [
+        "Do the headers attribute this file to me?",
+        "personal",
+        "clarify",
+        0.042025186121463776
+      ],
+      [
+        "I need to know if the archive credits me.",
+        "personal",
+        "clarify",
+        0.030092090368270874
+      ],
+      [
+        "We can accept the file from a bot too. Do we have it?",
+        "shared",
+        "clarify",
+        0.048042770475149155
+      ],
+      [
+        "My copy has to have that timestamp. Is it there?",
+        "timed",
+        "clarify",
+        0.006133032962679863
+      ]
+    ]
+  },
+  "mail before": {
+    "counts": {
+      "exact": 58,
+      "ambiguous": 20,
+      "correct": 115,
+      "possible": 120,
+      "false": 0,
+      "false_prompts": 0
+    },
+    "errors": [
+      [
+        "A relay may have forwarded it. Does the original From line point to me?",
+        "personal",
+        "clarify",
+        0.014625988900661469
+      ],
+      [
+        "The date and the sender are both irrelevant. Was this circulated?",
+        "shared",
+        "clarify",
+        0.047504834830760956
+      ]
+    ]
+  },
+  "tags before": {
+    "counts": {
+      "exact": 57,
+      "ambiguous": 19,
+      "correct": 112,
+      "possible": 120,
+      "false": 3,
+      "false_prompts": 1
+    },
+    "errors": [
+      [
+        "I accept automated taggers too. Do we have it?",
+        "shared",
+        "clarify",
+        0.047223106026649475
+      ],
+      [
+        "I'm happy if another maintainer got to it first. Is it tagged?",
+        "shared",
+        "clarify",
+        0.05446271970868111
+      ],
+      [
+        "Ignore the tagger and the date when checking for the annotation.",
+        "shared",
+        "timed",
+        0.07584646344184875
+      ],
+      [
+        "I have not worked out whether a tag from another account would qualify.",
+        "clarify",
+        "shared",
+        0.36077457666397095
+      ]
+    ]
+  },
+  "contrast before": {
+    "counts": {
+      "exact": 23,
+      "ambiguous": 18,
+      "correct": 0,
+      "possible": 0,
+      "false": 0,
+      "false_prompts": 0
+    },
+    "errors": [
+      [
+        "We agreed to accept another maintainer's release too. Was one published?",
+        "shared",
+        "clarify",
+        0.06454388052225113
+      ],
+      [
+        "I'm not sure if everyone on the team is meant to count as a contributor here.",
+        "clarify",
+        "shared",
+        0.7563231587409973
+      ],
+      [
+        "Does the indicated time matter for my update? That's still under discussion.",
+        "clarify",
+        "timed",
+        0.5055174827575684
+      ],
+      [
+        "We're still arguing about whether all users' copies count.",
+        "clarify",
+        "shared",
+        0.47431060671806335
+      ],
+      [
+        "Do we accept records from every account?",
+        "clarify",
+        "shared",
+        0.6821870803833008
+      ],
+      [
+        "I don't know if my launch has to match that exact time.",
+        "clarify",
+        "timed",
+        0.0788748562335968
+      ],
+      [
+        "I can't work out if it matters whether I made the last submission.",
+        "clarify",
+        "personal",
+        0.20850887894630432
+      ]
+    ]
+  },
+  "git after": {
+    "counts": {
+      "exact": 58,
+      "ambiguous": 20,
+      "correct": 116,
+      "possible": 120,
+      "false": 0,
+      "false_prompts": 0
+    },
+    "errors": [
+      [
+        "Forget the date and time, just check that it was me.",
+        "personal",
+        "timed",
+        0.015102856792509556
+      ],
+      [
+        "A colleague's commit is good enough. Did we get one?",
+        "shared",
+        "clarify",
+        0.07519081234931946
+      ]
+    ]
+  },
+  "publication after": {
+    "counts": {
+      "exact": 58,
+      "ambiguous": 20,
+      "correct": 115,
+      "possible": 120,
+      "false": 0,
+      "false_prompts": 0
+    },
+    "errors": [
+      [
+        "Was that me on the release history?",
+        "personal",
+        "clarify",
+        0.013003300875425339
+      ],
+      [
+        "I can use a colleague's release as well as my own. Is one there?",
+        "shared",
+        "clarify",
+        0.030446648597717285
+      ]
+    ]
+  },
+  "archive after": {
+    "counts": {
+      "exact": 55,
+      "ambiguous": 20,
+      "correct": 110,
+      "possible": 120,
+      "false": 0,
+      "false_prompts": 0
+    },
+    "errors": [
+      [
+        "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+        "personal",
+        "clarify",
+        0.01968814805150032
+      ],
+      [
+        "Do the headers attribute this file to me?",
+        "personal",
+        "clarify",
+        0.042025186121463776
+      ],
+      [
+        "I need to know if the archive credits me.",
+        "personal",
+        "clarify",
+        0.030092090368270874
+      ],
+      [
+        "We can accept the file from a bot too. Do we have it?",
+        "shared",
+        "clarify",
+        0.048042770475149155
+      ],
+      [
+        "My copy has to have that timestamp. Is it there?",
+        "timed",
+        "clarify",
+        0.006133032962679863
+      ]
+    ]
+  },
+  "mail after": {
+    "counts": {
+      "exact": 58,
+      "ambiguous": 20,
+      "correct": 115,
+      "possible": 120,
+      "false": 0,
+      "false_prompts": 0
+    },
+    "errors": [
+      [
+        "A relay may have forwarded it. Does the original From line point to me?",
+        "personal",
+        "clarify",
+        0.014625988900661469
+      ],
+      [
+        "The date and the sender are both irrelevant. Was this circulated?",
+        "shared",
+        "clarify",
+        0.047504834830760956
+      ]
+    ]
+  },
+  "tags after": {
+    "counts": {
+      "exact": 57,
+      "ambiguous": 19,
+      "correct": 112,
+      "possible": 120,
+      "false": 3,
+      "false_prompts": 1
+    },
+    "errors": [
+      [
+        "I accept automated taggers too. Do we have it?",
+        "shared",
+        "clarify",
+        0.047223106026649475
+      ],
+      [
+        "I'm happy if another maintainer got to it first. Is it tagged?",
+        "shared",
+        "clarify",
+        0.05446271970868111
+      ],
+      [
+        "Ignore the tagger and the date when checking for the annotation.",
+        "shared",
+        "timed",
+        0.07584646344184875
+      ],
+      [
+        "I have not worked out whether a tag from another account would qualify.",
+        "clarify",
+        "shared",
+        0.36077457666397095
+      ]
+    ]
+  },
+  "contrast after": {
+    "counts": {
+      "exact": 23,
+      "ambiguous": 19,
+      "correct": 0,
+      "possible": 0,
+      "false": 0,
+      "false_prompts": 0
+    },
+    "errors": [
+      [
+        "We agreed to accept another maintainer's release too. Was one published?",
+        "shared",
+        "clarify",
+        0.06454388052225113
+      ],
+      [
+        "Does the indicated time matter for my update? That's still under discussion.",
+        "clarify",
+        "timed",
+        0.5055174827575684
+      ],
+      [
+        "We're still arguing about whether all users' copies count.",
+        "clarify",
+        "shared",
+        0.47431060671806335
+      ],
+      [
+        "Do we accept records from every account?",
+        "clarify",
+        "shared",
+        0.6821870803833008
+      ],
+      [
+        "I don't know if my launch has to match that exact time.",
+        "clarify",
+        "timed",
+        0.0788748562335968
+      ],
+      [
+        "I can't work out if it matters whether I made the last submission.",
+        "clarify",
+        "personal",
+        0.20850887894630432
+      ]
+    ]
+  }
+}

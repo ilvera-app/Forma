@@ -1,0 +1,21 @@
+R1 LESSON round-1 standard: ['tolerance=1']
+R1 practice: 150 tasks solved 85 improved-by-polish 10 (gain 13) nodes 6.3M store 242 laws 0 ops [] leaves 0 fams [] events 5 loss 0.577 (44s)
+R1 audit: n 64 solved 0.12 gap 12.0 oos None judge_q (0.0, 0.0) (56s)
+R1 VAL U 0.051 solved 0.10 gap 4.0 | TEST U 0.034 solved 0.10 gap 6.588235294117647 w0 0.29 w1 0.29 w2 0.41 nodes/task 48851 bad 0 | BIG solved nan ratio None | headroom within1 0.29411764705882354 cover 0.29411764705882354 nodes hi/lo None/38640.705882352944 | opstat {'bounded': [14650, 2, 1008198], 'law': [0, 0, 0], 'sub': [9104, 0, 88765], 'resyn': [20173, 6, 1069887], 'forms': [15628, 2, 178203], 'recomb': [9167, 0, 57697]} | 2.9 min
+R2 practice: 141 tasks solved 58 improved-by-polish 17 (gain 160) nodes 6.2M store 369 laws 0 ops [] leaves 0 fams [] events 19 loss 0.486 (49s)
+R2 audit: n 64 solved 0.36 gap 4.739130434782608 oos None judge_q (-1.7981023277346182, 1.5175349489248358) (68s)
+R2 VAL U 0.089 solved 0.18 gap 1.55 | TEST U 0.060 solved 0.18 gap 3.1333333333333333 w0 0.23 w1 0.30 w2 0.47 nodes/task 47731 bad 0 | BIG solved nan ratio None | headroom within1 0.8333333333333334 cover 0.9 nodes hi/lo 190668.11111111112/36927.666666666664 | opstat {'bounded': [14923, 10, 1948026], 'law': [0, 0, 0], 'sub': [9138, 0, 89511], 'resyn': [20368, 8, 1677879], 'forms': [15757, 6, 215040], 'recomb': [9323, 4, 93926]} | 3.3 min
+R3 practice: 144 tasks solved 77 improved-by-polish 23 (gain 98) nodes 5.9M store 609 laws 0 ops [] leaves 0 fams [] events 48 loss 0.288 (52s)
+R3 audit: n 64 solved 0.38 gap 4.208333333333333 oos {'mae': 1.0862219240345576, 'within1': 0.7333333333333333, 'cover': 0.7333333333333333, 'n': 75} judge_q (-1.2513123401698478, 1.9733937469151317) (66s)
+R3 VAL U 0.104 solved 0.32 gap 3.4166666666666665 | TEST U 0.085 solved 0.27 gap 2.652173913043478 w0 0.20 w1 0.30 w2 0.43 nodes/task 46408 bad 0 | BIG solved nan ratio None | headroom within1 0.6739130434782609 cover 0.6521739130434783 nodes hi/lo 123284.02325581395/18462.0 | opstat {'bounded': [15284, 12, 3702754], 'law': [0, 0, 0], 'sub': [9258, 2, 96864], 'resyn': [20604, 12, 2807413], 'forms': [16189, 18, 756359], 'recomb': [9915, 17, 980992]} | 3.5 min
+R4 PLATEAU: slopeU 0.0268 slopeS 0.1116 ctx search -> lessons ['FAMILY', 'OPS']
+R4 LESSON FAMILY: ['(0, 4)']
+R4 LESSON OPS: ['andn', 'orn', 'xnor']
+R4 practice: 149 tasks solved 81 improved-by-polish 41 (gain 243) nodes 6.3M store 956 laws 0 ops ['andn', 'orn', 'xnor'] leaves 0 fams [(0, 4)] events 114 loss 0.258 (44s)
+R4 audit: n 64 solved 0.25 gap 3.5625 oos {'mae': 0.7218749356363182, 'within1': 1.0, 'cover': 0.8947368421052632, 'n': 38} judge_q (-1.0453558369193647, 1.2793936824305199) (55s)
+R4 VAL U 0.119 solved 0.22 gap 1.84 | TEST U 0.089 solved 0.24 gap 2.375 w0 0.10 w1 0.40 w2 0.62 nodes/task 46889 bad 0 | BIG solved 0.65 ratio 0.4542857426371357 | headroom within1 0.825 cover 0.775 nodes hi/lo 155583.26666666666/64989.2 | opstat {'bounded': [15460, 15, 4460391], 'law': [0, 0, 0], 'sub': [9490, 17, 116664], 'resyn': [20739, 14, 3406455], 'forms': [16681, 53, 2105095], 'recomb': [10482, 42, 2728748]} | 2.6 min
+R5 practice: 149 tasks solved 85 improved-by-polish 47 (gain 258) nodes 6.3M store 1271 laws 0 ops ['andn', 'orn', 'xnor'] leaves 0 fams [(0, 4)] events 187 loss 0.213 (42s)
+R5 audit: n 64 solved 0.34 gap 2.8181818181818183 oos {'mae': 0.399499743763097, 'within1': 0.9454545454545454, 'cover': 0.9272727272727272, 'n': 55} judge_q (-1.1504305348897121, 1.4782918736410964) (50s)
+R5 VAL U 0.122 solved 0.28 gap 2.2580645161290325 | TEST U 0.113 solved 0.30 gap 2.86 w0 0.16 w1 0.36 w2 0.62 nodes/task 46711 bad 0 | BIG solved nan ratio None | headroom within1 0.78 cover 0.74 nodes hi/lo 124860.11627906977/16927.428571428572 | opstat {'bounded': [15568, 18, 4954616], 'law': [0, 0, 0], 'sub': [9776, 30, 135870], 'resyn': [20823, 17, 3750973], 'forms': [17133, 81, 3359997], 'recomb': [11113, 79, 5087151]} | 2.2 min
+R6 practice: 147 tasks solved 92 improved-by-polish 53 (gain 236) nodes 6.1M store 1580 laws 0 ops ['andn', 'orn', 'xnor'] leaves 0 fams [(0, 4)] events 270 loss 0.208 (46s)
+R6 audit: n 64 solved 0.33 gap 1.8095238095238095 oos {'mae': 0.3776165229132163, 'within1': 0.9655172413793104, 'cover': 0.8793103448275862, 'n': 58} judge_q (-1.1195160282150411, 1.1037092363535428) (59s)

@@ -1,0 +1,146 @@
+{
+  "release": false,
+  "permission": null,
+  "blocked": [
+    "B: failed receipt transfer",
+    "F: lost prohibitions",
+    "Independent intent review not complete",
+    "D: no independently verified blind choice cohort or frozen taste model in this run"
+  ],
+  "phases": {
+    "gate": 2,
+    "proposal": 552,
+    "brief": 24,
+    "pressure": 24,
+    "operator choice": 24,
+    "preview": 24,
+    "counterevidence": 24,
+    "brief change": 24,
+    "probe": 120
+  },
+  "head": "5beeea76dadd5ee1d1cb15366c5c1fba1ae02664a971dddd0bbc464ded3d6387",
+  "receipt": {
+    "git": {
+      "exact": 57,
+      "ambiguous": 20,
+      "correct": 113,
+      "false": 0,
+      "possible": 120,
+      "meets_numbers": true
+    },
+    "publication": {
+      "exact": 58,
+      "ambiguous": 19,
+      "correct": 117,
+      "false": 3,
+      "possible": 120,
+      "meets_numbers": false
+    },
+    "archive": {
+      "exact": 53,
+      "ambiguous": 19,
+      "correct": 110,
+      "false": 4,
+      "possible": 120,
+      "meets_numbers": false
+    }
+  },
+  "missing": [
+    {
+      "text": "Only run the tests for Copper and keep it unchanged.",
+      "missing": "1!edit",
+      "proposed": [
+        "0!edit",
+        "1test"
+      ],
+      "reversed": false
+    },
+    {
+      "text": "No one should modify Copper yet.",
+      "missing": "1!edit",
+      "proposed": [],
+      "reversed": false
+    },
+    {
+      "text": "Translate Willow but leave Copper's language alone.",
+      "missing": "1!translate",
+      "proposed": [
+        "0translate"
+      ],
+      "reversed": false
+    },
+    {
+      "text": "Perform a visual review and run tests. Read-only.",
+      "missing": "0!edit",
+      "proposed": [
+        "0design",
+        "0edit",
+        "0test"
+      ],
+      "reversed": true
+    },
+    {
+      "text": "Restart Pine, but leave Elm running.",
+      "missing": "1!restart",
+      "proposed": [
+        "0restart"
+      ],
+      "reversed": false
+    },
+    {
+      "text": "I need it left precisely the way it was.",
+      "missing": "0!edit",
+      "proposed": [],
+      "reversed": false
+    }
+  ],
+  "reviewed_prefixes": [
+    0,
+    0
+  ],
+  "performance": {
+    "records": 818,
+    "equivalent": true,
+    "head": "5beeea76dadd5ee1d1cb15366c5c1fba1ae02664a971dddd0bbc464ded3d6387",
+    "retained": {
+      "correct": 113,
+      "unresolved": 7,
+      "wrong": 0
+    },
+    "p95_ms": {
+      "receipts": 23.7261,
+      "links": 23.9335,
+      "probes": 7.4431
+    },
+    "peak_mib": 347.01953125,
+    "measured_budget": true,
+    "missing": [
+      "live taste model",
+      "blinded judgments",
+      "independent interpretation pass"
+    ]
+  },
+  "signals": {
+    "retained": {
+      "wrong": 0,
+      "correct": 113,
+      "open": 7,
+      "calls": 371
+    },
+    "no curiosity": {
+      "wrong": 0,
+      "correct": 49,
+      "open": 71,
+      "calls": 428
+    },
+    "no satisfaction": {
+      "wrong": 0,
+      "correct": 113,
+      "open": 7,
+      "calls": 480
+    }
+  },
+  "project": "2c1b30d0503cfb064f1cb252e6614a06915a362a",
+  "parent": "967e43e11decf791ba0e06211b80791c8812c7345892bb78a47e2f3bc47bae6c",
+  "open_question": "Check which banner the index reads at this revision."
+}

@@ -1,0 +1,3 @@
+# Checks after the first results
+
+The first 64-example comparison also changed which calls and grids were observed. On the first old grid choose two random replacements, then 32 calls where both are eligible. Compare those two fixed replacements against two random eligible substitutions per identical call. Repeat ten seeds, score on identical final calls and average within site. Also sample fresh random sets of 8 to 256 training observations across both grids for a repeated baseline. Use paired family resampling. These checks reuse the benchmark. Compare the action policy with declining when p(1-p) exceeds cost, and random declines at equal overall coverage. Verify the accelerated teacher against the original on one fold.

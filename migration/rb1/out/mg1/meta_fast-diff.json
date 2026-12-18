@@ -1,0 +1,866 @@
+{
+ "lib": "fast-diff",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "diff_main",
+   "public": false,
+   "calls": [
+    "find_cursor_edit_diff",
+    "diff_commonPrefix",
+    "diff_commonSuffix",
+    "diff_compute_",
+    "diff_cleanupMerge",
+    "diff_cleanupSemantic"
+   ],
+   "deps": [],
+   "params": [
+    "text1",
+    "text2",
+    "cursor_pos",
+    "cleanup",
+    "_fix_unicode"
+   ],
+   "types": [
+    "str",
+    "str",
+    "any",
+    "any",
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 500 typed probes (throws 174, hangs 0)",
+   "nProbe": 500,
+   "nGood": 326,
+   "nThrow": 174,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 3,
+   "goodRows": 1,
+   "badRows": 2,
+   "goodShare": 0.33,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "diff_compute_",
+   "public": false,
+   "calls": [
+    "diff_halfMatch_",
+    "diff_main",
+    "diff_bisect_"
+   ],
+   "deps": [],
+   "params": [
+    "text1",
+    "text2"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "fewer than 4 good rows after 401 typed probes (throws 0, hangs 0)",
+   "nProbe": 401,
+   "nGood": 401,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 0,
+   "goodRows": 0,
+   "badRows": 0,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "diff_bisect_",
+   "public": false,
+   "calls": [
+    "diff_bisectSplit_"
+   ],
+   "deps": [],
+   "params": [
+    "text1",
+    "text2"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "fewer than 4 good rows after 401 typed probes (throws 0, hangs 0)",
+   "nProbe": 401,
+   "nGood": 401,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 0,
+   "goodRows": 0,
+   "badRows": 0,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "diff_bisectSplit_",
+   "public": false,
+   "calls": [
+    "diff_main"
+   ],
+   "deps": [],
+   "params": [
+    "text1",
+    "text2",
+    "x",
+    "y"
+   ],
+   "types": [
+    "str",
+    "str",
+    "any",
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 500 typed probes (throws 17, hangs 0)",
+   "nProbe": 500,
+   "nGood": 483,
+   "nThrow": 17,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "diff_commonPrefix",
+   "public": false,
+   "calls": [
+    "is_surrogate_pair_start"
+   ],
+   "deps": [],
+   "params": [
+    "text1",
+    "text2"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "text1:str[.charAt() .length .substring() .charCodeAt()]; text2:str[.charAt() .length .substring()]",
+   "nProbe": 492,
+   "nGood": 492,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 7,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "diff_commonOverlap_",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "text1",
+    "text2"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "text1:str[.length .substring() .substring() .substring()]; text2:str[.length .substring() .indexOf() .substring()]",
+   "nProbe": 492,
+   "nGood": 492,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 7,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "diff_commonSuffix",
+   "public": false,
+   "calls": [
+    "is_surrogate_pair_end"
+   ],
+   "deps": [],
+   "params": [
+    "text1",
+    "text2"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "text1:str[.slice() .length .substring() .length .length .charCodeAt()]; text2:str[.slice() .length .substring() .length .length]",
+   "nProbe": 492,
+   "nGood": 492,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 5,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "diff_halfMatch_",
+   "public": false,
+   "calls": [
+    "diff_commonPrefix",
+    "diff_commonSuffix"
+   ],
+   "deps": [],
+   "params": [
+    "text1",
+    "text2"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "text1:str[.length .length .length]; text2:str[.length .length .length]",
+   "nProbe": 444,
+   "nGood": 444,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 29,
+   "goodRows": 29,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 16,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "diff_cleanupSemantic",
+   "public": false,
+   "calls": [
+    "diff_cleanupMerge",
+    "diff_cleanupSemanticLossless",
+    "diff_commonOverlap_"
+   ],
+   "deps": [],
+   "params": [
+    "diffs"
+   ],
+   "types": [
+    {
+     "list": "any"
+    }
+   ],
+   "why": "fewer than 4 good rows after 23 typed probes (throws 21, hangs 0)",
+   "nProbe": 23,
+   "nGood": 2,
+   "nThrow": 21,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 4,
+   "goodRows": 2,
+   "badRows": 2,
+   "goodShare": 0.5,
+   "distinctOut": 1,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "diff_cleanupSemanticLossless",
+   "public": false,
+   "calls": [
+    "diff_commonSuffix"
+   ],
+   "deps": [],
+   "params": [
+    "diffs"
+   ],
+   "types": [
+    {
+     "list": "any"
+    }
+   ],
+   "why": "diffs:{\"list\":\"any\"}[.length [i] [i] [i] [i] [i]]",
+   "nProbe": 23,
+   "nGood": 23,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 14,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "diff_cleanupMerge",
+   "public": false,
+   "calls": [
+    "ends_with_pair_start",
+    "starts_with_pair_end",
+    "diff_commonPrefix",
+    "diff_commonSuffix"
+   ],
+   "deps": [],
+   "params": [
+    "diffs",
+    "fix_unicode"
+   ],
+   "types": [
+    {
+     "list": "any"
+    },
+    "any"
+   ],
+   "why": "diffs:{\"list\":\"any\"}[.push() .length .length [i] .splice() [i]]; fix_unicode:any[]",
+   "nProbe": 367,
+   "nGood": 306,
+   "nThrow": 22,
+   "nHang": 39,
+   "hangEx": [
+    [
+     [
+      "ab",
+      "abc"
+     ],
+     ""
+    ],
+    [
+     [
+      "ab",
+      "abc"
+     ],
+     "A"
+    ],
+    [
+     [
+      "ab",
+      "abc"
+     ],
+     "BA"
+    ]
+   ],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "is_surrogate_pair_start",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "charCode"
+   ],
+   "types": [
+    "num"
+   ],
+   "why": "charCode:num[arith arith]",
+   "nProbe": 23,
+   "nGood": 23,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 14,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "is_surrogate_pair_end",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "charCode"
+   ],
+   "types": [
+    "num"
+   ],
+   "why": "charCode:num[arith arith]",
+   "nProbe": 23,
+   "nGood": 23,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 14,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "starts_with_pair_end",
+   "public": false,
+   "calls": [
+    "is_surrogate_pair_end"
+   ],
+   "deps": [],
+   "params": [
+    "str"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "str:str[.charCodeAt()]",
+   "nProbe": 35,
+   "nGood": 35,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 14,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "ends_with_pair_start",
+   "public": false,
+   "calls": [
+    "is_surrogate_pair_start"
+   ],
+   "deps": [],
+   "params": [
+    "str"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "str:str[.charCodeAt() .length]",
+   "nProbe": 35,
+   "nGood": 35,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 14,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "remove_empty_tuples",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "tuples"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "fewer than 4 good rows after 35 typed probes (throws 34, hangs 0)",
+   "nProbe": 35,
+   "nGood": 1,
+   "nThrow": 34,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 3,
+   "goodRows": 1,
+   "badRows": 2,
+   "goodShare": 0.33,
+   "distinctOut": 1,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "make_edit_splice",
+   "public": false,
+   "calls": [
+    "ends_with_pair_start",
+    "starts_with_pair_end",
+    "remove_empty_tuples"
+   ],
+   "deps": [],
+   "params": [
+    "before",
+    "oldMiddle",
+    "newMiddle",
+    "after"
+   ],
+   "types": [
+    "str",
+    "any",
+    "any",
+    "str"
+   ],
+   "why": "fewer than 4 good rows after 458 typed probes (throws 27, hangs 0)",
+   "nProbe": 458,
+   "nGood": 431,
+   "nThrow": 27,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "find_cursor_edit_diff",
+   "public": false,
+   "calls": [
+    "make_edit_splice"
+   ],
+   "deps": [],
+   "params": [
+    "oldText",
+    "newText",
+    "cursor_pos"
+   ],
+   "types": [
+    "str",
+    "str",
+    "any"
+   ],
+   "why": "oldText:str[.length .slice() .slice() .slice() .slice() .slice()]; newText:str[.length .slice() .slice() .slice() .slice() .slice()]; cursor_pos:any[typeof==number .oldRange typeof==number .newRange]",
+   "nProbe": 500,
+   "nGood": 256,
+   "nThrow": 244,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 18,
+   "goodRows": 14,
+   "badRows": 4,
+   "goodShare": 0.78,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fast-diff",
+   "file": "diff.js",
+   "name": "diff",
+   "public": true,
+   "calls": [
+    "diff_main"
+   ],
+   "deps": [],
+   "params": [
+    "text1",
+    "text2",
+    "cursor_pos",
+    "cleanup"
+   ],
+   "types": [
+    "str",
+    "str",
+    "any",
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 500 typed probes (throws 325, hangs 0)",
+   "nProbe": 500,
+   "nGood": 175,
+   "nThrow": 325,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

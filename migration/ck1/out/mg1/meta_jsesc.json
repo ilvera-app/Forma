@@ -1,0 +1,586 @@
+{
+ "lib": "jsesc",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "forOwn",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "object",
+    "callback"
+   ],
+   "types": [
+    {
+     "rec": []
+    },
+    "fn"
+   ],
+   "why": "object:{\"rec\":[]}[for-in/of [i]]; callback:fn[called]",
+   "nProbe": 290,
+   "nGood": 273,
+   "nThrow": 17,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 18,
+   "goodRows": 14,
+   "badRows": 4,
+   "goodShare": 0.78,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "extend",
+   "public": false,
+   "calls": [
+    "forOwn"
+   ],
+   "deps": [],
+   "params": [
+    "destination",
+    "source"
+   ],
+   "types": [
+    "str",
+    {
+     "rec": []
+    }
+   ],
+   "why": "destination:str[[i]]; source:{\"rec\":[]}[callee forOwn]",
+   "nProbe": 344,
+   "nGood": 19,
+   "nThrow": 325,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 24,
+   "goodRows": 19,
+   "badRows": 5,
+   "goodShare": 0.79,
+   "distinctOut": 19,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "forEach",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "array",
+    "callback"
+   ],
+   "types": [
+    "str",
+    "fn"
+   ],
+   "why": "array:str[.length [i]]; callback:fn[called]",
+   "nProbe": 283,
+   "nGood": 267,
+   "nThrow": 16,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 18,
+   "goodRows": 14,
+   "badRows": 4,
+   "goodShare": 0.78,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "fourHexEscape",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "hex"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "hex:str[+str]",
+   "nProbe": 49,
+   "nGood": 49,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 44,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "hexadecimal",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "code",
+    "lowercase"
+   ],
+   "types": [
+    "num",
+    "any"
+   ],
+   "why": "code:num[]; lowercase:any[]",
+   "nProbe": 417,
+   "nGood": 417,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 31,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "isBuffer",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "value:any[]",
+   "nProbe": 74,
+   "nGood": 74,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "isObject",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "value:any[]",
+   "nProbe": 74,
+   "nGood": 74,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "isString",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "value:any[typeof==string]",
+   "nProbe": 110,
+   "nGood": 110,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "isNumber",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "value:any[typeof==number]",
+   "nProbe": 73,
+   "nGood": 73,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "isBigInt",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "value:any[typeof==bigint]",
+   "nProbe": 74,
+   "nGood": 74,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "isFunction",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "value:any[typeof==function]",
+   "nProbe": 87,
+   "nGood": 87,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "isMap",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "value:any[]",
+   "nProbe": 73,
+   "nGood": 73,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "isSet",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "value:any[]",
+   "nProbe": 73,
+   "nGood": 73,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": true,
+    "mapset": false,
+    "regex": true,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "jsesc",
+   "file": "jsesc.js",
+   "name": "jsesc",
+   "public": true,
+   "calls": [
+    "extend",
+    "isFunction",
+    "isString",
+    "isMap",
+    "isSet",
+    "isBuffer",
+    "forEach",
+    "isNumber",
+    "isBigInt",
+    "isObject",
+    "forOwn",
+    "hexadecimal",
+    "fourHexEscape"
+   ],
+   "deps": [],
+   "params": [
+    "argument",
+    "options"
+   ],
+   "types": [
+    "any",
+    {
+     "rec": []
+    }
+   ],
+   "why": "argument:any[.toJSON method .toJSON callee isString .size .size .length]; options:{\"rec\":[]}[.indentLevel .indent .indentLevel .json .quotes .quotes]",
+   "nProbe": 409,
+   "nGood": 377,
+   "nThrow": 32,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 219,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

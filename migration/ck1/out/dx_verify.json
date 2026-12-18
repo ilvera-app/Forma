@@ -1,0 +1,50 @@
+[
+ {
+  "lib": "word-wrap",
+  "name": "trimTabAndSpaces",
+  "expr": "[\"if\",[\"lt\",[\"lit\",\"-\"],[\"var\",\"p0\"]],[\"var\",\"p0\"],[\"slice\",[\"var\",\"p0\"],[\"neg\",[\"lit\",5]],[\"lit\",2]",
+  "over": true,
+  "fresh": 1500,
+  "mismatches": 108
+ },
+ {
+  "lib": "querystringify",
+  "name": "decode",
+  "expr": "[\"var\",\"p0\"]",
+  "over": true,
+  "fresh": 1500,
+  "mismatches": 61
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_commonPrefix",
+  "expr": "[\"add\",[\"slen\",[\"var\",\"p0\"]],[\"sindex\",[\"var\",\"p1\"],[\"var\",\"p0\"]]]",
+  "over": false,
+  "fresh": 1500,
+  "mismatches": 965
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_commonOverlap_",
+  "expr": "[\"add\",[\"slen\",[\"var\",\"p0\"]],[\"sindex\",[\"var\",\"p1\"],[\"var\",\"p0\"]]]",
+  "over": false,
+  "fresh": 1500,
+  "mismatches": 948
+ },
+ {
+  "lib": "fast-diff",
+  "name": "is_surrogate_pair_start",
+  "expr": "[\"lit\",false]",
+  "over": true,
+  "fresh": 1500,
+  "mismatches": 0
+ },
+ {
+  "lib": "fast-diff",
+  "name": "ends_with_pair_start",
+  "expr": "[\"lit\",false]",
+  "over": true,
+  "fresh": 1500,
+  "mismatches": 0
+ }
+]

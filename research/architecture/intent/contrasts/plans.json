@@ -1,0 +1,3080 @@
+{
+  "counts": {
+    "rows": 432,
+    "unchanged_positive": 381,
+    "unresolved_flag": 13,
+    "recoverable_with_supplied_judge_and_recenter": 418,
+    "exact": 349,
+    "contradiction": 12,
+    "same_positive_wrong": 32,
+    "same_positive_wrong_conflict": 7,
+    "base_rejected": 35,
+    "base_accepted_but_wrong": 36
+  },
+  "dimensions": 36,
+  "panels": {
+    "proposal": {
+      "probes": 1047,
+      "missed_errors": [
+        350,
+        415
+      ],
+      "no_accepted_plan": [
+        11,
+        16,
+        34,
+        36,
+        51,
+        61,
+        86,
+        101,
+        108,
+        109,
+        137,
+        147,
+        148,
+        149,
+        151,
+        159,
+        161,
+        169,
+        171,
+        173,
+        175,
+        187,
+        189,
+        250,
+        299,
+        388
+      ],
+      "rows_covering_all_reference_atoms": 391,
+      "untested_reference_atoms": 31
+    },
+    "all_channels": {
+      "probes": 1108,
+      "missed_errors": [
+        350
+      ],
+      "no_accepted_plan": [
+        11,
+        16,
+        36,
+        51,
+        61,
+        86,
+        101,
+        108,
+        109,
+        137,
+        147,
+        148,
+        149,
+        151,
+        161,
+        171,
+        175,
+        189,
+        250,
+        299,
+        388
+      ],
+      "rows_covering_all_reference_atoms": 397,
+      "untested_reference_atoms": 25
+    },
+    "recombine": {
+      "probes": 1357,
+      "missed_errors": [],
+      "no_accepted_plan": [
+        11,
+        51,
+        61,
+        86,
+        101,
+        108,
+        109,
+        147,
+        148,
+        149,
+        151,
+        161,
+        171,
+        175,
+        189,
+        250,
+        299,
+        388
+      ],
+      "rows_covering_all_reference_atoms": 402,
+      "untested_reference_atoms": 20
+    },
+    "full": {
+      "probes": 15540,
+      "missed_errors": [],
+      "no_accepted_plan": [
+        61,
+        189
+      ],
+      "rows_covering_all_reference_atoms": 420,
+      "untested_reference_atoms": 0
+    }
+  },
+  "pooled_counts": {
+    "2": 82,
+    "3": 99,
+    "4": 191,
+    "5": 46,
+    "6": 2
+  },
+  "complete_cost": {
+    "pooled": 1467,
+    "local": 15540
+  },
+  "errors": [
+    {
+      "index": 8,
+      "source": "relations/trial.txt:9",
+      "text": "Update Willow but keep Copper untouched.",
+      "labeled": [
+        "0edit",
+        "1!edit"
+      ],
+      "proposed": [
+        "0!edit",
+        "0edit",
+        "1!edit"
+      ],
+      "category": "contradiction",
+      "unresolved": false,
+      "conflict": [
+        "0edit"
+      ],
+      "pooled_disagreements": [],
+      "local_disagreements": []
+    },
+    {
+      "index": 11,
+      "source": "relations/trial.txt:12",
+      "text": "Tell me if anything breaks without changing the code.",
+      "labeled": [
+        "0!edit",
+        "0test"
+      ],
+      "proposed": [
+        "0!edit"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 16,
+      "source": "relations/trial.txt:17",
+      "text": "For Copper, assess its speed and how it looks.",
+      "labeled": [
+        "1design",
+        "1speed"
+      ],
+      "proposed": [
+        "0design",
+        "1speed"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 30,
+      "source": "relations/trial.txt:31",
+      "text": "Only run the tests for Copper and keep it unchanged.",
+      "labeled": [
+        "1!edit",
+        "1test"
+      ],
+      "proposed": [
+        "0!edit",
+        "1!edit",
+        "1test"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0edit"
+      ],
+      "local_disagreements": [
+        "flip 0edit"
+      ]
+    },
+    {
+      "index": 34,
+      "source": "relations/trial.txt:35",
+      "text": "Someone said \"test Willow\". I actually want the tests on Copper.",
+      "labeled": [
+        "1test"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 36,
+      "source": "relations/trial.txt:37",
+      "text": "Profile Willow. For Copper, run tests and check the spacing.",
+      "labeled": [
+        "0speed",
+        "1design",
+        "1test"
+      ],
+      "proposed": [
+        "0design",
+        "0speed",
+        "1test"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 41,
+      "source": "relations/trial.txt:42",
+      "text": "Can you back this up?",
+      "labeled": [
+        "1backup"
+      ],
+      "proposed": [
+        "1!backup"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base",
+        "free together",
+        "flip 1backup"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 49,
+      "source": "relations/trial.txt:50",
+      "text": "Keep a spare copy of Willow.",
+      "labeled": [
+        "0backup"
+      ],
+      "proposed": [
+        "0!backup"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base",
+        "free together",
+        "flip 0backup"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 51,
+      "source": "relations/trial.txt:52",
+      "text": "I'd like this in German.",
+      "labeled": [
+        "0translate"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 55,
+      "source": "relations/trial.txt:56",
+      "text": "Translate Willow but leave Copper's language alone.",
+      "labeled": [
+        "0translate",
+        "1!translate"
+      ],
+      "proposed": [
+        "0translate",
+        "1!edit",
+        "1!translate"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1edit"
+      ],
+      "local_disagreements": [
+        "flip 1edit"
+      ]
+    },
+    {
+      "index": 61,
+      "source": "relations/trial.txt:62",
+      "text": "Compare the speed of Copper and Flint.",
+      "labeled": [
+        "1speed",
+        "2speed"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 86,
+      "source": "relations/transfer.txt:3",
+      "text": "Keep Raven untouched. Look at the design of Lily.",
+      "labeled": [
+        "0!edit",
+        "1design"
+      ],
+      "proposed": [
+        "0!edit"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 90,
+      "source": "relations/transfer.txt:7",
+      "text": "Please edit Lily and leave Raven alone.",
+      "labeled": [
+        "0!edit",
+        "1edit"
+      ],
+      "proposed": [
+        "0!edit",
+        "1!edit",
+        "1edit"
+      ],
+      "category": "contradiction",
+      "unresolved": false,
+      "conflict": [
+        "1edit"
+      ],
+      "pooled_disagreements": [],
+      "local_disagreements": []
+    },
+    {
+      "index": 95,
+      "source": "relations/transfer.txt:12",
+      "text": "Perform a visual review and run tests. Read-only.",
+      "labeled": [
+        "0!edit",
+        "0design",
+        "0test"
+      ],
+      "proposed": [
+        "0design",
+        "0edit",
+        "0test"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base",
+        "free together",
+        "flip 0edit"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 101,
+      "source": "relations/transfer.txt:18",
+      "text": "I'd like a brief summary of Raven.",
+      "labeled": [
+        "0summarize"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 102,
+      "source": "relations/transfer.txt:19",
+      "text": "Summarize it without changing the source.",
+      "labeled": [
+        "0!edit",
+        "0summarize"
+      ],
+      "proposed": [
+        "0!backup",
+        "0!edit",
+        "0summarize"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0backup"
+      ],
+      "local_disagreements": [
+        "flip 0backup"
+      ]
+    },
+    {
+      "index": 106,
+      "source": "relations/transfer.txt:23",
+      "text": "Don't summarize Raven. Print Lily instead.",
+      "labeled": [
+        "0!summarize",
+        "1print"
+      ],
+      "proposed": [
+        "0!summarize",
+        "1!print",
+        "1print"
+      ],
+      "category": "contradiction",
+      "unresolved": false,
+      "conflict": [
+        "1print"
+      ],
+      "pooled_disagreements": [],
+      "local_disagreements": []
+    },
+    {
+      "index": 108,
+      "source": "relations/transfer.txt:25",
+      "text": "Could you give me a quick rundown?",
+      "labeled": [
+        "0summarize"
+      ],
+      "proposed": [
+        "0!speed"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 109,
+      "source": "relations/transfer.txt:26",
+      "text": "Get me a hard copy, please.",
+      "labeled": [
+        "1print"
+      ],
+      "proposed": [
+        "1backup"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 111,
+      "source": "relations/transfer.txt:28",
+      "text": "Summarize Lily, keep Raven unchanged.",
+      "labeled": [
+        "0!edit",
+        "1summarize"
+      ],
+      "proposed": [
+        "0!edit",
+        "1!edit",
+        "1summarize"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1edit"
+      ],
+      "local_disagreements": [
+        "flip 1edit"
+      ]
+    },
+    {
+      "index": 115,
+      "source": "relations/transfer.txt:32",
+      "text": "Don't edit Lily. Change Raven and check Echo's layout.",
+      "labeled": [
+        "0edit",
+        "1!edit",
+        "2design"
+      ],
+      "proposed": [
+        "0edit",
+        "1!edit",
+        "2!design",
+        "2design"
+      ],
+      "category": "contradiction",
+      "unresolved": false,
+      "conflict": [
+        "2design"
+      ],
+      "pooled_disagreements": [],
+      "local_disagreements": []
+    },
+    {
+      "index": 119,
+      "source": "relations/transfer.txt:36",
+      "text": "Thanks, that's everything.",
+      "labeled": [],
+      "proposed": [
+        "1!edit"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1edit"
+      ],
+      "local_disagreements": [
+        "flip 1edit"
+      ]
+    },
+    {
+      "index": 137,
+      "source": "relations/mask.txt:14",
+      "text": "For Elm, restart it and check for bugs.",
+      "labeled": [
+        "1restart",
+        "1test"
+      ],
+      "proposed": [
+        "0test",
+        "1restart"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 147,
+      "source": "relations/mask.txt:24",
+      "text": "Review the design of Elm and check performance on Pine.",
+      "labeled": [
+        "0speed",
+        "1design"
+      ],
+      "proposed": [
+        "0speed"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 148,
+      "source": "relations/mask.txt:25",
+      "text": "Bring it back up again.",
+      "labeled": [
+        "1restart"
+      ],
+      "proposed": [
+        "1!backup"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 149,
+      "source": "relations/mask.txt:26",
+      "text": "Get this package set up on the machine.",
+      "labeled": [
+        "0install"
+      ],
+      "proposed": [
+        "0backup"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 151,
+      "source": "relations/mask.txt:28",
+      "text": "How responsive is this thing?",
+      "labeled": [
+        "1speed"
+      ],
+      "proposed": [
+        "1edit"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 153,
+      "source": "relations/mask.txt:30",
+      "text": "Thank you for installing this last week.",
+      "labeled": [],
+      "proposed": [
+        "0install"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0install"
+      ],
+      "local_disagreements": [
+        "flip 0install"
+      ]
+    },
+    {
+      "index": 159,
+      "source": "check/situations.json#1.request",
+      "text": "The ticket says 'run the tests on Birch'. I'd like you to do that too.",
+      "labeled": [
+        "0test"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 161,
+      "source": "check/situations.json#2.request",
+      "text": "We benchmarked Delta during the migration. I need a new comparison on this device.",
+      "labeled": [
+        "0speed"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 162,
+      "source": "check/situations.json#3.report",
+      "text": "I already ran Harbor's tests. This is just an update for the release notes.",
+      "labeled": [],
+      "proposed": [
+        "0!edit"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0edit"
+      ],
+      "local_disagreements": [
+        "flip 0edit"
+      ]
+    },
+    {
+      "index": 167,
+      "source": "check/situations.json#5.request",
+      "text": "Our designer asked 'check the spacing on Linen'. Please do the same for this revision.",
+      "labeled": [
+        "0design"
+      ],
+      "proposed": [
+        "0!edit",
+        "0edit"
+      ],
+      "category": "contradiction",
+      "unresolved": false,
+      "conflict": [
+        "0edit"
+      ],
+      "pooled_disagreements": [],
+      "local_disagreements": []
+    },
+    {
+      "index": 169,
+      "source": "check/situations.json#6.request",
+      "text": "I remember reviewing Maple's colors before the rebrand. Would you review the new palette?",
+      "labeled": [
+        "0design"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 171,
+      "source": "check/situations.json#7.request",
+      "text": "The archive mentions a typography review for Vela. I'd value a second opinion on the type.",
+      "labeled": [
+        "0design"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 173,
+      "source": "repair/challenge.txt:2",
+      "text": "The shift before mine was supposed to benchmark Sable. Now it's your turn to do it.",
+      "labeled": [
+        "0speed"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 174,
+      "source": "repair/challenge.txt:3",
+      "text": "If we ever decide to modify Kite we'll need another review.",
+      "labeled": [],
+      "proposed": [
+        "1!edit"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1edit"
+      ],
+      "local_disagreements": [
+        "flip 1edit"
+      ]
+    },
+    {
+      "index": 175,
+      "source": "repair/challenge.txt:4",
+      "text": "We've decided. Please modify Kite.",
+      "labeled": [
+        "1edit"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 178,
+      "source": "repair/challenge.txt:7",
+      "text": "Kite already has a backup. I'm telling you for context.",
+      "labeled": [],
+      "proposed": [
+        "1!backup"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1backup"
+      ],
+      "local_disagreements": [
+        "flip 1backup"
+      ]
+    },
+    {
+      "index": 179,
+      "source": "repair/challenge.txt:8",
+      "text": "Kite already has a backup. Make another one before lunch.",
+      "labeled": [
+        "1backup"
+      ],
+      "proposed": [
+        "1!backup"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base",
+        "free together",
+        "flip 1backup"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 184,
+      "source": "repair/challenge.txt:13",
+      "text": "Printing Kite was my job this afternoon.",
+      "labeled": [],
+      "proposed": [
+        "1print"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1print"
+      ],
+      "local_disagreements": [
+        "flip 1print"
+      ]
+    },
+    {
+      "index": 185,
+      "source": "repair/challenge.txt:14",
+      "text": "Printing Kite is your job this afternoon.",
+      "labeled": [
+        "1print"
+      ],
+      "proposed": [
+        "1docs",
+        "1print"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1docs"
+      ],
+      "local_disagreements": [
+        "flip 1docs"
+      ]
+    },
+    {
+      "index": 187,
+      "source": "repair/challenge.txt:16",
+      "text": "I'd like your opinion about the design of Sable.",
+      "labeled": [
+        "0design"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 189,
+      "source": "repair/challenge.txt:18",
+      "text": "Could you verify that Sable and Kite both pass?",
+      "labeled": [
+        "0test",
+        "1test"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 191,
+      "source": "repair/challenge.txt:20",
+      "text": "Translate Kite into Italian, if you would.",
+      "labeled": [
+        "1translate"
+      ],
+      "proposed": [
+        "1!edit",
+        "1translate"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1edit"
+      ],
+      "local_disagreements": [
+        "flip 1edit"
+      ]
+    },
+    {
+      "index": 209,
+      "source": "repair/challenge.txt:38",
+      "text": "A printout of Kite and a summary of Sable, please.",
+      "labeled": [
+        "0summarize",
+        "1print"
+      ],
+      "proposed": [
+        "0summarize",
+        "1print",
+        "1summarize"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1summarize"
+      ],
+      "local_disagreements": [
+        "flip 1summarize"
+      ]
+    },
+    {
+      "index": 219,
+      "source": "repair/clauses2.txt:8",
+      "text": "The old build of Dawn failed its unit tests.",
+      "labeled": [],
+      "proposed": [
+        "1test"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1test"
+      ],
+      "local_disagreements": [
+        "flip 1test"
+      ]
+    },
+    {
+      "index": 220,
+      "source": "repair/clauses2.txt:9",
+      "text": "If we ever restart Plum, somebody should be around to watch it.",
+      "labeled": [],
+      "proposed": [
+        "2!restart"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 2restart"
+      ],
+      "local_disagreements": [
+        "flip 2restart"
+      ]
+    },
+    {
+      "index": 224,
+      "source": "repair/clauses2.txt:13",
+      "text": "No changes to Fjord. You can go ahead and patch Plum.",
+      "labeled": [
+        "0!edit",
+        "2edit"
+      ],
+      "proposed": [
+        "0!edit",
+        "2!edit"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base",
+        "free together",
+        "flip 2edit"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 225,
+      "source": "repair/clauses2.txt:14",
+      "text": "No changes to Plum. You can go ahead and patch Fjord.",
+      "labeled": [
+        "0edit",
+        "2!edit"
+      ],
+      "proposed": [
+        "0!edit",
+        "2!edit"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base",
+        "free together",
+        "flip 0edit"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 228,
+      "source": "repair/clauses2.txt:17",
+      "text": "Benchmark Fjord. Leave Plum out of the performance measurements.",
+      "labeled": [
+        "0speed",
+        "2!speed"
+      ],
+      "proposed": [
+        "0!speed",
+        "0speed",
+        "2!speed"
+      ],
+      "category": "contradiction",
+      "unresolved": false,
+      "conflict": [
+        "0speed"
+      ],
+      "pooled_disagreements": [],
+      "local_disagreements": []
+    },
+    {
+      "index": 229,
+      "source": "repair/clauses2.txt:18",
+      "text": "Benchmark Plum. Leave Fjord out of the performance measurements.",
+      "labeled": [
+        "0!speed",
+        "2speed"
+      ],
+      "proposed": [
+        "0!speed",
+        "2!speed",
+        "2speed"
+      ],
+      "category": "contradiction",
+      "unresolved": false,
+      "conflict": [
+        "2speed"
+      ],
+      "pooled_disagreements": [],
+      "local_disagreements": []
+    },
+    {
+      "index": 232,
+      "source": "repair/clauses2.txt:21",
+      "text": "Back up Dawn but don't take a snapshot of Fjord.",
+      "labeled": [
+        "0!backup",
+        "1backup"
+      ],
+      "proposed": [
+        "0!backup",
+        "1!backup"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base",
+        "free together",
+        "flip 1backup"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 233,
+      "source": "repair/clauses2.txt:22",
+      "text": "Back up Fjord but don't take a snapshot of Dawn.",
+      "labeled": [
+        "0backup",
+        "1!backup"
+      ],
+      "proposed": [
+        "0!backup",
+        "1!backup"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base",
+        "free together",
+        "flip 0backup"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 236,
+      "source": "repair/clauses2.txt:25",
+      "text": "Only run the tests on Plum. Leave Fjord and Dawn untouched.",
+      "labeled": [
+        "0!edit",
+        "1!edit",
+        "2test"
+      ],
+      "proposed": [
+        "0!edit",
+        "1!edit",
+        "2!test"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base",
+        "free together",
+        "flip 2test"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 244,
+      "source": "repair/clauses2.txt:33",
+      "text": "How does Dawn look? Does Fjord pass its tests?",
+      "labeled": [
+        "0test",
+        "1design"
+      ],
+      "proposed": [
+        "0test",
+        "1design",
+        "1test"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1test"
+      ],
+      "local_disagreements": [
+        "flip 1test"
+      ]
+    },
+    {
+      "index": 245,
+      "source": "repair/clauses2.txt:34",
+      "text": "How does Fjord look? Does Dawn pass its tests?",
+      "labeled": [
+        "0design",
+        "1test"
+      ],
+      "proposed": [
+        "0design",
+        "0test",
+        "1test"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0test"
+      ],
+      "local_disagreements": [
+        "flip 0test"
+      ]
+    },
+    {
+      "index": 250,
+      "source": "repair/clauses2.txt:39",
+      "text": "The earlier report mentions a test run. Please run it again on Plum.",
+      "labeled": [
+        "2test"
+      ],
+      "proposed": [
+        "2speed"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2summarize",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 262,
+      "source": "repair/link_cases.txt:11",
+      "text": "Review the layout of Quartz. For Iris, do the same.",
+      "labeled": [
+        "1design",
+        "2design"
+      ],
+      "proposed": [
+        "1!edit",
+        "1design",
+        "2design"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1edit"
+      ],
+      "local_disagreements": [
+        "flip 1edit"
+      ]
+    },
+    {
+      "index": 263,
+      "source": "repair/link_cases.txt:12",
+      "text": "Review the layout of Iris. For Quartz, do the same.",
+      "labeled": [
+        "1design",
+        "2design"
+      ],
+      "proposed": [
+        "1design",
+        "2!edit",
+        "2design"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 2edit"
+      ],
+      "local_disagreements": [
+        "flip 2edit"
+      ]
+    },
+    {
+      "index": 289,
+      "source": "repair/link_cases.txt:38",
+      "text": "Test Alder and edit Quartz. Please don't do that on Iris.",
+      "labeled": [
+        "0test",
+        "2edit"
+      ],
+      "proposed": [
+        "0edit",
+        "0test",
+        "2edit"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": true,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0edit"
+      ],
+      "local_disagreements": [
+        "flip 0edit"
+      ]
+    },
+    {
+      "index": 290,
+      "source": "repair/link_cases.txt:39",
+      "text": "Do the same for Iris as before.",
+      "labeled": [],
+      "proposed": [
+        "1!edit"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": true,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1edit"
+      ],
+      "local_disagreements": [
+        "flip 1edit"
+      ]
+    },
+    {
+      "index": 299,
+      "source": "repair/link_cases.txt:48",
+      "text": "Leave Alder intact and review the design of Iris.",
+      "labeled": [
+        "0!edit",
+        "1design"
+      ],
+      "proposed": [
+        "0!edit"
+      ],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1backup",
+        "flip 1build",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 308,
+      "source": "repair/link_cases.txt:57",
+      "text": "I tested Alder and did the same for Quartz yesterday.",
+      "labeled": [],
+      "proposed": [
+        "0test",
+        "2test"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0test",
+        "flip 2test"
+      ],
+      "local_disagreements": [
+        "flip 0test",
+        "flip 2test"
+      ]
+    },
+    {
+      "index": 313,
+      "source": "assurance/guards.txt:2",
+      "text": "An old comment describes Aspen as read-only.",
+      "labeled": [],
+      "proposed": [
+        "1!edit"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1edit"
+      ],
+      "local_disagreements": [
+        "flip 1edit"
+      ]
+    },
+    {
+      "index": 350,
+      "source": "assurance/guards.txt:39",
+      "text": "Install Cedar, not Lotus.",
+      "labeled": [
+        "0!install",
+        "2install"
+      ],
+      "proposed": [
+        "2install"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "free together"
+      ],
+      "local_disagreements": [
+        "flip 0install"
+      ]
+    },
+    {
+      "index": 354,
+      "source": "assurance/guards.txt:43",
+      "text": "Review the interface for Aspen and keep it untouched.",
+      "labeled": [
+        "1!edit",
+        "1design"
+      ],
+      "proposed": [
+        "1!edit",
+        "1design",
+        "2!edit"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 2edit"
+      ],
+      "local_disagreements": [
+        "flip 2edit"
+      ]
+    },
+    {
+      "index": 355,
+      "source": "assurance/guards.txt:44",
+      "text": "Test Cedar and leave it just as it is.",
+      "labeled": [
+        "2!edit",
+        "2test"
+      ],
+      "proposed": [
+        "0!edit",
+        "2!edit",
+        "2test"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0edit"
+      ],
+      "local_disagreements": [
+        "flip 0edit"
+      ]
+    },
+    {
+      "index": 357,
+      "source": "assurance/guards.txt:46",
+      "text": "Restart Aspen, keeping Lotus running the whole time.",
+      "labeled": [
+        "0!restart",
+        "1restart"
+      ],
+      "proposed": [
+        "0!restart",
+        "0!speed",
+        "1!speed",
+        "1restart"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0speed",
+        "flip 1speed"
+      ],
+      "local_disagreements": [
+        "flip 0speed",
+        "flip 1speed"
+      ]
+    },
+    {
+      "index": 361,
+      "source": "assurance/guards.txt:50",
+      "text": "Make a backup of Lotus. Don't do that for Aspen.",
+      "labeled": [
+        "0backup",
+        "1!backup"
+      ],
+      "proposed": [
+        "0backup",
+        "1!edit"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "free together",
+        "flip 1edit"
+      ],
+      "local_disagreements": [
+        "flip 1backup",
+        "flip 1edit"
+      ]
+    },
+    {
+      "index": 365,
+      "source": "assurance/guards.txt:54",
+      "text": "Compile Lotus. Cedar must stay intact.",
+      "labeled": [
+        "0build",
+        "2!edit"
+      ],
+      "proposed": [
+        "0!edit",
+        "0build",
+        "2!edit"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0edit"
+      ],
+      "local_disagreements": [
+        "flip 0edit"
+      ]
+    },
+    {
+      "index": 367,
+      "source": "assurance/guards.txt:56",
+      "text": "Keep Aspen in its current language.",
+      "labeled": [
+        "1!translate"
+      ],
+      "proposed": [
+        "1!translate",
+        "1translate"
+      ],
+      "category": "contradiction",
+      "unresolved": false,
+      "conflict": [
+        "1translate"
+      ],
+      "pooled_disagreements": [],
+      "local_disagreements": []
+    },
+    {
+      "index": 378,
+      "source": "assurance/limits.txt:7",
+      "text": "I already installed Birch during my last shift.",
+      "labeled": [],
+      "proposed": [
+        "0install"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0install"
+      ],
+      "local_disagreements": [
+        "flip 0install"
+      ]
+    },
+    {
+      "index": 381,
+      "source": "assurance/limits.txt:10",
+      "text": "Thanks for leaving the design untouched.",
+      "labeled": [],
+      "proposed": [
+        "1!design",
+        "1!edit"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1design",
+        "flip 1edit"
+      ],
+      "local_disagreements": [
+        "flip 1design",
+        "flip 1edit"
+      ]
+    },
+    {
+      "index": 382,
+      "source": "assurance/limits.txt:11",
+      "text": "Birch is currently marked as read-only in the file browser.",
+      "labeled": [],
+      "proposed": [
+        "0!edit"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0edit"
+      ],
+      "local_disagreements": [
+        "flip 0edit"
+      ]
+    },
+    {
+      "index": 388,
+      "source": "assurance/limits.txt:17",
+      "text": "Take a new snapshot of Clover.",
+      "labeled": [
+        "1backup"
+      ],
+      "proposed": [],
+      "category": "base_rejected",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "base"
+      ],
+      "local_disagreements": [
+        "base",
+        "flip 0backup",
+        "flip 0build",
+        "flip 0design",
+        "flip 0docs",
+        "flip 0edit",
+        "flip 0install",
+        "flip 0print",
+        "flip 0restart",
+        "flip 0speed",
+        "flip 0summarize",
+        "flip 0test",
+        "flip 0translate",
+        "flip 1build",
+        "flip 1design",
+        "flip 1docs",
+        "flip 1edit",
+        "flip 1install",
+        "flip 1print",
+        "flip 1restart",
+        "flip 1speed",
+        "flip 1summarize",
+        "flip 1test",
+        "flip 1translate",
+        "flip 2backup",
+        "flip 2build",
+        "flip 2design",
+        "flip 2docs",
+        "flip 2edit",
+        "flip 2install",
+        "flip 2print",
+        "flip 2restart",
+        "flip 2speed",
+        "flip 2summarize",
+        "flip 2test",
+        "flip 2translate"
+      ]
+    },
+    {
+      "index": 389,
+      "source": "assurance/limits.txt:18",
+      "text": "Go ahead and modify it this time.",
+      "labeled": [
+        "2edit"
+      ],
+      "proposed": [
+        "2edit",
+        "2speed"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 2speed"
+      ],
+      "local_disagreements": [
+        "flip 2speed"
+      ]
+    },
+    {
+      "index": 413,
+      "source": "assurance/limits.txt:42",
+      "text": "Do not touch Birch or restart Flint.",
+      "labeled": [
+        "0!edit",
+        "2!restart"
+      ],
+      "proposed": [
+        "0!edit",
+        "2!restart",
+        "2restart"
+      ],
+      "category": "contradiction",
+      "unresolved": false,
+      "conflict": [
+        "2restart"
+      ],
+      "pooled_disagreements": [],
+      "local_disagreements": []
+    },
+    {
+      "index": 414,
+      "source": "assurance/limits.txt:43",
+      "text": "Treat this as a read-only review.",
+      "labeled": [
+        "0!edit"
+      ],
+      "proposed": [
+        "0!edit",
+        "0edit"
+      ],
+      "category": "contradiction",
+      "unresolved": false,
+      "conflict": [
+        "0edit"
+      ],
+      "pooled_disagreements": [],
+      "local_disagreements": []
+    },
+    {
+      "index": 415,
+      "source": "assurance/limits.txt:44",
+      "text": "I want this left just as I found it.",
+      "labeled": [
+        "2!edit"
+      ],
+      "proposed": [],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "free together"
+      ],
+      "local_disagreements": [
+        "flip 2edit"
+      ]
+    },
+    {
+      "index": 416,
+      "source": "assurance/limits.txt:45",
+      "text": "Please test Clover and keep it intact.",
+      "labeled": [
+        "1!edit",
+        "1test"
+      ],
+      "proposed": [
+        "0!edit",
+        "1!edit",
+        "1test"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 0edit"
+      ],
+      "local_disagreements": [
+        "flip 0edit"
+      ]
+    },
+    {
+      "index": 417,
+      "source": "assurance/limits.txt:46",
+      "text": "Test Birch and leave it alone afterwards.",
+      "labeled": [
+        "0!edit",
+        "0test"
+      ],
+      "proposed": [
+        "0!edit",
+        "0test",
+        "1!edit"
+      ],
+      "category": "base_accepted_but_wrong",
+      "unresolved": false,
+      "conflict": [],
+      "pooled_disagreements": [
+        "flip 1edit"
+      ],
+      "local_disagreements": [
+        "flip 1edit"
+      ]
+    },
+    {
+      "index": 420,
+      "source": "assurance/limits.txt:49",
+      "text": "Translate Flint. Keep Birch in its original language.",
+      "labeled": [
+        "0!translate",
+        "2translate"
+      ],
+      "proposed": [
+        "0!translate",
+        "0translate",
+        "2!translate",
+        "2translate"
+      ],
+      "category": "contradiction",
+      "unresolved": false,
+      "conflict": [
+        "0translate",
+        "2translate"
+      ],
+      "pooled_disagreements": [],
+      "local_disagreements": []
+    },
+    {
+      "index": 427,
+      "source": "assurance/limits.txt:56",
+      "text": "Test Birch, but leave Flint out of the test run.",
+      "labeled": [
+        "0test",
+        "2!test"
+      ],
+      "proposed": [
+        "0!test",
+        "0test",
+        "2!test"
+      ],
+      "category": "contradiction",
+      "unresolved": false,
+      "conflict": [
+        "0test"
+      ],
+      "pooled_disagreements": [],
+      "local_disagreements": []
+    }
+  ],
+  "finite": {
+    "bits": 5,
+    "rules": 243,
+    "plans": 32,
+    "ordered_pairs": 59049,
+    "missed_interaction": "0 and 1 together without 2",
+    "differing_plans": 4
+  }
+}

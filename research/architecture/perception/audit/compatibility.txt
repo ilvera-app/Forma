@@ -1,0 +1,26 @@
+................F.......                                                 [100%]
+================================== FAILURES ===================================
+_________________________________ test_update _________________________________
+
+client = <FlaskClient <Flask 'flaskr'>>
+auth = <conftest.AuthActions object at 0x000001593A3DF830>
+app = <Flask 'flaskr'>
+
+    def test_update(client, auth, app):
+        auth.login()
+        assert client.get("/1/update").status_code == 200
+        client.post("/1/update", data={"title": "updated", "body": ""})
+    
+        with app.app_context():
+            db = get_db()
+            post = db.execute("SELECT * FROM post WHERE id = 1").fetchone()
+>           assert post["title"] == "updated"
+E           AssertionError: assert 'test title' == 'updated'
+E             
+E             - updated
+E             + test title
+
+tests\test_blog.py:65: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_blog.py::test_update - AssertionError: assert 'test title' ...
+1 failed, 23 passed in 3.86s

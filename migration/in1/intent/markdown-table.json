@@ -1,0 +1,70 @@
+{
+ "library": "markdown-table",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "cells without | or newline",
+  "ASCII cells",
+  "string cells",
+  "valid"
+ ],
+ "facts": [
+  {
+   "id": "mt.shape",
+   "function": "markdownTable",
+   "fact": "output has rows+1 lines; each line has same number of columns (max row length)",
+   "source": "README",
+   "confidence": "high",
+   "domain": "cells without | or newline",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "mt.align",
+   "function": "markdownTable",
+   "fact": "alignDelimiters: all lines same string width (ASCII cells); align delimiter row uses :--, :-:, --: for l,c,r",
+   "source": "README",
+   "confidence": "high",
+   "domain": "ASCII cells",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "mt.nothrow",
+   "function": "markdownTable",
+   "fact": "any array of rows of strings never throws, incl. empty rows/cells",
+   "source": "law",
+   "confidence": "medium",
+   "domain": "string cells",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "mt.opts",
+   "function": "markdownTable",
+   "fact": "padding:false and alignDelimiters:false keep shape: rows+1 lines and same column count",
+   "source": "README options",
+   "confidence": "high",
+   "domain": "string cells",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "mt.stringlength",
+   "function": "markdownTable",
+   "fact": "custom stringLength used for padding: all lines equal custom width",
+   "source": "README stringLength",
+   "confidence": "high",
+   "domain": "valid",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [],
+ "own_tests": null
+}

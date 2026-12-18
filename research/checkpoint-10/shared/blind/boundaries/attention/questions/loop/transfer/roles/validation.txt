@@ -1,0 +1,15 @@
+3 setup 0.4102439999987837 descriptor bytes 202752 attempts 128 vs 4224
+4 setup 0.4127721000040765 descriptor bytes 192384 attempts 224 vs 12024
+5 setup 0.26094490000105 descriptor bytes 104640 attempts 352 vs 26160
+validation 45 28 {'learned': np.float64(13.037), 'simple': np.float64(12.504), 'random': np.float64(10.792)}
+empty owner loss 0.06809059465960618 mean loss 0.07094455913654536 wrong 0.07725694444444445
+wide-nearest owner loss 0.04306719165904911 mean loss 0.05121039706911189 wrong 0.05772569444444445
+learned owner loss 0.069948511732551 mean loss 0.07223970448239944 wrong 0.07395833333333333
+simple owner loss 0.049780875287876 mean loss 0.06072863314001641 wrong 0.06640625
+random owner loss 0.060336895785864854 mean loss 0.06927149964495836 wrong 0.07803819444444444
+learned minus empty [-0.00227401  0.00716483]
+learned minus wide-nearest [0.00832653 0.05103499]
+learned minus learned [0. 0.]
+learned minus simple [0.00194551 0.04415187]
+learned minus random [-0.00203633  0.02877756]
+gain retained -0.07424717864726274

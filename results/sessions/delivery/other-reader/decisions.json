@@ -1,0 +1,421 @@
+[
+  {
+    "assets": [
+      "e3dcc34ab88abcdf5eb846c6412724308fb92c3143cb1093ca80e158448c23a8"
+    ],
+    "before": "68f785a8e52ab7027e6216b12db141fc5a52bba2af069057223c0b3f1e72c616",
+    "episode": "981e8ea933350a4ebbfad57f9be986a078552b00e1c5ef0babb4af2e37275684",
+    "head": "e1346c24c0b369f78b3437b43e34113afe7c8cc5182f941afb829c1ab01709b7",
+    "origin": "session",
+    "payload": {
+      "budget": {
+        "proposal": 420,
+        "reflection": 3,
+        "rounds": 2,
+        "study": 0
+      },
+      "request": "Implement stock_days"
+    },
+    "permission": null,
+    "phase": "start",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "e1346c24c0b369f78b3437b43e34113afe7c8cc5182f941afb829c1ab01709b7",
+    "episode": "981e8ea933350a4ebbfad57f9be986a078552b00e1c5ef0babb4af2e37275684",
+    "head": "e1a1b6511707d74720fe3842bf8c1adcfae032f479e56664c575ee9ebb173d97",
+    "origin": "observed",
+    "payload": {
+      "lineage": [
+        {
+          "artifacts": {
+            "world.json": "03554b5ead5a20b9c7345be88d8a37111c56914da29f070d25dcbbae19403cad"
+          },
+          "checkpoint": "a955462e900f59661d7ab7c962471db842abce3e5c7193fa95f68c752e844f51",
+          "decision": "6747d866b5593486d0d8c3377815f0f7b3b3f1b0dbe2f72995a33cf879fdb3a9",
+          "episode": "fbcfe1ca2e0f9a949a515be2e7e2de8ceba6ab3a44a9bb3178375e97409c71d3",
+          "project": "Depot",
+          "revision": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+        },
+        {
+          "artifacts": {
+            "world.json": "4f83f9c9e628863d6de014c1e136e5b39097a97360e3f3b9010917533d841409"
+          },
+          "checkpoint": "68f785a8e52ab7027e6216b12db141fc5a52bba2af069057223c0b3f1e72c616",
+          "decision": "671253bcac32594120cc8c9bd8bb1967735675544c439b65c700901acf17a8d7",
+          "episode": "f48e4ab25562caf6f9ef69092fca48422ab76e00bff17af2672199fe866efb61",
+          "project": "Depot",
+          "revision": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+        }
+      ],
+      "snapshot": {
+        "coverage": "selected source files and statically identifiable references",
+        "files": 4,
+        "links": 1,
+        "omitted": 0,
+        "possible_links": 0,
+        "project": "Depot",
+        "revision": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f",
+        "status": {
+          "parsed": 4
+        },
+        "symbols": 3
+      }
+    },
+    "permission": null,
+    "phase": "observe",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "e1a1b6511707d74720fe3842bf8c1adcfae032f479e56664c575ee9ebb173d97",
+    "episode": "981e8ea933350a4ebbfad57f9be986a078552b00e1c5ef0babb4af2e37275684",
+    "head": "1ee34cb73fb684b866ae0dabad9249b9103d3d44483689018a1577a8db6885a0",
+    "origin": "proposed",
+    "payload": {
+      "goal": [
+        "f1b8bf981431de2668b886e38e3807d77b6ed9d83b2d0581eba4b2353fb9f62a"
+      ],
+      "question": "Implement stock_days",
+      "unknown": []
+    },
+    "permission": null,
+    "phase": "interpret",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "1ee34cb73fb684b866ae0dabad9249b9103d3d44483689018a1577a8db6885a0",
+    "episode": "981e8ea933350a4ebbfad57f9be986a078552b00e1c5ef0babb4af2e37275684",
+    "head": "900ad4f00c3b02ad01e9c3bd07faf7396fddc4f7cbcaecf7e569a4bff68c6d2d",
+    "origin": "proposed",
+    "payload": {
+      "route": {
+        "diagnose": false,
+        "patterns": "effects",
+        "reason": "Combine previously measured behaviors",
+        "split": true,
+        "study": 0
+      },
+      "targets": []
+    },
+    "permission": null,
+    "phase": "focus",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "900ad4f00c3b02ad01e9c3bd07faf7396fddc4f7cbcaecf7e569a4bff68c6d2d",
+    "episode": "981e8ea933350a4ebbfad57f9be986a078552b00e1c5ef0babb4af2e37275684",
+    "head": "16b83a9f27607a93a400dfcdbd8a6a0ac3e419543fe3a8119b16f9f592f748c2",
+    "origin": "imagined",
+    "payload": {
+      "isolated": true,
+      "proposed": null,
+      "route": {
+        "diagnose": false,
+        "patterns": "effects",
+        "reason": "Combine previously measured behaviors",
+        "split": true,
+        "study": 0
+      }
+    },
+    "permission": null,
+    "phase": "imagine",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "16b83a9f27607a93a400dfcdbd8a6a0ac3e419543fe3a8119b16f9f592f748c2",
+    "episode": "981e8ea933350a4ebbfad57f9be986a078552b00e1c5ef0babb4af2e37275684",
+    "head": "3d137e772a3aedf2db183aaf8b4c7c07536b666df99c9b84ca9e38e93d76154b",
+    "origin": "measured",
+    "payload": {
+      "admission": {
+        "permission": null,
+        "requirements": [
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "original project still current",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "within time budget",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [
+              "independent project review"
+            ],
+            "for_origins": [],
+            "name": "candidate accepted by the earlier checks",
+            "positive": true,
+            "state": "no"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "all target roles independently mapped",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [
+              "independent project review"
+            ],
+            "for_origins": [],
+            "name": "the same patch reconstitutes the checked snapshot",
+            "positive": true,
+            "state": "no"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [],
+            "name": "fresh execution agrees on all mapped calls",
+            "positive": true,
+            "state": "unknown"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent project review"
+            ],
+            "name": "original caller results independently reproduced",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [],
+            "name": "no regression in tracked callers or neighboring obligations",
+            "positive": true,
+            "state": "unknown"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [],
+            "name": "no contradicting document found",
+            "positive": true,
+            "state": "unknown"
+          },
+          {
+            "against_origins": [
+              "independent project review"
+            ],
+            "for_origins": [],
+            "name": "review complete",
+            "positive": true,
+            "state": "no"
+          }
+        ],
+        "satisfaction": "no",
+        "satisfied": false,
+        "scope": "e63e3a676a7347e1816582943458fc121b60f5349fda06ad7d4c829603018d8f",
+        "witnesses": [
+          "1eba22d53c5efc8e97c908a61c52f4c8ddf883b6ee938701789a96746d472da2",
+          "6682fa940b35e5f6e1adfa174bf6ebe327e589d95cf67088c8ca76ef9e1b4458",
+          "817329373f52fe0472787f1036b8bb233079ff5bbae7b421ea0c0a34879ad40b",
+          "83328f7cc4e69d4b1293902ded48a1624973feb40fa521609fb3b8d12d7d933e",
+          "911f9e3e9ff693377b0b3df4af1a1b244b552cfca855c38a5fb716d6bf8c24fb",
+          "b92159b9ddcf8f8b0768f030827f9ad4bed6c0c8ef9c0be9a52a12fdc179cf52",
+          "f423f506c66ec422aea7c37942187f9cc2124fe7cead2407e97d581fed3caba0"
+        ]
+      },
+      "conditions": [
+        [
+          "original project still current",
+          true
+        ],
+        [
+          "within time budget",
+          true
+        ],
+        [
+          "candidate accepted by the earlier checks",
+          false
+        ],
+        [
+          "all target roles independently mapped",
+          true
+        ],
+        [
+          "the same patch reconstitutes the checked snapshot",
+          false
+        ],
+        [
+          "fresh execution agrees on all mapped calls",
+          null
+        ],
+        [
+          "original caller results independently reproduced",
+          true
+        ],
+        [
+          "no regression in tracked callers or neighboring obligations",
+          null
+        ],
+        [
+          "no contradicting document found",
+          null
+        ],
+        [
+          "review complete",
+          false
+        ]
+      ],
+      "trial": {
+        "fresh": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "issues": null,
+        "trial": {
+          "artifacts": {
+            "world.json": "4f83f9c9e628863d6de014c1e136e5b39097a97360e3f3b9010917533d841409"
+          },
+          "checkpoint": "68f785a8e52ab7027e6216b12db141fc5a52bba2af069057223c0b3f1e72c616",
+          "decision": "671253bcac32594120cc8c9bd8bb1967735675544c439b65c700901acf17a8d7",
+          "episode": "f48e4ab25562caf6f9ef69092fca48422ab76e00bff17af2672199fe866efb61",
+          "project": "Depot",
+          "revision": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+        }
+      }
+    },
+    "permission": null,
+    "phase": "check",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "3d137e772a3aedf2db183aaf8b4c7c07536b666df99c9b84ca9e38e93d76154b",
+    "episode": "981e8ea933350a4ebbfad57f9be986a078552b00e1c5ef0babb4af2e37275684",
+    "head": "16c32983bc9b90da24e77721c39be87e9c0b1c77db36d8a8e5b6d6b796672775",
+    "origin": "recommendation",
+    "payload": {
+      "authorization": null,
+      "chosen": null,
+      "conflicts": [],
+      "directed": false,
+      "disagreement": false,
+      "earlier": null,
+      "expiry": "981e8ea933350a4ebbfad57f9be986a078552b00e1c5ef0babb4af2e37275684",
+      "external_changes": 0,
+      "general_correctness": "unknown",
+      "prose": "unverified",
+      "reasons": [
+        "No matching expression for stock_days"
+      ],
+      "recommendation": null,
+      "status": "hold"
+    },
+    "permission": null,
+    "phase": "decide",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [
+      "e235325449dc3113c370d080a07d74c5c9762b33eb8ae59bca1e85a51d93b385",
+      "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    ],
+    "before": "16c32983bc9b90da24e77721c39be87e9c0b1c77db36d8a8e5b6d6b796672775",
+    "episode": "981e8ea933350a4ebbfad57f9be986a078552b00e1c5ef0babb4af2e37275684",
+    "head": "5fbbd686b9fe5c27388d1ed71a125802f1b85c5a52e9d1e50b4c02e394d53dd0",
+    "origin": "measured",
+    "payload": {
+      "committed": false,
+      "outputs": {
+        "recheck.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "timeline.json": "e235325449dc3113c370d080a07d74c5c9762b33eb8ae59bca1e85a51d93b385",
+        "world.json": "79e80db7c6f153f2d971a5197d8b275ad59c1a53e004bc57447c7cbfd874e2b5"
+      }
+    },
+    "permission": null,
+    "phase": "render",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "5fbbd686b9fe5c27388d1ed71a125802f1b85c5a52e9d1e50b4c02e394d53dd0",
+    "episode": "981e8ea933350a4ebbfad57f9be986a078552b00e1c5ef0babb4af2e37275684",
+    "head": "01ee193b018574936c638d4f8ea829e28a379311edbdf839fbd3ca693a0b151c",
+    "origin": "memory",
+    "payload": {
+      "authority": null,
+      "hypotheses": 2,
+      "promoted": false
+    },
+    "permission": null,
+    "phase": "remember",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [],
+    "before": "01ee193b018574936c638d4f8ea829e28a379311edbdf839fbd3ca693a0b151c",
+    "episode": "981e8ea933350a4ebbfad57f9be986a078552b00e1c5ef0babb4af2e37275684",
+    "head": "1490c41ec7574a8afc1ed3655b35e10e1ad0dc0480a05cb8a84ad1cf6c0de67d",
+    "origin": "inferred",
+    "payload": {
+      "action": "c55a549248c3cc50cdfabdf037d7fc5574265e68352ca5b0589cfe11c2730e70",
+      "next": [
+        {
+          "context": {
+            "assumptions": "99a4ecba63ab1c7f0b83e8b0ba399af1ff79dd7ef9e1bcc415292826164fe4bd",
+            "audience": "0e761f1f90a95e312c8666b08e4f1fcda9a06de818bc7caa295c26049f92c0af",
+            "episode": "f48e4ab25562caf6f9ef69092fca48422ab76e00bff17af2672199fe866efb61",
+            "family": "code",
+            "person": "d448c0e0f65da7948e3edb7805b5272b54f75f427c33333157324b626f5ca51f",
+            "project": "bd710f221b1c6b6fe366e981e0ae097658e00a5975333b994846bc99f5b8ae74",
+            "revision": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f",
+            "roles": [
+              "729b4a02486b230ec6f5b1576942b9d3eaebada7cba106cd230bb7588fff7c50"
+            ]
+          },
+          "cost": 1.0,
+          "id": "83255e94c93838fec0230abbb851db09389132bb1cb38f887c78d70a340ffb95",
+          "impact": 1.0,
+          "permission": null,
+          "priority": 1.7898664925035153,
+          "question": "Which assumption blocked stock_days?",
+          "reason": "Unresolved behavior",
+          "source": "f48e4ab25562caf6f9ef69092fca48422ab76e00bff17af2672199fe866efb61",
+          "status": "active",
+          "surprise": 0.5,
+          "uncertainty": 1.0
+        }
+      ]
+    },
+    "permission": null,
+    "phase": "reflect",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  },
+  {
+    "assets": [
+      "79e80db7c6f153f2d971a5197d8b275ad59c1a53e004bc57447c7cbfd874e2b5"
+    ],
+    "before": "1490c41ec7574a8afc1ed3655b35e10e1ad0dc0480a05cb8a84ad1cf6c0de67d",
+    "episode": "981e8ea933350a4ebbfad57f9be986a078552b00e1c5ef0babb4af2e37275684",
+    "head": "102d5483736106cf4ae6628b45ffdae5c73aa03405534db29b9ed7a41a3b096e",
+    "origin": "session",
+    "payload": {
+      "artifacts": {
+        "recheck.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "timeline.json": "e235325449dc3113c370d080a07d74c5c9762b33eb8ae59bca1e85a51d93b385",
+        "world.json": "79e80db7c6f153f2d971a5197d8b275ad59c1a53e004bc57447c7cbfd874e2b5"
+      },
+      "external_changes": 0,
+      "status": "hold"
+    },
+    "permission": null,
+    "phase": "finish",
+    "source": "b532a52d6775c4401da5a68ee20b831396799fe83fe8beb0d3639ee9bfbb497f"
+  }
+]

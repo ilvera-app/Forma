@@ -1,0 +1,9 @@
+# Checkpoint 04 · Before collection
+
+Take all eligible direct helper sites under the Checkpoint 02 archive filter. Freeze inputs at zero-based 240 through 303. These calls are fresh for the intervention test. Functions may overlap earlier studies. No cross-site fitting. Separately report previously unseen families if present.
+
+Use the first 24 calls to find up to four distinct replacement values per site. Require at least 12 usable training calls and two replacements. Fit on two fixed replacements crossed with each training call. On the remaining 40 calls test those same two values, then the third and fourth when available. Record unchanged answers. Failed interventions after eligibility count as misses. Audit unmodified answers against the archive.
+
+For each replacement predict the exact final result. Candidate context is the input, the original helper value and previously returned direct helper values, excluding later values and final answers. This is a limited view of caller state. Compare input alone, replacement alone, both, all recorded context, one learned context column alongside replacement, random one alongside replacement and shuffled test context. Use training conflicts and held-out training performance to select. Compare a small decision tree for change detection. Rank pairs where just one answer changes. Check whether both replacements differ from the original in a separate breakdown. Track time, repeated outputs, abstention and failure examples. Execution defines reference results and its cost includes instrumentation. This test assumes access to upstream traces. It cannot establish the cost of predicting directly from source.
+
+A learned choice must beat random and the fixed input on fresh contexts to justify extra selection complexity. A gain confined to repeated replacement values is insufficient for general transformation learning.

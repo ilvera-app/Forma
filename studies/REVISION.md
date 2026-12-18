@@ -1,0 +1,9 @@
+# Can an observed contradiction reopen a plausible explanation?
+
+15 December 2026 · Follow-up to [reconsideration](CONSERVATION.md)
+
+A correctly scoped counterexample can change the best answer. One controlled case failed to recover the earlier extra operation after receiving direct support for that operation. Keep the failed score. Compare the next mechanism with the same planner, including the same history, constraints, visible calls and full example checks, with only the new reconsideration disabled. Do not select by evaluation result. Count the cost of checking old explanations inside the same 420-proposal budget.
+
+Repeat the initial two-example request after learning in all 24 projects. The initial result should preserve a transferable computation, with signed behavior checked separately. For the next request, supply one additional observation with inputs (−12, −11). Prepare two variants per project, one whose outcome is the magnitude, one whose outcome is truncated below at zero. Both disagree with the original relationship at this input, and agree with it on the earlier positive observations. Restore the exact same prior state before each variant. Keep the calculator's intended rule names and answers to any other queries private until all offers are frozen. Avoid direct syntax hints.
+
+Compare exact emitted behavior on 100 signed probes per situation. Also try to prove equivalence of the restricted arithmetic expressions over mathematical integers. Report unsupported and incorrect separately. Test the human override, explicit operator requirement and direct contradictory positive and negative outcomes on the earlier counterexample. These problems use generated arithmetic and previously analyzed cases. They are a diagnostic of a decision loop and have no claim to independent project or language understanding.

@@ -1,0 +1,1873 @@
+=== word-wrap/trimEnd  [member read [..]]
+function trimEnd(str) {
+  let lastCharPos = str.length - 1;
+  let lastChar = str[lastCharPos];
+  while(lastChar === ' ' || lastChar === '\t') {
+    lastChar = str[--lastCharPos];
+  }
+  return str.substring(0, lastCharPos + 1);
+}
+=== word-wrap/trimTabAndSpaces  [method split]
+function trimTabAndSpaces(str) {
+  const lines = str.split('\n');
+  const trimmedLines = lines.map((line) => trimEnd(line));
+  return trimmedLines.join('\n');
+}
+=== word-wrap/identity  [type not determined]
+function identity(str) {
+  return str;
+}
+=== word-wrap/module.exports  [expression obj]
+function(str, options) {
+  options = options || {};
+  if (str == null) {
+    return str;
+  }
+
+  var width = options.width || 50;
+  var indent = (typeof options.indent === 'string')
+    ? options.indent
+    : '  ';
+
+  var newline = options.newline || '\n' + indent;
+  var escape = typeof options.escape === 'function'
+    ? options.escape
+    : identity;
+
+  var regexString = '.{1,' + width + '}';
+  if (options.cut !== true) {
+    regexString += '([\\s\u200B]+|$)|[^\\s\u200B]+?([\\s\u200B]+|$)';
+  }
+
+  var re = new RegExp(regexString, 'g');
+  var lines = str.match(re) || [];
+  var result = indent 
+=== compare-versions/validateAndParse  [typeof]
+(version) => {
+    if (typeof version !== 'string') {
+        throw new TypeError('Invalid argument expected string');
+    }
+    const match = version.match(semver);
+    if (!match) {
+        throw new Error(`Invalid argument not valid semver ('${version}' received)`);
+    }
+    match.shift();
+    return match;
+}
+=== compare-versions/tryParse  [call of unknown function parseInt]
+(v) => {
+    const n = parseInt(v, 10);
+    return isNaN(n) ? v : n;
+}
+=== compare-versions/forceType  [typeof]
+(a, b) => typeof a !== typeof b ? [String(a), String(b)] : [a, b]
+=== compare-versions/compareStrings  [destructuring declaration]
+(a, b) => {
+    if (isWildcard(a) || isWildcard(b))
+        return 0;
+    const [ap, bp] = forceType(tryParse(a), tryParse(b));
+    if (ap > bp)
+        return 1;
+    if (ap < bp)
+        return -1;
+    return 0;
+}
+=== compare-versions/compareSegments  [destructuring declaration]
+(a, b) => {
+    for (let i = 0; i < Math.max(a.length, b.length); i++) {
+        const r = compareStrings(a[i] || '0', b[i] || '0');
+        if (r !== 0)
+            return r;
+    }
+    return 0;
+}
+=== compare-versions/compare  [expression statement call]
+(v1, v2, operator) => {
+    // validate input operator
+    assertValidOperator(operator);
+    // since result of compareVersions can only be -1 or 0 or 1
+    // a simple map can be used to replace switch
+    const res = compareVersions(v1, v2);
+    return operatorResMap[operator].includes(res);
+}
+=== compare-versions/assertValidOperator  [typeof]
+(op) => {
+    if (typeof op !== 'string') {
+        throw new TypeError(`Invalid operator type, expected string but got ${typeof op}`);
+    }
+    if (allowedOperators.indexOf(op) === -1) {
+        throw new Error(`Invalid operator, expected one of ${allowedOperators.join('|')}`);
+    }
+}
+=== compare-versions/validate  [typeof]
+(version) => typeof version === 'string' && /^[v\d]/.test(version) && semver.test(version)
+=== compare-versions/validateStrict  [typeof]
+(version) => typeof version === 'string' &&
+    /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-((?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\.(?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\+([0-9a-zA-Z-]+(?:\.[0-9a-zA-Z-]+)*))?$/.test(version)
+=== compare-versions/satisfies  [expression regex]
+(version, range) => {
+    // clean input
+    range = range.replace(/([><=]+)\s+/g, '$1');
+    // handle multiple comparators
+    if (range.includes('||')) {
+        return range.split('||').some((r) => satisfies(version, r));
+    }
+    else if (range.includes(' - ')) {
+        const [a, b] = range.split(' - ', 2);
+        return satisfies(version, `>=${a} <=${b}`);
+    }
+    else if (range.includes(' ')) {
+        return range
+            .trim()
+            .replace(/\s{2,}/g, ' ')
+            .split(' ')
+            .every((r) => satisfies(version, r));
+    }
+    // if no range operator then
+=== content-type/isTypeValid  [params: default/rest/destructuring]
+export function isTypeValid(type, start = 0, end = type.length) {
+    let hasSlash = false;
+    for (let index = start; index < end; index++) {
+        const code = type.charCodeAt(index);
+        if (code === 47 /* / */) {
+            if (hasSlash || index === start || index >= end - 1)
+                return false;
+            hasSlash = true;
+        }
+        else if (!isTokenCode(code)) {
+            return false;
+        }
+    }
+    return hasSlash;
+}
+=== content-type/isTokenValid  [params: default/rest/destructuring]
+export function isTokenValid(token, start = 0, end = token.length) {
+    if (start >= end)
+        return false;
+    for (let index = start; index < end; index++) {
+        if (!isTokenCode(token.charCodeAt(index)))
+            return false;
+    }
+    return true;
+}
+=== content-type/isTokenCode  [member read [..]]
+function isTokenCode(code) {
+    return (CHAR_MAP[code] & TOKEN_FLAG) !== 0;
+}
+=== content-type/parameterValue  [member read [..]]
+function parameterValue(str) {
+    const len = str.length;
+    if (len === 0)
+        return '""';
+    let index = 0;
+    while (index < len && isTokenCode(str.charCodeAt(index)))
+        index++;
+    if (index === len)
+        return str;
+    let result = '"';
+    let start = 0;
+    while (index < len) {
+        const code = str.charCodeAt(index);
+        if (code !== HTAB && (code < SP || code === 127 || code > 255)) {
+            throw new TypeError(`Invalid parameter value: ${str}`);
+        }
+        if (code === 34 /* " */ || code === 92 /* \\ */) {
+            result += `${str.slice(sta
+=== content-type/format  [destructuring declaration]
+export function format(obj) {
+    const { type, parameters } = obj;
+    if (!type || !isTypeValid(type)) {
+        throw new TypeError(`Invalid type: ${type}`);
+    }
+    let result = type;
+    if (parameters) {
+        for (const param of Object.keys(parameters)) {
+            if (!isTokenValid(param)) {
+                throw new TypeError(`Invalid parameter name: ${param}`);
+            }
+            result += `; ${param}=${parameterValue(parameters[param])}`;
+        }
+    }
+    return result;
+}
+=== content-type/parse  [expression opt-chain]
+export function parse(header, options) {
+    const stopFlags = SEMI_FLAG | (options?.comma === true ? COMMA_FLAG : 0);
+    const len = header.length;
+    let valueStart = options?.start ?? 0;
+    while ((CHAR_MAP[header.charCodeAt(valueStart)] & OWS) !== 0) {
+        valueStart++;
+    }
+    let index = valueStart;
+    let typeFlags = 0;
+    let whitespace = -1;
+    let stop = options?.parameters === false ? COMMA_FLAG : 0;
+    while (index < len) {
+        const code = header.charCodeAt(index);
+        const flags = CHAR_MAP[code];
+        if ((flags & stopFlags) !== 0) {
+            stop |= f
+=== content-type/parseParameters  [expression new]
+function parseParameters(header, type, index, len, stopFlags) {
+    const parameters = new NullObject();
+    parameter: while (index < len) {
+        index++; // Skip over ;
+        while ((CHAR_MAP[header.charCodeAt(index)] & OWS) !== 0) {
+            index++;
+        }
+        const keyStart = index;
+        let keyFlags = 0;
+        let keyWhitespace = -1;
+        while (index < len) {
+            const code = header.charCodeAt(index);
+            const flags = CHAR_MAP[code];
+            if ((flags & stopFlags) !== 0) {
+                if ((flags & COMMA_FLAG) !== 0)
+                    br
+=== content-type/unescapeQuotedPairs  [++/-- used as a value]
+function unescapeQuotedPairs(str, start, end) {
+    let result = "";
+    for (let index = start; index < end; index++) {
+        if (str.charCodeAt(index) === BSLASH) {
+            result += str.slice(start, index);
+            start = ++index;
+        }
+    }
+    return result + str.slice(start, end);
+}
+=== range-parser/format  [destructuring declaration]
+export function format(obj) {
+    const { type, ranges } = obj;
+    if (!type || /[^!#$%&'*+\-.^_`|~0-9A-Za-z]/.test(type)) {
+        throw new TypeError("Invalid range type");
+    }
+    if (!ranges || ranges.length === 0) {
+        throw new TypeError("At least one range is required");
+    }
+    const parts = [];
+    for (const range of ranges) {
+        if (!range ||
+            !Number.isSafeInteger(range.start) ||
+            !Number.isSafeInteger(range.end) ||
+            range.start < 0 ||
+            range.end < range.start) {
+            throw new TypeError("Invalid range");
+        }
+
+=== range-parser/parse  [module value Number not a printable constant]
+export function parse(size, str) {
+    if (!Number.isSafeInteger(size) || size < 0) {
+        throw new TypeError(`Invalid size: ${size}`);
+    }
+    const ranges = [];
+    const eqIndex = str.indexOf("=");
+    if (eqIndex === -1)
+        return { code: 1, type: "", ranges };
+    const type = str.slice(0, eqIndex).toLowerCase();
+    const len = str.length;
+    let index = eqIndex + 1;
+    let code = 0;
+    let hasRange = false;
+    let dashIndex = -1;
+    do {
+        const commaIndex = str.indexOf(",", index);
+        const endIndex = commaIndex !== -1 ? commaIndex : len;
+        // Ignore em
+=== range-parser/combineRanges  [expression arr]
+export function combineRanges(ranges) {
+    if (ranges.length === 0)
+        return [];
+    const ordered = ranges
+        .map((range, index) => ({ start: range.start, end: range.end, index }))
+        .sort((a, b) => a.start - b.start);
+    let j = 0;
+    for (let i = 1; i < ordered.length; i++) {
+        const range = ordered[i];
+        const current = ordered[j];
+        if (range.start > current.end + 1) {
+            ordered[++j] = range;
+        }
+        else {
+            current.end = Math.max(current.end, range.end);
+            current.index = Math.min(current.index, range.index);
+=== parse-link-header/hasRel  [member read rel]
+function hasRel(x) {
+  return x && x.rel;
+}
+=== parse-link-header/intoRels  [nested function (closure)]
+function intoRels (acc, x) {
+  function splitRel (rel) {
+    acc[rel] = xtend(x, { rel: rel });
+  }
+
+  x.rel.split(/\s+/).forEach(splitRel);
+
+  return acc;
+}
+=== parse-link-header/createObjects  [expression regex]
+function createObjects (acc, p) {
+  // rel="next" => 1: rel 2: next
+  var m = p.match(/\s*(.+)\s*=\s*"?([^"]+)"?/)
+  if (m) acc[m[1]] = m[2];
+  return acc;
+}
+=== parse-link-header/parseLink  [statement try]
+function parseLink(link) {
+  try {
+    var m         =  link.match(/<?([^>]*)>(.*)/)
+      , linkUrl   =  m[1]
+      , parts     =  m[2].split(';')
+      , parsedUrl =  url.parse(linkUrl)
+      , qry       =  qs.parse(parsedUrl.query);
+
+    parts.shift();
+
+    var info = parts
+      .reduce(createObjects, {});
+    
+    info = xtend(qry, info);
+    info.url = linkUrl;
+    return info;
+  } catch (e) {
+    return null;
+  }
+}
+=== parse-link-header/checkHeader  [call of unknown function parseInt]
+function checkHeader(linkHeader){
+  if (!linkHeader) return false;
+
+  if (linkHeader.length > PARSE_LINK_HEADER_MAXLEN) {
+    if (PARSE_LINK_HEADER_THROW_ON_MAXLEN_EXCEEDED) {
+      throw new Error('Input string too long, it should be under ' + PARSE_LINK_HEADER_MAXLEN + ' characters.');
+    } else {
+        return false;
+      }
+  }
+  return true;
+}
+=== parse-link-header/module.exports  [call of unknown function parseInt]
+function (linkHeader) {
+  if (!checkHeader(linkHeader)) return null;
+
+  return linkHeader.split(/,\s*</)
+   .map(parseLink)
+   .filter(hasRel)
+   .reduce(intoRels, {});
+}
+=== querystringify/decode  [statement try]
+function decode(input) {
+  try {
+    return decodeURIComponent(input.replace(/\+/g, ' '));
+  } catch (e) {
+    return null;
+  }
+}
+=== querystringify/encode  [statement try]
+function encode(input) {
+  try {
+    return encodeURIComponent(input);
+  } catch (e) {
+    return null;
+  }
+}
+=== querystringify/querystring  [expression regex]
+function querystring(query) {
+  var parser = /([^=?#&]+)=?([^&]*)/g
+    , result = {}
+    , part;
+
+  while (part = parser.exec(query)) {
+    var key = decode(part[1])
+      , value = decode(part[2]);
+
+    //
+    // Prevent overriding of existing properties. This ensures that build-in
+    // methods like `toString` or __proto__ are not overriden by malicious
+    // querystrings.
+    //
+    // In the case if failed decoding, we want to omit the key/value pairs
+    // from the result.
+    //
+    if (key === null || value === null || key in result) continue;
+    result[key] = value;
+  }
+
+  return 
+=== querystringify/querystringify  [expression arr]
+function querystringify(obj, prefix) {
+  prefix = prefix || '';
+
+  var pairs = []
+    , value
+    , key;
+
+  //
+  // Optionally prefix with a '?' if needed
+  //
+  if ('string' !== typeof prefix) prefix = '?';
+
+  for (key in obj) {
+    if (has.call(obj, key)) {
+      value = obj[key];
+
+      //
+      // Edge cases where we actually want to encode the value to an empty
+      // string instead of the stringified value.
+      //
+      if (!value && (value === null || value === undef || isNaN(value))) {
+        value = '';
+      }
+
+      key = encode(key);
+      value = encode(value);
+
+      //
+    
+=== tinyduration/parseNum  [expression undef]
+function parseNum(s) {
+    if (s === '' || s === undefined || s === null) {
+        return undefined;
+    }
+    return parseFloat(s.replace(',', '.'));
+}
+=== tinyduration/parse  [params: default/rest/destructuring]
+function parse(durationStr, config = DEFAULT_PARSE_CONFIG) {
+    const match = durationRegex.exec(durationStr);
+    if (!match || !match.groups) {
+        throw exports.InvalidDurationError;
+    }
+    let empty = true;
+    let decimalFractionCount = 0;
+    const values = {};
+    for (const { unit } of units) {
+        if (match.groups[unit]) {
+            empty = false;
+            values[unit] = parseNum(match.groups[unit]);
+            if (!config.allowMultipleFractions && !Number.isInteger(values[unit])) {
+                decimalFractionCount++;
+                if (decimalFractionCount > 1)
+=== tinyduration/s  [expression undef]
+(number, component) => {
+    if (!number) {
+        return undefined;
+    }
+    let numberAsString = number.toString();
+    const exponentIndex = numberAsString.indexOf('e');
+    if (exponentIndex > -1) {
+        const magnitude = parseInt(numberAsString.slice(exponentIndex + 2), 10);
+        numberAsString = number.toFixed(magnitude + exponentIndex - 2);
+    }
+    return numberAsString + component;
+}
+=== tinyduration/serialize  [member read years]
+function serialize(duration) {
+    if (!duration.years &&
+        !duration.months &&
+        !duration.weeks &&
+        !duration.days &&
+        !duration.hours &&
+        !duration.minutes &&
+        !duration.seconds) {
+        return 'PT0S';
+    }
+    return [
+        duration.negative && '-',
+        'P',
+        s(duration.years, 'Y'),
+        s(duration.months, 'M'),
+        s(duration.weeks, 'W'),
+        s(duration.days, 'D'),
+        (duration.hours || duration.minutes || duration.seconds) && 'T',
+        s(duration.hours, 'H'),
+        s(duration.minutes, 'M'),
+        s(duration.s
+=== fast-diff/diff_main  [expression arr]
+function diff_main(text1, text2, cursor_pos, cleanup, _fix_unicode) {
+  // Check for equality
+  if (text1 === text2) {
+    if (text1) {
+      return [[DIFF_EQUAL, text1]];
+    }
+    return [];
+  }
+
+  if (cursor_pos != null) {
+    var editdiff = find_cursor_edit_diff(text1, text2, cursor_pos);
+    if (editdiff) {
+      return editdiff;
+    }
+  }
+
+  // Trim off common prefix (speedup).
+  var commonlength = diff_commonPrefix(text1, text2);
+  var commonprefix = text1.substring(0, commonlength);
+  text1 = text1.substring(commonlength);
+  text2 = text2.substring(commonlength);
+
+  // Trim off common 
+=== fast-diff/diff_compute_  [declaration without initial value (undefined)]
+function diff_compute_(text1, text2) {
+  var diffs;
+
+  if (!text1) {
+    // Just add some text (speedup).
+    return [[DIFF_INSERT, text2]];
+  }
+
+  if (!text2) {
+    // Just delete some text (speedup).
+    return [[DIFF_DELETE, text1]];
+  }
+
+  var longtext = text1.length > text2.length ? text1 : text2;
+  var shorttext = text1.length > text2.length ? text2 : text1;
+  var i = longtext.indexOf(shorttext);
+  if (i !== -1) {
+    // Shorter text is inside the longer text (speedup).
+    diffs = [
+      [DIFF_INSERT, longtext.substring(0, i)],
+      [DIFF_EQUAL, shorttext],
+      [DIFF_INSERT, longtex
+=== fast-diff/diff_bisect_  [expression new]
+function diff_bisect_(text1, text2) {
+  // Cache the text lengths to prevent multiple calls.
+  var text1_length = text1.length;
+  var text2_length = text2.length;
+  var max_d = Math.ceil((text1_length + text2_length) / 2);
+  var v_offset = max_d;
+  var v_length = 2 * max_d;
+  var v1 = new Array(v_length);
+  var v2 = new Array(v_length);
+  // Setting all elements to -1 is faster in Chrome & Firefox than mixing
+  // integers and undefined.
+  for (var x = 0; x < v_length; x++) {
+    v1[x] = -1;
+    v2[x] = -1;
+  }
+  v1[v_offset + 1] = 0;
+  v2[v_offset + 1] = 0;
+  var delta = text1_length - text2_
+=== fast-diff/diff_bisectSplit_  [expression arr]
+function diff_bisectSplit_(text1, text2, x, y) {
+  var text1a = text1.substring(0, x);
+  var text2a = text2.substring(0, y);
+  var text1b = text1.substring(x);
+  var text2b = text2.substring(y);
+
+  // Compute both diffs serially.
+  var diffs = diff_main(text1a, text2a);
+  var diffsb = diff_main(text1b, text2b);
+
+  return diffs.concat(diffsb);
+}
+=== fast-diff/diff_commonOverlap_  [rustc rejected: error[E0308]: mismatched types]
+function diff_commonOverlap_(text1, text2) {
+  // Cache the text lengths to prevent multiple calls.
+  var text1_length = text1.length;
+  var text2_length = text2.length;
+  // Eliminate the null case.
+  if (text1_length == 0 || text2_length == 0) {
+    return 0;
+  }
+  // Truncate the longer string.
+  if (text1_length > text2_length) {
+    text1 = text1.substring(text1_length - text2_length);
+  } else if (text1_length < text2_length) {
+    text2 = text2.substring(0, text1_length);
+  }
+  var text_length = Math.min(text1_length, text2_length);
+  // Quick check for the worst case.
+  if (text1 == te
+=== fast-diff/diff_halfMatch_  [expression null]
+function diff_halfMatch_(text1, text2) {
+  var longtext = text1.length > text2.length ? text1 : text2;
+  var shorttext = text1.length > text2.length ? text2 : text1;
+  if (longtext.length < 4 || shorttext.length * 2 < longtext.length) {
+    return null; // Pointless.
+  }
+
+  /**
+   * Does a substring of shorttext exist within longtext such that the substring
+   * is at least half the length of longtext?
+   * Closure, but does not reference any external variables.
+   * @param {string} longtext Longer string.
+   * @param {string} shorttext Shorter string.
+   * @param {number} i Start index of qua
+=== fast-diff/diff_cleanupSemantic  [expression arr]
+function diff_cleanupSemantic(diffs) {
+  var changes = false;
+  var equalities = []; // Stack of indices where equalities are found.
+  var equalitiesLength = 0; // Keeping our own length var is faster in JS.
+  /** @type {?string} */
+  var lastequality = null;
+  // Always equal to diffs[equalities[equalitiesLength - 1]][1]
+  var pointer = 0; // Index of current position.
+  // Number of characters that changed prior to the equality.
+  var length_insertions1 = 0;
+  var length_deletions1 = 0;
+  // Number of characters that changed after the equality.
+  var length_insertions2 = 0;
+  var length_dele
+=== fast-diff/diff_cleanupSemanticLossless  [nested function (closure)]
+function diff_cleanupSemanticLossless(diffs) {
+  /**
+   * Given two strings, compute a score representing whether the internal
+   * boundary falls on logical boundaries.
+   * Scores range from 6 (best) to 0 (worst).
+   * Closure, but does not reference any external variables.
+   * @param {string} one First string.
+   * @param {string} two Second string.
+   * @return {number} The score.
+   * @private
+   */
+  function diff_cleanupSemanticScore_(one, two) {
+    if (!one || !two) {
+      // Edges are the best.
+      return 6;
+    }
+
+    // Each port of this function behaves slightly differently du
+=== fast-diff/diff_cleanupMerge  [expression statement mcall]
+function diff_cleanupMerge(diffs, fix_unicode) {
+  diffs.push([DIFF_EQUAL, ""]); // Add a dummy entry at the end.
+  var pointer = 0;
+  var count_delete = 0;
+  var count_insert = 0;
+  var text_delete = "";
+  var text_insert = "";
+  var commonlength;
+  while (pointer < diffs.length) {
+    if (pointer < diffs.length - 1 && !diffs[pointer][1]) {
+      diffs.splice(pointer, 1);
+      continue;
+    }
+    switch (diffs[pointer][0]) {
+      case DIFF_INSERT:
+        count_insert++;
+        text_insert += diffs[pointer][1];
+        pointer++;
+        break;
+      case DIFF_DELETE:
+        count_delete+
+=== fast-diff/remove_empty_tuples  [expression arr]
+function remove_empty_tuples(tuples) {
+  var ret = [];
+  for (var i = 0; i < tuples.length; i++) {
+    if (tuples[i][1].length > 0) {
+      ret.push(tuples[i]);
+    }
+  }
+  return ret;
+}
+=== fast-diff/make_edit_splice  [expression null]
+function make_edit_splice(before, oldMiddle, newMiddle, after) {
+  if (ends_with_pair_start(before) || starts_with_pair_end(after)) {
+    return null;
+  }
+  return remove_empty_tuples([
+    [DIFF_EQUAL, before],
+    [DIFF_DELETE, oldMiddle],
+    [DIFF_INSERT, newMiddle],
+    [DIFF_EQUAL, after],
+  ]);
+}
+=== fast-diff/find_cursor_edit_diff  [typeof]
+function find_cursor_edit_diff(oldText, newText, cursor_pos) {
+  // note: this runs after equality check has ruled out exact equality
+  var oldRange =
+    typeof cursor_pos === "number"
+      ? { index: cursor_pos, length: 0 }
+      : cursor_pos.oldRange;
+  var newRange = typeof cursor_pos === "number" ? null : cursor_pos.newRange;
+  // take into account the old and new selection to generate the best diff
+  // possible for a text edit.  for example, a text change from "xxx" to "xx"
+  // could be a delete or forwards-delete of any one of the x's, or the
+  // result of selecting two of the x's a
+=== fast-diff/diff  [expression arr]
+function diff(text1, text2, cursor_pos, cleanup) {
+  // only pass fix_unicode=true at the top level, not when diff_main is
+  // recursively invoked
+  return diff_main(text1, text2, cursor_pos, cleanup, true);
+}
+=== minimist/hasKey  [expression statement mcall]
+function hasKey(obj, keys) {
+	var o = obj;
+	keys.slice(0, -1).forEach(function (key) {
+		o = o[key] || {};
+	});
+
+	var key = keys[keys.length - 1];
+	return key in o;
+}
+=== minimist/isNumber  [typeof]
+function isNumber(x) {
+	if (typeof x === 'number') { return true; }
+	if ((/^0x[0-9a-f]+$/i).test(x)) { return true; }
+	return (/^[-+]?(?:\d+(?:\.\d*)?|\.\d+)(e[-+]?\d+)?$/).test(x);
+}
+=== minimist/isConstructorOrProto  [member read [..]]
+function isConstructorOrProto(obj, key) {
+	return (key === 'constructor' && typeof obj[key] === 'function') || key === '__proto__';
+}
+=== minimist/module.exports  [expression obj]
+function (args, opts) {
+	if (!opts) { opts = {}; }
+
+	var flags = {
+		bools: {},
+		strings: {},
+		unknownFn: null,
+	};
+
+	if (typeof opts.unknown === 'function') {
+		flags.unknownFn = opts.unknown;
+	}
+
+	if (typeof opts.boolean === 'boolean' && opts.boolean) {
+		flags.allBools = true;
+	} else {
+		[].concat(opts.boolean).filter(Boolean).forEach(function (key) {
+			flags.bools[key] = true;
+		});
+	}
+
+	var aliases = {};
+
+	function aliasIsBoolean(key) {
+		return aliases[key].some(function (x) {
+			return flags.bools[x];
+		});
+	}
+
+	Object.keys(opts.alias || {}).forEach(function (key) {
+		aliases[key] =
+=== strip-json-comments/stripWithWhitespace  [expression regex]
+(string, start, end) => string.slice(start, end).replaceAll(/[^\t\n\r ]/g, ' ')
+=== strip-json-comments/isEscaped  [member read [..]]
+(jsonString, quotePosition) => {
+	let index = quotePosition - 1;
+	let backslashCount = 0;
+
+	while (jsonString[index] === '\\') {
+		index -= 1;
+		backslashCount += 1;
+	}
+
+	return Boolean(backslashCount % 2);
+}
+=== strip-json-comments/stripJsonComments  [params: default/rest/destructuring]
+export default function stripJsonComments(jsonString, {whitespace = true, trailingCommas = false} = {}) {
+	if (typeof jsonString !== 'string') {
+		throw new TypeError(`Expected argument \`jsonString\` to be a \`string\`, got \`${typeof jsonString}\``);
+	}
+
+	const strip = whitespace ? stripWithWhitespace : stripWithoutWhitespace;
+
+	let isInsideString = false;
+	let isInsideComment = false;
+	let offset = 0;
+	let buffer = '';
+	let result = '';
+	let commaIndex = -1;
+
+	for (let index = 0; index < jsonString.length; index++) {
+		const currentCharacter = jsonString[index];
+		const nextCharacter = json
+=== shell-quote/matchAll  [member read lastIndex]
+function matchAll(s, r) {
+	var origIndex = r.lastIndex;
+
+	var matches = [];
+	var matchObj;
+
+	while ((matchObj = r.exec(s))) {
+		matches[matches.length] = matchObj;
+		if (r.lastIndex === matchObj.index) {
+			r.lastIndex += 1;
+		}
+	}
+
+	r.lastIndex = origIndex;
+
+	return matches;
+}
+=== shell-quote/getVar  [typeof]
+function getVar(env, pre, key) {
+	var r = typeof env === 'function' ? env(key) : env[key];
+	if (typeof r === 'undefined' && key != '') {
+		r = '';
+	} else if (typeof r === 'undefined') {
+		r = '$';
+	}
+
+	if (typeof r === 'object') {
+		return pre + TOKEN + JSON.stringify(r) + TOKEN;
+	}
+	return pre + r;
+}
+=== shell-quote/expandAnsiCEscape  [call of unknown function parseInt]
+function expandAnsiCEscape(m, escape) {
+	var kind = escape.charAt(0);
+	if (kind === 'c') {
+		var ctrl = escape.charAt(1);
+		return ctrl === '?' ? '\x7F' : String.fromCharCode(ctrl.charCodeAt(0) & 0x1F);
+	}
+	if (kind === 'x' || kind === 'u' || kind === 'U') {
+		var cp = parseInt(escape.slice(1), 16);
+		if (cp > 0x10FFFF) {
+			return m;
+		}
+		return String.fromCharCode.apply(null, cp > 0xFFFF ? [0xD7C0 + (cp >> 10), 0xDC00 + (cp & 0x3FF)] : [cp]);
+	}
+	if (kind >= '0' && kind <= '7') {
+		return String.fromCharCode(parseInt(escape, 8) & 0xFF);
+	}
+	var letter = ANSI_C_LETTERS.indexOf(escape);
+	retu
+=== shell-quote/expandAnsiC  [member read [..]]
+function expandAnsiC(body) {
+	return body.replace(ansiCEscape, expandAnsiCEscape).split('\0')[0]; // like bash, a NUL ends the string
+}
+=== shell-quote/closesAnsiC  [assignment to a member]
+function closesAnsiC(s, i) {
+	ansiCAt.lastIndex = i;
+	return !!(/** @type {RegExpExecArray} */ (ansiCAt.exec(s)))[1];
+}
+=== shell-quote/parseInternal  [expression obj]
+function parseInternal(string, env, opts) {
+	if (!opts) {
+		opts = {};
+	}
+	var BS = opts.escape || '\\';
+	var ifs = opts.splitUnquoted === true ? ' \t\n' : (typeof opts.splitUnquoted === 'string' ? opts.splitUnquoted : '');
+	var BAREWORD = '(\\' + BS + '[\'"$\\' + BS + META + ']|\\$\\$|\\$(?!' + ANSI_C_QUOTE.slice(2) + ')|[^\\s\'"$' + META + '])+';
+	var DOUBLE_QUOTE = '"(?:\\' + BS + '[\\s\\S]|[^"\\' + BS + '])*"';
+
+	var chunker = new RegExp([
+		'(' + CONTROL + ')', // control chars
+		'(' + ANSI_C_QUOTE + '|' + BAREWORD + '|' + DOUBLE_QUOTE + '|' + SINGLE_QUOTE + ')+'
+	].join('|'), 'g');
+
+	var
+=== shell-quote/module.exports  [expression obj]
+function parse(s, env, opts) {
+	var mapped = parseInternal(s, env, opts);
+	if (typeof env !== 'function') {
+		return mapped;
+	}
+	return mapped.reduce(function (acc, s) {
+		if (typeof s === 'object') {
+			acc[acc.length] = s;
+			return acc;
+		}
+		var xs = s.split(RegExp('(' + TOKEN + '.*?' + TOKEN + ')', 'g'));
+		if (xs.length === 1) {
+			acc[acc.length] = xs[0];
+			return acc;
+		}
+		xs.filter(Boolean).forEach(function (x) {
+			acc[acc.length] = startsWithToken.test(x)
+				? JSON.parse(x.split(TOKEN)[1])
+				: x;
+		});
+		return acc;
+	}, /** @type {ParseEntry[]} */ ([]));
+}
+=== shell-quote/module.exports  [expression fn]
+function quote(xs) {
+	var sawComment = false;
+	return xs.map(function (s) {
+		if (sawComment && typeof s === 'string' && LINE_TERMINATORS.test(s)) {
+			throw new TypeError('a token after a `comment` must not contain line terminators');
+		}
+		if (s === '') {
+			return /** @type {const} */ ('\'\'');
+		}
+		if (s && typeof s === 'object') {
+			if ('op' in s && s.op === 'glob') {
+				if (typeof s.pattern !== 'string') {
+					throw new TypeError('glob token requires a string `pattern`');
+				}
+				if (LINE_TERMINATORS.test(s.pattern)) {
+					throw new TypeError('glob `pattern` must not contain line 
+=== jsesc/forOwn  [statement forin]
+(object, callback) => {
+	for (const key in object) {
+		if (hasOwnProperty.call(object, key)) {
+			callback(key, object[key]);
+		}
+	}
+}
+=== jsesc/extend  [expression statement call]
+(destination, source) => {
+	if (!source) {
+		return destination;
+	}
+	forOwn(source, (key, value) => {
+		destination[key] = value;
+	});
+	return destination;
+}
+=== jsesc/forEach  [++/-- used as a value]
+(array, callback) => {
+	const length = array.length;
+	let index = -1;
+	while (++index < length) {
+		callback(array[index]);
+	}
+}
+=== jsesc/hexadecimal  [method toString]
+(code, lowercase) => {
+	let hexadecimal = code.toString(16);
+	if (lowercase) return hexadecimal;
+	return hexadecimal.toUpperCase();
+}
+=== jsesc/isBuffer  [module value Buffer not a printable constant]
+(value) => {
+	return typeof Buffer === 'function' && Buffer.isBuffer(value);
+}
+=== jsesc/isObject  [function used as a value]
+(value) => {
+	// This is a very simple check, but it’s good enough for what we need.
+	return toString.call(value) == '[object Object]';
+}
+=== jsesc/isString  [typeof]
+(value) => {
+	return typeof value == 'string' ||
+		toString.call(value) == '[object String]';
+}
+=== jsesc/isNumber  [typeof]
+(value) => {
+	return typeof value == 'number' ||
+		toString.call(value) == '[object Number]';
+}
+=== jsesc/isBigInt  [typeof]
+(value) => {
+  return typeof value == 'bigint';
+}
+=== jsesc/isFunction  [typeof]
+(value) => {
+	return typeof value == 'function';
+}
+=== jsesc/isMap  [function used as a value]
+(value) => {
+	return toString.call(value) == '[object Map]';
+}
+=== jsesc/isSet  [function used as a value]
+(value) => {
+	return toString.call(value) == '[object Set]';
+}
+=== jsesc/jsesc  [expression fn]
+(argument, options) => {
+	const increaseIndentation = () => {
+		oldIndent = indent;
+		++options.indentLevel;
+		indent = options.indent.repeat(options.indentLevel)
+	};
+	// Handle options
+	const defaults = {
+		'escapeEverything': false,
+		'minimal': false,
+		'isScriptContext': false,
+		'quotes': 'single',
+		'wrap': false,
+		'es6': false,
+		'json': false,
+		'compact': true,
+		'lowercaseHex': false,
+		'numbers': 'decimal',
+		'indent': '\t',
+		'indentLevel': 0,
+		'__inline1__': false,
+		'__inline2__': false
+	};
+	const json = options && options.json;
+	if (json) {
+		defaults.quotes = 'double';
+		defa
+=== color-diff/ciede2000  [binary in]
+function ciede2000(c1, c2, bc) {
+  if ("R" in c1 || "r" in c1) {
+    c1 = rgbaToLab(c1, bc);
+  }
+
+  if ("R" in c2 || "r" in c2) {
+    c2 = rgbaToLab(c2, bc);
+  }
+  /**
+   * Implemented as in "The CIEDE2000 Color-Difference Formula:
+   * Implementation Notes, Supplementary Test Data, and Mathematical Observations"
+   * by Gaurav Sharma, Wencheng Wu and Edul N. Dalal.
+   */
+
+  // Get L,a,b values for color 1
+  const L1 = c1.L;
+  const a1 = c1.a;
+  const b1 = c1.b;
+
+  // Get L,a,b values for color 2
+  const L2 = c2.L;
+  const a2 = c2.a;
+  const b2 = c2.b;
+
+  // Weight factors
+  const kL = 1;
+  co
+=== color-diff/hpF  [Math.atan2 (libm / fdlibm last-bit risk)]
+function hpF(x, y) { // (7)
+  if (x === 0 && y === 0) return 0;
+  else {
+    const tmphp = degrees(Math.atan2(x, y));
+    if (tmphp >= 0) return tmphp;
+    else return tmphp + 360;
+  }
+}
+=== color-diff/rgbaToLab  [declaration without initial value (undefined)]
+function rgbaToLab(c, bc) {
+  bc = normalize(bc || { R: 255, G: 255, B: 255 });
+  c = normalize(c);
+  let newC = c;
+
+  if (c.A !== undefined) {
+    newC = {
+      R: bc.R + (c.R - bc.R) * c.A,
+      G: bc.G + (c.G - bc.G) * c.A,
+      B: bc.B + (c.B - bc.B) * c.A,
+    };
+  }
+
+  return xyzToLab(rgbToXyz(newC));
+}
+=== color-diff/rgbToXyz  [member read R]
+function rgbToXyz(c) {
+  // Based on http://www.easyrgb.com/index.php?X=MATH&H=02
+  let R = (c.R / 255);
+  let G = (c.G / 255);
+  let B = (c.B / 255);
+
+  if (R > 0.04045) R = Math.pow(((R + 0.055) / 1.055), 2.4);
+  else R = R / 12.92;
+  if (G > 0.04045) G = Math.pow(((G + 0.055) / 1.055), 2.4);
+  else G = G / 12.92;
+  if (B > 0.04045) B = Math.pow(((B + 0.055) / 1.055), 2.4);
+  else B = B / 12.92;
+
+  R *= 100;
+  G *= 100;
+  B *= 100;
+
+  // Observer. = 2°, Illuminant = D65
+  const X = R * 0.4124 + G * 0.3576 + B * 0.1805;
+  const Y = R * 0.2126 + G * 0.7152 + B * 0.0722;
+  const Z = R * 0.0193 
+=== color-diff/xyzToLab  [member read Y]
+function xyzToLab(c) {
+  // Based on http://www.easyrgb.com/index.php?X=MATH&H=07
+  const refY = 100.000;
+  const refZ = 108.883;
+  const refX = 95.047; // Observer= 2°, Illuminant= D65
+  let Y = c.Y / refY;
+  let Z = c.Z / refZ;
+  let X = c.X / refX;
+  if (X > 0.008856) X = Math.pow(X, 1 / 3);
+  else X = (7.787 * X) + (16 / 116);
+  if (Y > 0.008856) Y = Math.pow(Y, 1 / 3);
+  else Y = (7.787 * Y) + (16 / 116);
+  if (Z > 0.008856) Z = Math.pow(Z, 1 / 3);
+  else Z = (7.787 * Z) + (16 / 116);
+  const L = (116 * Y) - 16;
+  const a = 500 * (X - Y);
+  const b = 200 * (Y - Z);
+  return { L, a, b };
+}
+=== color-diff/normalize  [declaration without initial value (undefined)]
+function normalize(c) {
+  let r, g, b, a;
+  if ("R" in c) {
+    r = c.R;
+    g = c.G;
+    b = c.B;
+    a = c.A;
+  } else {
+    r = c.r;
+    g = c.g;
+    b = c.b;
+    a = c.a;
+  }
+
+  /** @type {RGBAColorUc} */
+  const normalizedC = { R: r, G: g, B: b };
+
+  if (a !== undefined) normalizedC.A = a;
+  return normalizedC;
+}
+=== markdown-table/markdownTable  [expression obj]
+export function markdownTable(table, options) {
+  const settings = options || {}
+  // To do: next major: change to spread.
+  // eslint-disable-next-line unicorn/prefer-spread -- `align` can be a string.
+  const align = (settings.align || []).concat()
+  const stringLength = settings.stringLength || defaultStringLength
+  /** @type {Array<number>} Character codes as symbols for alignment per column. */
+  const alignments = []
+  /** @type {Array<Array<string>>} Cells per row. */
+  const cellMatrix = []
+  /** @type {Array<Array<number>>} Sizes of each cell per row. */
+  const sizeMatrix = []
+  /** 
+=== markdown-table/serialize  [expression null]
+function serialize(value) {
+  return value === null || value === undefined ? '' : String(value)
+}
+=== markdown-table/toAlignment  [typeof]
+function toAlignment(value) {
+  const code = typeof value === 'string' ? value.codePointAt(0) : 0
+
+  return code === 67 /* `C` */ || code === 99 /* `c` */
+    ? 99 /* `c` */
+    : code === 76 /* `L` */ || code === 108 /* `l` */
+      ? 108 /* `l` */
+      : code === 82 /* `R` */ || code === 114 /* `r` */
+        ? 114 /* `r` */
+        : 0
+}
+=== jsonpointer/escapeReplacer  [statement switch]
+function escapeReplacer (m) {
+  switch (m) {
+    case '~1': return '/'
+    case '~0': return '~'
+  }
+  throw new Error('Invalid tilde escape: ' + m)
+}
+=== jsonpointer/untilde  [expression regex]
+function untilde (str) {
+  if (!hasExcape.test(str)) return str
+  return str.replace(escapeMatcher, escapeReplacer)
+}
+=== jsonpointer/setter  [declaration without initial value (undefined)]
+function setter (obj, pointer, value) {
+  var part
+  var hasNextPart
+
+  for (var p = 1, len = pointer.length; p < len;) {
+    if (pointer[p] === 'constructor' || pointer[p] === 'prototype' || pointer[p] === '__proto__') return obj
+
+    part = untilde(pointer[p++])
+    hasNextPart = len > p
+
+    if (typeof obj[part] === 'undefined') {
+      // support setting of /-
+      if (Array.isArray(obj) && part === '-') {
+        part = obj.length
+      }
+
+      // support nested objects/array when setting values
+      if (hasNextPart) {
+        if ((pointer[p] !== '' && pointer[p] < Infinity) || pointer
+=== jsonpointer/compilePointer  [typeof]
+function compilePointer (pointer) {
+  if (typeof pointer === 'string') {
+    pointer = pointer.split('/')
+    if (pointer[0] === '') return pointer
+    throw new Error('Invalid JSON pointer.')
+  } else if (Array.isArray(pointer)) {
+    for (const part of pointer) {
+      if (typeof part !== 'string' && typeof part !== 'number') {
+        throw new Error('Invalid JSON pointer. Must be of type string or number.')
+      }
+    }
+    return pointer
+  }
+
+  throw new Error('Invalid JSON pointer.')
+}
+=== jsonpointer/get  [typeof]
+function get (obj, pointer) {
+  if (typeof obj !== 'object') throw new Error('Invalid input object.')
+  pointer = compilePointer(pointer)
+  var len = pointer.length
+  if (len === 1) return obj
+
+  for (var p = 1; p < len;) {
+    obj = obj[untilde(pointer[p++])]
+    if (len === p) return obj
+    if (typeof obj !== 'object' || obj === null) return undefined
+  }
+}
+=== jsonpointer/set  [typeof]
+function set (obj, pointer, value) {
+  if (typeof obj !== 'object') throw new Error('Invalid input object.')
+  pointer = compilePointer(pointer)
+  if (pointer.length === 0) throw new Error('Invalid JSON pointer for set.')
+  return setter(obj, pointer, value)
+}
+=== jsonpointer/compile  [typeof]
+function compile (pointer) {
+  var compiled = compilePointer(pointer)
+  return {
+    get: function (object) {
+      return get(object, compiled)
+    },
+    set: function (object, value) {
+      return set(object, compiled, value)
+    }
+  }
+}
+=== ngeohash/encode  [typeof]
+function (latitude, longitude, numberOfChars) {
+  if (numberOfChars === ENCODE_AUTO) {
+    if (typeof(latitude) === 'number' || typeof(longitude) === 'number') {
+      throw new Error('string notation required for auto precision.');
+    }
+    var decSigFigsLat = latitude.split('.')[1].length;
+    var decSigFigsLong = longitude.split('.')[1].length;
+    var numberOfSigFigs = Math.max(decSigFigsLat, decSigFigsLong);
+    numberOfChars = SIGFIG_HASH_LENGTH[numberOfSigFigs];
+  } else if (numberOfChars === undefined) {
+    numberOfChars = 9;
+  }
+
+  var chars = [],
+  bits = 0,
+  bitsTotal = 0,
+  hash
+=== ngeohash/encode_int  [declaration without initial value (undefined)]
+function (latitude, longitude, bitDepth) {
+
+  bitDepth = bitDepth || 52;
+
+  var bitsTotal = 0,
+  maxLat = MAX_LAT,
+  minLat = MIN_LAT,
+  maxLon = MAX_LON,
+  minLon = MIN_LON,
+  mid,
+  combinedBits = 0;
+
+  while (bitsTotal < bitDepth) {
+    combinedBits *= 2;
+    if (bitsTotal % 2 === 0) {
+      mid = (maxLon + minLon) / 2;
+      if (longitude > mid) {
+        combinedBits += 1;
+        minLon = mid;
+      } else {
+        maxLon = mid;
+      }
+    } else {
+      mid = (maxLat + minLat) / 2;
+      if (latitude > mid) {
+        combinedBits += 1;
+        minLat = mid;
+      } else {
+        maxL
+=== ngeohash/decode_bbox  [declaration without initial value (undefined)]
+function (hash_string) {
+  var isLon = true,
+    maxLat = MAX_LAT,
+    minLat = MIN_LAT,
+    maxLon = MAX_LON,
+    minLon = MIN_LON,
+    mid;
+
+  var hashValue = 0;
+  for (var i = 0, l = hash_string.length; i < l; i++) {
+    var code = hash_string[i].toLowerCase();
+    hashValue = BASE32_CODES_DICT[code];
+
+    for (var bits = 4; bits >= 0; bits--) {
+      var bit = (hashValue >> bits) & 1;
+      if (isLon) {
+        mid = (maxLon + minLon) / 2;
+        if (bit === 1) {
+          minLon = mid;
+        } else {
+          maxLon = mid;
+        }
+      } else {
+        mid = (maxLat + minLat) / 2;
+
+=== ngeohash/decode_bbox_int  [Math.pow (libm / fdlibm last-bit risk)]
+function (hashInt, bitDepth) {
+
+  bitDepth = bitDepth || 52;
+
+  var maxLat = MAX_LAT,
+  minLat = MIN_LAT,
+  maxLon = MAX_LON,
+  minLon = MIN_LON;
+
+  // Geohash interleaves bits longitude-first, so for a given bitDepth there
+  // are ceil(bitDepth/2) longitude bits and floor(bitDepth/2) latitude bits.
+  // The previous single loop used `step = bitDepth / 2` and read one lon and
+  // one lat bit per iteration; for odd bitDepth that ran an extra iteration
+  // whose latitude bit position `((step-i)*2)-2` went NEGATIVE, and
+  // get_bit(bits, -1) always returns 0, halving maxLat once too many. Tha
+=== ngeohash/get_bit  [Math.pow (libm / fdlibm last-bit risk)]
+function get_bit(bits, position) {
+  return (bits / Math.pow(2, position)) & 0x01;
+}
+=== ngeohash/decode  [declaration without initial value (undefined)]
+function (hashString) {
+  var bbox = decode_bbox(hashString);
+  var lat = (bbox[0] + bbox[2]) / 2;
+  var lon = (bbox[1] + bbox[3]) / 2;
+  var latErr = bbox[2] - lat;
+  var lonErr = bbox[3] - lon;
+  return {latitude: lat, longitude: lon,
+      error: {latitude: latErr, longitude: lonErr}};
+}
+=== ngeohash/decode_int  [Math.pow (libm / fdlibm last-bit risk)]
+function (hash_int, bitDepth) {
+  var bbox = decode_bbox_int(hash_int, bitDepth);
+  var lat = (bbox[0] + bbox[2]) / 2;
+  var lon = (bbox[1] + bbox[3]) / 2;
+  var latErr = bbox[2] - lat;
+  var lonErr = bbox[3] - lon;
+  return {latitude: lat, longitude: lon,
+          error: {latitude: latErr, longitude: lonErr}};
+}
+=== ngeohash/neighbor  [declaration without initial value (undefined)]
+function (hashString, direction) {
+  var lonLat = decode(hashString);
+  var neighborLat = lonLat.latitude
+    + direction[0] * lonLat.error.latitude * 2;
+  var neighborLon = lonLat.longitude
+    + direction[1] * lonLat.error.longitude * 2;
+  neighborLon = ensure_valid_lon(neighborLon);
+  neighborLat = ensure_valid_lat(neighborLat);
+  return encode(neighborLat, neighborLon, hashString.length);
+}
+=== ngeohash/neighbor_int  [Math.pow (libm / fdlibm last-bit risk)]
+function (hash_int, direction, bitDepth) {
+    bitDepth = bitDepth || 52;
+    var lonlat = decode_int(hash_int, bitDepth);
+    var neighbor_lat = lonlat.latitude + direction[0] * lonlat.error.latitude * 2;
+    var neighbor_lon = lonlat.longitude + direction[1] * lonlat.error.longitude * 2;
+    neighbor_lon = ensure_valid_lon(neighbor_lon);
+    neighbor_lat = ensure_valid_lat(neighbor_lat);
+    return encode_int(neighbor_lat, neighbor_lon, bitDepth);
+}
+=== ngeohash/neighbors  [declaration without initial value (undefined)]
+function (hash_string) {
+
+    var hashstringLength = hash_string.length;
+
+    var lonlat = decode(hash_string);
+    var lat = lonlat.latitude;
+    var lon = lonlat.longitude;
+    var latErr = lonlat.error.latitude * 2;
+    var lonErr = lonlat.error.longitude * 2;
+
+    var neighbor_lat,
+        neighbor_lon;
+
+    var neighborHashList = [
+                            encodeNeighbor(1,0),
+                            encodeNeighbor(1,1),
+                            encodeNeighbor(0,1),
+                            encodeNeighbor(-1,1),
+                            encodeNeighbor(-1,0),
+              
+=== ngeohash/neighbors_int  [Math.pow (libm / fdlibm last-bit risk)]
+function(hash_int, bitDepth){
+
+    bitDepth = bitDepth || 52;
+
+    var lonlat = decode_int(hash_int, bitDepth);
+    var lat = lonlat.latitude;
+    var lon = lonlat.longitude;
+    var latErr = lonlat.error.latitude * 2;
+    var lonErr = lonlat.error.longitude * 2;
+
+    var neighbor_lat,
+        neighbor_lon;
+
+    var neighborHashIntList = [
+                               encodeNeighbor_int(1,0),
+                               encodeNeighbor_int(1,1),
+                               encodeNeighbor_int(0,1),
+                               encodeNeighbor_int(-1,1),
+                               en
+=== ngeohash/bboxes  [typeof]
+function (minLat, minLon, maxLat, maxLon, numberOfChars) {
+  if (numberOfChars <= 0) {
+    throw new Error("numberOfChars must be strictly positive");
+  }
+  numberOfChars = numberOfChars || 9;
+
+  var hashSouthWest = encode(minLat, minLon, numberOfChars);
+  var hashNorthEast = encode(maxLat, maxLon, numberOfChars);
+
+  var latLon = decode(hashSouthWest);
+
+  var perLat = latLon.error.latitude * 2;
+  var perLon = latLon.error.longitude * 2;
+
+  var boxSouthWest = decode_bbox(hashSouthWest);
+  var boxNorthEast = decode_bbox(hashNorthEast);
+
+  var latStep = Math.round((boxNorthEast[0] - boxSouthWest[
+=== ngeohash/bboxes_int  [declaration without initial value (undefined)]
+function(minLat, minLon, maxLat, maxLon, bitDepth){
+    bitDepth = bitDepth || 52;
+
+    var hashSouthWest = encode_int(minLat, minLon, bitDepth);
+    var hashNorthEast = encode_int(maxLat, maxLon, bitDepth);
+
+    var latlon = decode_int(hashSouthWest, bitDepth);
+
+    var perLat = latlon.error.latitude * 2;
+    var perLon = latlon.error.longitude * 2;
+
+    var boxSouthWest = decode_bbox_int(hashSouthWest, bitDepth);
+    var boxNorthEast = decode_bbox_int(hashNorthEast, bitDepth);
+
+    var latStep = Math.round((boxNorthEast[0] - boxSouthWest[0])/perLat);
+    var lonStep = Math.round((boxNorthEas
+=== suncalc/fromJulian  [expression new]
+function fromJulian(j) {
+    return new Date((j + 0.5 - J1970) * dayMs);
+}
+=== suncalc/toDays  [method valueOf]
+function toDays(date) {
+    return date.valueOf() / dayMs - 0.5 + J1970 - J2000;
+}
+=== suncalc/deltaT  [declaration without initial value (undefined)]
+function deltaT(d) {
+    const y = 2000 + d / 365.2425;
+    let t;
+    if (y < 1920) { t = y - 1900; return -2.79 + t * (1.494119 + t * (-0.0598939 + t * (0.0061966 - t * 0.000197))); }
+    if (y < 1941) { t = y - 1920; return 21.20 + t * (0.84493 + t * (-0.076100 + t * 0.0020936)); }
+    if (y < 1961) { t = y - 1950; return 29.07 + t * (0.407 + t * (-1 / 233 + t / 2547)); }
+    if (y < 1986) { t = y - 1975; return 45.45 + t * (1.067 + t * (-1 / 260 - t / 718)); }
+    if (y < 2005) { t = y - 2000; return 63.86 + t * (0.3345 + t * (-0.060374 + t * (0.0017275 + t * (0.000651814 + t * 0.000023735
+=== suncalc/toDaysTT  [declaration without initial value (undefined)]
+function toDaysTT(d) {
+    return d + deltaT(d) / 86400;
+}
+=== suncalc/azimuth  [Math.atan2 (libm / fdlibm last-bit risk)]
+function azimuth(H, phi, dec) {
+    return (atan(sin(H), cos(H) * sin(phi) - tan(dec) * cos(phi)) / rad + 540) % 360;
+}
+=== suncalc/altitude  [Math.asin (libm / fdlibm last-bit risk)]
+function altitude(H, phi, dec) {
+    return asin(sin(phi) * sin(dec) + cos(phi) * cos(dec) * cos(H));
+}
+=== suncalc/astroRefraction  [Math.tan (libm / fdlibm last-bit risk)]
+function astroRefraction(h) {
+    if (h < 0) h = 0; // formula valid for positive altitudes only
+
+    // Meeus 16.4: 1.02 / tan(h + 10.26 / (h + 5.10)), h in degrees, arcmin result — folded into rad
+    return 0.0002967 / tan(h + 0.00312536 / (h + 0.08901179));
+}
+=== suncalc/sunCoords  [Math.sin (libm / fdlibm last-bit risk)]
+function sunCoords(d) {
+    const t = d / 36525;
+    const L0 = rad * (280.46646 + t * (36000.76983 + t * 0.0003032)); // 25.2 geometric mean longitude
+    const M = rad * (357.52911 + t * (35999.05029 - t * 0.0001537)); // 25.3 mean anomaly
+    const sinM = sin(M);
+    const cosM = cos(M);
+    const C = rad * ((1.914602 - t * (0.004817 + t * 0.000014)) * sinM + // equation of center
+        (0.019993 - 0.000101 * t) * 2 * sinM * cosM + 0.000289 * sinM * (3 - 4 * sinM * sinM));
+    const Om = rad * (125.04 - 1934.136 * t); // longitude of the ascending node
+    const L = L0 + C - rad * (0.0056
+=== suncalc/getPosition  [method valueOf]
+export function getPosition(date, lat, lng) {
+    const lw = rad * -lng;
+    const phi = rad * lat;
+    const d = toDays(date);
+
+    const c = sunCoords(toDaysTT(d)); // position series run on Terrestrial Time
+    const H = siderealTime(d, lw) - c.ra; // sidereal time stays on UT
+    const h = altitude(H, phi, c.dec);
+
+    return {
+        azimuth: azimuth(H, phi, c.dec),
+        // apparent (refraction-corrected) altitude in degrees
+        altitude: (h + astroRefraction(h)) / rad
+    };
+}
+=== suncalc/addTime  [expression statement mcall]
+export function addTime(angle, riseName, setName) {
+    times.push([angle, riseName, setName]);
+}
+=== suncalc/solarTransit  [member read ra]
+function solarTransit(dt, lw) {
+    for (let i = 0; i < 3; i++) {
+        const H = wrapPi(siderealTime(dt, lw) - sunCoords(toDaysTT(dt)).ra);
+        dt -= H / (2 * PI);
+    }
+    return dt;
+}
+=== suncalc/getSetJ  [Math.sin (libm / fdlibm last-bit risk)]
+function getSetJ(h0, a, b, sa, sb, dt, lw, phi, decT) {
+    const s0 = sin(h0);
+    const rising = sa < sb;
+    if (!((sa - s0) * (sb - s0) <= 0)) return NaN; // stays above / below h0 all half day, or NaN input
+
+    const cosH0 = (s0 - sin(phi) * sin(decT)) / (cos(phi) * cos(decT));
+    const H0 = cosH0 <= -1 ? PI : cosH0 >= 1 ? 0 : acos(cosH0);
+    let d = dt + (rising ? -H0 : H0) / (2 * PI);
+    let dx = b - a;
+
+    for (;;) {
+        const c = sunCoords(toDaysTT(d));
+        const H = siderealTime(d, lw) - c.ra;
+        const k = cos(phi) * cos(c.dec);
+        const f = sin(phi) * sin(c.de
+=== suncalc/civilMidnight  [method valueOf]
+function civilMidnight(date, utcOffset) {
+    const offMs = utcOffset * 60000;
+    return floor((date.valueOf() + offMs) / dayMs) * dayMs - offMs;
+}
+=== suncalc/solarDayTransit  [expression undef]
+function solarDayTransit(date, lw, utcOffset) {
+    const anchor = utcOffset === undefined ? date.valueOf() : civilMidnight(date, utcOffset) + dayMs / 2;
+    const lon = J0 + lw / (2 * PI);
+    return solarTransit(round(toDays(anchor) - lon) + lon, lw);
+}
+=== suncalc/getTimes  [params: default/rest/destructuring]
+export function getTimes(date, lat, lng, height = 0, utcOffset) {
+
+    const lw = rad * -lng;
+    const phi = rad * lat;
+    const dh = observerAngle(height);
+    const dt = solarDayTransit(date, lw, utcOffset);
+    const dec = sunCoords(toDaysTT(dt)).dec; // declination at transit, shared by every rise/set solve
+
+    // sine of the Sun's altitude at transit and at the nadirs either side (H = 0 and π), bracketing
+    // every rise and set; the nadirs use their own declination, which matters on regime-boundary days
+    const sNoon = cos(phi - dec);
+    const sNadir1 = -cos(phi + sunCoords(toDay
+=== suncalc/nutationObliquity  [Math.sin (libm / fdlibm last-bit risk)]
+function nutationObliquity(t) {
+    const om = rad * (125.04452 - 1934.136261 * t); // longitude of the Moon's ascending node
+    const ls = rad * (280.4665 + 36000.7698 * t);   // mean longitude of the Sun
+    const lm = rad * (218.3165 + 481267.8813 * t);  // mean longitude of the Moon
+    const dpsi = (-17.20 * sin(om) - 1.32 * sin(2 * ls) - 0.23 * sin(2 * lm) + 0.21 * sin(2 * om)) / 3600;
+    const deps = (9.20 * cos(om) + 0.57 * cos(2 * ls) + 0.10 * cos(2 * lm) - 0.09 * cos(2 * om)) / 3600;
+    const eps0 = 23.439291 - t * (0.0130042 + t * (0.00000016 - t * 0.000000504)); // 22.2 mean obl
+=== suncalc/moonCoords  [expression new]
+function moonCoords(d) {
+    const t = d / 36525;
+
+    // fundamental arguments (degrees), 47.1–47.6
+    const Lp = 218.3164477 + t * (481267.88123421 + t * (-0.0015786 + t * (1 / 538841 - t / 65194000)));
+    const D = 297.8501921 + t * (445267.1114034 + t * (-0.0018819 + t * (1 / 545868 - t / 113065000)));
+    const M = 357.5291092 + t * (35999.0502909 + t * (-0.0001536 + t / 24490000));
+    const Mp = 134.9633964 + t * (477198.8675055 + t * (0.0087414 + t * (1 / 69699 - t / 14712000)));
+    const F = 93.2720950 + t * (483202.0175233 + t * (-0.0036539 + t * (-1 / 3526000 + t / 863310000)));
+
+=== suncalc/getMoonPosition  [method valueOf]
+export function getMoonPosition(date, lat, lng) {
+    const lw = rad * -lng;
+    const phi = rad * lat;
+    const d = toDays(date);
+    const c = moonCoords(toDaysTT(d));    // position series run on Terrestrial Time
+    const H = siderealTime(d, lw) - c.ra; // sidereal time stays on UT
+
+    // geocentric parallax (Meeus ch.40) lowers the moon along its vertical circle, leaving
+    // azimuth unchanged; sin(parallax) = (Earth radius / distance) * cos(geocentric altitude).
+    const hGeo = altitude(H, phi, c.dec);
+    const h = hGeo - asin(earthRadius / c.dist * cos(hGeo));
+
+    // parallactic 
+=== suncalc/getMoonIllumination  [params: default/rest/destructuring]
+export function getMoonIllumination(date = new Date()) {
+    const d = toDaysTT(toDays(date));
+    const s = sunCoords(d);
+    const m = moonCoords(d);
+    const sdist = 149598000; // distance from Earth to Sun in km
+    const phi = acos(sin(s.dec) * sin(m.dec) + cos(s.dec) * cos(m.dec) * cos(s.ra - m.ra));
+    const inc = atan(sdist * sin(phi), m.dist - sdist * cos(phi));
+    const angle = atan(cos(s.dec) * sin(s.ra - m.ra), sin(s.dec) * cos(m.dec) -
+        cos(s.dec) * sin(m.dec) * cos(s.ra - m.ra));
+
+    // elongation in ecliptic longitude, which defines the named phases (Meeus ch. 49, USN
+=== suncalc/hoursLater  [expression new]
+function hoursLater(date, h) {
+    return new Date(date.valueOf() + h * dayMs / 24);
+}
+=== suncalc/moonHeight  [method valueOf]
+function moonHeight(date, lat, lng) {
+    const p = getMoonPosition(date, lat, lng);
+    return p.altitude + 0.2725 * asin(earthRadius / p.distance) / rad + 0.09;
+}
+=== suncalc/refineMoonCross  [method valueOf]
+function refineMoonCross(tMs, lat, lng) {
+    for (let i = 0; i < 2; i++) {
+        const h = moonHeight(new Date(tMs), lat, lng);
+        const dh = (moonHeight(new Date(tMs + 30000), lat, lng) - moonHeight(new Date(tMs - 30000), lat, lng)) / 60000;
+        tMs -= h / dh; // dh is degrees per ms, so h/dh is ms
+    }
+    return tMs;
+}
+=== suncalc/moonHourAngle  [method valueOf]
+function moonHourAngle(t, lw) {
+    const d = toDays(t);
+    return siderealTime(d, lw) - moonCoords(toDaysTT(d)).ra;
+}
+=== suncalc/moonTransit  [method valueOf]
+function moonTransit(t0, lw, H0) {
+    const rate = 2 * PI * 0.96614 / dayMs; // mean hour angle rate (347.8° per day) in radians per ms
+    const a = H0 - moonHourAngle(t0, lw);
+    let t = t0 + (a - 2 * PI * floor(a / (2 * PI))) / rate; // first crossing after t0 at the mean rate
+    for (let i = 0; i < 2; i++) t -= wrapPi(moonHourAngle(t, lw) - H0) / rate;
+    return t < t0 + dayMs ? t : undefined;
+}
+=== suncalc/getMoonTimes  [expression undef]
+export function getMoonTimes(date, lat, lng, utcOffset) {
+    // scan the same day getTimes resolves: the 24 hours from the solar nadir, or from civil midnight
+    // when the observer's UTC offset is given
+    const t = utcOffset === undefined ?
+        fromJulian(solarDayTransit(date, rad * -lng) + J2000 - 0.5) :
+        new Date(civilMidnight(date, utcOffset));
+
+    let h0 = moonHeight(t, lat, lng);
+    let rise, set, hMax = h0;
+
+    // go in 2-hour chunks, each time seeing if a 3-point quadratic curve crosses zero (which means rise or set)
+    for (let i = 1; i <= 24; i += 2) {
+        con
+=== leb128/read@unsigned.js  [expression new]
+function read (stream) {
+  return readBn(stream).toString()
+}
+=== leb128/readBn@unsigned.js  [expression new]
+function readBn (stream) {
+  const num = new Bn(0)
+  let shift = 0
+  let byt
+  while (true) {
+    byt = stream.read(1)[0]
+    num.ior(new Bn(byt & 0x7f).shln(shift))
+    if (byt >> 7 === 0) {
+      break
+    } else {
+      shift += 7
+    }
+  }
+  return num
+}
+=== leb128/write@unsigned.js  [expression new]
+function write (number, stream) {
+  const num = new Bn(number)
+  while (true) {
+    const i = num.maskn(7).toNumber()
+    num.ishrn(7)
+    if (num.isZero()) {
+      stream.write([i])
+      break
+    } else {
+      stream.write([i | 0x80])
+    }
+  }
+}
+=== leb128/encode@unsigned.js  [expression new]
+function encode (num) {
+  const stream = new Pipe()
+  write(num, stream)
+  return stream.buffer
+}
+=== leb128/decode@unsigned.js  [expression new]
+function decode (buffer) {
+  const stream = new Pipe(buffer)
+  return read(stream)
+}
+=== leb128/read@signed.js  [expression new]
+function read (stream) {
+  return readBn(stream).toString()
+}
+=== leb128/readBn@signed.js  [expression new]
+function readBn (stream) {
+  const num = new Bn(0)
+  let shift = 0
+  let byt
+  while (true) {
+    byt = stream.read(1)[0]
+    num.ior(new Bn(byt & 0x7f).shln(shift))
+    shift += 7
+    if (byt >> 7 === 0) {
+      break
+    }
+  }
+  // sign extend if negitive
+  if (byt & 0x40) {
+    num.setn(shift)
+  }
+  return num.fromTwos(shift)
+}
+=== leb128/write@signed.js  [expression new]
+function write (number, stream) {
+  let num = new Bn(number)
+  const isNeg = num.isNeg()
+  if (isNeg) {
+    // add 8 bits for padding
+    num = num.toTwos(num.bitLength() + 8)
+  }
+  while (true) {
+    const i = num.maskn(7).toNumber()
+    num.ishrn(7)
+    if ((isNegOne(num) && (i & 0x40) !== 0) ||
+      (num.isZero() && (i & 0x40) === 0)) {
+      stream.write([i])
+      break
+    } else {
+      stream.write([i | 0x80])
+    }
+  }
+
+  function isNegOne (num) {
+    return isNeg && num.toString(2).indexOf('0') < 0
+  }
+}
+=== leb128/encode@signed.js  [expression new]
+function encode (num) {
+  const stream = new Pipe()
+  write(num, stream)
+  return stream.buffer
+}
+=== leb128/decode@signed.js  [expression new]
+function decode (buffer) {
+  const stream = new Pipe(buffer)
+  return read(stream)
+}
+=== kind-of/ctorName  [member read constructor]
+function ctorName(val) {
+  return typeof val.constructor === 'function' ? val.constructor.name : null;
+}
+=== kind-of/isArray  [member read isArray]
+function isArray(val) {
+  if (Array.isArray) return Array.isArray(val);
+  return val instanceof Array;
+}
+=== kind-of/isError  [module value Error not a printable constant]
+function isError(val) {
+  return val instanceof Error || (typeof val.message === 'string' && val.constructor && typeof val.constructor.stackTraceLimit === 'number');
+}
+=== kind-of/isDate  [module value Date not a printable constant]
+function isDate(val) {
+  if (val instanceof Date) return true;
+  return typeof val.toDateString === 'function'
+    && typeof val.getDate === 'function'
+    && typeof val.setDate === 'function';
+}
+=== kind-of/isRegexp  [module value RegExp not a printable constant]
+function isRegexp(val) {
+  if (val instanceof RegExp) return true;
+  return typeof val.flags === 'string'
+    && typeof val.ignoreCase === 'boolean'
+    && typeof val.multiline === 'boolean'
+    && typeof val.global === 'boolean';
+}
+=== kind-of/isGeneratorFn  [member read constructor]
+function isGeneratorFn(name, val) {
+  return ctorName(name) === 'GeneratorFunction';
+}
+=== kind-of/isGeneratorObj  [member read throw]
+function isGeneratorObj(val) {
+  return typeof val.throw === 'function'
+    && typeof val.return === 'function'
+    && typeof val.next === 'function';
+}
+=== kind-of/isArguments  [statement try]
+function isArguments(val) {
+  try {
+    if (typeof val.length === 'number' && typeof val.callee === 'function') {
+      return true;
+    }
+  } catch (err) {
+    if (err.message.indexOf('callee') !== -1) {
+      return true;
+    }
+  }
+  return false;
+}
+=== kind-of/isBuffer  [member read constructor]
+function isBuffer(val) {
+  if (val.constructor && typeof val.constructor.isBuffer === 'function') {
+    return val.constructor.isBuffer(val);
+  }
+  return false;
+}
+=== kind-of/module.exports  [unary void]
+function kindOf(val) {
+  if (val === void 0) return 'undefined';
+  if (val === null) return 'null';
+
+  var type = typeof val;
+  if (type === 'boolean') return 'boolean';
+  if (type === 'string') return 'string';
+  if (type === 'number') return 'number';
+  if (type === 'symbol') return 'symbol';
+  if (type === 'function') {
+    return isGeneratorFn(val) ? 'generatorfunction' : 'function';
+  }
+
+  if (isArray(val)) return 'array';
+  if (isBuffer(val)) return 'buffer';
+  if (isArguments(val)) return 'arguments';
+  if (isDate(val)) return 'date';
+  if (isError(val)) return 'error';
+  if (isRegexp(v
+=== percentile/lessThanZeroError  [typeof]
+function lessThanZeroError(p) {
+  return 'Expect percentile to be >= 0 but given "' + p + '" and its type is "' + (typeof p) + '".';
+}
+=== percentile/greaterThanHundredError  [typeof]
+function greaterThanHundredError(p) {
+  return 'Expect percentile to be <= 100 but given "' + p + '" and its type is "' + (typeof p) + '".';
+}
+=== percentile/nanError  [typeof]
+function nanError(p) {
+  return 'Expect percentile to be a number but given "' + p + '" and its type is "' + (typeof p) + '".';
+}
+=== percentile/validateInput  [expression fn]
+function validateInput(ps) {
+  return ps.reduce(function (errors, p) {
+    if (isNaN(Number(p))) {
+      errors.push(nanError(p));
+    } else if (p < 0) {
+      errors.push(lessThanZeroError(p));
+    } else if (p > 100) {
+      errors.push(greaterThanHundredError(p));
+    }
+    return errors;
+  }, []);
+}
+=== percentile/getPsValue  [member read [..]]
+function getPsValue(p, list) {
+  if (p === 0) return list[0];
+  var kIndex = Math.ceil(list.length * (p / 100)) - 1;
+  return list[kIndex];
+}
+=== percentile/percentile  [module value Array not a printable constant]
+function percentile(pOrPs, list, fn) {
+  var ps = Array.isArray(pOrPs) ? pOrPs : [pOrPs];
+  var validationErrors = validateInput(ps);
+
+  if (validationErrors.length) {
+    throw new Error(validationErrors.join(' '));
+  }
+
+  list = list.slice().sort(function (a, b) {
+    if (fn) {
+      a = fn(a);
+      b = fn(b);
+    }
+
+    a = Number.isNaN(a) ? Number.NEGATIVE_INFINITY : a;
+    b = Number.isNaN(b) ? Number.NEGATIVE_INFINITY : b;
+
+    if (a > b) return 1;
+    if (a < b) return -1;
+
+    return 0;
+  });
+
+  if (ps.length === 1) {
+    return getPsValue(ps[0], list);
+  }
+
+  return ps.map(function (

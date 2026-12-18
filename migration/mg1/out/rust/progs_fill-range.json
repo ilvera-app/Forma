@@ -1,0 +1,98 @@
+{
+ "progs": [
+  {
+   "name": "isObject",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "or",
+    [
+     "or",
+     [
+      "typeis",
+      "rec",
+      [
+       "var",
+       "p0"
+      ]
+     ],
+     [
+      "typeis",
+      "set",
+      [
+       "var",
+       "p0"
+      ]
+     ]
+    ],
+    [
+     "typeis",
+     "map",
+     [
+      "var",
+      "p0"
+     ]
+    ]
+   ],
+   "id": "mg1/fill-range/index.js::isObject|f0@0",
+   "how": "dnf",
+   "lib": "fill-range"
+  },
+  {
+   "name": "isValidValue",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "or",
+    [
+     "typeis",
+     "num",
+     [
+      "var",
+      "p0"
+     ]
+    ],
+    [
+     "and",
+     [
+      "not",
+      [
+       "eq",
+       [
+        "var",
+        "p0"
+       ],
+       [
+        "lit",
+        ""
+       ]
+      ]
+     ],
+     [
+      "typeis",
+      "str",
+      [
+       "var",
+       "p0"
+      ]
+     ]
+    ]
+   ],
+   "id": "mg1/fill-range/index.js::isValidValue|f0@0",
+   "how": "dnf",
+   "lib": "fill-range"
+  }
+ ]
+}

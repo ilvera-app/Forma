@@ -1,0 +1,185 @@
+{
+ "library": "suncalc",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "valid lat/lng/date",
+  "|lat|<=60",
+  "|lat|<=70",
+  "|lat|<=65",
+  "any lat",
+  "any date",
+  "valid",
+  "outside"
+ ],
+ "facts": [
+  {
+   "id": "sc.pos",
+   "function": "getPosition",
+   "fact": "azimuth in [0,360), altitude in [-90,90], finite (all angles in degrees per d.ts)",
+   "source": "index.d.ts",
+   "confidence": "high",
+   "domain": "valid lat/lng/date",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sc.order",
+   "function": "getTimes",
+   "fact": "dawn<sunrise<solarNoon<sunset<dusk when present; all valid Dates; solarNoon within the day",
+   "source": "index.d.ts + physics",
+   "confidence": "high",
+   "domain": "|lat|<=60",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sc.noon_max",
+   "function": "getTimes",
+   "fact": "sun altitude at solarNoon >= altitude 30 min before/after",
+   "source": "definition of solar noon",
+   "confidence": "high",
+   "domain": "|lat|<=70",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sc.sunrise_alt",
+   "function": "getTimes",
+   "fact": "sun altitude at sunrise/sunset is about -0.83 deg (within 0.5)",
+   "source": "README/d.ts (rise/set altitude)",
+   "confidence": "high",
+   "domain": "|lat|<=65",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sc.polar",
+   "function": "getTimes",
+   "fact": "when sunrise/sunset is null, alwaysUp or alwaysDown flag is set; when set, flags absent",
+   "source": "index.d.ts",
+   "confidence": "high",
+   "domain": "any lat",
+   "trials": 1500,
+   "violations": 1,
+   "status": "FALSE-ALARM"
+  },
+  {
+   "id": "sc.moon_ill",
+   "function": "getMoonIllumination",
+   "fact": "fraction in [0,1], phase in [0,1), angle finite, waxing consistent with phase<0.5",
+   "source": "index.d.ts",
+   "confidence": "high",
+   "domain": "any date",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sc.moon_known",
+   "function": "getMoonIllumination",
+   "fact": "full moon 2020-01-10 19:21 UTC: fraction>0.98 phase~0.5; new moon 2020-01-24 21:42 UTC: fraction<0.02",
+   "source": "astronomical almanac",
+   "confidence": "high",
+   "domain": "valid",
+   "trials": 2,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sc.moonpos",
+   "function": "getMoonPosition",
+   "fact": "moon distance within 350000..410000 km; azimuth [0,360); altitude [-90,90]; finite",
+   "source": "index.d.ts + astronomy",
+   "confidence": "high",
+   "domain": "valid",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sc.moontimes",
+   "function": "getMoonTimes",
+   "fact": "rise/set are valid Dates; at rise altitude is near horizon (-0.83+-0.9deg incl. parallax)",
+   "source": "index.d.ts",
+   "confidence": "medium",
+   "domain": "|lat|<=60",
+   "trials": 750,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sc.badinput",
+   "function": "getPosition",
+   "fact": "lat/lng outside range or NaN/invalid Date do not silently return plausible numbers",
+   "source": "law",
+   "confidence": "low",
+   "domain": "outside",
+   "trials": 3,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sc.known_london",
+   "function": "getTimes",
+   "fact": "London 2020-06-21: sunrise ~03:43 UTC, sunset ~20:21 UTC (+-4 min); noon ~11:58",
+   "source": "published almanac values (timeanddate)",
+   "confidence": "medium",
+   "domain": "valid",
+   "trials": 3,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sc.known_equinox",
+   "function": "getTimes",
+   "fact": "Equator lng 0, 2020-03-20: day length about 12h07m (+-5 min); noon altitude ~89-90",
+   "source": "astronomy (equinox day length with refraction)",
+   "confidence": "medium",
+   "domain": "valid",
+   "trials": 2,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sc.noon_alt_formula",
+   "function": "getPosition",
+   "fact": "altitude at solar noon about 90-|lat-declination| (+-1.5 deg), declination from day of year",
+   "source": "astronomy",
+   "confidence": "medium",
+   "domain": "|lat|<=65",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sc.azimuth_noon",
+   "function": "getPosition",
+   "fact": "azimuth at solar noon is ~180 (south) in northern hemisphere when sun is south of zenith, ~0 when north (README: north-based clockwise)",
+   "source": "index.d.ts",
+   "confidence": "high",
+   "domain": "|lat|<=60",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [
+  {
+   "fact": "sc.polar",
+   "verdict": "FALSE-ALARM",
+   "function": "getTimes",
+   "input": "{\"d\":\"2020-11-24T12:42:54.543Z\",\"lat\":-68.38760616257787,\"lng\":-70.86993318982422}",
+   "original_output": "[-68.38760616257787,-70.86993318982422,\"2020-11-24T12:42:54.543Z\",\"2020-11-24T04:58:03.210Z\",null]",
+   "why_unintended": "sunset is null because it falls just outside the solar-day window while sunsetStart is inside; d.ts says null when the event does not occur. Flags alwaysUp/Down not required.",
+   "proposed_fix": "",
+   "reported_reason": "sunrise/sunset missing without alwaysUp/Down",
+   "inside_intended_domain": false
+  }
+ ],
+ "own_tests": null
+}

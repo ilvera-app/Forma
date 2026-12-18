@@ -1,0 +1,7659 @@
+{
+ "word-wrap/index.js::trimEnd": {
+  "lib": "word-wrap",
+  "fn": "index.js::trimEnd",
+  "crate": "lib_word_wrap",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 531,
+  "lock": true,
+  "n": 525,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "word-wrap/index.js::trimTabAndSpaces": {
+  "lib": "word-wrap",
+  "fn": "index.js::trimTabAndSpaces",
+  "crate": "lib_word_wrap",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 429,
+  "lock": true,
+  "n": 429,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "word-wrap/index.js::identity": {
+  "lib": "word-wrap",
+  "fn": "index.js::identity",
+  "crate": "lib_word_wrap",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 517,
+  "lock": true,
+  "n": 511,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "word-wrap/index.js::module.exports": {
+  "lib": "word-wrap",
+  "fn": "index.js::module.exports",
+  "crate": "lib_word_wrap",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 756,
+  "lock": true,
+  "n": 744,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:proto": 4,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/utils.js::validateAndParse": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::validateAndParse",
+  "crate": "lib_compare_versions",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 594,
+  "lock": true,
+  "n": 594,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/utils.js::isWildcard": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::isWildcard",
+  "crate": "lib_compare_versions",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 465,
+  "lock": true,
+  "n": 465,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/utils.js::tryParse": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::tryParse",
+  "crate": "lib_compare_versions",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 529,
+  "lock": true,
+  "n": 523,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "0814ac68d5",
+    "sig": "fe219580",
+    "id": "268639f0d160",
+    "fn": "lib/esm/utils.js::tryParse",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "n10",
+    "got": "U"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/utils.js::forceType": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::forceType",
+  "crate": "lib_compare_versions",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 951,
+  "lock": true,
+  "n": 927,
+  "bad": 8,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "60fd200b9c",
+    "sig": "a2d2ac5b",
+    "id": "281801a5c784",
+    "fn": "lib/esm/utils.js::forceType",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": "[s\"10\",s\"undefined\"]",
+    "got": "[U,U]"
+   },
+   {
+    "mid": "f88def76ae",
+    "sig": "a2d2ac5b",
+    "id": "5d46ff3daa79",
+    "fn": "lib/esm/utils.js::forceType",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": "[s\"() => 1\",s\"undefined\"]",
+    "got": "[s\"function () { [native code] }\",s\"undefined\"]"
+   },
+   {
+    "mid": "2ee8fc9ccb",
+    "sig": "a2d2ac5b",
+    "id": "f44c1aaaab1e",
+    "fn": "lib/esm/utils.js::forceType",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     180
+    ],
+    "want": "[s\"10\",s\"180\"]",
+    "got": "[s\"undefined\",s\"180\"]"
+   },
+   {
+    "mid": "2bf5f5391d",
+    "sig": "a2d2ac5b",
+    "id": "46cdbac14811",
+    "fn": "lib/esm/utils.js::forceType",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     180
+    ],
+    "want": "[s\"() => 1\",s\"180\"]",
+    "got": "[s\"function () { [native code] }\",s\"180\"]"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/utils.js::compareStrings": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::compareStrings",
+  "crate": "lib_compare_versions",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 973,
+  "lock": true,
+  "n": 949,
+  "bad": 5,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "a822b0dcfe",
+    "sig": "b1980bc5",
+    "id": "5cd49d901c9f",
+    "fn": "lib/esm/utils.js::compareStrings",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": "n-1",
+    "got": "n0"
+   },
+   {
+    "mid": "9b6013dd65",
+    "sig": "b1980bc5",
+    "id": "8a4264455a58",
+    "fn": "lib/esm/utils.js::compareStrings",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     180
+    ],
+    "want": "n-1",
+    "got": "n1"
+   },
+   {
+    "mid": "4f14e4f46c",
+    "sig": "b1980bc5",
+    "id": "01149f0d404e",
+    "fn": "lib/esm/utils.js::compareStrings",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     180
+    ],
+    "want": "n-1",
+    "got": "n1"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/utils.js::compareSegments": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::compareSegments",
+  "crate": "lib_compare_versions",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 913,
+  "lock": true,
+  "n": 889,
+  "bad": 3,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "18324b287f",
+    "sig": "e474f10a",
+    "id": "f4177554104f",
+    "fn": "lib/esm/utils.js::compareSegments",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     0
+    ],
+    "want": "n0",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   },
+   {
+    "mid": "f5293bf84f",
+    "sig": "e474f10a",
+    "id": "16938613c309",
+    "fn": "lib/esm/utils.js::compareSegments",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$o": [
+       [
+        "a",
+        false
+       ]
+      ]
+     },
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "n0",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/compare.js::compare": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/compare.js::compare",
+  "crate": "lib_compare_versions",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1157,
+  "lock": true,
+  "n": 1121,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:proto": 12,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6
+  },
+  "mismatches": [
+   {
+    "mid": "dea89bae6e",
+    "sig": "bc254b94",
+    "id": "89f2906ae798",
+    "fn": "lib/esm/compare.js::compare",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "15.x",
+     "17.13.14",
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(TypeError:Invalid operator type, expected string but got bigint)",
+    "got": "throw err(TypeError:Invalid operator type, expected string but got undefined)"
+   },
+   {
+    "mid": "2b4a4d75f1",
+    "sig": "bc254b94",
+    "id": "253bbd185c1f",
+    "fn": "lib/esm/compare.js::compare",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "9.18.0",
+     "17.2.6-alpha",
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(TypeError:Invalid operator type, expected string but got bigint)",
+    "got": "throw err(TypeError:Invalid operator type, expected string but got undefined)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/compare.js::assertValidOperator": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/compare.js::assertValidOperator",
+  "crate": "lib_compare_versions",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 456,
+  "lock": true,
+  "n": 456,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/validate.js::validate": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/validate.js::validate",
+  "crate": "lib_compare_versions",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 455,
+  "lock": true,
+  "n": 455,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/validate.js::validateStrict": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/validate.js::validateStrict",
+  "crate": "lib_compare_versions",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 453,
+  "lock": true,
+  "n": 453,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/satisfies.js::satisfies": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/satisfies.js::satisfies",
+  "crate": "lib_compare_versions",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 981,
+  "lock": true,
+  "n": 957,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "content-type/dist/index.js::isTypeValid": {
+  "lib": "content-type",
+  "fn": "dist/index.js::isTypeValid",
+  "crate": "lib_content_type",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 967,
+  "lock": true,
+  "n": 955,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:proto": 4,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2
+  },
+  "mismatches": [
+   {
+    "mid": "c06544c198",
+    "sig": "bddd80e0",
+    "id": "cabc97dccac9",
+    "fn": "dist/index.js::isTypeValid",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "\"!#$%&'*+-.^_`|~",
+     {
+      "$b": "10"
+     },
+     357
+    ],
+    "want": "throw err(TypeError:Cannot convert a BigInt value to a number)",
+    "got": "F"
+   },
+   {
+    "mid": "035f6fa923",
+    "sig": "bddd80e0",
+    "id": "8a0da9a8887f",
+    "fn": "dist/index.js::isTypeValid",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "\"\"",
+     {
+      "$b": "10"
+     },
+     360
+    ],
+    "want": "throw err(TypeError:Cannot convert a BigInt value to a number)",
+    "got": "F"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "content-type/dist/index.js::isTokenValid": {
+  "lib": "content-type",
+  "fn": "dist/index.js::isTokenValid",
+  "crate": "lib_content_type",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 852,
+  "lock": true,
+  "n": 852,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "content-type/dist/index.js::isTokenCode": {
+  "lib": "content-type",
+  "fn": "dist/index.js::isTokenCode",
+  "crate": "lib_content_type",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 490,
+  "lock": true,
+  "n": 484,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "3000a9432b",
+    "sig": "5a635a05",
+    "id": "216e01979a48",
+    "fn": "dist/index.js::isTokenCode",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "aimed",
+    "in": [
+     "__proto__"
+    ],
+    "want": "throw err(TypeError:Method %TypedArray%.prototype.join called on incompatible receiver [object Object])",
+    "got": "F"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "content-type/dist/index.js::parameterValue": {
+  "lib": "content-type",
+  "fn": "dist/index.js::parameterValue",
+  "crate": "lib_content_type",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 501,
+  "lock": true,
+  "n": 495,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "content-type/dist/index.js::format": {
+  "lib": "content-type",
+  "fn": "dist/index.js::format",
+  "crate": "lib_content_type",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 469,
+  "lock": true,
+  "n": 463,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "7c8aa2fc46",
+    "sig": "08eabdf6",
+    "id": "4654d92ad3fb",
+    "fn": "dist/index.js::format",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(TypeError:Invalid type: undefined)",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'type'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "content-type/dist/index.js::parse": {
+  "lib": "content-type",
+  "fn": "dist/index.js::parse",
+  "crate": "lib_content_type",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 819,
+  "lock": true,
+  "n": 245,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:proto": 558,
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "content-type/dist/index.js::parseParameters": {
+  "lib": "content-type",
+  "fn": "dist/index.js::parseParameters",
+  "crate": "lib_content_type",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1007,
+  "lock": true,
+  "n": 211,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:proto": 780,
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "content-type/dist/index.js::unescapeQuotedPairs": {
+  "lib": "content-type",
+  "fn": "dist/index.js::unescapeQuotedPairs",
+  "crate": "lib_content_type",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 990,
+  "lock": true,
+  "n": 966,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "b36c233210",
+    "sig": "bc65b954",
+    "id": "b9cde9337409",
+    "fn": "dist/index.js::unescapeQuotedPairs",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     [
+      {
+       "$s": [
+        55296
+       ]
+      },
+      "\"\""
+     ],
+     {
+      "$b": "10"
+     },
+     187.0621993392706
+    ],
+    "want": "throw err(TypeError:str.charCodeAt is not a function)",
+    "got": "s\"\\ud800,\\u0022\\u0022\""
+   },
+   {
+    "mid": "7ec7776f7a",
+    "sig": "bc65b954",
+    "id": "1e9ed7f43d92",
+    "fn": "dist/index.js::unescapeQuotedPairs",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "\"\"",
+     {
+      "$b": "10"
+     },
+     360
+    ],
+    "want": "throw err(TypeError:Cannot convert a BigInt value to a number)",
+    "got": "s\"\\u0022\\u0022\""
+   }
+  ],
+  "candidate": "ok"
+ },
+ "range-parser/dist/index.js::format": {
+  "lib": "range-parser",
+  "fn": "dist/index.js::format",
+  "crate": "lib_range_parser",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 453,
+  "lock": true,
+  "n": 447,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "a01b7aaa59",
+    "sig": "08eabdf6",
+    "id": "4654d92ad3fb",
+    "fn": "dist/index.js::format",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(TypeError:Invalid range type)",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'type'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "range-parser/dist/index.js::parse": {
+  "lib": "range-parser",
+  "fn": "dist/index.js::parse",
+  "crate": "lib_range_parser",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 864,
+  "lock": true,
+  "n": 852,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:proto": 4,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "range-parser/dist/index.js::parsePos": {
+  "lib": "range-parser",
+  "fn": "dist/index.js::parsePos",
+  "crate": "lib_range_parser",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 957,
+  "lock": true,
+  "n": 945,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:proto": 4,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2
+  },
+  "mismatches": [
+   {
+    "mid": "8c87359cc1",
+    "sig": "54e3283e",
+    "id": "a5d6209ada42",
+    "fn": "dist/index.js::parsePos",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "'[",
+     {
+      "$b": "10"
+     },
+     357
+    ],
+    "want": "throw err(TypeError:Cannot convert a BigInt value to a number)",
+    "got": "n0"
+   },
+   {
+    "mid": "abb20a54a3",
+    "sig": "54e3283e",
+    "id": "7fcbb5cd2146",
+    "fn": "dist/index.js::parsePos",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "&Invalid size: ",
+     {
+      "$b": "10"
+     },
+     360
+    ],
+    "want": "throw err(TypeError:Cannot convert a BigInt value to a number)",
+    "got": "n0"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "range-parser/dist/index.js::combineRanges": {
+  "lib": "range-parser",
+  "fn": "dist/index.js::combineRanges",
+  "crate": "lib_range_parser",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 545,
+  "lock": true,
+  "n": 539,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "parse-link-header/index.js::hasRel": {
+  "lib": "parse-link-header",
+  "fn": "index.js::hasRel",
+  "crate": "lib_parse_link_header",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 495,
+  "lock": true,
+  "n": 489,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "parse-link-header/index.js::intoRels": {
+  "lib": "parse-link-header",
+  "fn": "index.js::intoRels",
+  "crate": "lib_parse_link_header",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 778,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "parse-link-header/index.js::createObjects": {
+  "lib": "parse-link-header",
+  "fn": "index.js::createObjects",
+  "crate": "lib_parse_link_header",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 832,
+  "lock": true,
+  "n": 820,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:proto": 4,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "parse-link-header/index.js::parseLink": {
+  "lib": "parse-link-header",
+  "fn": "index.js::parseLink",
+  "crate": "lib_parse_link_header",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 488,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "parse-link-header/index.js::checkHeader": {
+  "lib": "parse-link-header",
+  "fn": "index.js::checkHeader",
+  "crate": "lib_parse_link_header",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 539,
+  "lock": true,
+  "n": 533,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "d643f846fe",
+    "sig": "deeb7d4d",
+    "id": "0553cac90998",
+    "fn": "index.js::checkHeader",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "T",
+    "got": "F"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "parse-link-header/index.js::module.exports": {
+  "lib": "parse-link-header",
+  "fn": "index.js::module.exports",
+  "crate": "lib_parse_link_header",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 458,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "querystringify/index.js::decode": {
+  "lib": "querystringify",
+  "fn": "index.js::decode",
+  "crate": "lib_querystringify",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 442,
+  "lock": true,
+  "n": 442,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "querystringify/index.js::encode": {
+  "lib": "querystringify",
+  "fn": "index.js::encode",
+  "crate": "lib_querystringify",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 502,
+  "lock": true,
+  "n": 496,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "3eb17890e7",
+    "sig": "d1c4fc42",
+    "id": "61f9056d71bb",
+    "fn": "index.js::encode",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "s\"10\"",
+    "got": "s\"undefined\""
+   },
+   {
+    "mid": "7b9140024c",
+    "sig": "d1c4fc42",
+    "id": "bd0f794946be",
+    "fn": "index.js::encode",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     }
+    ],
+    "want": "s\"()%20%3D%3E%201\"",
+    "got": "s\"function%20()%20%7B%20%5Bnative%20code%5D%20%7D\""
+   }
+  ],
+  "candidate": "ok"
+ },
+ "querystringify/index.js::querystring": {
+  "lib": "querystringify",
+  "fn": "index.js::querystring",
+  "crate": "lib_querystringify",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 482,
+  "lock": true,
+  "n": 476,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "2d585a0c20",
+    "sig": "3a8490fd",
+    "id": "8bb10e167ac7",
+    "fn": "index.js::querystring",
+    "path": "out|after",
+    "kind": "out",
+    "src": "aimed",
+    "in": [
+     "constructor"
+    ],
+    "want": "{}",
+    "got": "{\"constructor\":s\"\"}"
+   },
+   {
+    "mid": "37f193a241",
+    "sig": "3a8490fd",
+    "id": "b5af99f586a8",
+    "fn": "index.js::querystring",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "__proto__"
+    ],
+    "want": "{}",
+    "got": "{\"__proto__\":s\"\"}"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "querystringify/index.js::querystringify": {
+  "lib": "querystringify",
+  "fn": "index.js::querystringify",
+  "crate": "lib_querystringify",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 909,
+  "lock": true,
+  "n": 885,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "6419c2e0eb",
+    "sig": "a7606cdd",
+    "id": "348cb854ac7b",
+    "fn": "index.js::querystringify",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$a": [
+       {
+        "$u": 1
+       },
+       1
+      ],
+      "$h": [
+       0
+      ]
+     },
+     "?"
+    ],
+    "want": "s\"?1=1\"",
+    "got": "s\"?0=&1=1\""
+   },
+   {
+    "mid": "75bceda2c0",
+    "sig": "a7606cdd",
+    "id": "bce945873eef",
+    "fn": "index.js::querystringify",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$a": [
+       {
+        "$u": 1
+       },
+       1
+      ],
+      "$h": [
+       0
+      ]
+     },
+     [
+      216
+     ]
+    ],
+    "want": "s\"?1=1\"",
+    "got": "s\"?0=&1=1\""
+   }
+  ],
+  "candidate": "ok"
+ },
+ "tinyduration/dist/index.js::r": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::r",
+  "crate": "lib_tinyduration",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 928,
+  "lock": true,
+  "n": 904,
+  "bad": 8,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "4fedb47d91",
+    "sig": "5daeb616",
+    "id": "ec3acf9247e8",
+    "fn": "dist/index.js::r",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": "s\"((?<10>-?\\u005cd*[\\u005c.,]?\\u005cd+)undefined)?\"",
+    "got": "s\"((?<undefined>-?\\u005cd*[\\u005c.,]?\\u005cd+)undefined)?\""
+   },
+   {
+    "mid": "854adc72e2",
+    "sig": "5daeb616",
+    "id": "b099a5997a45",
+    "fn": "dist/index.js::r",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": "s\"((?<() => 1>-?\\u005cd*[\\u005c.,]?\\u005cd+)undefined)?\"",
+    "got": "s\"((?<function () { [native code] }>-?\\u005cd*[\\u005c.,]?\\u005cd+)undefined)?\""
+   },
+   {
+    "mid": "b5fa8821d5",
+    "sig": "5daeb616",
+    "id": "fcce5edbe6d0",
+    "fn": "dist/index.js::r",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     180
+    ],
+    "want": "s\"((?<10>-?\\u005cd*[\\u005c.,]?\\u005cd+)180)?\"",
+    "got": "s\"((?<undefined>-?\\u005cd*[\\u005c.,]?\\u005cd+)180)?\""
+   },
+   {
+    "mid": "0e574811a1",
+    "sig": "5daeb616",
+    "id": "3665bec36e34",
+    "fn": "dist/index.js::r",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     180
+    ],
+    "want": "s\"((?<() => 1>-?\\u005cd*[\\u005c.,]?\\u005cd+)180)?\"",
+    "got": "s\"((?<function () { [native code] }>-?\\u005cd*[\\u005c.,]?\\u005cd+)180)?\""
+   }
+  ],
+  "candidate": "ok"
+ },
+ "tinyduration/dist/index.js::parseNum": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::parseNum",
+  "crate": "lib_tinyduration",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 455,
+  "lock": true,
+  "n": 455,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "tinyduration/dist/index.js::parse": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::parse",
+  "crate": "lib_tinyduration",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 576,
+  "lock": true,
+  "n": 558,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 3,
+   "unrepresentable:$set": 3,
+   "unrepresentable:proto": 6,
+   "unrepresentable:$sym": 3,
+   "unrepresentable:$t": 3
+  },
+  "mismatches": [
+   {
+    "mid": "9e58f1cc82",
+    "sig": "ebb6a9ff",
+    "id": "814fa62dd330",
+    "fn": "dist/index.js::parse",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "P1Y2.5M3.5D",
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(Error:Multiple fractions specified)",
+    "got": "{\"years\":n1,\"months\":n2.5,\"days\":n3.5}"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "tinyduration/dist/index.js::s": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::s",
+  "crate": "lib_tinyduration",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 859,
+  "lock": true,
+  "n": 835,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "c908753952",
+    "sig": "ed3ab549",
+    "id": "95908fa0117f",
+    "fn": "dist/index.js::s",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     0
+    ],
+    "want": "s\"100\"",
+    "got": "U"
+   },
+   {
+    "mid": "045e8cd276",
+    "sig": "ed3ab549",
+    "id": "7d7982242c24",
+    "fn": "dist/index.js::s",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     0
+    ],
+    "want": "s\"() => 10\"",
+    "got": "throw err(TypeError:function.toFixed is not a function)"
+   },
+   {
+    "mid": "345084970a",
+    "sig": "ed3ab549",
+    "id": "58ab7d339aa3",
+    "fn": "dist/index.js::s",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     true
+    ],
+    "want": "s\"10true\"",
+    "got": "U"
+   },
+   {
+    "mid": "27f188b3d9",
+    "sig": "ed3ab549",
+    "id": "f6e807a7db7f",
+    "fn": "dist/index.js::s",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     true
+    ],
+    "want": "s\"() => 1true\"",
+    "got": "throw err(TypeError:function.toFixed is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "tinyduration/dist/index.js::serialize": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::serialize",
+  "crate": "lib_tinyduration",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 550,
+  "lock": true,
+  "n": 544,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "5f67d331a9",
+    "sig": "94deaae4",
+    "id": "73cf98a91b81",
+    "fn": "dist/index.js::serialize",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "s\"PT0S\"",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'years'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_main": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_main",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1453,
+  "lock": true,
+  "n": 1393,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 10,
+   "unrepresentable:$set": 10,
+   "unrepresentable:proto": 20,
+   "unrepresentable:$sym": 10,
+   "unrepresentable:$t": 10
+  },
+  "mismatches": [
+   {
+    "mid": "8770312bc6",
+    "sig": "bd0cb746",
+    "id": "bea9d0b1e79d",
+    "fn": "diff.js::diff_main",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "r",
+     "[\\",
+     {
+      "$b": "10"
+     },
+     {
+      "$u": 1
+     },
+     {
+      "$o": [
+       [
+        "a",
+        "zA["
+       ],
+       [
+        "b",
+        -438
+       ]
+      ]
+     }
+    ],
+    "want": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))",
+    "got": "[[n-1,s\"r\"],[n1,s\"[\\u005c\"]]"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_compute_": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_compute_",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 918,
+  "lock": true,
+  "n": 894,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "c09ad893b4",
+    "sig": "b34dc1c1",
+    "id": "b21ff60feb5d",
+    "fn": "diff.js::diff_compute_",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     [
+      187.0621993392706,
+      4,
+      -778,
+      17
+     ]
+    ],
+    "want": "throw err(TypeError:longtext.substring is not a function)",
+    "got": "[[n1,[n187.0621993392706,n4,n-778,n17]]]"
+   },
+   {
+    "mid": "94abf4b051",
+    "sig": "b34dc1c1",
+    "id": "9ee85588aad7",
+    "fn": "diff.js::diff_compute_",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     [
+      "\\",
+      {
+       "$o": [
+        [
+         "id",
+         -655
+        ],
+        [
+         "a",
+         false
+        ]
+       ]
+      }
+     ]
+    ],
+    "want": "throw err(RangeError:Invalid array length)",
+    "got": "[[n1,[s\"\\u005c\",{\"id\":n-655,\"a\":F}]]]"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_bisect_": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_bisect_",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 916,
+  "lock": true,
+  "n": 892,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "602def0735",
+    "sig": "2afdddab",
+    "id": "12195b7afde9",
+    "fn": "diff.js::diff_bisect_",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     [
+      187.0621993392706,
+      4,
+      -778,
+      17
+     ]
+    ],
+    "want": "throw err(RangeError:Invalid array length)",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   },
+   {
+    "mid": "f3f89c0281",
+    "sig": "2afdddab",
+    "id": "a2c339e368ec",
+    "fn": "diff.js::diff_bisect_",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     [
+      "\\",
+      {
+       "$o": [
+        [
+         "id",
+         -655
+        ],
+        [
+         "a",
+         false
+        ]
+       ]
+      }
+     ]
+    ],
+    "want": "throw err(RangeError:Invalid array length)",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   },
+   {
+    "mid": "017fc1eb50",
+    "sig": "2afdddab",
+    "id": "88b901bad432",
+    "fn": "diff.js::diff_bisect_",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     [
+      {
+       "$s": [
+        55296
+       ]
+      },
+      "["
+     ],
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(RangeError:Invalid array length)",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_bisectSplit_": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_bisectSplit_",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1194,
+  "lock": true,
+  "n": 1170,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "bb3a041a5c",
+    "sig": "74ed03ae",
+    "id": "db613f70f67b",
+    "fn": "diff.js::diff_bisectSplit_",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "a",
+     "[",
+     {
+      "$b": "10"
+     },
+     [
+      5,
+      17,
+      {
+       "$n": "-0"
+      }
+     ]
+    ],
+    "want": "throw err(TypeError:Cannot convert a BigInt value to a number)",
+    "got": "[[n-1,s\"a\"],[n-1,s\"a\"],[n1,s\"[\"]]"
+   },
+   {
+    "mid": "de760c5d58",
+    "sig": "74ed03ae",
+    "id": "b8638bc5d7bd",
+    "fn": "diff.js::diff_bisectSplit_",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "e*f(\"c,",
+     "",
+     {
+      "$b": "10"
+     },
+     false
+    ],
+    "want": "throw err(TypeError:Cannot convert a BigInt value to a number)",
+    "got": "[[n-1,s\"e*f(\\u0022c,\"],[n-1,s\"e*f(\\u0022c,\"]]"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_commonPrefix": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_commonPrefix",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 919,
+  "lock": true,
+  "n": 895,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "589e656b9d",
+    "sig": "4dcaca16",
+    "id": "9bfe67c8d1b3",
+    "fn": "diff.js::diff_commonPrefix",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     [
+      187.0621993392706,
+      4,
+      -778,
+      17
+     ]
+    ],
+    "want": "throw err(TypeError:text1.charAt is not a function)",
+    "got": "n0"
+   },
+   {
+    "mid": "b407c154f5",
+    "sig": "4dcaca16",
+    "id": "031569334b5e",
+    "fn": "diff.js::diff_commonPrefix",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     [
+      "\\",
+      {
+       "$o": [
+        [
+         "id",
+         -655
+        ],
+        [
+         "a",
+         false
+        ]
+       ]
+      }
+     ]
+    ],
+    "want": "throw err(TypeError:text1.charAt is not a function)",
+    "got": "n0"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_commonOverlap_": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_commonOverlap_",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 915,
+  "lock": true,
+  "n": 891,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_commonSuffix": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_commonSuffix",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 919,
+  "lock": true,
+  "n": 895,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "3fcdd9455a",
+    "sig": "99accf9d",
+    "id": "e984126d926e",
+    "fn": "diff.js::diff_commonSuffix",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     [
+      187.0621993392706,
+      4,
+      -778,
+      17
+     ]
+    ],
+    "want": "throw err(TypeError:text1.slice is not a function)",
+    "got": "n0"
+   },
+   {
+    "mid": "5b45a10b04",
+    "sig": "99accf9d",
+    "id": "ef61f5b64269",
+    "fn": "diff.js::diff_commonSuffix",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     [
+      "\\",
+      {
+       "$o": [
+        [
+         "id",
+         -655
+        ],
+        [
+         "a",
+         false
+        ]
+       ]
+      }
+     ]
+    ],
+    "want": "throw err(TypeError:text1.slice is not a function)",
+    "got": "n0"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_halfMatch_": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_halfMatch_",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 919,
+  "lock": true,
+  "n": 895,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "cd3ac80a20",
+    "sig": "75212356",
+    "id": "6bf4e292e897",
+    "fn": "diff.js::diff_halfMatch_",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     [
+      "\\",
+      {
+       "$o": [
+        [
+         "id",
+         -655
+        ],
+        [
+         "a",
+         false
+        ]
+       ]
+      }
+     ]
+    ],
+    "want": "N",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_cleanupSemantic": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_cleanupSemantic",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 552,
+  "lock": true,
+  "n": 546,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "11f2bbc1b5",
+    "sig": "c063667c",
+    "id": "2c6a2b0929ef",
+    "fn": "diff.js::diff_cleanupSemantic",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_cleanupSemanticLossless": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_cleanupSemanticLossless",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 557,
+  "lock": true,
+  "n": 551,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "d796b296f9",
+    "sig": "9513e35d",
+    "id": "e35d573d7927",
+    "fn": "diff.js::diff_cleanupSemanticLossless",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_cleanupMerge": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_cleanupMerge",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 927,
+  "lock": true,
+  "n": 903,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::is_surrogate_pair_start": {
+  "lib": "fast-diff",
+  "fn": "diff.js::is_surrogate_pair_start",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 417,
+  "lock": true,
+  "n": 417,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::is_surrogate_pair_end": {
+  "lib": "fast-diff",
+  "fn": "diff.js::is_surrogate_pair_end",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 416,
+  "lock": true,
+  "n": 416,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::starts_with_pair_end": {
+  "lib": "fast-diff",
+  "fn": "diff.js::starts_with_pair_end",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 452,
+  "lock": true,
+  "n": 452,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::ends_with_pair_start": {
+  "lib": "fast-diff",
+  "fn": "diff.js::ends_with_pair_start",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 546,
+  "lock": true,
+  "n": 540,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::remove_empty_tuples": {
+  "lib": "fast-diff",
+  "fn": "diff.js::remove_empty_tuples",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 559,
+  "lock": true,
+  "n": 553,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "e94f76539a",
+    "sig": "2734a0f9",
+    "id": "bf3573bae433",
+    "fn": "diff.js::remove_empty_tuples",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "[]",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::make_edit_splice": {
+  "lib": "fast-diff",
+  "fn": "diff.js::make_edit_splice",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1347,
+  "lock": true,
+  "n": 1299,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 8,
+   "unrepresentable:$set": 8,
+   "unrepresentable:proto": 16,
+   "unrepresentable:$sym": 8,
+   "unrepresentable:$t": 8
+  },
+  "mismatches": [
+   {
+    "mid": "3828b08daf",
+    "sig": "8423fee5",
+    "id": "c6b69836653f",
+    "fn": "diff.js::make_edit_splice",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$s": [
+       56832,
+       121
+      ]
+     },
+     {
+      "$b": "10"
+     },
+     "ab",
+     ""
+    ],
+    "want": "[[n0,s\"\\ude00y\"],[n1,s\"ab\"]]",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   },
+   {
+    "mid": "fd37bdb308",
+    "sig": "8423fee5",
+    "id": "8b9f2b4d2c15",
+    "fn": "diff.js::make_edit_splice",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$s": [
+       56832,
+       121
+      ]
+     },
+     {
+      "$s": [
+       55357
+      ]
+     },
+     {
+      "$b": "10"
+     },
+     ""
+    ],
+    "want": "[[n0,s\"\\ude00y\"],[n-1,s\"\\ud83d\"]]",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::find_cursor_edit_diff": {
+  "lib": "fast-diff",
+  "fn": "diff.js::find_cursor_edit_diff",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1019,
+  "lock": true,
+  "n": 983,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:proto": 12,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff",
+  "crate": "lib_fast_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1333,
+  "lock": true,
+  "n": 1285,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 8,
+   "unrepresentable:$set": 8,
+   "unrepresentable:proto": 16,
+   "unrepresentable:$sym": 8,
+   "unrepresentable:$t": 8
+  },
+  "mismatches": [
+   {
+    "mid": "a4f95140dc",
+    "sig": "add0c420",
+    "id": "b1f4ecc439ba",
+    "fn": "diff.js::diff",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$u": 1
+     },
+     {
+      "$o": []
+     },
+     [
+      187.0621993392706,
+      4,
+      -778,
+      17
+     ]
+    ],
+    "want": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))",
+    "got": "[]"
+   },
+   {
+    "mid": "1ec9e9f783",
+    "sig": "add0c420",
+    "id": "17809ec47a09",
+    "fn": "diff.js::diff",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$u": 1
+     },
+     {
+      "$b": "10"
+     },
+     0,
+     "/m-Z"
+    ],
+    "want": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))",
+    "got": "[]"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "minimist/index.js::hasKey": {
+  "lib": "minimist",
+  "fn": "index.js::hasKey",
+  "crate": "lib_minimist",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 895,
+  "lock": true,
+  "n": 871,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "787f9088f0",
+    "sig": "8cabc6c0",
+    "id": "7562338aca83",
+    "fn": "index.js::hasKey",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     true,
+     {
+      "$a": [
+       {
+        "$u": 1
+       },
+       1
+      ],
+      "$h": [
+       0
+      ]
+     }
+    ],
+    "want": "throw err(TypeError:Cannot use 'in' operator to search for '1' in true)",
+    "got": "F"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "minimist/index.js::isNumber": {
+  "lib": "minimist",
+  "fn": "index.js::isNumber",
+  "crate": "lib_minimist",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 454,
+  "lock": true,
+  "n": 454,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "minimist/index.js::isConstructorOrProto": {
+  "lib": "minimist",
+  "fn": "index.js::isConstructorOrProto",
+  "crate": "lib_minimist",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 858,
+  "lock": true,
+  "n": 846,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:proto": 4,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "minimist/index.js::module.exports": {
+  "lib": "minimist",
+  "fn": "index.js::module.exports",
+  "crate": "lib_minimist",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 975,
+  "lock": true,
+  "n": 951,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "62bb8cbd0c",
+    "sig": "18b2e5cf",
+    "id": "a72c728eaefd",
+    "fn": "index.js::module.exports",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "harvest",
+    "in": [
+     [
+      "--_.concat.constructor.prototype.y",
+      "123"
+     ]
+    ],
+    "want": "{\"_\":[]}",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'prototype'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "strip-json-comments/index.js::stripWithoutWhitespace": {
+  "lib": "strip-json-comments",
+  "fn": "index.js::stripWithoutWhitespace",
+  "crate": "lib_strip_json_comments",
+  "claimed_pass": true,
+  "claimed_n": 1,
+  "recorded": 88,
+  "lock": true,
+  "n": 82,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "strip-json-comments/index.js::stripWithWhitespace": {
+  "lib": "strip-json-comments",
+  "fn": "index.js::stripWithWhitespace",
+  "crate": "lib_strip_json_comments",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1107,
+  "lock": true,
+  "n": 1071,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:proto": 12,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6
+  },
+  "mismatches": [
+   {
+    "mid": "9947512c2f",
+    "sig": "d3d10f0b",
+    "id": "2dd2174abc91",
+    "fn": "index.js::stripWithWhitespace",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "multiComment ",
+     {
+      "$b": "10"
+     },
+     -99
+    ],
+    "want": "throw err(TypeError:Cannot convert a BigInt value to a number)",
+    "got": "s\"\""
+   },
+   {
+    "mid": "0cd32be192",
+    "sig": "d3d10f0b",
+    "id": "d58ea393422a",
+    "fn": "index.js::stripWithWhitespace",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "multiComment ",
+     [
+      4294967296,
+      8,
+      35,
+      33
+     ],
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(TypeError:Cannot convert a BigInt value to a number)",
+    "got": "s\"             \""
+   }
+  ],
+  "candidate": "ok"
+ },
+ "strip-json-comments/index.js::isEscaped": {
+  "lib": "strip-json-comments",
+  "fn": "index.js::isEscaped",
+  "crate": "lib_strip_json_comments",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 807,
+  "lock": true,
+  "n": 795,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:proto": 4,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2
+  },
+  "mismatches": [
+   {
+    "mid": "ac949ce13a",
+    "sig": "5039aeb2",
+    "id": "443042103974",
+    "fn": "index.js::isEscaped",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     2
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading '1'))"
+   },
+   {
+    "mid": "7201e624e4",
+    "sig": "5039aeb2",
+    "id": "464bd0a0d55f",
+    "fn": "index.js::isEscaped",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     1
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading '0'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "strip-json-comments/index.js::stripJsonComments": {
+  "lib": "strip-json-comments",
+  "fn": "index.js::stripJsonComments",
+  "crate": "lib_strip_json_comments",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 778,
+  "lock": true,
+  "n": 754,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "1bca83e59a",
+    "sig": "b8ef7192",
+    "id": "ea47bf6877de",
+    "fn": "index.js::stripJsonComments",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     0
+    ],
+    "want": "throw err(TypeError:Expected argument `jsonString` to be a `string`, got `bigint`)",
+    "got": "throw err(TypeError:Expected argument `jsonString` to be a `string`, got `undefined`)"
+   },
+   {
+    "mid": "b0ef8d6d46",
+    "sig": "b8ef7192",
+    "id": "c74103532912",
+    "fn": "index.js::stripJsonComments",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$o": []
+     }
+    ],
+    "want": "throw err(TypeError:Expected argument `jsonString` to be a `string`, got `bigint`)",
+    "got": "throw err(TypeError:Expected argument `jsonString` to be a `string`, got `undefined`)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "shell-quote/parse.js::matchAll": {
+  "lib": "shell-quote",
+  "fn": "parse.js::matchAll",
+  "crate": "lib_shell_quote",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 801,
+  "lock": true,
+  "n": 777,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "shell-quote/parse.js::getVar": {
+  "lib": "shell-quote",
+  "fn": "parse.js::getVar",
+  "crate": "lib_shell_quote",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1036,
+  "lock": true,
+  "n": 1010,
+  "bad": 91,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4,
+   "wildcard": 2
+  },
+  "mismatches": [
+   {
+    "mid": "cbe3579d56",
+    "sig": "eaf9b96b",
+    "id": "7eba7a6eea2c",
+    "fn": "parse.js::getVar",
+    "path": "out|after",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$f": ""
+     },
+     [
+      -99,
+      90,
+      {
+       "$n": "-Infinity"
+      },
+      -93.82745979353786,
+      -99
+     ],
+     "}"
+    ],
+    "want": "s\"-99,90,-Infinity,-93.82745979353786,-990\"",
+    "got": "s\"-99,90,-Infinity,-93.82745979353786,-99}\""
+   },
+   {
+    "mid": "84971d5ea1",
+    "sig": "eaf9b96b",
+    "id": "950c22e5eec9",
+    "fn": "parse.js::getVar",
+    "path": "out|after",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$f": ""
+     },
+     "; e:&ib|s&((:",
+     "t\\i|;"
+    ],
+    "want": "s\"; e:&ib|s&((:0\"",
+    "got": "s\"; e:&ib|s&((:t\\u005ci|;\""
+   },
+   {
+    "mid": "2c0429eb39",
+    "sig": "eaf9b96b",
+    "id": "bd54827ab871",
+    "fn": "parse.js::getVar",
+    "path": "out|after",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$f": ""
+     },
+     {
+      "$u": 1
+     },
+     "c"
+    ],
+    "want": "nNaN",
+    "got": "s\"undefinedc\""
+   },
+   {
+    "mid": "3cc6b43f81",
+    "sig": "eaf9b96b",
+    "id": "62d9b471d8de",
+    "fn": "parse.js::getVar",
+    "path": "out|after",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$f": ""
+     },
+     {
+      "$u": 1
+     },
+     "(\\"
+    ],
+    "want": "nNaN",
+    "got": "s\"undefined(\\u005c\""
+   }
+  ],
+  "candidate": "ok"
+ },
+ "shell-quote/parse.js::expandAnsiCEscape": {
+  "lib": "shell-quote",
+  "fn": "parse.js::expandAnsiCEscape",
+  "crate": "lib_shell_quote",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 912,
+  "lock": true,
+  "n": 888,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "shell-quote/parse.js::expandAnsiC": {
+  "lib": "shell-quote",
+  "fn": "parse.js::expandAnsiC",
+  "crate": "lib_shell_quote",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 490,
+  "lock": true,
+  "n": 490,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "shell-quote/parse.js::closesAnsiC": {
+  "lib": "shell-quote",
+  "fn": "parse.js::closesAnsiC",
+  "crate": "lib_shell_quote",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 751,
+  "lock": true,
+  "n": 733,
+  "bad": 16,
+  "skipped": {
+   "unrepresentable:$m": 3,
+   "unrepresentable:$set": 3,
+   "unrepresentable:proto": 6,
+   "unrepresentable:$sym": 3,
+   "unrepresentable:$t": 3
+  },
+  "mismatches": [
+   {
+    "mid": "0c543d9468",
+    "sig": "51061d77",
+    "id": "97df72b95184",
+    "fn": "parse.js::closesAnsiC",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "$'a\\",
+     -7
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of null (reading '1'))"
+   },
+   {
+    "mid": "1fd566512f",
+    "sig": "51061d77",
+    "id": "3449aeaf5cb4",
+    "fn": "parse.js::closesAnsiC",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "$'a\\",
+     -1
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of null (reading '1'))"
+   },
+   {
+    "mid": "09e1e030b1",
+    "sig": "51061d77",
+    "id": "af6068118f8a",
+    "fn": "parse.js::closesAnsiC",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "$'a\\",
+     -2147483649
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of null (reading '1'))"
+   },
+   {
+    "mid": "d64134ff9d",
+    "sig": "51061d77",
+    "id": "fad1a486103b",
+    "fn": "parse.js::closesAnsiC",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "$'a\\",
+     -9007199254740992
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of null (reading '1'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "shell-quote/parse.js::parseInternal": {
+  "lib": "shell-quote",
+  "fn": "parse.js::parseInternal",
+  "crate": "lib_shell_quote",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1020,
+  "lock": true,
+  "n": 984,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:proto": 12,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6
+  },
+  "mismatches": [
+   {
+    "mid": "2de5e94577",
+    "sig": "011363bb",
+    "id": "9c0410f8150b",
+    "fn": "parse.js::parseInternal",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$u": 1
+     },
+     {
+      "$o": [
+       [
+        "escape",
+        false
+       ],
+       [
+        "splitUnquoted",
+        true
+       ]
+      ]
+     }
+    ],
+    "want": "[s\"10\"]",
+    "got": "[s\"undefined\"]"
+   },
+   {
+    "mid": "7539876a01",
+    "sig": "011363bb",
+    "id": "cb317eb4e39f",
+    "fn": "parse.js::parseInternal",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     {
+      "$u": 1
+     },
+     {
+      "$o": [
+       [
+        "escape",
+        false
+       ],
+       [
+        "splitUnquoted",
+        true
+       ]
+      ]
+     }
+    ],
+    "want": "[{\"op\":s\"(\"},{\"op\":s\")\"},s\"=\",{\"op\":s\">\"},s\"1\"]",
+    "got": "[s\"function\",{\"op\":s\"(\"},{\"op\":s\")\"},s\"{\",s\"[native\",s\"code]\",s\"}\"]"
+   },
+   {
+    "mid": "1f42c7caa0",
+    "sig": "011363bb",
+    "id": "6105362ac581",
+    "fn": "parse.js::parseInternal",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     [
+      "bs",
+      "undefined",
+      "w?"
+     ],
+     false
+    ],
+    "want": "[s\"10\"]",
+    "got": "[s\"undefined\"]"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "shell-quote/parse.js::module.exports": {
+  "lib": "shell-quote",
+  "fn": "parse.js::module.exports",
+  "crate": "lib_shell_quote",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 948,
+  "lock": true,
+  "n": 924,
+  "bad": 526,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "2d69123111",
+    "sig": "0b6a507d",
+    "id": "b4ebf7d9c2a8",
+    "fn": "parse.js::module.exports",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     "(?:(')|\\\\?$)\\&(?:\\&|>>?)",
+     {
+      "$f": ""
+     },
+     [
+      187.0621993392706,
+      32,
+      -778,
+      17
+     ]
+    ],
+    "want": "[{\"op\":s\"(\"},{\"op\":s\"glob\",\"pattern\":s\"?:\"},{\"op\":s\"(\"},{\"op\":s\")\"},{\"op\":s\"|\"},{\"op\":s\"glob\",\"pattern\":s\"\\u005c?\"},{\"op\":s\")\"},s\"&\",{\"op\":s\"(\"},{\"op\":s\"glob\",\"pattern\":s\"?:&\"},{\"op\":s\"|\"},{\"op\":s\">>\"",
+    "got": "throw err(TypeError:RegExp is not a function)"
+   },
+   {
+    "mid": "7424170c75",
+    "sig": "0b6a507d",
+    "id": "4302fc21c45b",
+    "fn": "parse.js::module.exports",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": []
+     },
+     {
+      "$f": ""
+     },
+     null
+    ],
+    "want": "[s\"[object\",s\"Object]\"]",
+    "got": "throw err(TypeError:RegExp is not a function)"
+   },
+   {
+    "mid": "89f1953c83",
+    "sig": "0b6a507d",
+    "id": "64b193a99c44",
+    "fn": "parse.js::module.exports",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     "d",
+     {
+      "$f": ""
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": "[s\"d\"]",
+    "got": "throw err(TypeError:RegExp is not a function)"
+   },
+   {
+    "mid": "93ca0fe668",
+    "sig": "0b6a507d",
+    "id": "73f5eb4950bd",
+    "fn": "parse.js::module.exports",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     "U[&;()|<>]",
+     {
+      "$f": ""
+     },
+     null
+    ],
+    "want": "[s\"U[\",{\"op\":s\"&\"},{\"op\":s\";\"},{\"op\":s\"(\"},{\"op\":s\")\"},{\"op\":s\"|\"},{\"op\":s\"<>\"},s\"]\"]",
+    "got": "throw err(TypeError:RegExp is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "shell-quote/quote.js::module.exports": {
+  "lib": "shell-quote",
+  "fn": "quote.js::module.exports",
+  "crate": "lib_shell_quote",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 601,
+  "lock": true,
+  "n": 595,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "057cc7a1b1",
+    "sig": "ffb3a818",
+    "id": "df5cb20756e8",
+    "fn": "quote.js::module.exports",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$a": [
+       {
+        "$u": 1
+       },
+       1
+      ],
+      "$h": [
+       0
+      ]
+     }
+    ],
+    "want": "s\" 1\"",
+    "got": "s\"undefined 1\""
+   }
+  ],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::forOwn": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::forOwn",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 653,
+  "lock": true,
+  "n": 647,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::extend": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::extend",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 956,
+  "lock": true,
+  "n": 932,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "3de2155f53",
+    "sig": "8cbe3130",
+    "id": "a745d12a40b0",
+    "fn": "jsesc.js::extend",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "-string",
+     {
+      "$f": ""
+     }
+    ],
+    "want": "throw err(TypeError:Cannot assign to read only property '0' of string '-string')",
+    "got": "s\"-string\""
+   },
+   {
+    "mid": "8a0af89ac6",
+    "sig": "8cbe3130",
+    "id": "49fdd178f116",
+    "fn": "jsesc.js::extend",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     [
+      {
+       "$u": 1
+      },
+      -192.24202187731862
+     ],
+     {
+      "$f": ""
+     }
+    ],
+    "want": "[n216,s\"s\",s\"6\"]",
+    "got": "[U,n-192.24202187731862]"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::forEach": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::forEach",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 695,
+  "lock": true,
+  "n": 683,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:proto": 4,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2
+  },
+  "mismatches": [
+   {
+    "mid": "f30f83b7f7",
+    "sig": "bc6c2556",
+    "id": "b532375a587d",
+    "fn": "jsesc.js::forEach",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     0
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   },
+   {
+    "mid": "c608d53918",
+    "sig": "bc6c2556",
+    "id": "f427b3cb7a1f",
+    "fn": "jsesc.js::forEach",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$f": ""
+     }
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::fourHexEscape": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::fourHexEscape",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 509,
+  "lock": true,
+  "n": 509,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::hexadecimal": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::hexadecimal",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 824,
+  "lock": true,
+  "n": 800,
+  "bad": 5,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "c0eed33eb8",
+    "sig": "99b386d5",
+    "id": "64a2da222e8d",
+    "fn": "jsesc.js::hexadecimal",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     0
+    ],
+    "want": "s\"A\"",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'toString'))"
+   },
+   {
+    "mid": "f8b3b75fce",
+    "sig": "99b386d5",
+    "id": "e56f79e4653c",
+    "fn": "jsesc.js::hexadecimal",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     0
+    ],
+    "want": "s\"() => 1\"",
+    "got": "s\"FUNCTION () { [NATIVE CODE] }\""
+   },
+   {
+    "mid": "62314e11d3",
+    "sig": "99b386d5",
+    "id": "588b18b415a5",
+    "fn": "jsesc.js::hexadecimal",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     true
+    ],
+    "want": "s\"a\"",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'toString'))"
+   },
+   {
+    "mid": "a1a8a4284e",
+    "sig": "99b386d5",
+    "id": "722f483b3416",
+    "fn": "jsesc.js::hexadecimal",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     true
+    ],
+    "want": "s\"() => 1\"",
+    "got": "s\"function () { [native code] }\""
+   }
+  ],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isBuffer": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isBuffer",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 537,
+  "lock": true,
+  "n": 531,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isObject": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isObject",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 538,
+  "lock": true,
+  "n": 532,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isString": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isString",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 541,
+  "lock": true,
+  "n": 541,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isNumber": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isNumber",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 457,
+  "lock": true,
+  "n": 457,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isBigInt": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isBigInt",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 564,
+  "lock": true,
+  "n": 558,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "391f69d439",
+    "sig": "b740a717",
+    "id": "eff74ea46c57",
+    "fn": "jsesc.js::isBigInt",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "T",
+    "got": "F"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isFunction": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isFunction",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 351,
+  "lock": true,
+  "n": 351,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isMap": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isMap",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 541,
+  "lock": true,
+  "n": 535,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isSet": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isSet",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 541,
+  "lock": true,
+  "n": 535,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::jsesc": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::jsesc",
+  "crate": "lib_jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 831,
+  "lock": true,
+  "n": 807,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "147e401287",
+    "sig": "11086824",
+    "id": "6fd5b9f04d90",
+    "fn": "jsesc.js::jsesc",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$o": [
+       [
+        "es6",
+        true
+       ],
+       [
+        "numbers",
+        "ecnaeo"
+       ],
+       [
+        "indentLevel",
+        {
+         "$u": 1
+        }
+       ]
+      ]
+     }
+    ],
+    "want": "s\"undefinedn\"",
+    "got": "s\"undefined\""
+   },
+   {
+    "mid": "8f9be3528f",
+    "sig": "11086824",
+    "id": "c474279c7802",
+    "fn": "jsesc.js::jsesc",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     {
+      "$o": [
+       [
+        "es6",
+        true
+       ],
+       [
+        "numbers",
+        "ecnaeo"
+       ],
+       [
+        "indentLevel",
+        {
+         "$u": 1
+        }
+       ]
+      ]
+     }
+    ],
+    "want": "s\"() => 1\"",
+    "got": "s\"function () { [native code] }\""
+   },
+   {
+    "mid": "2caf40e7e0",
+    "sig": "11086824",
+    "id": "6eb89bc8ebb9",
+    "fn": "jsesc.js::jsesc",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$o": [
+       [
+        "numbers",
+        false
+       ]
+      ]
+     }
+    ],
+    "want": "s\"undefinedn\"",
+    "got": "s\"undefined\""
+   },
+   {
+    "mid": "0fc5ecae17",
+    "sig": "11086824",
+    "id": "53f6d91e8eaa",
+    "fn": "jsesc.js::jsesc",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     {
+      "$o": [
+       [
+        "numbers",
+        false
+       ]
+      ]
+     }
+    ],
+    "want": "s\"() => 1\"",
+    "got": "s\"function () { [native code] }\""
+   }
+  ],
+  "candidate": "ok"
+ },
+ "color-diff/lib/diff.js::ciede2000": {
+  "lib": "color-diff",
+  "fn": "lib/diff.js::ciede2000",
+  "crate": "lib_color_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 872,
+  "lock": true,
+  "n": 836,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:proto": 12,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6
+  },
+  "mismatches": [
+   {
+    "mid": "6404cca62c",
+    "sig": "8ec1d23d",
+    "id": "fd2e0693cc97",
+    "fn": "lib/diff.js::ciede2000",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$o": [
+       [
+        "R",
+        123
+       ],
+       [
+        "G",
+        72
+       ],
+       [
+        "B",
+        11
+       ]
+      ]
+     },
+     {
+      "$o": [
+       [
+        "R",
+        220
+       ],
+       [
+        "G",
+        176
+       ],
+       [
+        "B",
+        180
+       ]
+      ]
+     },
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(TypeError:Cannot use 'in' operator to search for 'R' in 10)",
+    "got": "n43.586672558400636"
+   },
+   {
+    "mid": "bd7151c281",
+    "sig": "8ec1d23d",
+    "id": "40e8a2646617",
+    "fn": "lib/diff.js::ciede2000",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$o": [
+       [
+        "L",
+        75.81745558418334
+       ],
+       [
+        "a",
+        23.837235802784562
+       ],
+       [
+        "b",
+        75.23694932460785
+       ]
+      ]
+     },
+     {
+      "$o": [
+       [
+        "r",
+        87
+       ],
+       [
+        "g",
+        12
+       ],
+       [
+        "b",
+        248
+       ],
+       [
+        "a",
+        0.28637018287554383
+       ]
+      ]
+     },
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(TypeError:Cannot use 'in' operator to search for 'R' in 10)",
+    "got": "n49.56773661570153"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "color-diff/lib/diff.js::degrees": {
+  "lib": "color-diff",
+  "fn": "lib/diff.js::degrees",
+  "crate": "lib_color_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 454,
+  "lock": true,
+  "n": 454,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "color-diff/lib/diff.js::radians": {
+  "lib": "color-diff",
+  "fn": "lib/diff.js::radians",
+  "crate": "lib_color_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 454,
+  "lock": true,
+  "n": 454,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "color-diff/lib/diff.js::hpF": {
+  "lib": "color-diff",
+  "fn": "lib/diff.js::hpF",
+  "crate": "lib_color_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 779,
+  "lock": true,
+  "n": 779,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "color-diff/lib/diff.js::dhpF": {
+  "lib": "color-diff",
+  "fn": "lib/diff.js::dhpF",
+  "crate": "lib_color_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 915,
+  "lock": true,
+  "n": 915,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "color-diff/lib/diff.js::aHpF": {
+  "lib": "color-diff",
+  "fn": "lib/diff.js::aHpF",
+  "crate": "lib_color_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 915,
+  "lock": true,
+  "n": 915,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "color-diff/lib/convert.js::rgbaToLab": {
+  "lib": "color-diff",
+  "fn": "lib/convert.js::rgbaToLab",
+  "crate": "lib_color_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 763,
+  "lock": true,
+  "n": 739,
+  "bad": 3,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "41e827ea8e",
+    "sig": "e309bd10",
+    "id": "c65d669d2d9c",
+    "fn": "lib/convert.js::rgbaToLab",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$o": [
+       [
+        "G",
+        false
+       ]
+      ]
+     },
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(TypeError:Cannot use 'in' operator to search for 'R' in 10)",
+    "got": "{\"L\":nNaN,\"a\":nNaN,\"b\":nNaN}"
+   },
+   {
+    "mid": "c880c21666",
+    "sig": "e309bd10",
+    "id": "2bf0f34a2367",
+    "fn": "lib/convert.js::rgbaToLab",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$o": [
+       [
+        "id",
+        "R"
+       ]
+      ]
+     },
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(TypeError:Cannot use 'in' operator to search for 'R' in 10)",
+    "got": "{\"L\":nNaN,\"a\":nNaN,\"b\":nNaN}"
+   },
+   {
+    "mid": "f3c269e33b",
+    "sig": "e309bd10",
+    "id": "1bff0b1e8c2a",
+    "fn": "lib/convert.js::rgbaToLab",
+    "path": "out|after",
+    "kind": "out",
+    "src": "libcall",
+    "in": [
+     {
+      "$o": [
+       [
+        "R",
+        7
+       ],
+       [
+        "G",
+        41
+       ],
+       [
+        "B",
+        23
+       ]
+      ]
+     },
+     {
+      "$o": [
+       [
+        "r",
+        0
+       ],
+       [
+        "g",
+        0
+       ],
+       [
+        "b",
+        0
+       ]
+      ]
+     }
+    ],
+    "want": "{\"L\":n13.785337574855316,\"a\":n-17.55251203773017,\"b\":n8.344844965504977}",
+    "got": "{\"L\":n13.785337574855316,\"a\":n-17.552512037730185,\"b\":n8.344844965504977}"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "color-diff/lib/convert.js::rgbToXyz": {
+  "lib": "color-diff",
+  "fn": "lib/convert.js::rgbToXyz",
+  "crate": "lib_color_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 563,
+  "lock": true,
+  "n": 557,
+  "bad": 3,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "a9857cca91",
+    "sig": "d5fef16c",
+    "id": "39637376dafd",
+    "fn": "lib/convert.js::rgbToXyz",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "{\"X\":nNaN,\"Y\":nNaN,\"Z\":nNaN}",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'R'))"
+   },
+   {
+    "mid": "13461b06ff",
+    "sig": "d5fef16c",
+    "id": "51faa397ba26",
+    "fn": "lib/convert.js::rgbToXyz",
+    "path": "out|after",
+    "kind": "out",
+    "src": "libcall",
+    "in": [
+     {
+      "$o": [
+       [
+        "R",
+        7
+       ],
+       [
+        "G",
+        41
+       ],
+       [
+        "B",
+        23
+       ]
+      ]
+     }
+    ],
+    "want": "{\"X\":n1.0352149572285623,\"Y\":n1.6929089930772643,\"Z\":n1.0828136962824102}",
+    "got": "{\"X\":n1.035214957228562,\"Y\":n1.692908993077264,\"Z\":n1.08281369628241}"
+   },
+   {
+    "mid": "f059079dba",
+    "sig": "d5fef16c",
+    "id": "421036560dff",
+    "fn": "lib/convert.js::rgbToXyz",
+    "path": "out|after",
+    "kind": "out",
+    "src": "libcall",
+    "in": [
+     {
+      "$o": [
+       [
+        "R",
+        67
+       ],
+       [
+        "G",
+        59
+       ],
+       [
+        "B",
+        41
+       ]
+      ]
+     }
+    ],
+    "want": "{\"X\":n4.278942196395521,\"Y\":n4.481316439121497,\"Z\":n2.737277284150323}",
+    "got": "{\"X\":n4.278942196395521,\"Y\":n4.481316439121497,\"Z\":n2.7372772841503226}"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "color-diff/lib/convert.js::xyzToLab": {
+  "lib": "color-diff",
+  "fn": "lib/convert.js::xyzToLab",
+  "crate": "lib_color_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 562,
+  "lock": true,
+  "n": 556,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "ba24de0ea8",
+    "sig": "299a6e48",
+    "id": "e716509266a5",
+    "fn": "lib/convert.js::xyzToLab",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "{\"L\":nNaN,\"a\":nNaN,\"b\":nNaN}",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'Y'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "color-diff/lib/convert.js::normalize": {
+  "lib": "color-diff",
+  "fn": "lib/convert.js::normalize",
+  "crate": "lib_color_diff",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 572,
+  "lock": true,
+  "n": 566,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "markdown-table/index.js::defaultStringLength": {
+  "lib": "markdown-table",
+  "fn": "index.js::defaultStringLength",
+  "crate": "lib_markdown_table",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 513,
+  "lock": true,
+  "n": 507,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "dd53e00eed",
+    "sig": "3dce8afc",
+    "id": "3b7da6cd0e64",
+    "fn": "index.js::defaultStringLength",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "markdown-table/index.js::markdownTable": {
+  "lib": "markdown-table",
+  "fn": "index.js::markdownTable",
+  "crate": "lib_markdown_table",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 864,
+  "lock": true,
+  "n": 846,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 3,
+   "unrepresentable:$set": 3,
+   "unrepresentable:proto": 6,
+   "unrepresentable:$sym": 3,
+   "unrepresentable:$t": 3
+  },
+  "mismatches": [
+   {
+    "mid": "6cbc70dd26",
+    "sig": "91968351",
+    "id": "32c9b83512be",
+    "fn": "index.js::markdownTable",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     0
+    ],
+    "want": "s\"\"",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "markdown-table/index.js::serialize": {
+  "lib": "markdown-table",
+  "fn": "index.js::serialize",
+  "crate": "lib_markdown_table",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 507,
+  "lock": true,
+  "n": 501,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "17a1ef3b25",
+    "sig": "6bedf9b2",
+    "id": "fc649d06b80f",
+    "fn": "index.js::serialize",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "s\"10\"",
+    "got": "s\"\""
+   },
+   {
+    "mid": "4510f0b097",
+    "sig": "6bedf9b2",
+    "id": "e8fb75fa5e49",
+    "fn": "index.js::serialize",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     }
+    ],
+    "want": "s\"() => 1\"",
+    "got": "s\"function () { [native code] }\""
+   }
+  ],
+  "candidate": "ok"
+ },
+ "markdown-table/index.js::toAlignment": {
+  "lib": "markdown-table",
+  "fn": "index.js::toAlignment",
+  "crate": "lib_markdown_table",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 430,
+  "lock": true,
+  "n": 430,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::escapeReplacer": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::escapeReplacer",
+  "crate": "lib_jsonpointer",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 382,
+  "lock": true,
+  "n": 382,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::untilde": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::untilde",
+  "crate": "lib_jsonpointer",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 439,
+  "lock": true,
+  "n": 439,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::setter": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::setter",
+  "crate": "lib_jsonpointer",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1030,
+  "lock": true,
+  "n": 889,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$cyc": 103,
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:proto": 12,
+   "wildcard": 2,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6
+  },
+  "mismatches": [
+   {
+    "mid": "a5c6e7f5e4",
+    "sig": "d23cd181",
+    "id": "08f701ae424a",
+    "fn": "jsonpointer.js::setter",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$o": []
+     },
+     [
+      187.0621993392706,
+      2,
+      -778,
+      17
+     ]
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'undefined'))"
+   },
+   {
+    "mid": "88440791aa",
+    "sig": "d23cd181",
+    "id": "319fd62404fe",
+    "fn": "jsonpointer.js::setter",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     "g/",
+     {
+      "$b": "10"
+     },
+     [
+      187.0621993392706,
+      2,
+      -778,
+      17
+     ]
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::compilePointer": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::compilePointer",
+  "crate": "lib_jsonpointer",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 533,
+  "lock": true,
+  "n": 527,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::get": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::get",
+  "crate": "lib_jsonpointer",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 858,
+  "lock": true,
+  "n": 834,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::set": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::set",
+  "crate": "lib_jsonpointer",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 964,
+  "lock": true,
+  "n": 928,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:proto": 12,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsonpointer/jsonpointer.js::compile": {
+  "lib": "jsonpointer",
+  "fn": "jsonpointer.js::compile",
+  "crate": "lib_jsonpointer",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 482,
+  "lock": true,
+  "n": 476,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::encode": {
+  "lib": "ngeohash",
+  "fn": "main.js::encode",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 568,
+  "lock": true,
+  "n": 568,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::encode_int": {
+  "lib": "ngeohash",
+  "fn": "main.js::encode_int",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 635,
+  "lock": true,
+  "n": 635,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::decode_bbox": {
+  "lib": "ngeohash",
+  "fn": "main.js::decode_bbox",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 543,
+  "lock": true,
+  "n": 537,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "7790343b1b",
+    "sig": "0e85b620",
+    "id": "1f8123687983",
+    "fn": "main.js::decode_bbox",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "[n-90,n-180,n90,n180]",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::decode_bbox_int": {
+  "lib": "ngeohash",
+  "fn": "main.js::decode_bbox_int",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 782,
+  "lock": true,
+  "n": 770,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:proto": 4,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2
+  },
+  "mismatches": [
+   {
+    "mid": "fc30ae7964",
+    "sig": "eda624e3",
+    "id": "6c1d971ce946",
+    "fn": "main.js::decode_bbox_int",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": "throw err(TypeError:Cannot mix BigInt and other types, use explicit conversions)",
+    "got": "[n-90,n-180,n-89.99999731779099,n-179.99999463558197]"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::get_bit": {
+  "lib": "ngeohash",
+  "fn": "main.js::get_bit",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 776,
+  "lock": true,
+  "n": 776,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::decode": {
+  "lib": "ngeohash",
+  "fn": "main.js::decode",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 515,
+  "lock": true,
+  "n": 509,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "893e214da9",
+    "sig": "ae9f89b4",
+    "id": "4fddde424e77",
+    "fn": "main.js::decode",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "{\"latitude\":n0,\"longitude\":n0,\"error\":{\"latitude\":n90,\"longitude\":n180}}",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::decode_int": {
+  "lib": "ngeohash",
+  "fn": "main.js::decode_int",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 907,
+  "lock": true,
+  "n": 883,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "a2d53c46ee",
+    "sig": "374b67c2",
+    "id": "8451bd3a4d70",
+    "fn": "main.js::decode_int",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": "throw err(TypeError:Cannot mix BigInt and other types, use explicit conversions)",
+    "got": "{\"latitude\":n-89.99999865889549,\"longitude\":n-179.99999731779099,\"error\":{\"latitude\":n0.000001341104507446289,\"longitude\":n0.000002682209014892578}}"
+   },
+   {
+    "mid": "0164df0e0e",
+    "sig": "374b67c2",
+    "id": "1ed6947443b1",
+    "fn": "main.js::decode_int",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     180
+    ],
+    "want": "throw err(TypeError:Cannot mix BigInt and other types, use explicit conversions)",
+    "got": "{\"latitude\":n-90,\"longitude\":n-180,\"error\":{\"latitude\":n0,\"longitude\":n0}}"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::neighbor": {
+  "lib": "ngeohash",
+  "fn": "main.js::neighbor",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 866,
+  "lock": true,
+  "n": 842,
+  "bad": 5,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "11b8a91df2",
+    "sig": "08016f92",
+    "id": "8a39ddf6dab5",
+    "fn": "main.js::neighbor",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     ""
+    ],
+    "want": "s\"000000000\"",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   },
+   {
+    "mid": "1c8fa5ec69",
+    "sig": "08016f92",
+    "id": "05639bf20f06",
+    "fn": "main.js::neighbor",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$o": []
+     }
+    ],
+    "want": "s\"000000000\"",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   },
+   {
+    "mid": "3f72ca22db",
+    "sig": "08016f92",
+    "id": "fb6e073e98f3",
+    "fn": "main.js::neighbor",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     [
+      {
+       "$s": [
+        55296
+       ]
+      },
+      "."
+     ],
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "s\"00\"",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading '0'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::neighbor_int": {
+  "lib": "ngeohash",
+  "fn": "main.js::neighbor_int",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1055,
+  "lock": true,
+  "n": 1019,
+  "bad": 5,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:proto": 12,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6
+  },
+  "mismatches": [
+   {
+    "mid": "e97b1161b2",
+    "sig": "c7b967c3",
+    "id": "ebf29ba3f939",
+    "fn": "main.js::neighbor_int",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     "encode",
+     977
+    ],
+    "want": "throw err(TypeError:Cannot mix BigInt and other types, use explicit conversions)",
+    "got": "n0"
+   },
+   {
+    "mid": "3b51b99ed9",
+    "sig": "c7b967c3",
+    "id": "4d8f9fb71ea0",
+    "fn": "main.js::neighbor_int",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     true,
+     {
+      "$b": "10"
+     },
+     {
+      "$o": []
+     }
+    ],
+    "want": "n0",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading '0'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::neighbors": {
+  "lib": "ngeohash",
+  "fn": "main.js::neighbors",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 519,
+  "lock": true,
+  "n": 513,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:proto": 2,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [
+   {
+    "mid": "f22ba40e64",
+    "sig": "a3a44c16",
+    "id": "4a80588612fe",
+    "fn": "main.js::neighbors",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "[s\"gzzzzzzzz\",s\"bpbpbpbpb\",s\"2pbpbpbpb\",s\"000000000\",s\"5bpbpbpbp\",s\"pbpbpbpbp\",s\"rzzzzzzzz\",s\"zzzzzzzzz\"]",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::neighbors_int": {
+  "lib": "ngeohash",
+  "fn": "main.js::neighbors_int",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 867,
+  "lock": true,
+  "n": 843,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:proto": 8,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4
+  },
+  "mismatches": [
+   {
+    "mid": "39b8418df3",
+    "sig": "b7760dd7",
+    "id": "ff9004db8b7d",
+    "fn": "main.js::neighbors_int",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": "throw err(TypeError:Cannot mix BigInt and other types, use explicit conversions)",
+    "got": "[n1,n3,n2,n2,n0,n3002399751580330,n3002399751580330,n3002399751580331]"
+   },
+   {
+    "mid": "e523532957",
+    "sig": "b7760dd7",
+    "id": "aca55249b345",
+    "fn": "main.js::neighbors_int",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     180
+    ],
+    "want": "throw err(TypeError:Cannot mix BigInt and other types, use explicit conversions)",
+    "got": "[n0,n0,n0,n0,n0,n0,n0,n0]"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::bboxes": {
+  "lib": "ngeohash",
+  "fn": "main.js::bboxes",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 85,
+  "lock": true,
+  "n": 82,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$cyc": 3
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::bboxes_int": {
+  "lib": "ngeohash",
+  "fn": "main.js::bboxes_int",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 142,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "ngeohash/main.js::ensure_valid_lon": {
+  "lib": "ngeohash",
+  "fn": "main.js::ensure_valid_lon",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 441,
+  "lock": true,
+  "n": 441,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::ensure_valid_lat": {
+  "lib": "ngeohash",
+  "fn": "main.js::ensure_valid_lat",
+  "crate": "lib_ngeohash",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 441,
+  "lock": true,
+  "n": 441,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::fromJulian": {
+  "lib": "suncalc",
+  "fn": "index.js::fromJulian",
+  "crate": "lib_suncalc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 509,
+  "lock": true,
+  "n": 509,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::toDays": {
+  "lib": "suncalc",
+  "fn": "index.js::toDays",
+  "crate": "lib_suncalc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 529,
+  "lock": true,
+  "n": 524,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [
+   {
+    "mid": "d855ba9104",
+    "sig": "13025b1f",
+    "id": "e31c950333f1",
+    "fn": "index.js::toDays",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(TypeError:Cannot mix BigInt and other types, use explicit conversions)",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'valueOf'))"
+   },
+   {
+    "mid": "f69a2b3543",
+    "sig": "13025b1f",
+    "id": "be1441ace76e",
+    "fn": "index.js::toDays",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     }
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:function.valueOf is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::deltaT": {
+  "lib": "suncalc",
+  "fn": "index.js::deltaT",
+  "crate": "lib_suncalc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 496,
+  "lock": true,
+  "n": 496,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::toDaysTT": {
+  "lib": "suncalc",
+  "fn": "index.js::toDaysTT",
+  "crate": "lib_suncalc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 528,
+  "lock": true,
+  "n": 523,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [
+   {
+    "mid": "84e0eab665",
+    "sig": "b7552243",
+    "id": "8724eb2257c8",
+    "fn": "index.js::toDaysTT",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(TypeError:Cannot mix BigInt and other types, use explicit conversions)",
+    "got": "nNaN"
+   },
+   {
+    "mid": "09ad26286d",
+    "sig": "b7552243",
+    "id": "d2829fd698f8",
+    "fn": "index.js::toDaysTT",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     }
+    ],
+    "want": "s\"() => 1NaN\"",
+    "got": "s\"function () { [native code] }NaN\""
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::azimuth": {
+  "lib": "suncalc",
+  "fn": "index.js::azimuth",
+  "crate": "lib_suncalc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1110,
+  "lock": true,
+  "n": 1080,
+  "bad": 6,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6,
+   "unrepresentable:proto": 6
+  },
+  "mismatches": [
+   {
+    "mid": "7ab9fe8187",
+    "sig": "d5711909",
+    "id": "b9539660ee0a",
+    "fn": "index.js::azimuth",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$u": 1
+     },
+     {
+      "$o": []
+     }
+    ],
+    "want": "throw err(TypeError:Cannot convert a BigInt value to a number)",
+    "got": "nNaN"
+   },
+   {
+    "mid": "35dfc97d0f",
+    "sig": "d5711909",
+    "id": "ee2b3aa2663a",
+    "fn": "index.js::azimuth",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     [
+      "sunsetStart"
+     ],
+     {
+      "$u": 1
+     }
+    ],
+    "want": "throw err(TypeError:Cannot convert a BigInt value to a number)",
+    "got": "nNaN"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::altitude": {
+  "lib": "suncalc",
+  "fn": "index.js::altitude",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 1109,
+  "lock": true,
+  "n": 1079,
+  "bad": 1073,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6,
+   "unrepresentable:proto": 6
+  },
+  "mismatches": [
+   {
+    "mid": "76796254e7",
+    "sig": "c1fc05c3",
+    "id": "a7c182d2977c",
+    "fn": "index.js::altitude",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     {
+      "$u": 1
+     },
+     {
+      "$o": []
+     }
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "23e9ce802e",
+    "sig": "c1fc05c3",
+    "id": "c70afa7cfe21",
+    "fn": "index.js::altitude",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      187.0621993392706,
+      1.09,
+      -778,
+      17
+     ],
+     {
+      "$u": 1
+     },
+     0
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "1b518ff051",
+    "sig": "c1fc05c3",
+    "id": "3c32d09e324c",
+    "fn": "index.js::altitude",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$u": 1
+     },
+     "deuaeuarsn",
+     {
+      "$u": 1
+     }
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "87af804012",
+    "sig": "c1fc05c3",
+    "id": "a2274982d374",
+    "fn": "index.js::altitude",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     null,
+     {
+      "$u": 1
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::siderealTime": {
+  "lib": "suncalc",
+  "fn": "index.js::siderealTime",
+  "crate": "lib_suncalc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 784,
+  "lock": true,
+  "n": 784,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::astroRefraction": {
+  "lib": "suncalc",
+  "fn": "index.js::astroRefraction",
+  "crate": "lib_suncalc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 509,
+  "lock": true,
+  "n": 509,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::sunCoords": {
+  "lib": "suncalc",
+  "fn": "index.js::sunCoords",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 508,
+  "lock": true,
+  "n": 508,
+  "bad": 508,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "f7aefb8d87",
+    "sig": "473b9ec0",
+    "id": "cfb91f2111f2",
+    "fn": "index.js::sunCoords",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     18
+    ],
+    "want": "{\"ra\":n-1.0325552502865527,\"dec\":n-0.3563382677416983,\"lon\":n5.213526618282379}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "defc556d9c",
+    "sig": "473b9ec0",
+    "id": "2b7427bb26b3",
+    "fn": "index.js::sunCoords",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     3
+    ],
+    "want": "{\"ra\":n-1.3161772272159293,\"dec\":n-0.39724167386467635,\"lon\":n4.946793232615658}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "cc124abb94",
+    "sig": "473b9ec0",
+    "id": "8e1f8c2e2c39",
+    "fn": "index.js::sunCoords",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     135.6691345386207
+    ],
+    "want": "{\"ra\":n0.9296447774808014,\"dec\":n0.33438524459169,\"lon\":n7.253560202818095}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "03edf45812",
+    "sig": "473b9ec0",
+    "id": "6abf2ab5c0ff",
+    "fn": "index.js::sunCoords",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     187.0621993392706
+    ],
+    "want": "{\"ra\":n1.8506501682026808,\"dec\":n0.39478802705277216,\"lon\":n8.111796435819757}",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::getPosition": {
+  "lib": "suncalc",
+  "fn": "index.js::getPosition",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 903,
+  "lock": true,
+  "n": 893,
+  "bad": 709,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2,
+   "unrepresentable:proto": 2
+  },
+  "mismatches": [
+   {
+    "mid": "af1957587b",
+    "sig": "4476e895",
+    "id": "745f672b4012",
+    "fn": "index.js::getPosition",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     {
+      "$u": 1
+     },
+     3
+    ],
+    "want": "{\"azimuth\":nNaN,\"altitude\":nNaN}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "6734f9b3c8",
+    "sig": "4476e895",
+    "id": "af91d5286c2b",
+    "fn": "index.js::getPosition",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      187.0621993392706,
+      1.09,
+      -778,
+      17
+     ],
+     {
+      "$u": 1
+     },
+     0
+    ],
+    "want": "{\"azimuth\":nNaN,\"altitude\":nNaN}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "3f94f1a0e9",
+    "sig": "4476e895",
+    "id": "fe9a0ada8421",
+    "fn": "index.js::getPosition",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     15,
+     2,
+     -663
+    ],
+    "want": "{\"azimuth\":n116.04216665880188,\"altitude\":n-31.216309086236308}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "dea9191e98",
+    "sig": "4476e895",
+    "id": "2ddbb3e4b8b6",
+    "fn": "index.js::getPosition",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "sunrisedawn",
+      "dawn",
+      "nightEnd",
+      "sunsetStartdawngoldenHourEnd"
+     ],
+     -192.24202187731862,
+     247.29282081127167
+    ],
+    "want": "{\"azimuth\":nNaN,\"altitude\":nNaN}",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::addTime": {
+  "lib": "suncalc",
+  "fn": "index.js::addTime",
+  "crate": "lib_suncalc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 1070,
+  "lock": true,
+  "n": 1040,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6,
+   "unrepresentable:proto": 6
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::observerAngle": {
+  "lib": "suncalc",
+  "fn": "index.js::observerAngle",
+  "crate": "lib_suncalc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 520,
+  "lock": true,
+  "n": 515,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [
+   {
+    "mid": "87d1b79b61",
+    "sig": "066f5734",
+    "id": "b599cc5adb93",
+    "fn": "index.js::observerAngle",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "throw err(TypeError:Cannot convert a BigInt value to a number)",
+    "got": "nNaN"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::wrapPi": {
+  "lib": "suncalc",
+  "fn": "index.js::wrapPi",
+  "crate": "lib_suncalc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 507,
+  "lock": true,
+  "n": 507,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::solarTransit": {
+  "lib": "suncalc",
+  "fn": "index.js::solarTransit",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 931,
+  "lock": true,
+  "n": 911,
+  "bad": 911,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4,
+   "unrepresentable:proto": 4
+  },
+  "mismatches": [
+   {
+    "mid": "81595572c0",
+    "sig": "7aba8ad1",
+    "id": "6db564a050b8",
+    "fn": "index.js::solarTransit",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     {
+      "$u": 1
+     }
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "5a61ea35b4",
+    "sig": "7aba8ad1",
+    "id": "0445b81721f5",
+    "fn": "index.js::solarTransit",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": []
+     },
+     [
+      187.0621993392706,
+      1.09,
+      -778,
+      17
+     ]
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "7cbd3093a0",
+    "sig": "7aba8ad1",
+    "id": "b66e1647191b",
+    "fn": "index.js::solarTransit",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$u": 1
+     },
+     0
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "4e11f8f6f2",
+    "sig": "7aba8ad1",
+    "id": "be3732c00b9b",
+    "fn": "index.js::solarTransit",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$u": 1
+     },
+     "deuaeuarsn"
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::getSetJ": {
+  "lib": "suncalc",
+  "fn": "index.js::getSetJ",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 111,
+  "lock": true,
+  "n": 111,
+  "bad": 2,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "753883cce4",
+    "sig": "a25744a0",
+    "id": "68027c1ff3e6",
+    "fn": "index.js::getSetJ",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     -718,
+     198,
+     {
+      "$n": "-0"
+     },
+     53321,
+     null,
+     {
+      "$o": [
+       [
+        "a",
+        false
+       ],
+       [
+        "id",
+        100
+       ]
+      ]
+     },
+     "",
+     null
+    ],
+    "want": "n-717.9999999973883",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "b8e0c9ccc1",
+    "sig": "a25744a0",
+    "id": "369015ed6676",
+    "fn": "index.js::getSetJ",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     7,
+     -0.5,
+     -139,
+     1000,
+     0.1,
+     null,
+     9007199254740992,
+     -318,
+     null
+    ],
+    "want": "n-0.49999999744406454",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::civilMidnight": {
+  "lib": "suncalc",
+  "fn": "index.js::civilMidnight",
+  "crate": "lib_suncalc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 747,
+  "lock": true,
+  "n": 737,
+  "bad": 4,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2,
+   "unrepresentable:proto": 2
+  },
+  "mismatches": [
+   {
+    "mid": "846d45ee6d",
+    "sig": "c9dd07c7",
+    "id": "e92e21416aa5",
+    "fn": "index.js::civilMidnight",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     0
+    ],
+    "want": "throw err(TypeError:Cannot mix BigInt and other types, use explicit conversions)",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'valueOf'))"
+   },
+   {
+    "mid": "520743b107",
+    "sig": "c9dd07c7",
+    "id": "fd7cb26a1ebf",
+    "fn": "index.js::civilMidnight",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     0
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:function.valueOf is not a function)"
+   },
+   {
+    "mid": "8b50898395",
+    "sig": "c9dd07c7",
+    "id": "83aff68d51c0",
+    "fn": "index.js::civilMidnight",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     287.55708139389753
+    ],
+    "want": "throw err(TypeError:Cannot mix BigInt and other types, use explicit conversions)",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'valueOf'))"
+   },
+   {
+    "mid": "344eaf78c6",
+    "sig": "c9dd07c7",
+    "id": "542fa9912be5",
+    "fn": "index.js::civilMidnight",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     287.55708139389753
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:function.valueOf is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::solarDayTransit": {
+  "lib": "suncalc",
+  "fn": "index.js::solarDayTransit",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 923,
+  "lock": true,
+  "n": 903,
+  "bad": 406,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4,
+   "unrepresentable:proto": 4
+  },
+  "mismatches": [
+   {
+    "mid": "ad8f45cfcd",
+    "sig": "f9f83f78",
+    "id": "2ffb326e2a81",
+    "fn": "index.js::solarDayTransit",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": []
+     },
+     16,
+     false
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "4c2a5e8e31",
+    "sig": "f9f83f78",
+    "id": "66a668dbf578",
+    "fn": "index.js::solarDayTransit",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": []
+     },
+     "",
+     16
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "3bf4dfbcbc",
+    "sig": "f9f83f78",
+    "id": "f3fa3267215f",
+    "fn": "index.js::solarDayTransit",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": []
+     },
+     -180,
+     "nauticalDusknauticalDawn"
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "03ab354109",
+    "sig": "f9f83f78",
+    "id": "70bfe1f3c72f",
+    "fn": "index.js::solarDayTransit",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": []
+     },
+     -965,
+     "_a>%bb{{ *9:{"
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::getTimes": {
+  "lib": "suncalc",
+  "fn": "index.js::getTimes",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 1201,
+  "lock": true,
+  "n": 1171,
+  "bad": 1024,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6,
+   "unrepresentable:proto": 6
+  },
+  "mismatches": [
+   {
+    "mid": "518eb353d2",
+    "sig": "fce8981c",
+    "id": "cb5350365f97",
+    "fn": "index.js::getTimes",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     {
+      "$u": 1
+     },
+     3,
+     [
+      187.0621993392706,
+      1.09,
+      -778,
+      17
+     ],
+     {
+      "$u": 1
+     }
+    ],
+    "want": "{\"solarNoon\":date42690799,\"nadir\":date-509200,\"sunrise\":N,\"sunset\":N,\"sunriseEnd\":N,\"sunsetStart\":N,\"dawn\":N,\"dusk\":N,\"nauticalDawn\":N,\"nauticalDusk\":N,\"nightEnd\":N,\"night\":N,\"goldenHourEnd\":N,\"golden",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "5b60e7ad39",
+    "sig": "fce8981c",
+    "id": "fe93788e8968",
+    "fn": "index.js::getTimes",
+    "path": "out|after",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     0,
+     184,
+     442,
+     null,
+     null
+    ],
+    "want": "",
+    "got": "in=[n0,n184,n442,N,N] want={\"solarNoon\":date23724560,\"nadir\":date66952865,\"sunrise\":date2744891,\"sunset\":date44705043,\"sunriseEnd\":date2605377,\"sunsetStart\":date44844522,\"dawn\":date4100088,\"dusk\":date"
+   },
+   {
+    "mid": "70c45a792d",
+    "sig": "fce8981c",
+    "id": "d7b5d0126fe9",
+    "fn": "index.js::getTimes",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     0.5,
+     {
+      "$u": 1
+     },
+     407,
+     "Y>b;\n-,-?]",
+     144.34884337708354
+    ],
+    "want": "{\"solarNoon\":date32127326,\"nadir\":date75355599,\"sunrise\":N,\"sunset\":N,\"sunriseEnd\":N,\"sunsetStart\":N,\"dawn\":N,\"dusk\":N,\"nauticalDawn\":N,\"nauticalDusk\":N,\"nightEnd\":N,\"night\":N,\"goldenHourEnd\":N,\"golde",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "a74fa51dfa",
+    "sig": "fce8981c",
+    "id": "58df4381c958",
+    "fn": "index.js::getTimes",
+    "path": "out|after",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     3,
+     -0.5,
+     9267,
+     1,
+     {
+      "$u": 1
+     }
+    ],
+    "want": "",
+    "got": "in=[n3,n-0.5,n9267,n1,U] want={\"solarNoon\":date-20690106,\"nadir\":date-63890106,\"sunrise\":date-42574917,\"sunset\":date1194525,\"sunriseEnd\":date-42435792,\"sunsetStart\":date1055441,\"dawn\":date-43924420,\"d"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::nutationObliquity": {
+  "lib": "suncalc",
+  "fn": "index.js::nutationObliquity",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 503,
+  "lock": true,
+  "n": 503,
+  "bad": 2,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "38b748d460",
+    "sig": "a29ec853",
+    "id": "74bc03b23872",
+    "fn": "index.js::nutationObliquity",
+    "path": "out|after",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     152138
+    ],
+    "want": "{\"dpsi\":n0.002974997718247747,\"eps\":n30975592.880461678}",
+    "got": "{\"dpsi\":n0.0029749977182477465,\"eps\":n30975592.880461678}"
+   },
+   {
+    "mid": "bd9ca9f7c3",
+    "sig": "a29ec853",
+    "id": "3382f5d4f773",
+    "fn": "index.js::nutationObliquity",
+    "path": "out|after",
+    "kind": "out",
+    "src": "src1",
+    "in": [
+     48888
+    ],
+    "want": "{\"dpsi\":n0.004136292101271717,\"eps\":n1027797.08192594}",
+    "got": "{\"dpsi\":n0.0041362921012717165,\"eps\":n1027797.08192594}"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::moonCoords": {
+  "lib": "suncalc",
+  "fn": "index.js::moonCoords",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 509,
+  "lock": true,
+  "n": 509,
+  "bad": 509,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "6fc87808f9",
+    "sig": "3694fd16",
+    "id": "ac9d5e8835c7",
+    "fn": "index.js::moonCoords",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     18
+    ],
+    "want": "{\"ra\":n1.6637881447644298,\"dec\":n0.36299165696505464,\"dist\":n359541.55085606425,\"lon\":n7.940984360986093}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "a8a3f53642",
+    "sig": "3694fd16",
+    "id": "aa0c1a91277d",
+    "fn": "index.js::moonCoords",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     3
+    ],
+    "want": "{\"ra\":n-1.7746354803675457,\"dec\":n-0.3366132790765672,\"dist\":n406414.01681901555,\"lon\":n4.519729400860183}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "285c243f1e",
+    "sig": "3694fd16",
+    "id": "d566eed24f4c",
+    "fn": "index.js::moonCoords",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     135.6691345386207
+    ],
+    "want": "{\"ra\":n-2.6079741466753497,\"dec\":n-0.12321415810714768,\"dist\":n393467.2432308674,\"lon\":n35.09739121434094}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "21477b0112",
+    "sig": "3694fd16",
+    "id": "31a11c5ca3bf",
+    "fn": "index.js::moonCoords",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     187.0621993392706
+    ],
+    "want": "{\"ra\":n3.013487882660538,\"dec\":n0.13822166306299508,\"dist\":n374400.0959644111,\"lon\":n46.95164297064925}",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::getMoonPosition": {
+  "lib": "suncalc",
+  "fn": "index.js::getMoonPosition",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 943,
+  "lock": true,
+  "n": 933,
+  "bad": 751,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2,
+   "unrepresentable:proto": 2
+  },
+  "mismatches": [
+   {
+    "mid": "b15bff6a4b",
+    "sig": "0da6d011",
+    "id": "bfe10928ecb1",
+    "fn": "index.js::getMoonPosition",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     {
+      "$u": 1
+     },
+     3
+    ],
+    "want": "{\"azimuth\":nNaN,\"altitude\":nNaN,\"distance\":n392023.3365284098,\"parallacticAngle\":nNaN}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "3e30502585",
+    "sig": "0da6d011",
+    "id": "13a442195088",
+    "fn": "index.js::getMoonPosition",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      187.0621993392706,
+      1.09,
+      -778,
+      17
+     ],
+     {
+      "$u": 1
+     },
+     0
+    ],
+    "want": "{\"azimuth\":nNaN,\"altitude\":nNaN,\"distance\":nNaN,\"parallacticAngle\":nNaN}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "8b3acb6000",
+    "sig": "0da6d011",
+    "id": "7a2c3a937a95",
+    "fn": "index.js::getMoonPosition",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     15,
+     2,
+     -663
+    ],
+    "want": "{\"azimuth\":n104.99368389886666,\"altitude\":n56.77609846066674,\"distance\":n392023.335664234,\"parallacticAngle\":n-76.24172516050263}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "3e3da915d0",
+    "sig": "0da6d011",
+    "id": "584224d7bc1f",
+    "fn": "index.js::getMoonPosition",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "sunrisedawn",
+      "dawn",
+      "nightEnd",
+      "sunsetStartdawngoldenHourEnd"
+     ],
+     -192.24202187731862,
+     247.29282081127167
+    ],
+    "want": "{\"azimuth\":nNaN,\"altitude\":nNaN,\"distance\":nNaN,\"parallacticAngle\":nNaN}",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::getMoonIllumination": {
+  "lib": "suncalc",
+  "fn": "index.js::getMoonIllumination",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 521,
+  "lock": true,
+  "n": 515,
+  "bad": 492,
+  "skipped": {
+   "wildcard": 1,
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [
+   {
+    "mid": "fe6dce0071",
+    "sig": "fee233ac",
+    "id": "78999089d2f2",
+    "fn": "index.js::getMoonIllumination",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true
+    ],
+    "want": "{\"fraction\":n0.49657965760506656,\"phase\":n0.7515069806214001,\"angle\":n113.14259110755317,\"waxing\":F}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "0d9254163f",
+    "sig": "fee233ac",
+    "id": "a68991fdcefa",
+    "fn": "index.js::getMoonIllumination",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": []
+     }
+    ],
+    "want": "{\"fraction\":nNaN,\"phase\":nNaN,\"angle\":nNaN,\"waxing\":F}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "a2eb219a38",
+    "sig": "fee233ac",
+    "id": "94f1d37bac68",
+    "fn": "index.js::getMoonIllumination",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      187.0621993392706,
+      1.09,
+      -778,
+      17
+     ]
+    ],
+    "want": "{\"fraction\":nNaN,\"phase\":nNaN,\"angle\":nNaN,\"waxing\":F}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "28b7fb3a53",
+    "sig": "fee233ac",
+    "id": "e8b62c8b0181",
+    "fn": "index.js::getMoonIllumination",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     0
+    ],
+    "want": "{\"fraction\":n0.49657965877539795,\"phase\":n0.7515069802485641,\"angle\":n113.14259112159264,\"waxing\":F}",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::hoursLater": {
+  "lib": "suncalc",
+  "fn": "index.js::hoursLater",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 755,
+  "lock": true,
+  "n": 745,
+  "bad": 54,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2,
+   "unrepresentable:proto": 2
+  },
+  "mismatches": [
+   {
+    "mid": "d569266f54",
+    "sig": "941c510c",
+    "id": "85f1b62c347c",
+    "fn": "index.js::hoursLater",
+    "path": "out|after",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [],
+     287.55708139389753
+    ],
+    "want": "dateNaN",
+    "got": "date1035205493"
+   },
+   {
+    "mid": "880db1e405",
+    "sig": "941c510c",
+    "id": "c05d245fbd58",
+    "fn": "index.js::hoursLater",
+    "path": "out|after",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     "",
+     7
+    ],
+    "want": "dateNaN",
+    "got": "date25200000"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::moonHeight": {
+  "lib": "suncalc",
+  "fn": "index.js::moonHeight",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 1113,
+  "lock": true,
+  "n": 1083,
+  "bad": 936,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6,
+   "unrepresentable:proto": 6
+  },
+  "mismatches": [
+   {
+    "mid": "0a75d7543c",
+    "sig": "e44b95fe",
+    "id": "c79dbfbc4258",
+    "fn": "index.js::moonHeight",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     {
+      "$u": 1
+     },
+     {
+      "$o": []
+     }
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "8ba096c62f",
+    "sig": "e44b95fe",
+    "id": "0e598c8cb00a",
+    "fn": "index.js::moonHeight",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      187.0621993392706,
+      1.09,
+      -778,
+      17
+     ],
+     {
+      "$u": 1
+     },
+     0
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "f739472322",
+    "sig": "e44b95fe",
+    "id": "ad99527a8a17",
+    "fn": "index.js::moonHeight",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     180,
+     [
+      "srsststiuei"
+     ],
+     {
+      "$u": 1
+     }
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "5479ba6946",
+    "sig": "e44b95fe",
+    "id": "d69e282f2eba",
+    "fn": "index.js::moonHeight",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     {
+      "$o": []
+     },
+     null
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::refineMoonCross": {
+  "lib": "suncalc",
+  "fn": "index.js::refineMoonCross",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 1026,
+  "lock": true,
+  "n": 1006,
+  "bad": 1006,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4,
+   "unrepresentable:proto": 4
+  },
+  "mismatches": [
+   {
+    "mid": "b415e25beb",
+    "sig": "13bb8318",
+    "id": "9548a914ed22",
+    "fn": "index.js::refineMoonCross",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     18,
+     {
+      "$o": []
+     },
+     [
+      187.0621993392706,
+      1.09,
+      -778,
+      17
+     ]
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "5f0c232110",
+    "sig": "13bb8318",
+    "id": "8a4773c0a295",
+    "fn": "index.js::refineMoonCross",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$u": 1
+     },
+     0,
+     {
+      "$u": 1
+     }
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "4386066b18",
+    "sig": "13bb8318",
+    "id": "537d8fe3831a",
+    "fn": "index.js::refineMoonCross",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     90,
+     false,
+     null
+    ],
+    "want": "n-294713.2341471978",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "29fc39eb5a",
+    "sig": "13bb8318",
+    "id": "9f99ebf3c379",
+    "fn": "index.js::refineMoonCross",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     4,
+     {
+      "$u": 1
+     },
+     null
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::moonHourAngle": {
+  "lib": "suncalc",
+  "fn": "index.js::moonHourAngle",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 931,
+  "lock": true,
+  "n": 911,
+  "bad": 811,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4,
+   "unrepresentable:proto": 4
+  },
+  "mismatches": [
+   {
+    "mid": "1a75cb7ee1",
+    "sig": "c54ed63c",
+    "id": "d0a5fbfc435b",
+    "fn": "index.js::moonHourAngle",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     {
+      "$u": 1
+     }
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "238c684c4b",
+    "sig": "c54ed63c",
+    "id": "85903ff70478",
+    "fn": "index.js::moonHourAngle",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     {
+      "$o": []
+     },
+     [
+      187.0621993392706,
+      1.09,
+      -778,
+      17
+     ]
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "f1105ab035",
+    "sig": "c54ed63c",
+    "id": "5f2a26dccad4",
+    "fn": "index.js::moonHourAngle",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     279.4665,
+     180
+    ],
+    "want": "n-69208.62190745346",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "5ed26931ae",
+    "sig": "c54ed63c",
+    "id": "8361d42c4f0b",
+    "fn": "index.js::moonHourAngle",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "srsststiuei"
+     ],
+     {
+      "$u": 1
+     }
+    ],
+    "want": "nNaN",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::moonTransit": {
+  "lib": "suncalc",
+  "fn": "index.js::moonTransit",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 1028,
+  "lock": true,
+  "n": 1008,
+  "bad": 877,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4,
+   "unrepresentable:proto": 4
+  },
+  "mismatches": [
+   {
+    "mid": "f569e54d6b",
+    "sig": "3d24b763",
+    "id": "e322ffecdcc3",
+    "fn": "index.js::moonTransit",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     {
+      "$u": 1
+     },
+     3
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "d6bbc8e2e0",
+    "sig": "3d24b763",
+    "id": "750d8b06b1ec",
+    "fn": "index.js::moonTransit",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      187.0621993392706,
+      1.09,
+      -778,
+      17
+     ],
+     {
+      "$u": 1
+     },
+     0
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "5ed7924085",
+    "sig": "3d24b763",
+    "id": "f9813ab31e77",
+    "fn": "index.js::moonTransit",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     "goldenHour",
+     117,
+     180
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "9c92cc48d6",
+    "sig": "3d24b763",
+    "id": "7eacd79e7ca2",
+    "fn": "index.js::moonTransit",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     [
+      "srsststiuei"
+     ],
+     {
+      "$u": 1
+     },
+     true
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::getMoonTimes": {
+  "lib": "suncalc",
+  "fn": "index.js::getMoonTimes",
+  "crate": "lib_suncalc",
+  "claimed_pass": false,
+  "claimed_n": 400,
+  "recorded": 1139,
+  "lock": true,
+  "n": 1109,
+  "bad": 962,
+  "skipped": {
+   "unrepresentable:$m": 6,
+   "unrepresentable:$set": 6,
+   "unrepresentable:$sym": 6,
+   "unrepresentable:$t": 6,
+   "unrepresentable:proto": 6
+  },
+  "mismatches": [
+   {
+    "mid": "0a0a565ab6",
+    "sig": "8637f6d0",
+    "id": "79db05925db9",
+    "fn": "index.js::getMoonTimes",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     {
+      "$u": 1
+     },
+     3,
+     [
+      187.0621993392706,
+      1.09,
+      -778,
+      17
+     ]
+    ],
+    "want": "{\"alwaysUp\":F,\"alwaysDown\":F}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "3e7e4eaa6a",
+    "sig": "8637f6d0",
+    "id": "de3144473c50",
+    "fn": "index.js::getMoonTimes",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     0.5,
+     {
+      "$u": 1
+     },
+     407,
+     "Y>b;\n-,-?]"
+    ],
+    "want": "{\"alwaysUp\":F,\"alwaysDown\":F}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "a92122bb85",
+    "sig": "8637f6d0",
+    "id": "f9f93a5a7d9d",
+    "fn": "index.js::getMoonTimes",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     144.34884337708354,
+     3,
+     -0.5,
+     105
+    ],
+    "want": "{\"rise\":date-88826,\"set\":date44135559,\"transit\":date22038541,\"lowerTransit\":date66542780}",
+    "got": "throw err(TypeError:value is not a function)"
+   },
+   {
+    "mid": "ecae081625",
+    "sig": "8637f6d0",
+    "id": "273727ba8674",
+    "fn": "index.js::getMoonTimes",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     1,
+     {
+      "$u": 1
+     },
+     true,
+     {
+      "$o": []
+     }
+    ],
+    "want": "{\"alwaysUp\":F,\"alwaysDown\":F}",
+    "got": "throw err(TypeError:value is not a function)"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "leb128/unsigned.js::read": {
+  "lib": "leb128",
+  "fn": "unsigned.js::read",
+  "crate": "lib_leb128",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 545,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:proto": 132,
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "leb128/unsigned.js::readBn": {
+  "lib": "leb128",
+  "fn": "unsigned.js::readBn",
+  "crate": "lib_leb128",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 509,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:proto": 121,
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "leb128/unsigned.js::write": {
+  "lib": "leb128",
+  "fn": "unsigned.js::write",
+  "crate": "lib_leb128",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 570,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:proto": 131,
+   "unrepresentable:$m": 3,
+   "unrepresentable:$set": 3,
+   "unrepresentable:$sym": 3,
+   "unrepresentable:$t": 3
+  },
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "leb128/unsigned.js::encode": {
+  "lib": "leb128",
+  "fn": "unsigned.js::encode",
+  "crate": "lib_leb128",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 460,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$t": 178,
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "leb128/unsigned.js::decode": {
+  "lib": "leb128",
+  "fn": "unsigned.js::decode",
+  "crate": "lib_leb128",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 458,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "leb128/signed.js::read": {
+  "lib": "leb128",
+  "fn": "signed.js::read",
+  "crate": "lib_leb128",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 544,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:proto": 132,
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "leb128/signed.js::readBn": {
+  "lib": "leb128",
+  "fn": "signed.js::readBn",
+  "crate": "lib_leb128",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 515,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:proto": 121,
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1
+  },
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "leb128/signed.js::write": {
+  "lib": "leb128",
+  "fn": "signed.js::write",
+  "crate": "lib_leb128",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 566,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:proto": 127,
+   "unrepresentable:$m": 3,
+   "unrepresentable:$set": 3,
+   "unrepresentable:$sym": 3,
+   "unrepresentable:$t": 3
+  },
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "leb128/signed.js::encode": {
+  "lib": "leb128",
+  "fn": "signed.js::encode",
+  "crate": "lib_leb128",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 470,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$t": 209,
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "leb128/signed.js::decode": {
+  "lib": "leb128",
+  "fn": "signed.js::decode",
+  "crate": "lib_leb128",
+  "claimed_pass": false,
+  "claimed_n": 0,
+  "recorded": 468,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [],
+  "candidate": "run-error: no RESULT"
+ },
+ "kind-of/index.js::ctorName": {
+  "lib": "kind-of",
+  "fn": "index.js::ctorName",
+  "crate": "lib_kind_of",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 534,
+  "lock": true,
+  "n": 529,
+  "bad": 3,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [
+   {
+    "mid": "511b7186cc",
+    "sig": "f1d7e565",
+    "id": "b0c2521a3fc5",
+    "fn": "index.js::ctorName",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "s\"BigInt\"",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'constructor'))"
+   },
+   {
+    "mid": "a93c7f39e6",
+    "sig": "f1d7e565",
+    "id": "9c5fc7ed372b",
+    "fn": "index.js::ctorName",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$r": [
+       "a",
+       "g"
+      ]
+     }
+    ],
+    "want": "s\"RegExp\"",
+    "got": "N"
+   },
+   {
+    "mid": "3ffdeb12b7",
+    "sig": "f1d7e565",
+    "id": "d96df2c41c8d",
+    "fn": "index.js::ctorName",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     }
+    ],
+    "want": "s\"Function\"",
+    "got": "N"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "kind-of/index.js::isArray": {
+  "lib": "kind-of",
+  "fn": "index.js::isArray",
+  "crate": "lib_kind_of",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 520,
+  "lock": true,
+  "n": 515,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "kind-of/index.js::isError": {
+  "lib": "kind-of",
+  "fn": "index.js::isError",
+  "crate": "lib_kind_of",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 526,
+  "lock": true,
+  "n": 521,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [
+   {
+    "mid": "bd668fafe0",
+    "sig": "6712e3f6",
+    "id": "45d45993aedd",
+    "fn": "index.js::isError",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'message'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "kind-of/index.js::isDate": {
+  "lib": "kind-of",
+  "fn": "index.js::isDate",
+  "crate": "lib_kind_of",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 537,
+  "lock": true,
+  "n": 532,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [
+   {
+    "mid": "1d89d7f510",
+    "sig": "5a68c881",
+    "id": "87c0b8696d6c",
+    "fn": "index.js::isDate",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'toDateString'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "kind-of/index.js::isRegexp": {
+  "lib": "kind-of",
+  "fn": "index.js::isRegexp",
+  "crate": "lib_kind_of",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 537,
+  "lock": true,
+  "n": 532,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [
+   {
+    "mid": "5f42887125",
+    "sig": "46a66e4c",
+    "id": "cabc466f8e92",
+    "fn": "index.js::isRegexp",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'flags'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "kind-of/index.js::isGeneratorFn": {
+  "lib": "kind-of",
+  "fn": "index.js::isGeneratorFn",
+  "crate": "lib_kind_of",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 927,
+  "lock": true,
+  "n": 907,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4,
+   "unrepresentable:proto": 4
+  },
+  "mismatches": [
+   {
+    "mid": "b8eedb78d1",
+    "sig": "bc5e961f",
+    "id": "812089ee2156",
+    "fn": "index.js::isGeneratorFn",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'constructor'))"
+   },
+   {
+    "mid": "d0fd916589",
+    "sig": "bc5e961f",
+    "id": "2ac2367f8e95",
+    "fn": "index.js::isGeneratorFn",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     },
+     180
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'constructor'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "kind-of/index.js::isGeneratorObj": {
+  "lib": "kind-of",
+  "fn": "index.js::isGeneratorObj",
+  "crate": "lib_kind_of",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 537,
+  "lock": true,
+  "n": 532,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [
+   {
+    "mid": "1f51c393ba",
+    "sig": "41b373c8",
+    "id": "88f268bd4232",
+    "fn": "index.js::isGeneratorObj",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'throw'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "kind-of/index.js::isArguments": {
+  "lib": "kind-of",
+  "fn": "index.js::isArguments",
+  "crate": "lib_kind_of",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 533,
+  "lock": true,
+  "n": 528,
+  "bad": 0,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "kind-of/index.js::isBuffer": {
+  "lib": "kind-of",
+  "fn": "index.js::isBuffer",
+  "crate": "lib_kind_of",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 499,
+  "lock": true,
+  "n": 494,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [
+   {
+    "mid": "e5a9cc5a2c",
+    "sig": "9202dee5",
+    "id": "3d9897db7173",
+    "fn": "index.js::isBuffer",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "F",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'constructor'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "kind-of/index.js::module.exports": {
+  "lib": "kind-of",
+  "fn": "index.js::module.exports",
+  "crate": "lib_kind_of",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 503,
+  "lock": true,
+  "n": 498,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [
+   {
+    "mid": "1175f2df9f",
+    "sig": "18b2e5cf",
+    "id": "13680ef67389",
+    "fn": "index.js::module.exports",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "s\"bigint\"",
+    "got": "s\"undefined\""
+   }
+  ],
+  "candidate": "ok"
+ },
+ "percentile/lib/index.js::lessThanZeroError": {
+  "lib": "percentile",
+  "fn": "lib/index.js::lessThanZeroError",
+  "crate": "lib_percentile",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 440,
+  "lock": true,
+  "n": 440,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "percentile/lib/index.js::greaterThanHundredError": {
+  "lib": "percentile",
+  "fn": "lib/index.js::greaterThanHundredError",
+  "crate": "lib_percentile",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 435,
+  "lock": true,
+  "n": 435,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "percentile/lib/index.js::nanError": {
+  "lib": "percentile",
+  "fn": "lib/index.js::nanError",
+  "crate": "lib_percentile",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 424,
+  "lock": true,
+  "n": 424,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "percentile/lib/index.js::validateInput": {
+  "lib": "percentile",
+  "fn": "lib/index.js::validateInput",
+  "crate": "lib_percentile",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 584,
+  "lock": true,
+  "n": 579,
+  "bad": 1,
+  "skipped": {
+   "unrepresentable:$m": 1,
+   "unrepresentable:$set": 1,
+   "unrepresentable:$sym": 1,
+   "unrepresentable:$t": 1,
+   "unrepresentable:proto": 1
+  },
+  "mismatches": [
+   {
+    "mid": "e0f4e0c301",
+    "sig": "ad62a1bc",
+    "id": "04ee58e7bc13",
+    "fn": "lib/index.js::validateInput",
+    "path": "out|after",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$a": [
+       {
+        "$u": 1
+       },
+       1
+      ],
+      "$h": [
+       0
+      ]
+     }
+    ],
+    "want": "[]",
+    "got": "[s\"Expect percentile to be a number but given \\u0022undefined\\u0022 and its type is \\u0022undefined\\u0022.\"]"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "percentile/lib/index.js::getPsValue": {
+  "lib": "percentile",
+  "fn": "lib/index.js::getPsValue",
+  "crate": "lib_percentile",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 797,
+  "lock": true,
+  "n": 787,
+  "bad": 2,
+  "skipped": {
+   "unrepresentable:$m": 2,
+   "unrepresentable:$set": 2,
+   "unrepresentable:$sym": 2,
+   "unrepresentable:$t": 2,
+   "unrepresentable:proto": 2
+  },
+  "mismatches": [
+   {
+    "mid": "e94cbeb7ee",
+    "sig": "f03416ba",
+    "id": "0fe3de69465c",
+    "fn": "lib/index.js::getPsValue",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     0,
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading '0'))"
+   },
+   {
+    "mid": "ddc482f511",
+    "sig": "f03416ba",
+    "id": "8a142adb98a2",
+    "fn": "lib/index.js::getPsValue",
+    "path": "out(throw-vs-value)",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     0.5,
+     {
+      "$b": "10"
+     }
+    ],
+    "want": "U",
+    "got": "throw err(TypeError:Cannot read properties of undefined (reading 'length'))"
+   }
+  ],
+  "candidate": "ok"
+ },
+ "percentile/lib/index.js::percentile": {
+  "lib": "percentile",
+  "fn": "lib/index.js::percentile",
+  "crate": "lib_percentile",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 845,
+  "lock": true,
+  "n": 825,
+  "bad": 17,
+  "skipped": {
+   "unrepresentable:$m": 4,
+   "unrepresentable:$set": 4,
+   "unrepresentable:$sym": 4,
+   "unrepresentable:$t": 4,
+   "unrepresentable:proto": 4
+  },
+  "mismatches": [
+   {
+    "mid": "ac5bc5565f",
+    "sig": "c76402d0",
+    "id": "ea1d6728d261",
+    "fn": "lib/index.js::percentile",
+    "path": "out|after",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     [
+      14,
+      -451,
+      301,
+      -90
+     ],
+     {
+      "$f": ""
+     }
+    ],
+    "want": "n14",
+    "got": "n-451"
+   },
+   {
+    "mid": "efacb52770",
+    "sig": "c76402d0",
+    "id": "9d35c49f333e",
+    "fn": "lib/index.js::percentile",
+    "path": "out|after",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     0,
+     [
+      15,
+      998,
+      100.5,
+      -180,
+      -728
+     ],
+     {
+      "$f": ""
+     }
+    ],
+    "want": "n15",
+    "got": "n-728"
+   },
+   {
+    "mid": "bd8acbcaa8",
+    "sig": "c76402d0",
+    "id": "256e370b1256",
+    "fn": "lib/index.js::percentile",
+    "path": "out|after",
+    "kind": "out",
+    "src": "gen",
+    "in": [
+     true,
+     [
+      1000,
+      177.42768393829465,
+      -902,
+      934
+     ],
+     {
+      "$f": ""
+     }
+    ],
+    "want": "n1000",
+    "got": "n-902"
+   }
+  ],
+  "candidate": "ok"
+ }
+}

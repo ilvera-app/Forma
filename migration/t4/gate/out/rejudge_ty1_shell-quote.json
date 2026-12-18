@@ -1,0 +1,102 @@
+{
+ "shell-quote/matchAll": {
+  "lib": "shell-quote",
+  "fn": "parse.js::matchAll",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "method exec",
+  "recorded": 797,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "shell-quote/getVar": {
+  "lib": "shell-quote",
+  "fn": "parse.js::getVar",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "call of a local value",
+  "recorded": 1032,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "shell-quote/expandAnsiCEscape": {
+  "lib": "shell-quote",
+  "fn": "parse.js::expandAnsiCEscape",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str",
+   "str"
+  ],
+  "ret": "str",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/shell-quote__expandAnsiCEscape.exe",
+  "recorded": 908,
+  "lock": true,
+  "n": 161,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 740,
+   "outside typed domain (extra args)": 7
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "shell-quote/expandAnsiC": {
+  "lib": "shell-quote",
+  "fn": "parse.js::expandAnsiC",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "replace callback with more parameters",
+  "recorded": 490,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "shell-quote/closesAnsiC": {
+  "lib": "shell-quote",
+  "fn": "parse.js::closesAnsiC",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "field assignment on a temporary",
+  "recorded": 748,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "shell-quote/parseInternal": {
+  "lib": "shell-quote",
+  "fn": "parse.js::parseInternal",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "expression new",
+  "recorded": 1014,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "shell-quote/module.exports": {
+  "lib": "shell-quote",
+  "fn": "parse.js::module.exports",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "throw inside a callback",
+  "recorded": 944,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ }
+}

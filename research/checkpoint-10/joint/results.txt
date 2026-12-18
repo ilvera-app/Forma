@@ -1,0 +1,34 @@
+index 3 0.179
+index 4 0.536
+index 5 1.609
+test 31 20
+joint owner Brier, wrong [0.02913  0.034902] micro [0.040704 0.048639]
+staged owner Brier, wrong [0.028169 0.031045] micro [0.03842  0.041709]
+random owner Brier, wrong [0.031376 0.035814] micro [0.039947 0.044103]
+prior owner Brier, wrong [0.028425 0.033405] micro [0.042251 0.047253]
+joint minus staged 0.000961 [-0.00134913  0.00357047] owners improved 7
+joint minus random -0.002246 [-0.00995044  0.00401546] owners improved 13
+joint minus prior 0.000705 [-0.00600467  0.00799969] owners improved 12
+both leaders changed from start to finish 16
+joint worst absolute [9, 'rrze-hpc', {'prior': [0.32491154752637064, 0.36328125], 'joint': [0.3504194334909022, 0.36328125], 'staged': [0.32978797950245553, 0.36328125], 'random': [0.32367580918892164, 0.359375]}]
+validation 45 28
+joint owner Brier, wrong [0.0437   0.050042] micro [0.056102 0.065712]
+staged owner Brier, wrong [0.046663 0.052004] micro [0.056133 0.066493]
+random owner Brier, wrong [0.048041 0.059382] micro [0.057612 0.071528]
+prior owner Brier, wrong [0.043067 0.051032] micro [0.05121  0.057726]
+joint minus staged -0.002963 [-0.00774632  0.00139425] owners improved 19
+joint minus random -0.004341 [-0.00835659 -0.00064508] owners improved 19
+joint minus prior 0.000633 [-0.0088702   0.01093426] owners improved 15
+both leaders changed from start to finish 23
+joint worst absolute [12, 'trailofbits', {'prior': [0.5031753944647461, 0.50390625], 'joint': [0.40967064121187546, 0.49609375], 'staged': [0.3970742929904246, 0.3984375], 'random': [0.3524397690699671, 0.390625]}]
+cross 494 22
+joint owner Brier, wrong [0.042684 0.048128] micro [0.051173 0.059021]
+staged owner Brier, wrong [0.043307 0.049026] micro [0.051425 0.059622]
+random owner Brier, wrong [0.046007 0.051497] micro [0.055446 0.063164]
+prior owner Brier, wrong [0.035204 0.042387] micro [0.045185 0.053976]
+joint minus staged -0.000623 [-0.00243294  0.00104445] owners improved 12
+joint minus random -0.003324 [-0.00583363 -0.00088315] owners improved 15
+joint minus prior 0.007479 [-0.00071225  0.01720208] owners improved 6
+both leaders changed from start to finish 289
+joint worst absolute [515, 'sympy', {'prior': [0.3127646023650248, 0.4609375], 'joint': [0.4832843230424964, 0.48828125], 'staged': [0.4630264873115424, 0.49609375], 'random': [0.43468687806509854, 0.48046875]}]
+ms per case after shared prefix {'shared': 2.35, 'joint': 3.08, 'staged': 3.067, 'random': 2.447}

@@ -1,0 +1,9 @@
+# Internal self-model · exploratory plan before scoring
+
+Use the same PROJ2 split and visible eight-output equality patterns as in the metacognition study. The corpus is familiar. This tests a new comparison with existing data. The goal is to predict the consequences of changing an internal computation with the world held fixed. No extra probes.
+
+Three available readers predict the same 128 hidden equality questions from the same 28 bits. Use ridge as before, the fraction of visible pairs that agree replicated across questions, and a smoothed lookup of training answers by exact visible signature with a prior of five global examples. Train on folds 2–4. Measure each reader's loss on fold 1. No reader receives test names, source or answers.
+
+Compare a single multi-output tree ensemble predicting both the external answers and three internal losses through shared partitions against a separate loss-only ensemble with the same tree budget. Equalise task blocks by scaling each to equal total training variance. Compare hard selection of predicted lowest loss against the best fixed reader chosen on fold 1, equal averaging of the three predictions, random choice in expectation, a shuffled loss-row control, and a perfect hindsight selector. Also compare the shared predictor's direct world answers to a world-only ensemble on fold 1. These measure different abilities. Report an empirical ceiling for any policy acting on only the visible pattern.
+
+Primary score is mean squared probability error per test function. Lower wins. Report equal-package scores, package bootstrap on differences, and number of decisions changed. Freeze settings before test. Rescore allocations with holdout outcomes hidden. Check the effect of misidentifying internal methods by cycling the reader labels without changing the environment, as a diagnostic only. This is a model of performance, not consciousness or autonomous redesign.

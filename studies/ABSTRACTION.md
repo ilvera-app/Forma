@@ -1,0 +1,15 @@
+# Recover reusable operations from working software
+
+15 December 2026 · [Current design](../PLAN.md) · [Earlier program generation](UNNAMED.md)
+
+**Problem.** The anonymous challenge admitted five solutions. In the first practice comparison one of the 50 admitted exercises was solved. Forty-seven searches never found a program covering the visible examples. Caller binding, memory and more investigation do not on their own create a missing operation.
+
+**Hypothesis.** An internal concept can be a sequence of anonymous actions learned across earlier projects. A recurring fragment can be discovered without keeping the original names or complete function. Its effect on new data can teach a predictor how to retrieve it. The same relation can be a complete candidate, a transformation of an input or a transformation of the unknown output of another relation. Use independent checks after expanding back into primitive steps.
+
+Use only the original fit groups. These include the earlier routine training split, earlier versions of the six training repositories and the fit problems of the previous contest corpus. No later revisions, student programs, practice exercises, additional evaluation calls, PSB or held histories are available to teaching. Keep code inert. Extract counts, anonymous algebra and roles. Drop names, task IDs and source strings from deployed fragments. Keep only small scalar literals appearing in several independent groups. Require an explicit boundary for pure deterministic Python operations. No unrestricted evaluation, network access, user file access, reflection, imports, callbacks or regular expressions. The external functions are environment semantics, supplied. Learning selects, binds and composes them.
+
+Teach from executions on generated inputs independent of all later user examples. Treat failed or unrepresentable trials as such. Fit retrieval from observed effects. Keep cost visible, including the opportunity that a smaller rule may already be best. Earlier training labels and learned projections are different evidence from new executions. An operation being available in training is not a discovery of its semantics from nothing.
+
+**Tests.** Compare retrieval with structural frequency, a uniform sample, input types alone and the earlier whole-system policy at comparable budgets. Distinguish exact translations from generalization. For real progress, improve the number of cases that survive withheld calls, preserve older decisions and beat a simpler selection rule. Count cases even when the candidate vocabulary misses the target entirely. Use prior published outcomes only for explicitly exposed diagnostics. A new task family is required for another independent claim. A helpful experimental route can be left optional.
+
+Relevant approaches include [FrAngel](https://arxiv.org/abs/1811.05175), [just-in-time learning in program synthesis](https://cseweb.ucsd.edu/~hpeleg/probe-oopsla20.pdf), [Stitch](https://arxiv.org/abs/2211.16605) and [CrossBeam](https://arxiv.org/abs/2203.10452). This work compares a local, bounded mechanism with its controls. No comparison to the published scores is implied.

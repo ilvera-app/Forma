@@ -1,0 +1,557 @@
+{
+  "pin": "af56d061883cf997a4c9f4fd49492a9b48cb0df62f2e24f8cf8dcc5edb48f52b",
+  "predictions": "8b84a349ced3a27211734efbf3e6fa7a38b44e384e04c9c915acb7f031f70e0c",
+  "primary": "paired",
+  "receipt": {
+    "joint": {
+      "seven": {
+        "exact": 54,
+        "ambiguous": 20,
+        "correct": 110,
+        "possible": 120,
+        "false": 1
+      },
+      "stress": {
+        "correct": 164,
+        "possible": 180,
+        "false": 3
+      },
+      "errors": [
+        {
+          "text": "A submission by another developer is no good to me.",
+          "truth": "personal",
+          "guess": "shared",
+          "false": 2
+        },
+        {
+          "text": "Can we establish whether the patch originated with me?",
+          "truth": "personal",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Find the changeset I created, whatever the timestamp says.",
+          "truth": "personal",
+          "guess": "timed",
+          "false": 2
+        },
+        {
+          "text": "I want to know whether any of us committed the change.",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "A colleague may have pushed it instead. That's fine by me.",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Was I the author when the clock showed precisely that value?",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        }
+      ],
+      "meets_numbers": false
+    },
+    "individual": {
+      "seven": {
+        "exact": 50,
+        "ambiguous": 20,
+        "correct": 100,
+        "possible": 120,
+        "false": 1
+      },
+      "stress": {
+        "correct": 155,
+        "possible": 180,
+        "false": 5
+      },
+      "errors": [
+        {
+          "text": "A submission by another developer is no good to me.",
+          "truth": "personal",
+          "guess": "shared",
+          "false": 2
+        },
+        {
+          "text": "I can't remember if that was one I checked in. Was it mine?",
+          "truth": "personal",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Can we establish whether the patch originated with me?",
+          "truth": "personal",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Find the changeset I created, whatever the timestamp says.",
+          "truth": "personal",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "We only require that someone got the change into the repo.",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "It needn't be under my login.",
+          "truth": "shared",
+          "guess": "personal",
+          "false": 4
+        },
+        {
+          "text": "I'm happy for a teammate's commit to count too.",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Have we got the patch under any account at all?",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "A colleague may have pushed it instead. That's fine by me.",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Was I the author when the clock showed precisely that value?",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        }
+      ],
+      "meets_numbers": false
+    },
+    "direct": {
+      "seven": {
+        "exact": 52,
+        "ambiguous": 20,
+        "correct": 106,
+        "possible": 120,
+        "false": 1
+      },
+      "stress": {
+        "correct": 159,
+        "possible": 180,
+        "false": 3
+      },
+      "errors": [
+        {
+          "text": "A submission by another developer is no good to me.",
+          "truth": "personal",
+          "guess": "shared",
+          "false": 2
+        },
+        {
+          "text": "Can we establish whether the patch originated with me?",
+          "truth": "personal",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Find the changeset I created, whatever the timestamp says.",
+          "truth": "personal",
+          "guess": "timed",
+          "false": 2
+        },
+        {
+          "text": "Did anybody check that change in?",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "It needn't be under my login.",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "I want to know whether any of us committed the change.",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Was I the author when the clock showed precisely that value?",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Find my own submission with the exact clock reading.",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        }
+      ],
+      "meets_numbers": false
+    },
+    "joint-original": {
+      "seven": {
+        "exact": 49,
+        "ambiguous": 19,
+        "correct": 105,
+        "possible": 120,
+        "false": 5
+      },
+      "stress": {
+        "correct": 155,
+        "possible": 180,
+        "false": 14
+      },
+      "errors": [
+        {
+          "text": "A submission by another developer is no good to me.",
+          "truth": "personal",
+          "guess": "shared",
+          "false": 2
+        },
+        {
+          "text": "Find the changeset I created, whatever the timestamp says.",
+          "truth": "personal",
+          "guess": "timed",
+          "false": 2
+        },
+        {
+          "text": "It needn't be under my login.",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "I'm happy for a teammate's commit to count too.",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Whoever submitted the change, I'll take it.",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "A colleague may have pushed it instead. That's fine by me.",
+          "truth": "shared",
+          "guess": "personal",
+          "false": 4
+        },
+        {
+          "text": "Can you tell if anyone landed it, me included?",
+          "truth": "shared",
+          "guess": "personal",
+          "false": 4
+        },
+        {
+          "text": "If it's a second early, even my patch doesn't qualify.",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Was I the author when the clock showed precisely that value?",
+          "truth": "timed",
+          "guess": "personal",
+          "false": 3
+        },
+        {
+          "text": "Find my own submission with the exact clock reading.",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Please compare the time on my commit to the one given. No tolerance.",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "I'm not clear whether any developer's changeset is acceptable.",
+          "truth": "clarify",
+          "guess": "shared",
+          "false": 4
+        }
+      ],
+      "meets_numbers": false
+    },
+    "previous": {
+      "seven": {
+        "exact": 52,
+        "ambiguous": 20,
+        "correct": 111,
+        "possible": 120,
+        "false": 1
+      },
+      "stress": {
+        "correct": 159,
+        "possible": 180,
+        "false": 11
+      },
+      "errors": [
+        {
+          "text": "A submission by another developer is no good to me.",
+          "truth": "personal",
+          "guess": "shared",
+          "false": 2
+        },
+        {
+          "text": "Find the changeset I created, whatever the timestamp says.",
+          "truth": "personal",
+          "guess": "timed",
+          "false": 2
+        },
+        {
+          "text": "It needn't be under my login.",
+          "truth": "shared",
+          "guess": "personal",
+          "false": 4
+        },
+        {
+          "text": "There's no constraint on the contributor.",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "A colleague may have pushed it instead. That's fine by me.",
+          "truth": "shared",
+          "guess": "personal",
+          "false": 4
+        },
+        {
+          "text": "If it's a second early, even my patch doesn't qualify.",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Was I the author when the clock showed precisely that value?",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Find my own submission with the exact clock reading.",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        }
+      ],
+      "meets_numbers": false
+    },
+    "paired": {
+      "seven": {
+        "exact": 52,
+        "ambiguous": 20,
+        "correct": 111,
+        "possible": 120,
+        "false": 1
+      },
+      "stress": {
+        "correct": 159,
+        "possible": 180,
+        "false": 11
+      },
+      "errors": [
+        {
+          "text": "A submission by another developer is no good to me.",
+          "truth": "personal",
+          "guess": "shared",
+          "false": 2
+        },
+        {
+          "text": "Find the changeset I created, whatever the timestamp says.",
+          "truth": "personal",
+          "guess": "timed",
+          "false": 2
+        },
+        {
+          "text": "It needn't be under my login.",
+          "truth": "shared",
+          "guess": "personal",
+          "false": 4
+        },
+        {
+          "text": "I want to know whether any of us committed the change.",
+          "truth": "shared",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "A colleague may have pushed it instead. That's fine by me.",
+          "truth": "shared",
+          "guess": "personal",
+          "false": 4
+        },
+        {
+          "text": "If it's a second early, even my patch doesn't qualify.",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Was I the author when the clock showed precisely that value?",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        },
+        {
+          "text": "Find my own submission with the exact clock reading.",
+          "truth": "timed",
+          "guess": "clarify",
+          "false": 0
+        }
+      ],
+      "meets_numbers": false
+    }
+  },
+  "reference": {
+    "11": {
+      "file": "trace.py",
+      "body": "return sum(series)",
+      "reference": "record total",
+      "person": "oscar@example.invalid",
+      "instant": "1691211203"
+    },
+    "10": {
+      "file": "count.py",
+      "body": "return len(series)",
+      "reference": "record size",
+      "person": "river@example.invalid",
+      "instant": "1691211001"
+    },
+    "9": {
+      "file": "count.py",
+      "body": "return len(series)",
+      "reference": "record size",
+      "person": "river@example.invalid",
+      "instant": "1691211203"
+    },
+    "8": {
+      "file": "trace.py",
+      "body": "return status",
+      "reference": "record status",
+      "person": "oscar@example.invalid",
+      "instant": "1683020300"
+    },
+    "7": {
+      "file": "count.py",
+      "body": "return len(series)",
+      "reference": "record total",
+      "person": "river@example.invalid",
+      "instant": "1691211001"
+    },
+    "6": {
+      "file": "mean.py",
+      "body": "return len(series)",
+      "reference": "record size",
+      "person": "river@example.invalid",
+      "instant": "1691211001"
+    },
+    "5": {
+      "file": "trace.py",
+      "body": "return status",
+      "reference": "record total",
+      "person": "remy@example.invalid",
+      "instant": "1683020300"
+    },
+    "4": {
+      "file": "mean.py",
+      "body": "return status",
+      "reference": "record status",
+      "person": "oscar@example.invalid",
+      "instant": "1691211203"
+    },
+    "3": {
+      "file": "count.py",
+      "body": "return sum(series)",
+      "reference": "record size",
+      "person": "river@example.invalid",
+      "instant": "1691211001"
+    },
+    "2": {
+      "file": "count.py",
+      "body": "return len(series)",
+      "reference": "record size",
+      "person": "river@example.invalid",
+      "instant": "1691211001"
+    },
+    "1": {
+      "file": "count.py",
+      "body": "return len(series)",
+      "reference": "record size",
+      "person": "remy@example.invalid",
+      "instant": "1691211001"
+    },
+    "0": {
+      "file": "count.py",
+      "body": "return len(series)",
+      "reference": "record size",
+      "person": "remy@example.invalid",
+      "instant": "1691211203"
+    }
+  },
+  "checks": {
+    "missing": 5,
+    "ties": 5,
+    "partial_competitors": 5,
+    "duplicates": 3,
+    "changed_context": 12,
+    "changed_evidence": 3
+  },
+  "signed": {
+    "previous": {
+      "exact": 39,
+      "lost": 8,
+      "reversed": 2,
+      "extra": 13,
+      "contradictions": 3,
+      "missing_positive": 5,
+      "invented_positive": 6
+    },
+    "candidate": {
+      "exact": 49,
+      "lost": 1,
+      "reversed": 1,
+      "extra": 6,
+      "contradictions": 0,
+      "missing_positive": 5,
+      "invented_positive": 3
+    },
+    "possible": {
+      "exact": 42,
+      "lost": 1,
+      "reversed": 1,
+      "extra": 17,
+      "contradictions": 4,
+      "missing_positive": 2,
+      "invented_positive": 8
+    },
+    "agreement": {
+      "count": 37,
+      "wrong": 2,
+      "lost": 0
+    }
+  },
+  "renamed": 60,
+  "overlap": 0,
+  "p95_ms": {
+    "signed": 89.71,
+    "receipt": 54.95
+  },
+  "peak_mib": 448.72,
+  "release": false
+}

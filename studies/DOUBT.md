@@ -1,0 +1,24 @@
+# Can the same engineer tell when a convincing answer is weak?
+
+15 December 2026 · [Build plan](../PLAN.md) · [Earlier questions](INTERROGATE.md)
+
+**Problem.** The current replay has 67 proposals on 161 eligible tasks. Only 39 matched every reserved example. The additional checks found counterexamples in seven of the fourteen basic successes they could reassess. The goal here is to learn to recognize a vulnerable hypothesis and ask a useful question without assuming that any competing program must be right.
+
+Use a new workload based on [CRUXEval](https://github.com/facebookresearch/cruxeval/tree/190faf16d175b5847b0af05d937872b1fb395942), [Gu et al.](https://arxiv.org/abs/2401.03065). These are short, synthetic programs. The original task asks for an input or output. Here the task is **different**. Use examples to infer the behavior of an anonymous function. Its implementation can answer a limited number of questions. Do not compare these numbers with a published CRUXEval score.
+
+The original program only runs in the isolated guest as a measuring and grading instrument. Never expose its source, identifier, supplied expected answer beyond the public examples, or docstring to the predictor. No user forms. Use only the already assigned fit functions from the older exercise corpus to teach the new estimates. The older development group may be used for decisions. Freeze the full decision policy and predicted alternatives before scoring the new group. No tuning on the new group's outcomes, including the answer to any selected question.
+
+## Population and evidence
+
+Use the full published file pinned above with the general safety and interface restrictions of this project. Admit only the supported function and value types. Ignore duplicate source bodies after normalizing names and exact duplicate input and reply histories. Exclude an input if its original answer cannot be independently reproduced or the same call gives two different results in independent guest instances. Report every exclusion and the full denominator.
+
+Generate calls by varying input values only. Include deletions, insertions, reordering, changed magnitudes, shared values and new independently sampled values of the same kinds. No question uses an answer extracted from a source program. Preserve the published first call, then assign other supported distinct calls by a fixed digest. Require at least 37 supported calls of the original output type. Use the first call and two more to propose a program. Reserve ten potential new questions and the next 24 calls for independent scoring. Exclude constant behavior over the full 37, keep cases in which all three early answers coincide. Describe the bias from accepting only supported variations near a specific starting point. The availability of a measuring interface is assistance. A real user is never assumed to be such an interface.
+
+## Criteria
+
+- Accuracy counts correctness of the first program on **all 24** reserved calls. Include unanswered tasks. Compare earlier ranking, smallest expression and the learned judgment over the identical candidates. Compile and execute submitted Python by the independent path. Publish upper bounds from the available candidates separately.
+- Measure doubt on the original selected program before inspecting new answers. Report squared probability error, an ordering measure with ties, and how many wrong previews could be found by prioritizing one third for review. Include a fit-derived average, complexity, candidate disagreement and the earlier learner. Report abstentions and the retained risk together. Abstention alone cannot improve the headline count.
+- Allow at most one answer from the ten available calls per selected task. Evaluate identifying a refutation and keeping a valid alternative. Compare the same budget with random, disagreement and diversity choices. Compare equal-cost placement of these questions across tasks. Freeze predictions and the query order first, reveal only the selected measurement, then commit retained or revised programs before opening the 24 grading calls. A disagreement between guesses can generate a question. Only an observed answer can refute a proposal.
+- Treat a gain as evidence for deployment only when it beats the strongest simple control, preserves the hard checks and survives a paired uncertainty analysis. Otherwise keep advice identifiable and leave correctness explicitly unresolved. This is a risk study, not a certificate. Do not give a new model permission to remove human constraints or turn a missing observation into success.
+
+The distinction between coverage and risk is motivated by [selective classification](https://arxiv.org/abs/1705.08500). The concern about generalizing from examples is shared with [SynGuar](https://github.com/HALOCORE/SynGuar). No statistical guarantee from those works is inherited here.

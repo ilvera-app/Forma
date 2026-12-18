@@ -1,0 +1,3481 @@
+{
+ "suncalc/index.js::fromJulian": {
+  "id": "suncalc/index.js::fromJulian",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::fromJulian",
+  "file": "index.js",
+  "name": "fromJulian",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 509,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__fromJulian.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__fromJulian.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "date",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "from_julian",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 483,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 26,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 509,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::toDays": {
+  "id": "suncalc/index.js::toDays",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::toDays",
+  "file": "index.js",
+  "name": "toDays",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 829,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__toDays.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__toDays.exe",
+   "types": [
+    "date"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "to_days",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 300,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 529,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 522,
+   "bad": 1,
+   "state": "unresolved",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": "baseline written"
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 300,
+  "typed_replay_extra": {
+   "n": 300,
+   "bad": 0
+  }
+ },
+ "suncalc/index.js::deltaT": {
+  "id": "suncalc/index.js::deltaT",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::deltaT",
+  "file": "index.js",
+  "name": "deltaT",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 496,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__deltaT.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__deltaT.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "delta_t",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 451,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 45,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 496,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 50,
+     "cap": 83
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(9, 'unused import: `rtlib::*`')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(9, 'unused import: `rtlib::*`')]"
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::toDaysTT": {
+  "id": "suncalc/index.js::toDaysTT",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::toDaysTT",
+  "file": "index.js",
+  "name": "toDaysTT",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 528,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__toDaysTT.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__toDaysTT.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "to_days_tt",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 325,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 203,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 521,
+   "bad": 1,
+   "state": "unresolved",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(9, 'unused import: `rtlib::*`')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(9, 'unused import: `rtlib::*`')]"
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::azimuth": {
+  "id": "suncalc/index.js::azimuth",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::azimuth",
+  "file": "index.js",
+  "name": "azimuth",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1110,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__azimuth.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__azimuth.exe",
+   "types": [
+    "num",
+    "num",
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "azimuth",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 30,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 1080,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 1068,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 42,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 8,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::altitude": {
+  "id": "suncalc/index.js::altitude",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::altitude",
+  "file": "index.js",
+  "name": "altitude",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1109,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__altitude.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__altitude.exe",
+   "types": [
+    "num",
+    "num",
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "altitude",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 26,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 1083,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 1067,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 42,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::siderealTime": {
+  "id": "suncalc/index.js::siderealTime",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::siderealTime",
+  "file": "index.js",
+  "name": "siderealTime",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 784,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__siderealTime.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__siderealTime.exe",
+   "types": [
+    "num",
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "sidereal_time",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 599,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 185,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 784,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(9, 'unused import: `rtlib::*`')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(9, 'unused import: `rtlib::*`')]"
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::astroRefraction": {
+  "id": "suncalc/index.js::astroRefraction",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::astroRefraction",
+  "file": "index.js",
+  "name": "astroRefraction",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 509,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__astroRefraction.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__astroRefraction.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "astro_refraction",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 484,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 25,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 509,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 6,
+     "cap": 62
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::sunCoords": {
+  "id": "suncalc/index.js::sunCoords",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::sunCoords",
+  "file": "index.js",
+  "name": "sunCoords",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 508,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__sunCoords.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__sunCoords.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "{ra:num,dec:num,lon:num}",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "sun_coords",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 483,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 25,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 508,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 21,
+     "cap": 101
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::getPosition": {
+  "id": "suncalc/index.js::getPosition",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::getPosition",
+  "file": "index.js",
+  "name": "getPosition",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1203,
+  "intent": {
+   "facts": 4,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getPosition.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getPosition.exe",
+   "types": [
+    "date",
+    "num",
+    "num"
+   ],
+   "ret": "{azimuth:num,altitude:num}",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "get_position",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 300,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 903,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 889,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 14,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": "baseline written"
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 12,
+     "cap": 86
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 300,
+  "typed_replay_extra": {
+   "n": 300,
+   "bad": 0
+  }
+ },
+ "suncalc/index.js::addTime": {
+  "id": "suncalc/index.js::addTime",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::addTime",
+  "file": "index.js",
+  "name": "addTime",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1070,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "push on a temporary"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "add_time",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 1028,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 42,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 16,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::observerAngle": {
+  "id": "suncalc/index.js::observerAngle",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::observerAngle",
+  "file": "index.js",
+  "name": "observerAngle",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 520,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__observerAngle.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__observerAngle.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "observer_angle",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 181,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 339,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 513,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(9, 'unused import: `rtlib::*`')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(9, 'unused import: `rtlib::*`')]"
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::wrapPi": {
+  "id": "suncalc/index.js::wrapPi",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::wrapPi",
+  "file": "index.js",
+  "name": "wrapPi",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 507,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__wrapPi.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__wrapPi.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "wrap_pi",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 479,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 507,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::solarTransit": {
+  "id": "suncalc/index.js::solarTransit",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::solarTransit",
+  "file": "index.js",
+  "name": "solarTransit",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 931,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__solarTransit.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__solarTransit.exe",
+   "types": [
+    "num",
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "solar_transit",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 254,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 677,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 903,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 13,
+     "cap": 71
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::getSetJ": {
+  "id": "suncalc/index.js::getSetJ",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::getSetJ",
+  "file": "index.js",
+  "name": "getSetJ",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 409,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getSetJ.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getSetJ.exe",
+   "types": [
+    "num",
+    "num",
+    "num",
+    "num",
+    "num",
+    "num",
+    "num",
+    "num",
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "error: this function has too many arguments (9/7)",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "get_set_j",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 298,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 111,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 111,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": "unsupported: time limit",
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": "baseline written"
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 62,
+     "cap": 128
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(18, 'this function has too many arguments (9/7)')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(18, 'this function has too many arguments (9/7)')]"
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 340,
+  "rec_lock": true,
+  "rec_extra_n": 298,
+  "typed_replay_extra": {
+   "n": 298,
+   "bad": 0
+  }
+ },
+ "suncalc/index.js::civilMidnight": {
+  "id": "suncalc/index.js::civilMidnight",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::civilMidnight",
+  "file": "index.js",
+  "name": "civilMidnight",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1047,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__civilMidnight.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__civilMidnight.exe",
+   "types": [
+    "date",
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "civil_midnight",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 300,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 747,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 733,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 14,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": "baseline written"
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 4,
+     "cap": 62
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 300,
+  "typed_replay_extra": {
+   "n": 300,
+   "bad": 0
+  }
+ },
+ "suncalc/index.js::solarDayTransit": {
+  "id": "suncalc/index.js::solarDayTransit",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::solarDayTransit",
+  "file": "index.js",
+  "name": "solarDayTransit",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 923,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type clash date vs num"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "solar_day_transit",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 895,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "2 mismatches of 895 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 33,
+     "cap": 65
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::getTimes": {
+  "id": "suncalc/index.js::getTimes",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::getTimes",
+  "file": "index.js",
+  "name": "getTimes",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1201,
+  "intent": {
+   "facts": 6,
+   "violated": 1,
+   "bugs": 1
+  },
+  "bug_flags": [
+   {
+    "fact": "sc.polar",
+    "verdict": "FALSE-ALARM",
+    "input": "{\"d\":\"2020-11-24T12:42:54.543Z\",\"lat\":-68.38760616257787,\"lng\":-70.86993318982422}"
+   }
+  ],
+  "typed": {
+   "status": "none",
+   "why": "type clash date vs num"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "get_times",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    10
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 1159,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 42,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "2 mismatches of 1159 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "306 Rust lines > cap 161 (3 x 37 + 50)",
+     "rust_lines": 306,
+     "cap": 161
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 399,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::nutationObliquity": {
+  "id": "suncalc/index.js::nutationObliquity",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::nutationObliquity",
+  "file": "index.js",
+  "name": "nutationObliquity",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 503,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__nutationObliquity.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__nutationObliquity.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "{dpsi:num,eps:num}",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "nutation_obliquity",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 475,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 503,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 18,
+     "cap": 77
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::moonCoords": {
+  "id": "suncalc/index.js::moonCoords",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::moonCoords",
+  "file": "index.js",
+  "name": "moonCoords",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 509,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__moonCoords.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__moonCoords.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "{ra:num,dec:num,dist:num,lon:num}",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "moon_coords",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 483,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 26,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 509,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 102,
+     "cap": 170
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::getMoonPosition": {
+  "id": "suncalc/index.js::getMoonPosition",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::getMoonPosition",
+  "file": "index.js",
+  "name": "getMoonPosition",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1243,
+  "intent": {
+   "facts": 1,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getMoonPosition.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getMoonPosition.exe",
+   "types": [
+    "date",
+    "num",
+    "num"
+   ],
+   "ret": "{azimuth:num,altitude:num,distance:num,parallacticAngle:num}",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "get_moon_position",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 300,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 943,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 929,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 14,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": "baseline written"
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 19,
+     "cap": 98
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 300,
+  "typed_replay_extra": {
+   "n": 300,
+   "bad": 0
+  }
+ },
+ "suncalc/index.js::getMoonIllumination": {
+  "id": "suncalc/index.js::getMoonIllumination",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::getMoonIllumination",
+  "file": "index.js",
+  "name": "getMoonIllumination",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 821,
+  "intent": {
+   "facts": 2,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getMoonIllumination.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getMoonIllumination.exe",
+   "types": [
+    "Option<date>"
+   ],
+   "ret": "{fraction:num,phase:num,angle:num,waxing:bool}",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "get_moon_illumination",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 299,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 521,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 513,
+   "bad": 1,
+   "state": "unresolved",
+   "skipped": 8,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": "baseline written"
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 25,
+     "cap": 104
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 300,
+  "typed_replay_extra": {
+   "n": 299,
+   "bad": 0
+  }
+ },
+ "suncalc/index.js::hoursLater": {
+  "id": "suncalc/index.js::hoursLater",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::hoursLater",
+  "file": "index.js",
+  "name": "hoursLater",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1055,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__hoursLater.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__hoursLater.exe",
+   "types": [
+    "date",
+    "num"
+   ],
+   "ret": "date",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "refuted",
+   "why": null,
+   "unit": "u0",
+   "rname": "hours_later",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 300,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 755,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 741,
+   "bad": 11,
+   "state": "refuted",
+   "skipped": 14,
+   "rows": [
+    {
+     "input": [
+      [],
+      ""
+     ],
+     "expected": "date946684800000",
+     "got": "dateNaN",
+     "where": "out|after",
+     "id": "fa2e85e0b1"
+    },
+    {
+     "input": [
+      [],
+      0
+     ],
+     "expected": "date946684800000",
+     "got": "dateNaN",
+     "where": "out|after",
+     "id": "84a514ac4f"
+    },
+    {
+     "input": [
+      [
+       ""
+      ],
+      0
+     ],
+     "expected": "date946684800000",
+     "got": "dateNaN",
+     "where": "out|after",
+     "id": "74c22ad9f4"
+    }
+   ],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": "baseline written"
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 300,
+  "typed_replay_extra": {
+   "n": 300,
+   "bad": 0
+  }
+ },
+ "suncalc/index.js::moonHeight": {
+  "id": "suncalc/index.js::moonHeight",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::moonHeight",
+  "file": "index.js",
+  "name": "moonHeight",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1413,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__moonHeight.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__moonHeight.exe",
+   "types": [
+    "date",
+    "num",
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "moon_height",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 300,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 1113,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 1071,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 42,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": "baseline written"
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 4,
+     "cap": 62
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 300,
+  "typed_replay_extra": {
+   "n": 300,
+   "bad": 0
+  }
+ },
+ "suncalc/index.js::refineMoonCross": {
+  "id": "suncalc/index.js::refineMoonCross",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::refineMoonCross",
+  "file": "index.js",
+  "name": "refineMoonCross",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1026,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__refineMoonCross.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__refineMoonCross.exe",
+   "types": [
+    "num",
+    "num",
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "refuted",
+   "why": null,
+   "unit": "u0",
+   "rname": "refine_moon_cross",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 48,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 978,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 998,
+   "bad": 1,
+   "state": "refuted",
+   "skipped": 28,
+   "rows": [
+    {
+     "input": [
+      "1",
+      false,
+      null
+     ],
+     "expected": "n-326716.42987467104",
+     "got": "nNaN",
+     "where": "out|after",
+     "id": "07519f556e"
+    }
+   ],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": "unsupported: time limit",
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 16,
+     "cap": 74
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::moonHourAngle": {
+  "id": "suncalc/index.js::moonHourAngle",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::moonHourAngle",
+  "file": "index.js",
+  "name": "moonHourAngle",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1231,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__moonHourAngle.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__moonHourAngle.exe",
+   "types": [
+    "date",
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "moon_hour_angle",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 300,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 931,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 903,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": "baseline written"
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 4,
+     "cap": 62
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 300,
+  "typed_replay_extra": {
+   "n": 300,
+   "bad": 0
+  }
+ },
+ "suncalc/index.js::moonTransit": {
+  "id": "suncalc/index.js::moonTransit",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::moonTransit",
+  "file": "index.js",
+  "name": "moonTransit",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1028,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "number expected, found date"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "moon_transit",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 1000,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "2 mismatches of 1000 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "75 Rust lines > cap 71 (3 x 7 + 50)",
+     "rust_lines": 75,
+     "cap": 71
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "suncalc/index.js::getMoonTimes": {
+  "id": "suncalc/index.js::getMoonTimes",
+  "lib": "suncalc",
+  "kind": "fn",
+  "fn": "index.js::getMoonTimes",
+  "file": "index.js",
+  "name": "getMoonTimes",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1139,
+  "intent": {
+   "facts": 1,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type clash date vs num"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "get_moon_times",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_suncalc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 1097,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 42,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "2 mismatches of 1097 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "286 Rust lines > cap 194 (3 x 48 + 50)",
+     "rust_lines": 286,
+     "cap": 194
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "LIB:suncalc": {
+  "id": "LIB:suncalc",
+  "lib": "suncalc",
+  "kind": "lib",
+  "assembled": 1,
+  "built": 1,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/suncalc/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "suncalc/index.js::fromJulian": "typed",
+   "suncalc/index.js::toDays": "typed",
+   "suncalc/index.js::deltaT": "typed",
+   "suncalc/index.js::toDaysTT": "typed",
+   "suncalc/index.js::azimuth": "typed",
+   "suncalc/index.js::altitude": "typed",
+   "suncalc/index.js::siderealTime": "typed",
+   "suncalc/index.js::astroRefraction": "typed",
+   "suncalc/index.js::sunCoords": "typed",
+   "suncalc/index.js::getPosition": "typed",
+   "suncalc/index.js::addTime": "dynamic",
+   "suncalc/index.js::observerAngle": "typed",
+   "suncalc/index.js::wrapPi": "typed",
+   "suncalc/index.js::solarTransit": "typed",
+   "suncalc/index.js::getSetJ": "typed",
+   "suncalc/index.js::civilMidnight": "typed",
+   "suncalc/index.js::solarDayTransit": "dynamic",
+   "suncalc/index.js::getTimes": "dynamic",
+   "suncalc/index.js::nutationObliquity": "typed",
+   "suncalc/index.js::moonCoords": "typed",
+   "suncalc/index.js::getMoonPosition": "typed",
+   "suncalc/index.js::getMoonIllumination": "typed",
+   "suncalc/index.js::hoursLater": "typed",
+   "suncalc/index.js::moonHeight": "typed",
+   "suncalc/index.js::refineMoonCross": "typed",
+   "suncalc/index.js::moonHourAngle": "typed",
+   "suncalc/index.js::moonTransit": "dynamic",
+   "suncalc/index.js::getMoonTimes": "dynamic"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 10,
+   "failed": 0,
+   "tail": "585d267047.exe)\n     Running tests\\t_index_to_days_tt.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_index_to_days_tt-62a710f1d286b43a.exe)\n     Running tests\\t_index_wrap_pi.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_index_wrap_pi-f0fb6d69225487c1.exe)\n   Doc-tests suncalc_rs\n"
+  },
+  "tests_written": "tests written 10, skipped 13",
+  "crate_name": "suncalc_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/suncalc/crate/",
+  "mods": {
+   "index": [
+    "suncalc/index.js::fromJulian",
+    "suncalc/index.js::toDays",
+    "suncalc/index.js::deltaT",
+    "suncalc/index.js::toDaysTT",
+    "suncalc/index.js::azimuth",
+    "suncalc/index.js::altitude",
+    "suncalc/index.js::siderealTime",
+    "suncalc/index.js::astroRefraction",
+    "suncalc/index.js::sunCoords",
+    "suncalc/index.js::getPosition",
+    "suncalc/index.js::addTime",
+    "suncalc/index.js::observerAngle",
+    "suncalc/index.js::wrapPi",
+    "suncalc/index.js::solarTransit",
+    "suncalc/index.js::getSetJ",
+    "suncalc/index.js::civilMidnight",
+    "suncalc/index.js::solarDayTransit",
+    "suncalc/index.js::getTimes",
+    "suncalc/index.js::nutationObliquity",
+    "suncalc/index.js::moonCoords",
+    "suncalc/index.js::getMoonPosition",
+    "suncalc/index.js::getMoonIllumination",
+    "suncalc/index.js::hoursLater",
+    "suncalc/index.js::moonHeight",
+    "suncalc/index.js::refineMoonCross",
+    "suncalc/index.js::moonHourAngle",
+    "suncalc/index.js::moonTransit",
+    "suncalc/index.js::getMoonTimes"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/suncalc_rs_check.exe",
+  "clippy_dirty": {
+   "src/index/delta_t.rs": [
+    [
+     9,
+     "unused import: `rtlib::*`"
+    ]
+   ],
+   "src/index/to_days_tt.rs": [
+    [
+     9,
+     "unused import: `rtlib::*`"
+    ]
+   ],
+   "src/index/sidereal_time.rs": [
+    [
+     9,
+     "unused import: `rtlib::*`"
+    ]
+   ],
+   "src/index/observer_angle.rs": [
+    [
+     9,
+     "unused import: `rtlib::*`"
+    ]
+   ],
+   "src/index/get_set_j.rs": [
+    [
+     18,
+     "this function has too many arguments (9/7)"
+    ]
+   ]
+  },
+  "clippy_counts": {
+   "src/index/delta_t.rs": 1,
+   "src/index/to_days_tt.rs": 1,
+   "src/index/sidereal_time.rs": 1,
+   "src/index/observer_angle.rs": 1,
+   "src/index/get_set_j.rs": 1
+  },
+  "clippy_lines": {
+   "src/index/delta_t.rs": [
+    9
+   ],
+   "src/index/to_days_tt.rs": [
+    9
+   ],
+   "src/index/sidereal_time.rs": [
+    9
+   ],
+   "src/index/observer_angle.rs": [
+    9
+   ],
+   "src/index/get_set_j.rs": [
+    18
+   ]
+  }
+ }
+}

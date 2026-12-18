@@ -1,0 +1,22 @@
+--- a/num2words/lang_LT.py
++++ b/num2words/lang_LT.py
+@@ -112,6 +112,8 @@
+         raise NotImplementedError()
+ 
+     def _int2word(self, n):
++        if n < 0:
++            return ' '.join([self.negword, self._int2word(abs(n))])
+         if n == 0:
+             return ZERO[0]
+ 
+--- a/num2words/lang_LV.py
++++ b/num2words/lang_LV.py
+@@ -150,6 +150,8 @@
+         raise NotImplementedError()
+ 
+     def _int2word(self, n):
++        if n < 0:
++            return ' '.join([self.negword, self._int2word(abs(n))])
+         if n == 0:
+             return ZERO[0]
+ 

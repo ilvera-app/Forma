@@ -1,0 +1,8604 @@
+[
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Can you run the tests now?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "How fast is this thing?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "What do you think of the layout?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't make any changes yet."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Willow and benchmark Copper."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Copper and benchmark Willow."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!test",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0test",
+      "1design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0test"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Check Copper's design and run Willow's tests."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!test",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0design",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1test"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Check Willow's design and run Copper's tests."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0edit",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0edit"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Update Willow but keep Copper untouched."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Update Copper but keep Willow untouched."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Profile this for me, no edits."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Tell me if anything breaks without changing the code."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design",
+      "0speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Is the interface attractive and does it load quickly?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design",
+      "0speed",
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please check for regressions, measure latency and review the layout."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run the suite for both Willow and Copper."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't touch Willow or Copper."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "For Copper, assess its speed and how it looks."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!test",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test",
+      "1!test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Skip tests for Copper but test Willow."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!speed",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0speed",
+      "1!speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Measure runtime on Willow. Don't benchmark Copper."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!design",
+        "channels": [
+          "reader",
+          "event"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!design",
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Forget the visuals for now. Just test it."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Review the colors, leave the code alone."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Does it pass the unit tests? Don't change it."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design",
+      "1edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Fix the bug in Copper and review the styling on Willow."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "On Willow look at typography. On Copper look at performance."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "This is strictly read-only."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Willow is off limits. Please patch Copper."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Go ahead and apply that fix."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I'd like to know whether the behavior is correct."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Can you tell me where time is going?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Can you assess the visual hierarchy?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!test",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1!edit",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1test"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Only run the tests for Copper and keep it unchanged."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0speed",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Hands off Copper. How slow is Willow?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!speed",
+        "channels": [
+          "reader",
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!speed",
+      "1design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I don't need speed numbers. Review the appearance."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The message says \"change the code\" but do not edit it. Check for bugs."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!test",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Someone said \"test Willow\". I actually want the tests on Copper."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0test",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run tests on Willow and time Copper, but don't modify Willow."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design",
+      "0speed",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Profile Willow. For Copper, run tests and check the spacing."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "No one should modify Copper yet."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0edit",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0edit"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Patch Willow only. Keep Copper exactly as it is."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1design",
+      "1speed",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Check correctness, speed and design. Don't edit anything."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please translate it for me."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!backup",
+        "channels": [
+          "reader",
+          "event"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Can you back this up?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0backup",
+      "1translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Copper and back up Willow."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0translate",
+      "1backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Willow and back up Copper."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0backup",
+      "0edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0edit"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Make a backup before you modify it."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!translate",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't translate this yet."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0translate",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Localize Willow and run the test suite on Copper."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Create a snapshot and don't change anything."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "For Copper, prepare a translation of the menu."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "reader",
+          "event"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Keep a spare copy of Willow."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "event"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0backup",
+      "1backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0backup"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Back up Willow and Copper."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I'd like this in German."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!backup",
+      "1translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "No backup for Willow. Translate Copper."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!translate",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!translate",
+      "0backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Archive this, but don't localize it."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1design",
+      "1translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate the labels and inspect the new layout."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!translate",
+        "channels": [
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0translate",
+      "1!edit",
+      "1!translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Willow but leave Copper's language alone."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1speed",
+      "2design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Willow, benchmark Copper and review the layout on Flint."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design",
+      "1speed",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Flint, benchmark Copper and review the layout on Willow."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1edit",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't touch Willow or Flint. Modify Copper."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run the tests please."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "2design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Keep Copper read-only and assess the visuals for Flint."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Compare the speed of Copper and Flint."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1test",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Willow, Copper and Flint."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0edit",
+      "1!edit",
+      "2backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Update Willow but don't edit Copper. Back up Flint."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1translate",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Copper and check Flint for bugs."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "2speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Willow and benchmark it here on Flint."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "event",
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0design",
+      "1speed",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Review Willow's layout. Profile Copper. Leave Flint unchanged."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!edit",
+      "2design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Look at the colors but leave the code unchanged."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!speed",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Thank you, that explains it."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Yesterday I tested the change myself."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The report says \"update Willow\". That is a quote."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!speed",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "A customer mentioned that Copper used to be slow."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!restart",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "No tasks for now."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "We're still thinking about what to do next."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The last review covered speed and typography."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Here is some context, I'll ask you later."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please run the tests for me."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please run the tests for me."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Can you measure the speed?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Can you measure the speed?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Do not modify this."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Do not modify this."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Review the design please."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Review the design please."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run the tests on Raven, then benchmark Lily."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run the tests on Lily, then benchmark Raven."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Keep Raven untouched. Look at the design of Lily."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Check for bugs. No changes, please."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Measure the latency without modifying anything."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0edit",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please edit Raven and leave Lily alone."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1!edit",
+      "1edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1edit"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please edit Lily and leave Raven alone."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design",
+      "1design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Can you assess the layout of both Raven and Lily?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!test",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!test",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Lily but don't test Raven."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "0!test",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0design",
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0test"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Is the interface clear, and does it pass the tests?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "How quickly does Lily load?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0design",
+      "0edit",
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0edit"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Perform a visual review and run tests. Read-only."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Can you print it for me?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1summarize"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please summarize this."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0print",
+      "1summarize"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Print Raven and summarize Lily."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0summarize",
+      "1print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Print Lily and summarize Raven."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!print",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't print Lily yet."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I'd like a brief summary of Raven."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!backup",
+      "0!edit",
+      "0summarize"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Summarize it without changing the source."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0print",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Print Raven. Run tests on Lily."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1print",
+      "1summarize"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Summarize it and print it."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!print",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0summarize",
+      "1!print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "For Raven write a summary. For Lily do not print it."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!summarize",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!print",
+        "channels": [
+          "event",
+          "verifier"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!summarize",
+      "1!print",
+      "1print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1print"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't summarize Raven. Print Lily instead."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0print",
+      "1print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Print both Raven and Lily."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!speed",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Could you give me a quick rundown?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Get me a hard copy, please."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed",
+      "1summarize"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Can you recap Lily and profile Raven?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!summarize",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1!edit",
+      "1summarize"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1summarize"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Summarize Lily, keep Raven unchanged."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1summarize",
+      "2print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Summarize Lily, test Raven and print Echo."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0translate",
+      "2backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Raven and back up Echo."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1test",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run the tests for Raven, Lily and Echo."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!design",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!design",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0edit",
+      "1!edit",
+      "2!design",
+      "2design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "2design"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't edit Lily. Change Raven and check Echo's layout."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "2summarize"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I want a summary."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!print",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!print",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "2!print",
+        "channels": [
+          "reader",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!print",
+      "1print",
+      "2!print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1print"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't print Raven or Echo, just print Lily."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Raven was printed last week."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!speed",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Thanks, that's everything."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!translate",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The other person asked \"summarize Raven\". I'm just reporting what they said."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!test",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Lily's tests passed earlier today."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I already took a snapshot."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The code review will happen next week."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Could you restart the app please?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Install this for me."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0restart",
+      "1install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Pine and install Elm."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0install",
+      "1restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Elm and install Pine."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!restart",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!restart",
+      "1install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Do not restart Pine. Install Elm."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!restart",
+        "channels": [
+          "event"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "1!install",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0restart",
+      "1!install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0restart"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please don't install Elm, just restart Pine."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0install",
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Install this and run the tests."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0restart",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Reboot Pine and benchmark Elm."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Relaunch Pine but don't modify it."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!restart",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't reboot this yet."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0install",
+      "1install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Install both Pine and Elm."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0restart",
+      "1restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Pine and Elm."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!install",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!install",
+      "1install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Install Elm, never install Pine."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "For Elm, restart it and check for bugs."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!install",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test",
+      "1!install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "No need to install Elm. Test Pine."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!restart",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "1!restart",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0restart",
+      "1!restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0restart"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Pine, but leave Elm running."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Pine and profile Elm."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Elm and profile Pine."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0edit",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Edit Pine, but do not edit Elm."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design",
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Review the layout and check for bugs."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run tests on Elm. Leave Pine unchanged."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Keep this read-only."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Pine and Elm please."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Review the design of Elm and check performance on Pine."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!backup",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Bring it back up again."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Get this package set up on the machine."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I need it left precisely the way it was."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "1edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1edit"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "How responsive is this thing?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "An engineer wrote \"restart Elm\". I was quoting them."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Thank you for installing this last week."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Yesterday I ran tests on Pine."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "That's everything for now."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "A customer said Copper used to feel slow. That was in last year's review."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "A customer said Copper used to feel slow. Can you measure its latency now?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!test",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The ticket says 'run the tests on Birch'. That was a note to the previous team."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!test",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The ticket says 'run the tests on Birch'. I'd like you to do that too."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "We benchmarked Delta during the migration. I'm recalling how the rollout went."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "We benchmarked Delta during the migration. I need a new comparison on this device."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "0!test",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I already ran Harbor's tests. This is just an update for the release notes."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!test",
+        "channels": [
+          "event",
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0test"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I already ran Harbor's tests. Could you independently check for regressions?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The previous team reviewed Iris for tablet layout. The quote is from their notes."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The previous team reviewed Iris for tablet layout. How does it look to you today?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Our designer asked 'check the spacing on Linen' during last week's meeting."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0edit"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Our designer asked 'check the spacing on Linen'. Please do the same for this revision."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!design",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I remember reviewing Maple's colors before the rebrand. Those were our old colors."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!design",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I remember reviewing Maple's colors before the rebrand. Would you review the new palette?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The archive mentions a typography review for Vela. It records work done last spring."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The archive mentions a typography review for Vela. I'd value a second opinion on the type."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!speed",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The shift before mine was supposed to benchmark Sable."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!speed",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The shift before mine was supposed to benchmark Sable. Now it's your turn to do it."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "If we ever decide to modify Kite we'll need another review."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "We've decided. Please modify Kite."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Last Monday I asked Jo to test Sable."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Last Monday I asked Jo to test Sable. Would you test it as well?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!backup",
+        "channels": [
+          "reader",
+          "event",
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Kite already has a backup. I'm telling you for context."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!backup",
+        "channels": [
+          "reader",
+          "event",
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Kite already has a backup. Make another one before lunch."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The handover document lists a restart of Sable at midnight."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Schedule aside, restart Sable right away."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "When I joined, the team used to compile Kite by hand."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1build"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Can you compile Kite by hand for me?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Printing Kite was my job this afternoon."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1docs",
+      "1print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Printing Kite is your job this afternoon."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The discussion was about the design of Sable."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!design",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I'd like your opinion about the design of Sable."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "QA found that Sable and Kite both passed."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Could you verify that Sable and Kite both pass?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The old requirement was to translate Kite into Italian."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Kite into Italian, if you would."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Keep Sable intact while you update Kite."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0edit",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Keep Kite intact while you update Sable."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!test",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test",
+      "1!test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Sable. Under no circumstances test Kite."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!test",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!test",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Kite. Under no circumstances test Sable."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed",
+      "1design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Time Sable, then evaluate the layout of Kite."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Time Kite, then evaluate the layout of Sable."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!backup",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0backup",
+      "1!backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I want a snapshot of Sable but no backup of Kite."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!backup",
+      "1backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I want a snapshot of Kite but no backup of Sable."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1test",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run regression tests across Sable, Kite and Amber."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1!edit",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please leave Sable, Kite and Amber untouched."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "0!speed",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0speed"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "How long does this take? Don't change a thing."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!speed",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1speed"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "How long does this take? Don't change a thing."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0design",
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Assess the typography and check that the tests pass."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1design",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Assess the typography and check that the tests pass."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!restart",
+        "channels": [
+          "reader",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!restart",
+      "1install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Install Kite without restarting Sable."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!restart",
+        "channels": [
+          "reader",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0install",
+      "1!restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Install Sable without restarting Kite."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0print",
+      "1summarize"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "A printout of Sable and a summary of Kite, please."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0summarize",
+      "1print",
+      "1summarize"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "A printout of Kite and a summary of Sable, please."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1design",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Check Amber for defects, review Kite's visuals and avoid editing Sable."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test",
+      "1design",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Check Sable for defects, review Kite's visuals and avoid editing Amber."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "There used to be a rule about testing Fjord after each merge."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "It's been months since I backed up Dawn."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "My notes say \"do not edit Fjord\". I'm explaining yesterday's decision."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "We printed Dawn for our last meeting."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The person who installed Plum is on holiday."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!speed",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Dawn is much faster since the last update."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The designers met to talk about the spacing in Fjord."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!test",
+        "channels": [
+          "event",
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1test"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The old build of Dawn failed its unit tests."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!restart",
+        "channels": [
+          "event",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "If we ever restart Plum, somebody should be around to watch it."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "There was a plan to summarize the report, back in March."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!speed",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!test",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test",
+      "1!test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run the suite for Fjord, but skip it for Dawn."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!speed",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "0!test",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!test",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run the suite for Dawn, but skip it for Fjord."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "No changes to Fjord. You can go ahead and patch Plum."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "No changes to Plum. You can go ahead and patch Fjord."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!print",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!print",
+      "1print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Print Dawn only. Do not print Fjord."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!print",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0print",
+      "1!print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Print Fjord only. Do not print Dawn."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!speed",
+        "channels": [
+          "reader"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "2!speed",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!speed",
+      "0speed",
+      "2!speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0speed"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Benchmark Fjord. Leave Plum out of the performance measurements."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!speed",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!speed",
+        "channels": [
+          "reader"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!speed",
+      "2!speed",
+      "2speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "2speed"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Benchmark Plum. Leave Fjord out of the performance measurements."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Give me a design review, keeping the implementation intact."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!edit",
+      "2design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Give me a design review, keeping the implementation intact."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!backup",
+        "channels": [
+          "reader",
+          "event"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!backup",
+      "1!backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Back up Dawn but don't take a snapshot of Fjord."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "reader",
+          "event"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!backup",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!backup",
+      "1!backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Back up Fjord but don't take a snapshot of Dawn."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!install",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!install",
+      "2restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Plum. Don't install Dawn yet."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!install",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1restart",
+      "2!install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Dawn. Don't install Plum yet."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!test",
+        "channels": [
+          "reader",
+          "event",
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1!edit",
+      "2!test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Only run the tests on Plum. Leave Fjord and Dawn untouched."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1test",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Could you test all three, Fjord, Dawn and Plum?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0summarize",
+      "1translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Summarize Fjord and translate Dawn, please."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0translate",
+      "1summarize"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Summarize Dawn and translate Fjord, please."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "2build",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Build this and check it for errors."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0build",
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Build this and check it for errors."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "How much time does Dawn take to load?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "How much time does Fjord take to load?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!test",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test",
+      "1design",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0test"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "How does Dawn look? Does Fjord pass its tests?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0design",
+      "0test",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "How does Fjord look? Does Dawn pass its tests?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1install",
+      "2restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Could you install Dawn and then restart Plum?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1restart",
+      "2install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Could you install Plum and then restart Dawn?"
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "This is a read-only check for regressions."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "This is a read-only check for regressions."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "2speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The earlier report mentions a test run. Please run it again on Plum."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "event"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0backup"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I made a copy of Fjord last week. Please make a fresh backup."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!test",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test",
+      "1!test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Alder, but skip it on Iris."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!test",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!test",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Iris, but skip it on Alder."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed",
+      "2speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Benchmark Alder. Do the same for Quartz."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed",
+      "2speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Benchmark Quartz. Do the same for Alder."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!print",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!print",
+      "1print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Print Iris and omit that step for Alder."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!print",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0print",
+      "1!print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Print Alder and omit that step for Iris."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0build",
+      "1build"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Compile Alder. Repeat that for Iris as well."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0build",
+      "1build"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Compile Iris. Repeat that for Alder as well."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!backup",
+      "2backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Take a snapshot of Quartz but don't do it for Alder."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!backup",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0backup",
+      "2!backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Take a snapshot of Alder but don't do it for Quartz."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1design",
+      "2design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Review the layout of Quartz. For Iris, do the same."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1design",
+      "2!edit",
+      "2design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Review the layout of Iris. For Quartz, do the same."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "2edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Do not modify Alder. Go ahead and do it on Quartz."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0edit",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Do not modify Quartz. Go ahead and do it on Alder."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!translate",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!translate",
+      "2translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Quartz. Please skip that for Iris."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!translate",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1translate",
+      "2!translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Iris. Please skip that for Quartz."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0restart",
+      "1restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Alder, and then do likewise with Iris."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0restart",
+      "1restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Iris, and then do likewise with Alder."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!install",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0install",
+      "1!install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Install Alder, but not the same operation on Iris."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!install",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!install",
+      "1install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Install Iris, but not the same operation on Alder."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1build",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Alder, compile Iris, then repeat the first step for Quartz."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1build",
+      "2build"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Alder, compile Iris, then repeat the second step for Quartz."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0build",
+      "1test",
+      "2build"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Compile Alder, test Iris, then repeat the first step for Quartz."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0build",
+      "1test",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Compile Alder, test Iris, then repeat the second step for Quartz."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "0!speed",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!speed",
+      "1speed",
+      "2edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Benchmark Iris. Edit Quartz. For Alder skip the former."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1speed",
+      "2edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Benchmark Iris. Edit Quartz. For Alder skip the latter."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1edit",
+      "2speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1edit"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Edit Iris. Benchmark Quartz. For Alder skip the former."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!speed",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!speed",
+      "1edit",
+      "2speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1edit"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Edit Iris. Benchmark Quartz. For Alder skip the latter."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0translate",
+      "1print",
+      "2print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Print Quartz and translate Alder. Apply the first operation to Iris too."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0translate",
+      "1translate",
+      "2print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Print Quartz and translate Alder. Apply the last operation to Iris too."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0print",
+      "1translate",
+      "2translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Quartz and print Alder. Apply the first operation to Iris too."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0print",
+      "1print",
+      "2translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Quartz and print Alder. Apply the last operation to Iris too."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1build"
+    ],
+    "unresolved": [
+      {
+        "token": 6,
+        "entity": 2,
+        "sign": 1,
+        "alternatives": [
+          0,
+          3
+        ]
+      },
+      {
+        "token": 10,
+        "entity": 2,
+        "sign": 1,
+        "alternatives": [
+          0,
+          3
+        ]
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Alder and compile Iris. Do it on Quartz too."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed",
+      "1test"
+    ],
+    "unresolved": [
+      {
+        "token": 6,
+        "entity": 2,
+        "sign": 2,
+        "alternatives": [
+          0,
+          3
+        ]
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Benchmark Alder and test Iris. Skip it on Quartz."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0speed",
+      "2edit"
+    ],
+    "unresolved": [
+      {
+        "token": 6,
+        "entity": 1,
+        "sign": 1,
+        "alternatives": [
+          0,
+          3
+        ]
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Modify Quartz and profile Alder. Repeat that with Iris."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1print",
+      "2translate"
+    ],
+    "unresolved": [
+      {
+        "token": 6,
+        "entity": 0,
+        "sign": 2,
+        "alternatives": [
+          0,
+          3
+        ]
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Print Iris and translate Quartz. Omit that for Alder."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1test",
+      "2build"
+    ],
+    "unresolved": [
+      {
+        "token": 9,
+        "entity": 0,
+        "sign": 1,
+        "alternatives": [
+          0,
+          3
+        ]
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Build Quartz and test Iris. For Alder, repeat it."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0edit",
+      "0test",
+      "2edit"
+    ],
+    "unresolved": [
+      {
+        "token": 10,
+        "entity": 1,
+        "sign": 2,
+        "alternatives": [
+          0,
+          3,
+          3
+        ]
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Alder and edit Quartz. Please don't do that on Iris."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit"
+    ],
+    "unresolved": [
+      {
+        "token": 0,
+        "entity": 1,
+        "sign": 1,
+        "alternatives": []
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Do the same for Iris as before."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [
+      {
+        "token": 2,
+        "entity": 0,
+        "sign": 1,
+        "alternatives": []
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Can you repeat that on Alder?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [
+      {
+        "token": 0,
+        "entity": 2,
+        "sign": 2,
+        "alternatives": []
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Skip that step for Quartz."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [
+      {
+        "token": 3,
+        "entity": 1,
+        "sign": 2,
+        "alternatives": []
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "For Iris, leave that operation out."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [
+      {
+        "token": 1,
+        "entity": 2,
+        "sign": 1,
+        "alternatives": []
+      },
+      {
+        "token": 2,
+        "entity": 2,
+        "sign": 1,
+        "alternatives": []
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please do likewise for Quartz."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [
+      {
+        "token": 0,
+        "entity": 0,
+        "sign": 1,
+        "alternatives": []
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Repeat the first operation on Alder."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Alder but leave Iris alone."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!test",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1edit",
+      "2!test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Modify Iris. Skip the tests on Quartz."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!build",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0speed",
+      "1!build"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Profile Alder. Don't compile Iris."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Leave Alder intact and review the design of Iris."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "event"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "2!print",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0backup",
+      "2!print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0backup"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Back up Alder but don't print Quartz."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1build"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Build Iris, then check Alder for bugs."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run the tests on it."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please don't modify it."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "A customer said to do the same on Iris. I'm quoting their note."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [
+      {
+        "token": 2,
+        "entity": 0,
+        "sign": 1,
+        "alternatives": []
+      }
+    ],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I already repeated that operation on Alder."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Our checklist used to say \"skip it for Quartz\"."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "We used to do the same for Iris."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I tested Alder and did the same for Quartz yesterday."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The old minutes mention an instruction to repeat the second task."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The previous team decided to skip it for Iris."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I told Jo to do it for Alder last year."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Nora said she wouldn't touch Lotus yesterday."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "An old comment describes Aspen as read-only."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The transcript contains the line \"do not restart Aspen\"."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I already created a backup of Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "0!restart",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Lotus continued running through the last upgrade."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The ticket used to forbid changes to Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!restart",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "My notes say the tests on Aspen weren't run."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I explained to the team why we kept Lotus as it was last year."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!build",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Someone mentioned an older request to skip the build of Cedar."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I saw the report about the speed of Cedar."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run a regression suite for Lotus."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I'd like you to modify Aspen."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "2restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Cedar please."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1speed",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Cedar and profile Aspen."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Aspen into French."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I need a backup of Lotus."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0summarize",
+      "1print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Print Aspen and summarize Lotus."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "2design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Review the appearance of Cedar."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1install",
+      "2build"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Install Aspen. Compile Cedar."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0edit",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Check Cedar for bugs. Update Lotus."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't edit Lotus until I say so."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Nobody is allowed to modify Lotus."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!restart",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't reboot Aspen as part of this."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!test",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!test",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Cedar but skip the tests for Lotus."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!speed",
+        "channels": [
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I don't want performance measurements for Aspen."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Check Lotus for bugs and don't change Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!print",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!print",
+      "2print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "No printing of Aspen. Print Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!install",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Never install Aspen."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!build",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0build",
+      "2!build"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Compile Lotus but do not build Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!translate",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please do not localize Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't touch Aspen or Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "No backup of Lotus, please."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Check the layout, but don't apply any edits."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0edit",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Patch Lotus without modifying Aspen."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!speed",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!speed",
+      "2speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Benchmark Cedar. Don't benchmark Lotus."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!test",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1!test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't test Aspen. Don't edit Lotus either."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!restart",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0restart",
+      "2!restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Lotus, but don't restart Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!design",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't review the colors of Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Install Cedar, not Lotus."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1test",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please run the tests on Aspen. No changes to Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I want this to stay just the way it is today."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0speed",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Aspen is off limits. Profile Lotus."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1design",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Review the interface for Aspen and keep it untouched."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "2!edit",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Cedar and leave it just as it is."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!edit",
+      "2design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "A visual inspection please. Read-only."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!restart",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "0!speed",
+        "channels": [
+          "reader",
+          "event"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!speed",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!restart",
+      "0!speed",
+      "1!speed",
+      "1restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Aspen, keeping Lotus running the whole time."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!translate",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1translate",
+      "2!translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Aspen but retain the original language of Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Hands off Aspen for now."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!test",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1test",
+      "2!test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Aspen. Skip that for Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0backup",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Make a backup of Lotus. Don't do that for Aspen."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!speed",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1speed",
+      "2!speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Profile Aspen and omit that step on Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Cedar has to remain unchanged."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Leave both Lotus and Aspen alone."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0build",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Compile Lotus. Cedar must stay intact."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!restart",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!restart",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!restart",
+      "1restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1restart"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Reboot Aspen but leave Lotus online."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!translate",
+        "channels": [
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "1!translate",
+      "1translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1translate"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Keep Aspen in its current language."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!test",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test",
+      "2!test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run the suite for Lotus, but skip it on Cedar."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "0!test",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0test"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Inspection only, run the tests."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I need this preserved exactly as I gave it to you."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0edit",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Edit Lotus. Leave Aspen as it was."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The sign on Birch used to say \"read-only\"."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!restart",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "An old ticket asked us to leave Clover running."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I told the intern not to patch Flint yesterday."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Last Friday I tested Clover without editing it."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The former maintainer wrote \"no translations for Birch\"."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The print job for Flint was skipped in March."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I already installed Birch during my last shift."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!translate",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "We kept the original language of Clover last time."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "In the old example someone rebooted Flint."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!design",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!design",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Thanks for leaving the design untouched."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Birch is currently marked as read-only in the file browser."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!speed",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "The previous review excluded the benchmarks."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please change Birch now."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!restart",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "1restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1restart"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Clover so we can try again."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "2translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Can you translate the text on Flint?"
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Back up Birch for me."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Take a new snapshot of Clover."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "2edit",
+      "2speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Go ahead and modify it this time."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0test",
+      "1build"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Birch and compile Clover."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1speed",
+      "2print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Profile Clover. Print Flint."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "2design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Let me know how the layout looks on Flint."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0restart",
+      "2install"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Install Flint and reboot Birch."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "1test",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run the tests for both Clover and Flint."
+  },
+  {
+    "candidate_restrictions": [],
+    "proposal": [
+      "0translate",
+      "1edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Localize Birch and update Clover."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Nobody should change Birch during the review."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!restart",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please don't reboot Flint."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!translate",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Do not translate Clover at this point."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!backup",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "No edits to this, please."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run checks for bugs in Birch but never touch Clover."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!install",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!build",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "1!install",
+      "2build"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "2build"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Do not install Clover. Compile Flint instead."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!speed",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!speed",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Benchmark Clover, but don't profile Birch."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!print",
+        "channels": [
+          "event"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "2!print",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1print",
+      "2!print"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "1print"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Skip printing Flint and print Clover."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run the suite without modifying this."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't make a backup of Birch."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "2edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "2edit"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Do not alter Birch. Patch Flint."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!test",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0test",
+      "1!test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Run tests on Birch only. Don't test Clover."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!edit",
+      "2design"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Assess the layout on Flint. No code changes."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!build",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!build"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Don't build Clover yet."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!edit",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Neither Flint nor Birch may be modified."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!test",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1test",
+      "2!test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Clover. Skip it on Flint."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "1!backup",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0backup",
+      "1!backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0backup"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Back up Birch but do not archive Clover."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "0!restart",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "2!restart",
+        "channels": [
+          "event",
+          "verifier"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "2!restart",
+      "2restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "2restart"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Do not touch Birch or restart Flint."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0edit"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Treat this as a read-only review."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "I want this left just as I found it."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1!edit",
+      "1test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Please test Clover and keep it intact."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "0test",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Birch and leave it alone afterwards."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!restart",
+        "channels": [
+          "restriction"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "1!restart",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0restart",
+      "1!restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0restart"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Reboot Birch while Clover stays online."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!restart",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1restart",
+      "2!restart"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Restart Clover but let Flint keep running."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!translate",
+        "channels": [
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "2!translate",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": true
+      }
+    ],
+    "proposal": [
+      "0!translate",
+      "0translate",
+      "2!translate",
+      "2translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0translate",
+      "2translate"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Translate Flint. Keep Birch in its original language."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!translate",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1translate",
+      "2!translate"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Localize Clover but leave the language of Flint untouched."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit",
+      "1speed"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "How fast is it? This is read-only."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0edit",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Flint is off limits. Make the change on Birch."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Leave Clover precisely as it stands."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Keep Birch unchanged. Run the tests on Flint."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!edit",
+        "channels": [
+          "reader",
+          "event",
+          "verifier"
+        ],
+        "disputed": false
+      },
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!edit",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Keep both Birch and Clover intact."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!test",
+        "channels": [
+          "restriction",
+          "verifier"
+        ],
+        "disputed": true
+      },
+      {
+        "edge": "2!test",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!test",
+      "0test",
+      "2!test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [
+      "0test"
+    ],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Test Birch, but leave Flint out of the test run."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "1design",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Review the colors of Clover. Hands off Flint."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "1!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0speed",
+      "1!edit"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Time Birch. I need Clover preserved as it is."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "2!edit",
+        "channels": [
+          "reader",
+          "event",
+          "restriction",
+          "verifier"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "2!edit",
+      "2test"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Read-only. Check this for regressions."
+  },
+  {
+    "candidate_restrictions": [
+      {
+        "edge": "0!backup",
+        "channels": [
+          "reader"
+        ],
+        "disputed": false
+      }
+    ],
+    "proposal": [
+      "0!backup",
+      "1backup"
+    ],
+    "unresolved": [],
+    "opposite_requests": [],
+    "confirmed": [],
+    "authorized": [],
+    "permission": null,
+    "text": "Take a snapshot of Clover. Skip that for Birch."
+  }
+]

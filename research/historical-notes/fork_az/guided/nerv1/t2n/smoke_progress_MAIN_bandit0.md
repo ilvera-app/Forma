@@ -1,0 +1,11 @@
+R1 LESSON round-1 standard: ['tolerance=1']
+R1 practice: 16 tasks solved 5 improved-by-polish 0 (gain 0) nodes 0.2M store 28 laws 0 ops [] leaves 0 fams [] events 0 loss 1.499 (15s)
+R1 audit: n 8 solved 0.00 gap None oos None judge_q (0.0, 0.0) (15s)
+R1 VAL U 0.053 solved 0.05 gap 0.0 | TEST U 0.000 solved 0.00 gap None w0 0.00 w1 0.00 w2 0.00 nodes/task 12000 bad 0 | BIG solved nan ratio None | headroom within1 None cover None nodes hi/lo None/None | opstat {'bounded': [541, 0, 11343], 'law': [0, 0, 0], 'sub': [582, 0, 5591], 'resyn': [572, 0, 5069], 'forms': [560, 0, 2568], 'recomb': [554, 0, 615]} | opq {'bounded': 9.644045182165611e-08, 'law': 0.1, 'sub': 4.2123877367441884e-08, 'resyn': 5.15546191384134e-08, 'forms': 6.569838207734772e-08, 'recomb': 7.416486668121395e-08} | 0.4 min
+R2 practice: 15 tasks solved 6 improved-by-polish 2 (gain 8) nodes 0.2M store 59 laws 0 ops [] leaves 0 fams [] events 3 loss 0.711 (2s)
+R2 audit: n 8 solved 0.00 gap None oos None judge_q (0.0, 0.0) (2s)
+R2 VAL U 0.053 solved 0.05 gap 0.0 | TEST U 0.000 solved 0.00 gap None w0 0.00 w1 0.00 w2 0.00 nodes/task 12000 bad 0 | BIG solved nan ratio None | headroom within1 None cover None nodes hi/lo None/None | opstat {'bounded': [575, 0, 32939], 'law': [0, 0, 0], 'sub': [638, 1, 6878], 'resyn': [600, 0, 19100], 'forms': [649, 2, 3865], 'recomb': [580, 0, 2957]} | opq {'bounded': 4.8522795096121585e-08, 'law': 0.1, 'sub': 0.10537592749442518, 'resyn': 2.928179543079779e-08, 'forms': 0.24300254543013117, 'recomb': 4.386076360624936e-08} | 0.1 min
+R3 practice: 16 tasks solved 6 improved-by-polish 0 (gain 0) nodes 0.2M store 82 laws 0 ops [] leaves 0 fams [] events 3 loss 0.389 (2s)
+R3 audit: n 8 solved 0.12 gap 1.0 oos None judge_q (0.0, 0.0) (2s)
+R3 VAL U 0.018 solved 0.05 gap 2.0 | TEST U 0.000 solved 0.04 gap 3.0 w0 0.00 w1 0.00 w2 0.00 nodes/task 12006 bad 0 | BIG solved 0.30 ratio 0.8222222222222223 | headroom within1 0.0 cover 0.0 nodes hi/lo None/12154.0 | opstat {'bounded': [608, 0, 57901], 'law': [0, 0, 0], 'sub': [758, 1, 9453], 'resyn': [625, 0, 27153], 'forms': [794, 2, 8519], 'recomb': [602, 0, 4014]} | opq {'bounded': 2.4911868787327047e-08, 'law': 0.1, 'sub': 0.009329760456881147, 'resyn': 1.767053076708733e-08, 'forms': 0.012983500476880749, 'recomb': 2.8122236331738195e-08} | 0.1 min
+DONE

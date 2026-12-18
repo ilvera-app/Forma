@@ -1,0 +1,380 @@
+{
+ "mode": "proven",
+ "N": 10,
+ "libs": {
+  "color-diff": {
+   "keys": [
+    "lib/diff.js::degrees",
+    "lib/diff.js::radians",
+    "lib/diff.js::hpF",
+    "lib/diff.js::dhpF",
+    "lib/diff.js::aHpF",
+    "lib/convert.js::xyzToLab"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 165,
+   "refArgs": 184,
+   "litArgs": 202,
+   "why": {},
+   "rust": {
+    "same": 14,
+    "typedskip": 6
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 1
+  },
+  "compare-versions": {
+   "keys": [
+    "lib/esm/utils.js::isWildcard",
+    "lib/esm/utils.js::tryParse",
+    "lib/esm/utils.js::forceType",
+    "lib/esm/compare.js::assertValidOperator",
+    "lib/esm/validate.js::validateStrict"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 129,
+   "refArgs": 150,
+   "litArgs": 148,
+   "why": {},
+   "rust": {
+    "same": 10,
+    "typedskip": 10
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 1
+  },
+  "content-type": {
+   "keys": [
+    "dist/index.js::isTokenValid",
+    "dist/index.js::isTokenCode"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 113,
+   "refArgs": 208,
+   "litArgs": 216,
+   "why": {},
+   "rust": {
+    "same": 10,
+    "typedskip": 10
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 1
+  },
+  "fast-diff": {
+   "keys": [
+    "diff.js::diff_commonPrefix",
+    "diff.js::is_surrogate_pair_start",
+    "diff.js::is_surrogate_pair_end",
+    "diff.js::starts_with_pair_end",
+    "diff.js::ends_with_pair_start"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 163,
+   "refArgs": 142,
+   "litArgs": 204,
+   "why": {},
+   "rust": {
+    "same": 10,
+    "typedskip": 10
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 1
+  },
+  "jsesc": {
+   "keys": [
+    "jsesc.js::fourHexEscape",
+    "jsesc.js::isString",
+    "jsesc.js::isNumber"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 119,
+   "refArgs": 102,
+   "litArgs": 106,
+   "why": {},
+   "rust": {
+    "same": 11,
+    "typedskip": 9
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 0
+  },
+  "jsonpointer": {
+   "keys": [
+    "jsonpointer.js::escapeReplacer"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 122,
+   "refArgs": 194,
+   "litArgs": 394,
+   "why": {},
+   "rust": {
+    "same": 10,
+    "typedskip": 10
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 0
+  },
+  "kind-of": {
+   "keys": [],
+   "seqs": 0,
+   "compared": 0,
+   "stepsCompared": 0,
+   "refArgs": 0,
+   "litArgs": 0,
+   "why": {},
+   "rust": {},
+   "diffs": [],
+   "sigs": {}
+  },
+  "leb128": {
+   "keys": [],
+   "seqs": 0,
+   "compared": 0,
+   "stepsCompared": 0,
+   "refArgs": 0,
+   "litArgs": 0,
+   "why": {},
+   "rust": {},
+   "diffs": [],
+   "sigs": {}
+  },
+  "markdown-table": {
+   "keys": [
+    "index.js::defaultStringLength",
+    "index.js::serialize"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 120,
+   "refArgs": 108,
+   "litArgs": 110,
+   "why": {},
+   "rust": {
+    "same": 10,
+    "typedskip": 10
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 1
+  },
+  "minimist": {
+   "keys": [
+    "index.js::isNumber"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 105,
+   "refArgs": 104,
+   "litArgs": 102,
+   "why": {},
+   "rust": {
+    "same": 10,
+    "typedskip": 10
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 0
+  },
+  "ngeohash": {
+   "keys": [
+    "main.js::get_bit",
+    "main.js::ensure_valid_lon",
+    "main.js::ensure_valid_lat"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 223,
+   "refArgs": 174,
+   "litArgs": 168,
+   "why": {},
+   "rust": {
+    "same": 15,
+    "typedskip": 5
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 0
+  },
+  "parse-link-header": {
+   "keys": [
+    "index.js::checkHeader"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 104,
+   "refArgs": 92,
+   "litArgs": 100,
+   "why": {},
+   "rust": {
+    "same": 10,
+    "typedskip": 10
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 0
+  },
+  "percentile": {
+   "keys": [
+    "lib/index.js::lessThanZeroError",
+    "lib/index.js::greaterThanHundredError",
+    "lib/index.js::nanError",
+    "lib/index.js::getPsValue"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 102,
+   "refArgs": 110,
+   "litArgs": 112,
+   "why": {},
+   "rust": {
+    "same": 12,
+    "typedskip": 8
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 0
+  },
+  "querystringify": {
+   "keys": [],
+   "seqs": 0,
+   "compared": 0,
+   "stepsCompared": 0,
+   "refArgs": 0,
+   "litArgs": 0,
+   "why": {},
+   "rust": {},
+   "diffs": [],
+   "sigs": {}
+  },
+  "range-parser": {
+   "keys": [],
+   "seqs": 0,
+   "compared": 0,
+   "stepsCompared": 0,
+   "refArgs": 0,
+   "litArgs": 0,
+   "why": {},
+   "rust": {},
+   "diffs": [],
+   "sigs": {}
+  },
+  "shell-quote": {
+   "keys": [],
+   "seqs": 0,
+   "compared": 0,
+   "stepsCompared": 0,
+   "refArgs": 0,
+   "litArgs": 0,
+   "why": {},
+   "rust": {},
+   "diffs": [],
+   "sigs": {}
+  },
+  "strip-json-comments": {
+   "keys": [
+    "index.js::stripWithoutWhitespace",
+    "index.js::stripWithWhitespace"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 101,
+   "refArgs": 190,
+   "litArgs": 196,
+   "why": {},
+   "rust": {
+    "same": 10,
+    "typedskip": 10
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 0
+  },
+  "suncalc": {
+   "keys": [
+    "index.js::fromJulian",
+    "index.js::toDays",
+    "index.js::deltaT",
+    "index.js::toDaysTT",
+    "index.js::azimuth",
+    "index.js::altitude",
+    "index.js::siderealTime",
+    "index.js::astroRefraction",
+    "index.js::sunCoords",
+    "index.js::getPosition",
+    "index.js::observerAngle",
+    "index.js::wrapPi",
+    "index.js::solarTransit",
+    "index.js::civilMidnight",
+    "index.js::nutationObliquity",
+    "index.js::moonCoords",
+    "index.js::getMoonPosition",
+    "index.js::getMoonIllumination",
+    "index.js::hoursLater",
+    "index.js::moonHeight",
+    "index.js::moonHourAngle"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 129,
+   "refArgs": 202,
+   "litArgs": 186,
+   "why": {},
+   "rust": {
+    "same": 10,
+    "typedskip": 10
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 1
+  },
+  "tinyduration": {
+   "keys": [
+    "dist/index.js::r"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 106,
+   "refArgs": 220,
+   "litArgs": 196,
+   "why": {},
+   "rust": {
+    "same": 10,
+    "typedskip": 10
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 0
+  },
+  "word-wrap": {
+   "keys": [
+    "index.js::trimEnd",
+    "index.js::identity"
+   ],
+   "seqs": 10,
+   "compared": 20,
+   "stepsCompared": 92,
+   "refArgs": 70,
+   "litArgs": 94,
+   "why": {},
+   "rust": {
+    "same": 12,
+    "typedskip": 8
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 0
+  }
+ }
+}

@@ -1,0 +1,26 @@
+inside adaptive 64 {'exact': 368, 'calls': 46848, 'open': 364}
+inside adaptive 80 {'exact': 732, 'calls': 47485}
+random4 adaptive 80 {'exact': 256, 'calls': 16485}
+inside balanced+ 64 {'exact': 368, 'calls': 46848, 'open': 364}
+inside balanced+ 80 {'exact': 720, 'calls': 58560, 'open': 12}
+inside random 64 {'exact': 584, 'calls': 46848, 'open': 148}
+inside random 80 {'exact': 688, 'calls': 58560, 'open': 44}
+parity adaptive 80 {'exact': 70, 'calls': 4596}
+rare4 adaptive 80 {'exact': 140, 'calls': 9016}
+either adaptive 80 {'exact': 210, 'calls': 13752}
+triple adaptive 80 {'exact': 56, 'calls': 3636}
+outside adaptive 64 {'refuted': 243, 'calls': 28160, 'open': 5, 'misleading': 192}
+outside adaptive 80 {'refuted': 243, 'calls': 28170, 'misleading': 197}
+outside5 adaptive 80 {'refuted': 123, 'calls': 8202, 'misleading': 5}
+outside balanced+ 64 {'refuted': 243, 'calls': 28160, 'open': 5, 'misleading': 192}
+outside balanced+ 80 {'refuted': 272, 'calls': 35200, 'misleading': 168}
+outside random 64 {'refuted': 219, 'calls': 28160, 'misleading': 17, 'open': 204}
+outside random 80 {'refuted': 246, 'calls': 35200, 'open': 147, 'misleading': 47}
+outside6 adaptive 80 {'refuted': 56, 'calls': 3584}
+point adaptive 80 {'refuted': 64, 'calls': 16384, 'misleading': 192}
+cases 1172
+fixture mapping after inference (stored account, stored request, caller, request, other, draft, noise, noise) [0, 5, 6, 3, 2, 1, 4, 7]
+sqlite scoped exact discovered [0, 3, 5, 6] actual [0, 3, 5, 6] calls 65
+sqlite missing exact discovered [3, 5] actual [3, 5] calls 65
+sqlite wrong exact discovered [0, 2, 3, 5] actual [0, 2, 3, 5] calls 65
+sqlite draft too misleading discovered [1, 3, 5, 7] actual [0, 1, 3, 5, 6] calls 64

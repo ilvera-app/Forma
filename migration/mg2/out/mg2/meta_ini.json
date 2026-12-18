@@ -1,0 +1,273 @@
+{
+ "lib": "ini",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": true,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ini",
+   "file": "lib/ini.js",
+   "name": "encode",
+   "public": true,
+   "calls": [
+    "safe",
+    "splitSections"
+   ],
+   "deps": [],
+   "params": [
+    "obj",
+    "opt"
+   ],
+   "types": [
+    "str",
+    "any"
+   ],
+   "why": "obj:str[Object.keys Object.keys [i] [i] [i] [i]]; opt:any[typeof==string .align .align .newline .newline .sort]",
+   "nProbe": 500,
+   "nGood": 497,
+   "nThrow": 3,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 33,
+   "goodRows": 30,
+   "badRows": 3,
+   "goodShare": 0.91,
+   "distinctOut": 473,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ini",
+   "file": "lib/ini.js",
+   "name": "splitSections",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "str",
+    "separator"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "str:str[.indexOf() [i] .slice() .slice()]; separator:str[.length .length]",
+   "nProbe": 391,
+   "nGood": 380,
+   "nThrow": 0,
+   "nHang": 11,
+   "hangEx": [
+    [
+     "\\\\",
+     ""
+    ],
+    [
+     "\\",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 58,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ini",
+   "file": "lib/ini.js",
+   "name": "decode",
+   "public": true,
+   "calls": [
+    "unsafe",
+    "splitSections"
+   ],
+   "deps": [],
+   "params": [
+    "str",
+    "opt"
+   ],
+   "types": [
+    "str",
+    {
+     "rec": []
+    }
+   ],
+   "why": "str:str[.split()]; opt:{\"rec\":[]}[.bracketedArray .bracketedArray .bracketedArray]",
+   "nProbe": 329,
+   "nGood": 329,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 94,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ini",
+   "file": "lib/ini.js",
+   "name": "isQuoted",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "val:str[.startsWith() .endsWith() .startsWith() .endsWith()]",
+   "nProbe": 41,
+   "nGood": 41,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 18,
+   "goodRows": 18,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ini",
+   "file": "lib/ini.js",
+   "name": "safe",
+   "public": true,
+   "calls": [
+    "isQuoted"
+   ],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "val:any[typeof==string .match() .match() .length callee isQuoted .trim()]",
+   "nProbe": 111,
+   "nGood": 110,
+   "nThrow": 1,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 31,
+   "goodRows": 30,
+   "badRows": 1,
+   "goodShare": 0.97,
+   "distinctOut": 95,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ini",
+   "file": "lib/ini.js",
+   "name": "unsafe",
+   "public": true,
+   "calls": [
+    "isQuoted"
+   ],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "val:str[callee isQuoted .charAt() .slice() .length .charAt()]",
+   "nProbe": 56,
+   "nGood": 56,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 38,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

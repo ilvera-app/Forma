@@ -1,0 +1,28 @@
+# Can five checks rule out a missing alternative?
+
+14 December 2026 · [Program model](math.md) · [Pairwise witness proof](witness.md) · [Earlier finite list](questions.md)
+
+The [development study](behavior-simulated.json) exposed a defect in the proposed verification strategy. Even with a distance-three code protecting a list of eight proposed programs, there were 19 wrong behavior choices with perfectly reliable simulated replies. The true answer need not be in the list. An independent vote about an example and completeness of the option set are different evidence.
+
+A stronger result is possible for the measured fragment. **Given a satisfiable candidate, at most five example tables suffice to check its behavior against any unknown program in the same fragment, even if the unknown program was never proposed.** The checks may depend on the candidate and the schema. They need no knowledge of the other program. This verifies values, including multiplicity. For example, no experiment returning just values can distinguish which non-null field was counted.
+
+## Contract
+
+Use the [same domain as the earlier theorem](witness.md). Each field is a non-null canonical string or finite binary64 number. Each candidate filter is a product of per-field sets. Each set is the whole domain, one equality, or a numeric upper or lower strict half-line. The output field is unconstrained. Each tested program returns only the projection bag, count, sum, mean, maximum or minimum with the stated empty semantics. Programs are deterministic. Tests have arbitrary independently chosen rows, with neither relational restrictions nor effects outside the table. The response must be trustworthy for this same program version. If a probe would overflow, is unmeasurable, lacks a reply or has invalid semantics, withhold instead of guessing. Use exact comparisons for a certificate. No numerical tolerance is a proof.
+
+## Construction
+
+Write $A$ for the candidate's acceptable rows and $B$ for the unknown program's rows. Let $n$ be the number of fields. Use an anchor $a\in A$.
+
+1. **Empty table.** This separates projection (empty bag), count (one zero) and the other reductions (one null). Within any of these three families we can recognize whether any row qualifies.
+2. **Low and high singleton tables.** On each numeric field put the minimum allowed representable value in the first row and the maximum in the second. Use the immediate representable neighbor on the allowed side of a strict bound. For a text equality repeat the chosen literal. For a free text field use two distinct strings. If both singleton examples match, both rows qualify in $B$. Each numeric factor of $B$ is convex in the representable order. A text factor accepting two distinct strings is free. Therefore $A\subseteq B$ simultaneously on all fields.
+3. **One table of boundary violations.** For each constrained numeric factor take the nearest representable value outside each of its bounds when it exists. For a text equality take a different string. Add the row obtained from the anchor by changing that one field only. All such rows fail $A$. If $B$ extended outside any factor, convexity or the unrestricted text case would make at least one of these rows qualify. Observing the empty result on this table forces $B\subseteq A$. All negative probes fit in one table with at most twice as many rows as constraints. Omit the table if there are no constraints.
+4. **One two-row result signature.** With equal acceptance sets, any allowed output column is free. On each free numeric field $i$ (zero-based), use $z=8n+8i+1$ and $z+4$. Minimum, mean and maximum are $z,z+2,z+4$. These triples are disjoint across fields. Sum is $2z+4$ and lies above every triple. Distinct text markers identify free text projections. All these numbers are exactly representable. Count was already separated by the empty table. These two qualifying rows distinguish every remaining observable output choice.
+
+Together this is at most five tables, $4+2k$ total rows for $k$ restricted fields and linear work in the number of cells produced. No enumeration of alternative programs is needed for this check. A pass presupposes reliable replies and membership of the unknown program in the stated class. A read of the current production table alone cannot supply this certificate. A person may be unable to answer extreme numerical examples. The construction is intended for precise executable interfaces.
+
+## Challenge before opening final scores
+
+Generate every check from predicted programs before revealing any reference. Keep unsupported entries, withhold on mismatch and preserve the original first answer. Compare the first proposed program to up to eight, reusing repeated observations. Report how many initial incorrect behaviors are caught and how many become unresolved. A branch simulates receiving exact answers from the published program. Keep its extra information entirely separate from unaided recovery and never turn it into user confirmation. Test fault handling with one bad answer and up to three separately sourced observations for each example. Repetition of one physical record cannot create three witnesses. Report the added calls.
+
+Check the claim against exhaustive small grammars, boundary values, genuine engine execution and held-out diagnoses. Deliberately break a hypothesis of the proof and exhibit a false pass. Require **zero false behavioral certificates under the contract**, including when the truth is absent from the eight. Any unsupported outcome remains visible. This cannot make unknown human intent, general SQL or arbitrary software formally verifiable.

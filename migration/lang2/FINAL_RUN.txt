@@ -1,0 +1,159 @@
+== 1 relift old slice
+old lifted 180 same object 180 different 0 | newly lifted 0 still can't 5
+== 2 old slice printers
+printed 180 functions; print time ms 1.6291 per function us 9.050555555555555
+functions 180 cases 396817 original run ms 431.7606
+C compile ms 327.8039
+C      mismatches 0 of 396817 
+C run ms 802.8875
+Python mismatches 0 of 396817 
+Python run ms 1292.6496
+JS     mismatches 0 of 396817 
+TS     mismatches 0 of 396817 
+TOTAL MISMATCHES 0
+== 3 old slice independent Python check
+pyprint: 180 functions printed to Python and TypeScript
+Python (pyprint.py) vs node original      functions 180 cases 557970 mismatches 0 
+Python evaluator (moves.py) vs node orig. functions 180 cases 557970 mismatches 0 
+TypeScript (pyprint.py) vs node original  functions 180 cases 557970 mismatches 0 
+PY_CHECK TOTAL MISMATCHES 0
+== 4 hand tests lift
+hand.ts functions 54 lifted 54 can't 0
+hand.ts functions 54 lifted 0 can't 54
+== 5 must-refuse tests
+cant.ts functions 14 lifted 0 can't 14
+  can't cPow : Math.pow is not in the language yet
+  can't cLog : Math.log is not in the language yet
+  can't cBoolArg : Math.floor argument: expected num got bool
+  can't cTwoArgs : call to something other than Math.*
+  can't cNoArg : call to something other than Math.*
+  can't cSpread : spread argument in Math.max
+  can't cShadow : Math is shadowed by a local name
+  can't cShadow2 : Math is shadowed by a local name
+  can't cOptional : call to something other than Math.*
+  can't cOther : call to something other than Math.*
+  can't cMethodValue : expression kind PropertyAccessExpression
+  can't cPI : expression kind PropertyAccessExpression
+  can't cRandom : Math.random is not in the language yet
+  can't cTwoArgsDirect : Math.floor with 2 arguments
+== 6 hand tests printers
+printed 54 functions; print time ms 0.9172 per function us 16.985185185185188
+functions 54 cases 1102888 original run ms 1316.1708
+C compile ms 336.7013
+C      mismatches 0 of 1102888 
+C run ms 3697.2966
+Python mismatches 0 of 1102888 
+Python run ms 3626.5399
+JS     mismatches 0 of 1102888 
+TS     mismatches 0 of 1102888 
+TOTAL MISMATCHES 0
+== 7 hand tests independent Python check
+pyprint: 54 functions printed to Python and TypeScript
+Python (pyprint.py) vs node original      functions 54 cases 291036 mismatches 0 
+Python evaluator (moves.py) vs node orig. functions 54 cases 291036 mismatches 0 
+TypeScript (pyprint.py) vs node original  functions 54 cases 291036 mismatches 0 
+PY_CHECK TOTAL MISMATCHES 0
+== 8 move list
+legality checks 72 | round trips 234 | old functions with identical moves 184 of 184 | random legal objects type-correct 500
+TEST_MOVES FAILURES 0
+== 9 random legal objects
+printed 500 functions; print time ms 9.0041 per function us 18.008200000000002
+functions 500 cases 713173 original run ms 789.9127
+C compile ms 2094.0575
+C      mismatches 0 of 713173 
+C run ms 1699.8975
+Python mismatches 0 of 713173 
+Python run ms 3335.7875
+JS     mismatches 0 of 713173 
+TS     mismatches 0 of 713173 
+TOTAL MISMATCHES 0
+pyprint: 500 functions printed to Python and TypeScript
+Python (pyprint.py) vs node original      functions 500 cases 694263 mismatches 0 
+Python evaluator (moves.py) vs node orig. functions 500 cases 694263 mismatches 0 
+TypeScript (pyprint.py) vs node original  functions 500 cases 694263 mismatches 0 
+PY_CHECK TOTAL MISMATCHES 0
+== 10 control: naive printers (must fail)
+printed 54 functions; print time ms 1.1315 per function us 20.953703703703702
+functions 54 cases 130888 original run ms 269.317
+C compile ms 330.6899
+C      mismatches 7994 of 130888 first ["2 c058200000000000","c058400000000000","c058000000000000"]
+   by function: tRound=87 tSign=25 tMin=52 tMax=50 tMax3=375 tMin4=4700 tMaxRev=47 tMinZero=5 tMaxNegZero=15 tMinNegZero=7 tClamp=376 tRoundTo=24 tSignAbs=9 tRoundNeg=90 tNegRound=89 tRoundHalf=362 tRoundCents=1 tMaxAbs=48 tDeep=24 tSignSign=12 tPctBar=41 tPick=57 tCmpMath=4 tNear=8 tMixed=452 tSignOfZero=856 tRoundNegZero=64 tMinMaxZeros=92 tBigRound=22
+C run ms 582.1656
+Python mismatches 12226 of 130888 first ["1 bfed42c2fffa8586","0000000000000000","8000000000000000"]
+   by function: tCeil=108 tRound=181 tTrunc=92 tSign=25 tSqrt=912 tMin=27 tMax=23 tMax3=238 tMin4=3358 tMaxRev=23 tMaxNegZero=118 tMinNegZero=104 tClamp=241 tRoundTo=435 tSignAbs=9 tRoundNeg=204 tNegRound=189 tRoundHalf=636 tRoundCents=27 tSqrtNeg=1095 tMaxAbs=22 tDeep=1001 tSignSign=12 tPctBar=46 tPick=28 tDays=470 tCmpMath=4 tMixed=496 tSignOfZero=856 tRoundNegZero=246 tCeilNegZero=78 tTruncNegZero=78 tMinMaxZeros=102 tSqrtNegZero=705 tBigRound=37
+Python run ms 568.3859
+JS     mismatches 0 of 130888 
+TS     mismatches 0 of 130888 
+TOTAL MISMATCHES 20220
+== 11 control: naive Python helpers one at a time (must fail)
+-- naive round
+Python (pyprint.py) vs node original      functions 54 cases 75036 mismatches 1495 {"input":"2 bef3c357cf27e5bc","got":"0000000000000000","node":"8000000000000000"}
+-- naive round2
+Python (pyprint.py) vs node original      functions 54 cases 75036 mismatches 997 {"input":"2 bef3c357cf27e5bc","got":"0000000000000000","node":"8000000000000000"}
+-- naive ceil
+Python (pyprint.py) vs node original      functions 54 cases 75036 mismatches 239 {"input":"1 b33c04bf42060c6d","got":"0000000000000000","node":"8000000000000000"}
+-- naive trunc
+Python (pyprint.py) vs node original      functions 54 cases 75036 mismatches 647 {"input":"3 8fef635bcb3ac218","got":"0000000000000000","node":"8000000000000000"}
+-- naive floor
+Python (pyprint.py) vs node original      functions 54 cases 75036 mismatches 1693 {"input":"0 8000000000000001","got":"0000000000000000","node":"bff0000000000000"}
+-- naive sign
+Python (pyprint.py) vs node original      functions 54 cases 75036 mismatches 622 {"input":"5 7ff8000000000000","got":"0000000000000000","node":"NaN"}
+-- naive sqrt
+Python (pyprint.py) vs node original      functions 54 cases 75036 mismatches 2303 {"input":"6 c06d300000000000","got":"402e8fb8cce514e4","node":"NaN"}
+-- naive max
+Python (pyprint.py) vs node original      functions 54 cases 75036 mismatches 430 {"input":"8 4330000000000000 7ff8000000000000","got":"4330000000000000","node":"NaN"}
+-- naive min
+Python (pyprint.py) vs node original      functions 54 cases 75036 mismatches 435 {"input":"7 41a04212615bf4dd 7ff8000000000000","got":"41a04212615bf4dd","node":"NaN"}
+-- naive abs
+Python (pyprint.py) vs node original      functions 54 cases 75036 mismatches 517 {"input":"4 8000000000000000","got":"8000000000000000","node":"0000000000000000"}
+== 12 call mutants
+functions 54 original not runnable 0 | time: preparing original code 215 ms (3987 us per function), everything else 215 ms
+checker 1 (verify_cands): functions 54 with calls 50 | mutants 220 caught 210 survived 10 | unmutated rejected 0
+   caught by kind: floor->ceil 7/8, drop_a 91/97, ceil->floor 8/8, round->trunc 13/15, trunc->round 11/12, abs->sign 11/11, sign->abs 8/8, sqrt->abs 9/9, min->max 13/13, drop_b 26/26, max->min 13/13
+   SURVIVED checker 1: tIsInt #0 floor->ceil
+   SURVIVED checker 1: tIsWhole #1 trunc->round
+   SURVIVED checker 1: tIsSquare #0 round->trunc
+   SURVIVED checker 1: tIsSquare #2 round->trunc
+   SURVIVED checker 1: tCmpMath #2 drop Math.ceil keep arg 1
+   SURVIVED checker 1: tCmpMath #3 drop Math.floor keep arg 1
+   SURVIVED checker 1: tMixed #6 drop Math.min keep arg 1
+   SURVIVED checker 1: tMixed #12 drop Math.round keep arg 1
+   SURVIVED checker 1: tMixed #13 drop Math.trunc keep arg 1
+   SURVIVED checker 1: tSignOfZero #0 drop Math.sign keep arg 1
+checker 2 (C printed mutant vs original): caught 210 of 220 | survived: tIsInt #0 floor->ceil; tIsWhole #1 trunc->round; tIsSquare #0 round->trunc; tIsSquare #2 round->trunc; tCmpMath #2 drop Math.ceil keep arg 1; tCmpMath #3 drop Math.floor keep arg 1; tMixed #6 drop Math.min keep arg 1; tMixed #12 drop Math.round keep arg 1; tMixed #13 drop Math.trunc keep arg 1; tSignOfZero #0 drop Math.sign keep arg 1
+checker 2 (Python printed mutant vs original): caught 210 of 220 | survived: tIsInt #0 floor->ceil; tIsWhole #1 trunc->round; tIsSquare #0 round->trunc; tIsSquare #2 round->trunc; tCmpMath #2 drop Math.ceil keep arg 1; tCmpMath #3 drop Math.floor keep arg 1; tMixed #6 drop Math.min keep arg 1; tMixed #12 drop Math.round keep arg 1; tMixed #13 drop Math.trunc keep arg 1; tSignOfZero #0 drop Math.sign keep arg 1
+checker 2 (JS printed mutant vs original): caught 210 of 220 | survived: tIsInt #0 floor->ceil; tIsWhole #1 trunc->round; tIsSquare #0 round->trunc; tIsSquare #2 round->trunc; tCmpMath #2 drop Math.ceil keep arg 1; tCmpMath #3 drop Math.floor keep arg 1; tMixed #6 drop Math.min keep arg 1; tMixed #12 drop Math.round keep arg 1; tMixed #13 drop Math.trunc keep arg 1; tSignOfZero #0 drop Math.sign keep arg 1
+checker 2 (TS printed mutant vs original): caught 210 of 220 | survived: tIsInt #0 floor->ceil; tIsWhole #1 trunc->round; tIsSquare #0 round->trunc; tIsSquare #2 round->trunc; tCmpMath #2 drop Math.ceil keep arg 1; tCmpMath #3 drop Math.floor keep arg 1; tMixed #6 drop Math.min keep arg 1; tMixed #12 drop Math.round keep arg 1; tMixed #13 drop Math.trunc keep arg 1; tSignOfZero #0 drop Math.sign keep arg 1
+== 13 counterexample
+n=1600000040000000 original false mutant true
+== 14 old general mutants: old script vs lang2 copy
+mutants 495 killed 494 survived 1
+unmutated mismatches (must be 0): 0
+mutants 495 killed 494 survived 1
+unmutated mismatches (must be 0): 0
+== 15 coverage
+functions in cov_all.json 8435
+
+parameters >= 1: number/boolean signature 249 | fit BEFORE 184 (2.18%) | fit AFTER at most 185 (2.19%) | new 1
+   new: trpc www/src/components/sponsors/jelly.ts:69 <anon> ["number","number"] -> number funcvalue,math,object
+
+parameters >= 0: number/boolean signature 377 | fit BEFORE 213 (2.53%) | fit AFTER at most 218 (2.58%) | new 5
+   new: trpc www/src/components/sponsors/jelly.ts:69 <anon> ["number","number"] -> number funcvalue,math,object
+   new: zod packages/bench/boolean.ts:5 <anon> [] -> boolean floatlit,funcvalue,math,object
+   new: zod packages/bench/number.ts:6 <anon> [] -> number funcvalue,math,object
+   new: zod packages/tsc/generate.ts:121 <anon> [] -> boolean floatlit,funcvalue,math,object
+   new: zod packages/tsc/generate.ts:134 <anon> [] -> boolean floatlit,funcvalue,math,object
+
+number/boolean functions (>=1 parameter) that use 'math': 44; other blocking features among them: {"outer":31,"dynamic":1,"prop":8,"length":4,"string":1,"pow":2,"array":3,"callouter":1,"closure":4,"index":1,"loop":1,"methodcall":5,"optional":2,"spread":1,"this":1,"calllocal":1}
+all functions with 'math': 399; of these, with math as the ONLY blocker besides funcvalue/object/div/mod/floatlit (any signature): 15
+== 16 v1 chain copy, unchanged model
+FILE tests/demo.ts -> tests/demo.v1out.py
+  line 1    area         REWRITTEN 
+  line 2    pct          CAN'T no candidate passed the check against the original (1 tried)
+  line 3    clampIt      CAN'T no candidate passed the check against the original (2 tried)
+  line 4    isBig        REWRITTEN 
+== 17 audit
+   real-code DIFF PASS
+
+SUMMARY: PASS items 24 | FAIL items 0 []
+== END

@@ -1,0 +1,76 @@
+{
+ "strip-json-comments/stripWithoutWhitespace": {
+  "lib": "strip-json-comments",
+  "fn": "index.js::stripWithoutWhitespace",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [],
+  "ret": "str",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/strip-json-comments__stripWithoutWhitespace.exe",
+  "recorded": 87,
+  "lock": true,
+  "n": 2,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (extra args)": 85
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "strip-json-comments/stripWithWhitespace": {
+  "lib": "strip-json-comments",
+  "fn": "index.js::stripWithWhitespace",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str",
+   "num",
+   "num"
+  ],
+  "ret": "str",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/strip-json-comments__stripWithWhitespace.exe",
+  "recorded": 1101,
+  "lock": true,
+  "n": 35,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 1066
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "strip-json-comments/isEscaped": {
+  "lib": "strip-json-comments",
+  "fn": "index.js::isEscaped",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str",
+   "num"
+  ],
+  "ret": "bool",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/strip-json-comments__isEscaped.exe",
+  "recorded": 805,
+  "lock": true,
+  "n": 474,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 331
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "strip-json-comments/stripJsonComments": {
+  "lib": "strip-json-comments",
+  "fn": "index.js::stripJsonComments",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "destructuring default",
+  "recorded": 774,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ }
+}

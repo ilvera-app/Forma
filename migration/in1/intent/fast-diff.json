@@ -1,0 +1,161 @@
+{
+ "library": "fast-diff",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "any strings",
+  "well-formed UTF-16",
+  "cursor in [0,len(b)]",
+  "well-formed strings",
+  "outside (malformed UTF-16)",
+  "well-formed"
+ ],
+ "facts": [
+  {
+   "id": "fd.reconstruct",
+   "function": "diff",
+   "fact": "dropping INSERTs gives a, dropping DELETEs gives b (well-formed inputs)",
+   "source": "README + name",
+   "confidence": "high",
+   "domain": "any strings",
+   "trials": 1500,
+   "violations": 2,
+   "status": "REAL-OUTSIDE"
+  },
+  {
+   "id": "fd.nosplitpair",
+   "function": "diff",
+   "fact": "no segment starts with lone low surrogate / ends with lone high surrogate when inputs well-formed",
+   "source": "source helpers is_surrogate_pair_*",
+   "confidence": "high",
+   "domain": "well-formed UTF-16",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "fd.normalform",
+   "function": "diff",
+   "fact": "no empty segments, no adjacent same-op segments, identity is [] or single EQUAL",
+   "source": "law (normal form)",
+   "confidence": "medium",
+   "domain": "any strings",
+   "trials": 1500,
+   "violations": 2,
+   "status": "REAL-OUTSIDE"
+  },
+  {
+   "id": "fd.cursor",
+   "function": "diff",
+   "fact": "diff with cursor_pos: reconstruction still holds, no throw",
+   "source": "README cursor_pos",
+   "confidence": "high",
+   "domain": "cursor in [0,len(b)]",
+   "trials": 1500,
+   "violations": 2,
+   "status": "REAL-OUTSIDE"
+  },
+  {
+   "id": "fd.prefix",
+   "function": "diff",
+   "fact": "common prefix is kept as EQUAL",
+   "source": "law",
+   "confidence": "medium",
+   "domain": "any strings",
+   "trials": 1500,
+   "violations": 3,
+   "status": "FALSE-ALARM"
+  },
+  {
+   "id": "fd.wf_nocrash",
+   "function": "diff",
+   "fact": "well-formed UTF-16 inputs never crash (stack overflow)",
+   "source": "law: valid input never throws",
+   "confidence": "high",
+   "domain": "well-formed strings",
+   "trials": 4500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "fd.lone_nocrash",
+   "function": "diff",
+   "fact": "any JS string (incl lone surrogates) never crashes",
+   "source": "law: total on strings",
+   "confidence": "medium",
+   "domain": "outside (malformed UTF-16)",
+   "trials": 4500,
+   "violations": 3,
+   "status": "REAL-OUTSIDE"
+  },
+  {
+   "id": "fd.cursor_edit",
+   "function": "diff",
+   "fact": "with cursor_pos result is a valid diff of (a,b) whose edit contains the cursor (cursor not inside an EQUAL segment past edits is allowed); check reconstruct only",
+   "source": "README cursor_pos",
+   "confidence": "medium",
+   "domain": "well-formed",
+   "trials": 3000,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [
+  {
+   "fact": "fd.reconstruct",
+   "verdict": "REAL-OUTSIDE",
+   "function": "diff",
+   "input": "[\"b😀 😀c\\ude00b\\ud83d\",\"\\nca\\n\\n\\ud83db \\ud83d\"]",
+   "original_output": "RangeError: Maximum call stack size exceeded",
+   "why_unintended": "Same stack overflow, hit via lone-surrogate inputs.",
+   "proposed_fix": "",
+   "reported_reason": "checker threw RangeError: Maximum call stack size exceeded",
+   "inside_intended_domain": false
+  },
+  {
+   "fact": "fd.normalform",
+   "verdict": "REAL-OUTSIDE",
+   "function": "diff",
+   "input": "[\"😀\\nb\\ude00\\ud83dé\\ud83da\",\"\\ud83d \\ude00\\n\\nc\"]",
+   "original_output": "RangeError: Maximum call stack size exceeded",
+   "why_unintended": "Same stack overflow, hit via lone-surrogate inputs.",
+   "proposed_fix": "",
+   "reported_reason": "checker threw RangeError: Maximum call stack size exceeded",
+   "inside_intended_domain": false
+  },
+  {
+   "fact": "fd.cursor",
+   "verdict": "REAL-OUTSIDE",
+   "function": "diff",
+   "input": "[\"\\ud83dé\\ude00\\nc\\ude00\\n😀\",\"😀😀  \",6]",
+   "original_output": "Maximum call stack size exceeded",
+   "why_unintended": "Same stack overflow with cursor_pos and lone surrogates.",
+   "proposed_fix": "",
+   "reported_reason": "throws with cursor",
+   "inside_intended_domain": false
+  },
+  {
+   "fact": "fd.prefix",
+   "verdict": "FALSE-ALARM",
+   "function": "diff",
+   "input": "[\"ab\",\"acbcab\"]",
+   "original_output": "[[1,\"acbc\"],[0,\"ab\"]]",
+   "why_unintended": "diff(\"ab\",\"acbcab\") = [[1,\"acbc\"],[0,\"ab\"]] is a valid diff; common prefix need not be kept. My fact was wrong.",
+   "proposed_fix": "",
+   "reported_reason": "common prefix not kept equal",
+   "inside_intended_domain": false
+  },
+  {
+   "fact": "fd.lone_nocrash",
+   "verdict": "REAL-OUTSIDE",
+   "function": "diff",
+   "input": "[\"\\ude00😀\\ud83d\\ud83dé\\ud83d\",\"😀\\ud83d\"]",
+   "original_output": "Maximum call stack size exceeded",
+   "why_unintended": "diff(\"😀\",\"\\ud83d \\ude00\") (second string has lone surrogates) -> RangeError: Maximum call stack size exceeded. Infinite recursion on small input. Well-formed inputs never crashed (fd.wf_nocrash 12000 trials).",
+   "proposed_fix": "Guard the surrogate-pair helpers against lone surrogates.",
+   "reported_reason": "throws on string with lone surrogate",
+   "inside_intended_domain": false
+  }
+ ],
+ "own_tests": null
+}

@@ -1,0 +1,7 @@
+# New relation test after the first selection failures
+
+Do not change the learned library or reuse formulas. New seed 8947723. Exclude training and first-test behavioral fingerprints on the same unscored panel. 24 three-stage, 24 four-stage, 24 forked two-plus-one and 24 forked two-plus-two transformations. These families share primitives with the training data. No task names, recipes, graph sizes of the hidden tests, or scores in the worker. Use 24 demonstrations at seven nodes and 60 fresh checks per task across 8, 11 and 17 nodes. No changing the tasks based on difficulty.
+
+Compare scratch synthesis, unconditional library search, sequential composition alone, composition and learned boolean readout, and learned ranking plus readout. Cap all arms at 12,000 proposals. The cost of evaluating a learned truth table differs from that of evaluating a primitive. Report measured time too. An unidentified row in the learned table causes a hold at execution, counted as a failure in exact whole-task scoring. If two observed positions have the same intermediate coordinates and opposite labels this is proof the representation is insufficient. Search can try other intermediate dimensions. This is a supplied search mechanism. Learned code and the truth table are discovered.
+
+The prior test is development data for this experiment. Keep its original results. Include a separate question about transfer to actual static dependency graphs without giving any dependency labels to the learner.

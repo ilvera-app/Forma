@@ -1,0 +1,14 @@
+[package]
+name = "lib_markdown_table"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+jsrt = { path = "../jsrt" }
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "lib_markdown_table_check"
+path = "src/main.rs"

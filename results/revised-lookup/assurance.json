@@ -1,0 +1,343 @@
+{
+  "checks": {
+    "changes": {
+      "detail": {
+        "affected": 3480,
+        "files": 200,
+        "forecast": "warm parse reuse and full reconstruction",
+        "revisions": 80,
+        "seconds": 40.84487929998431,
+        "timing": [
+          [
+            234.5546500000637,
+            261.1262499995064
+          ],
+          [
+            284.94584999862127,
+            336.0516749889939
+          ]
+        ]
+      },
+      "ok": true,
+      "seconds": 40.845146999985445
+    },
+    "circuits": {
+      "detail": {
+        "compared": [
+          "pure expressions",
+          "emitted Python in WASI",
+          "WebAssembly integer kernel"
+        ],
+        "fuel": 79389,
+        "operations": {
+          "above": 8,
+          "at_least": 8,
+          "at_most": 12,
+          "below": 65,
+          "both": 16,
+          "choose": 37,
+          "combine": 21,
+          "difference": 29,
+          "different": 7,
+          "either": 6,
+          "equal": 11,
+          "input": 248,
+          "invert": 12,
+          "larger": 41,
+          "literal": 214,
+          "magnitude": 25,
+          "negate": 31,
+          "product": 28,
+          "smaller": 36
+        },
+        "programs": 100,
+        "rows": 4900
+      },
+      "ok": true,
+      "seconds": 5.736009799991734
+    },
+    "gates": {
+      "detail": {
+        "decisions": {
+          "conflict": 1562,
+          "no": 422,
+          "unknown": 62,
+          "yes": 2
+        },
+        "false_grants": 0,
+        "total": 2048
+      },
+      "ok": true,
+      "seconds": 0.5648517000081483
+    },
+    "identity": {
+      "detail": {
+        "feedback": "e592318ee50e574cf16e445b87431a6de8f2fe700f5f927f7da719b33c69d0a7",
+        "hard_checks_survive": true,
+        "individual": true,
+        "override_expires": true,
+        "restart": true,
+        "reverted": true
+      },
+      "ok": true,
+      "seconds": 5.592361700022593
+    },
+    "memory": {
+      "detail": {
+        "depth": 150,
+        "recovered": 15,
+        "writes_after_stale_commit": 0
+      },
+      "ok": true,
+      "seconds": 1.6354686999984551
+    },
+    "models": {
+      "detail": {
+        "cases": 224,
+        "maximum": 1.33514404296875e-05,
+        "rows": 9143
+      },
+      "ok": true,
+      "seconds": 0.13192469999194145
+    },
+    "replay": {
+      "detail": {
+        "hold_stress": [
+          "stale",
+          "deadline",
+          "conflict",
+          "protected",
+          "unavailable user choice"
+        ],
+        "stable": true,
+        "stale_rejected": true,
+        "thoughts": {
+          "contradictions": 0,
+          "distinct": 1,
+          "documents": 0,
+          "formal": 5,
+          "proven_user_intent": 0
+        },
+        "trials": [
+          {
+            "checks": {
+              "dreams": 2,
+              "evaluated": 505,
+              "files": 5,
+              "goals": 2,
+              "history": 1,
+              "joint": 1,
+              "latent_rows": 8652,
+              "opinions": 50,
+              "proposed": 8456,
+              "world": 91
+            },
+            "head": "d6e518f4ec3fc3abf6ab56f3cd2d67c2f918405367ad6d1a99735cd3e30a44fa",
+            "ms": 734.0,
+            "parallel": 1
+          },
+          {
+            "checks": {
+              "dreams": 2,
+              "evaluated": 505,
+              "files": 5,
+              "goals": 2,
+              "history": 1,
+              "joint": 1,
+              "latent_rows": 8652,
+              "opinions": 50,
+              "proposed": 8456,
+              "world": 91
+            },
+            "head": "d6e518f4ec3fc3abf6ab56f3cd2d67c2f918405367ad6d1a99735cd3e30a44fa",
+            "ms": 969.0,
+            "parallel": 1
+          },
+          {
+            "checks": {
+              "dreams": 2,
+              "evaluated": 505,
+              "files": 5,
+              "goals": 2,
+              "history": 1,
+              "joint": 1,
+              "latent_rows": 8652,
+              "opinions": 50,
+              "proposed": 8456,
+              "world": 91
+            },
+            "head": "a3406416c2cb36aeef18e38dc1d5f9732f8a975cf494950f5471f6404813c7dc",
+            "ms": 734.0,
+            "parallel": 3
+          }
+        ]
+      },
+      "ok": true,
+      "seconds": 5.865353800007142
+    },
+    "signal_paths": {
+      "detail": {
+        "changed": {
+          "concern": [
+            "attention",
+            "verify",
+            "innovation"
+          ],
+          "curiosity": [
+            "exploration",
+            "innovation"
+          ],
+          "delight": [
+            "innovation"
+          ],
+          "doubt": [
+            "attention",
+            "verify",
+            "attempts"
+          ],
+          "drive": [
+            "attempts",
+            "reflection"
+          ],
+          "familiarity": [
+            "exploration",
+            "innovation"
+          ],
+          "frustration": [
+            "exploration",
+            "reflection",
+            "patience"
+          ],
+          "satisfaction": [
+            "exploration",
+            "attempts",
+            "patience"
+          ],
+          "surprise": [
+            "attention",
+            "verify",
+            "attempts",
+            "reflection"
+          ]
+        },
+        "claim": "causal connection only",
+        "controls": {
+          "attempts": 246,
+          "attention": 7,
+          "exploration": 0.5218321961005615,
+          "innovation": 0.4628134956482307,
+          "patience": 0.578965983708,
+          "reflection": 0.5625519879754,
+          "verify": 0.6675563277982416
+        },
+        "states": [
+          {
+            "disposition": {
+              "concern": 0.36,
+              "curiosity": 0.62,
+              "delight": 0.14,
+              "doubt": 0.43,
+              "drive": 0.57,
+              "familiarity": 0.14,
+              "frustration": 0.08,
+              "satisfaction": 0.19,
+              "surprise": 0.12
+            },
+            "steps": 0,
+            "values": {
+              "concern": 0.36,
+              "curiosity": 0.62,
+              "delight": 0.14,
+              "doubt": 0.43,
+              "drive": 0.57,
+              "familiarity": 0.14,
+              "frustration": 0.08,
+              "satisfaction": 0.19,
+              "surprise": 0.12
+            }
+          },
+          {
+            "disposition": {
+              "concern": 0.363996572163426,
+              "curiosity": 0.62434513130102,
+              "delight": 0.1444574050565,
+              "doubt": 0.43692842261175996,
+              "drive": 0.5736879469836298,
+              "familiarity": 0.13888754008539925,
+              "frustration": 0.08450474066432,
+              "satisfaction": 0.19176595647556002,
+              "surprise": 0.13584624129984
+            },
+            "steps": 2,
+            "values": {
+              "concern": 0.46597416216840404,
+              "curiosity": 0.777697240068,
+              "delight": 0.4993532371,
+              "doubt": 0.5815765007839999,
+              "drive": 0.680411842242,
+              "familiarity": 0.10008894729328001,
+              "frustration": 0.20197588428799998,
+              "satisfaction": 0.35990785170399997,
+              "surprise": 0.6065029666559999
+            }
+          }
+        ]
+      },
+      "ok": true,
+      "seconds": 0.00030529999639838934
+    }
+  },
+  "code": {
+    "forma/__init__.py": "23c1089ecab7aba6f09e8e6ba8a0f789c5ba1bf8818fa2296286b4bd1ab872f6",
+    "forma/__main__.py": "5ff2381eb3b87a0832b2471c2243d2ec19036021dc681886971becf70d24b861",
+    "forma/agency.py": "56555e0a051eb95ccb96e74069af1725c268f1599021d9a33e33323151e9955f",
+    "forma/camera.cjs": "b224bb37baf263b77a753575cd1f073b1fadd47e5a221218fe40840abc8d4386",
+    "forma/concepts.py": "dcb5156bfa8d6158e1b413b55dd99504d93b06aed17da70683b90971d3a5f493",
+    "forma/deliberate.py": "e3532eb67d3b5b87e039f7586ed344ac3f5bb739ceea56ce0dcfdf520be4a7f2",
+    "forma/education.py": "b5d0b898a93cdf70bbb941fd83801e8b3da3cb7bae2d5be51419fc198dce841a",
+    "forma/effects.py": "b3a00e0d933d34fbd1b02cd7f8fad2a43732364b469038dbde47bbf8effb8290",
+    "forma/engine.py": "dd6cfe00d7f260c93720345c5a8708b9c2941aff9e1b65aff965c2e453d2e9bc",
+    "forma/experience.py": "dd0636a0613fc228fe9a5374cc143fcdc148cdd84f2123699e49836797f5be3e",
+    "forma/history.py": "b4328b1ac330c20e9df06a14786c16fc9c8801fb74f38bc1b4ed8e7b2868d988",
+    "forma/imagine.py": "5858905dff1f45163bb9f1db28d66b20088e6a680e7c3b002091c2ed26587d43",
+    "forma/inquiry.py": "a9f4270b7ad30c0a6d01d69c1ebd0fecad40e29a732070c436f528c709d47f23",
+    "forma/intent.py": "805d90f5836ccbe76ad9469968e5bce1a27ab2c83d6bb9b4ef0b11b21c1dfdfb",
+    "forma/learn.py": "6825161035755d22e35df77aefdd930f1d2feb379662ba8aa366b9f3cfc262c3",
+    "forma/life.py": "05215bf22c44819624ac2357aaab71048286c4b0480bb53f206aaa2d682e9f82",
+    "forma/measure.py": "ff8e1d9934b2134d8a5aba2b4cc2912176f2fb9f4b39d2a56e20e83c738b5735",
+    "forma/mind.py": "428ba3fb47718ef6c372222ccc8f5fa2f31d9fc446cb124b32e77e5eade547e6",
+    "forma/paths.py": "dd8d62451c604a5efd9e35edb5d583d3d235952036dd5afcf3102673e689be52",
+    "forma/project.py": "e0843709cbabfd906b4d68ce8222f76324b22da95e15c928688630d79bbde73f",
+    "forma/python_edge.py": "1174c84898332d0f97d65397b0f64e4e416997909bcf77aad097f06dfd1059b0",
+    "forma/reason.py": "1335a9afae08413cff63b2b4ac5c1e51c27b9d21b21d478f4a0d900a8c0bf792",
+    "forma/review.py": "431108b203cedc37dc877ed8a2576cc6f28c108ae6d74def3f57ca8c73860335",
+    "forma/studio.py": "bb8c38b9151161bde89c49c0b01d14affc81a7d431f57cd08361c4c04463aa53",
+    "forma/targets.py": "c76d9f898db2d6107b953ea2d9b26b5ed34d1306f0007535b0b9b5014b7245bf",
+    "forma/taste.py": "68f5687fdd6eefd651c709b1791a60bf439520a9df82d75241138f93b60ac0c5",
+    "forma/taste_data.py": "51a819f80abf373a7e39e6b411859c5e9ec46b8fab9206d24feace17694a2987",
+    "forma/train.py": "fc5e27a0ec7e70231f9b0ce3023b345945eb56b10ff66d9fc54c887e99cac68b",
+    "forma/transfer.py": "3d998647816173b12375e45dd3bbf775b5e670e23c0d3d1b8a3c70210f46128f",
+    "forma/walkthrough.py": "c7af2a3895b9b78036d8c389f28d8b89c20a2a5aebc0e4df1734aef14d339501",
+    "forma/world.py": "e40a6ebcfcd5263442432196012776514b564ade44cc274091a4fcae1da8e7ff",
+    "models/common.npz": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+    "models/concepts.npz": "8f3e1260ad510dd18a4dda9d849c97abf9f1f86483b974b1ba85118209649cf7",
+    "models/local.npz": "0013015279ddb3849b713aba783b664bd3bd093630e5efd3fefaa259b7667760",
+    "models/single-compose.npz": "b7ddbb5eaf21d15a47cbb88fe28ddfe14a39cc80259a54729a8f3705396c1df9",
+    "models/single-investigate.npz": "1c09584ceccbeb32b2dd5e65d9536516bd7ad5fae0c411405e9e03dc1ae9733b",
+    "models/single-locate.npz": "d982df652534f7d2f6f2a527d6087383b239e3346b3c6b893de4558079e6012d",
+    "models/single-prefer.npz": "ae96297725905e941dd61b0554ed7b481c1bb9d83813ddbf72d3fc31c2887651",
+    "models/single-preserve.npz": "833c7e1fb96648ddb00aca1a869340a4645583b98bd2630a56205da1a614275f",
+    "models/single-repair.npz": "9679a942b087e1faa32996d1214d04d2e72d966a980edbf8519ac8a0016daa4b",
+    "models/single-works.npz": "6b99d1ada862086358cbad9ddcf834db8d0998d163dc2d26c59dbf4150eeed00",
+    "models/taste-code-1.npz": "22c9d03c9ad95ca4a3dcdc1f751b798305f4530e2f986c6918381631302b61ff",
+    "models/taste-code-12.npz": "3d61ef9260f3d6038bba4d2aa96f8ea360dcbfc296f9198a6320d8a9455ab7c9",
+    "models/taste-code.npz": "49fa449fe62b436e29e476c14bb1dd2ba0f6d27e6abdc44f512827fd7371a671",
+    "models/taste-visual-1.npz": "15fbc7991d3cc4cc9d6f2847d1ceb371c03a3a14726b383f21557f2138ad9f56",
+    "models/taste-visual-12.npz": "ba5eade937d174eb6e0e3d20608875a8e35a291ee86dfa87b2af0f72b6902f5b",
+    "models/taste-visual.npz": "3527e885f86d764fed164b8813208a49b62c3fcfbaee51db40c1a44cc12e3b94",
+    "models/taste-writing-1.npz": "7fb2ea4a30b5639f6cd6cfa91909a87d963bdc18730b6d9029d5368078e5b7df",
+    "models/taste-writing-12.npz": "0f6e5b971f41068fef167ded1eb246134248b7a3b2cee3cfe8e64af99abd822a",
+    "models/taste-writing.npz": "773fb917570876215f1f74c11fd1aff8f05e1828c722c19e095fa3d63e153e35"
+  },
+  "harness": "015d187054289af7f00f58d117f80fd266b971f1a9288a42de40f770b1501b50"
+}

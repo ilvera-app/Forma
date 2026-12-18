@@ -1,0 +1,3 @@
+# Follow-up after a weak archive result
+
+Protect every source rule before ranking. Compare a compact portfolio of up to 2d−2 non-identity input orders per rule against random choices at equal storage. Use up to three times that many sampled non-identity proposals, never more than d!−1, generated without enumerating the permutations. The original order remains in the base model. Favor orders producing different responses on 256 independent random inputs. Use only these preselected orders to perform exact mismatch ranking after observation 16. Include setup and warm costs. Compare with previous unmodified methods. These tests are exploratory, including the previous test split. No tuning on evaluation labels.

@@ -1,0 +1,485 @@
+{
+ "compare-versions/lib/esm/utils.js::isWildcard": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::isWildcard",
+  "p2_index": 5,
+  "p2_final": "PROVEN",
+  "p2_status": "equal",
+  "p2_cuts": [],
+  "params": [
+   "S"
+  ],
+  "ret": "bool",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/compare-versions__isWildcard.exe",
+  "recorded": 465,
+  "lock": true,
+  "n": 428,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 37
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "range-parser/dist/index.js::parsePos": {
+  "lib": "range-parser",
+  "fn": "dist/index.js::parsePos",
+  "p2_index": 25,
+  "p2_final": "UNKNOWN",
+  "p2_status": "unknown",
+  "p2_cuts": [
+   "loop-bound"
+  ],
+  "p2_why": "solver: timeout",
+  "params": [
+   "S",
+   "f64",
+   "f64"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/range-parser__parsePos.exe",
+  "recorded": 955,
+  "lock": true,
+  "n": 133,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 822
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "tinyduration/dist/index.js::r": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::r",
+  "p2_index": 37,
+  "p2_final": "PROVEN",
+  "p2_status": "equal",
+  "p2_cuts": [],
+  "params": [
+   "S",
+   "S"
+  ],
+  "ret": "S",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/tinyduration__r.exe",
+  "recorded": 924,
+  "lock": true,
+  "n": 64,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 860
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_commonPrefix": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_commonPrefix",
+  "p2_index": 46,
+  "p2_final": "UNKNOWN",
+  "p2_status": "unknown",
+  "p2_cuts": [
+   "loop-bound"
+  ],
+  "p2_why": "solver: timeout",
+  "params": [
+   "S",
+   "S"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/fast-diff__diff_commonPrefix.exe",
+  "recorded": 915,
+  "lock": true,
+  "n": 378,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 537
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::diff_commonSuffix": {
+  "lib": "fast-diff",
+  "fn": "diff.js::diff_commonSuffix",
+  "p2_index": 48,
+  "p2_final": "UNKNOWN",
+  "p2_status": "unknown",
+  "p2_cuts": [
+   "loop-bound"
+  ],
+  "p2_why": "solver: timeout",
+  "params": [
+   "S",
+   "S"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/fast-diff__diff_commonSuffix.exe",
+  "recorded": 915,
+  "lock": true,
+  "n": 407,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 508
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::is_surrogate_pair_start": {
+  "lib": "fast-diff",
+  "fn": "diff.js::is_surrogate_pair_start",
+  "p2_index": 53,
+  "p2_final": "PROVEN",
+  "p2_status": "equal",
+  "p2_cuts": [],
+  "params": [
+   "f64"
+  ],
+  "ret": "bool",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/fast-diff__is_surrogate_pair_start.exe",
+  "recorded": 417,
+  "lock": true,
+  "n": 386,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 31
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::is_surrogate_pair_end": {
+  "lib": "fast-diff",
+  "fn": "diff.js::is_surrogate_pair_end",
+  "p2_index": 54,
+  "p2_final": "PROVEN",
+  "p2_status": "equal",
+  "p2_cuts": [],
+  "params": [
+   "f64"
+  ],
+  "ret": "bool",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/fast-diff__is_surrogate_pair_end.exe",
+  "recorded": 416,
+  "lock": true,
+  "n": 382,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 34
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::starts_with_pair_end": {
+  "lib": "fast-diff",
+  "fn": "diff.js::starts_with_pair_end",
+  "p2_index": 55,
+  "p2_final": "UNKNOWN",
+  "p2_status": "unknown",
+  "p2_cuts": [],
+  "p2_why": "solver: timeout",
+  "params": [
+   "S"
+  ],
+  "ret": "bool",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/fast-diff__starts_with_pair_end.exe",
+  "recorded": 452,
+  "lock": true,
+  "n": 421,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 31
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "fast-diff/diff.js::ends_with_pair_start": {
+  "lib": "fast-diff",
+  "fn": "diff.js::ends_with_pair_start",
+  "p2_index": 56,
+  "p2_final": "UNKNOWN",
+  "p2_status": "unknown",
+  "p2_cuts": [],
+  "p2_why": "solver: timeout",
+  "params": [
+   "S"
+  ],
+  "ret": "bool",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/fast-diff__ends_with_pair_start.exe",
+  "recorded": 545,
+  "lock": true,
+  "n": 384,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 161
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "strip-json-comments/index.js::stripWithoutWhitespace": {
+  "lib": "strip-json-comments",
+  "fn": "index.js::stripWithoutWhitespace",
+  "p2_index": 65,
+  "p2_final": "PROVEN",
+  "p2_status": "equal",
+  "p2_cuts": [],
+  "params": [],
+  "ret": "S",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/strip-json-comments__stripWithoutWhitespace.exe",
+  "recorded": 87,
+  "lock": true,
+  "n": 2,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (extra args)": 85
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::fourHexEscape": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::fourHexEscape",
+  "p2_index": 80,
+  "p2_final": "UNKNOWN",
+  "p2_status": "unknown",
+  "p2_cuts": [],
+  "p2_why": "solver: timeout",
+  "params": [
+   "S"
+  ],
+  "ret": "S",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/jsesc__fourHexEscape.exe",
+  "recorded": 509,
+  "lock": true,
+  "n": 485,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 24
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "color-diff/lib/diff.js::degrees": {
+  "lib": "color-diff",
+  "fn": "lib/diff.js::degrees",
+  "p2_index": 92,
+  "p2_final": "PROVEN",
+  "p2_status": "equal",
+  "p2_cuts": [],
+  "params": [
+   "f64"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/color-diff__degrees.exe",
+  "recorded": 454,
+  "lock": true,
+  "n": 429,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 25
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "color-diff/lib/diff.js::radians": {
+  "lib": "color-diff",
+  "fn": "lib/diff.js::radians",
+  "p2_index": 93,
+  "p2_final": "PROVEN",
+  "p2_status": "equal",
+  "p2_cuts": [],
+  "params": [
+   "f64"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/color-diff__radians.exe",
+  "recorded": 454,
+  "lock": true,
+  "n": 430,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 24
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "color-diff/lib/diff.js::dhpF": {
+  "lib": "color-diff",
+  "fn": "lib/diff.js::dhpF",
+  "p2_index": 95,
+  "p2_final": "PROVEN",
+  "p2_status": "equal",
+  "p2_cuts": [],
+  "params": [
+   "f64",
+   "f64",
+   "f64",
+   "f64"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/color-diff__dhpF.exe",
+  "recorded": 915,
+  "lock": true,
+  "n": 647,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 268
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "color-diff/lib/diff.js::aHpF": {
+  "lib": "color-diff",
+  "fn": "lib/diff.js::aHpF",
+  "p2_index": 96,
+  "p2_final": "PROVEN",
+  "p2_status": "equal",
+  "p2_cuts": [],
+  "params": [
+   "f64",
+   "f64",
+   "f64",
+   "f64"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/color-diff__aHpF.exe",
+  "recorded": 915,
+  "lock": true,
+  "n": 649,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 266
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "markdown-table/index.js::defaultStringLength": {
+  "lib": "markdown-table",
+  "fn": "index.js::defaultStringLength",
+  "p2_index": 101,
+  "p2_final": "PROVEN",
+  "p2_status": "equal",
+  "p2_cuts": [],
+  "params": [
+   "S"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/markdown-table__defaultStringLength.exe",
+  "recorded": 512,
+  "lock": true,
+  "n": 377,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 135
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::ensure_valid_lon": {
+  "lib": "ngeohash",
+  "fn": "main.js::ensure_valid_lon",
+  "p2_index": 125,
+  "p2_final": "UNKNOWN",
+  "p2_why": "unsupported: rust parse: expected ; got ('op', '}')",
+  "params": [
+   "f64"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/ngeohash__ensure_valid_lon.exe",
+  "recorded": 441,
+  "lock": true,
+  "n": 406,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 35
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/main.js::ensure_valid_lat": {
+  "lib": "ngeohash",
+  "fn": "main.js::ensure_valid_lat",
+  "p2_index": 126,
+  "p2_final": "UNKNOWN",
+  "p2_why": "unsupported: rust parse: expected ; got ('op', '}')",
+  "params": [
+   "f64"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/ngeohash__ensure_valid_lat.exe",
+  "recorded": 441,
+  "lock": true,
+  "n": 406,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 35
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::siderealTime": {
+  "lib": "suncalc",
+  "fn": "index.js::siderealTime",
+  "p2_index": 133,
+  "p2_final": "PROVEN",
+  "p2_status": "equal",
+  "p2_cuts": [],
+  "params": [
+   "f64",
+   "f64"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/suncalc__siderealTime.exe",
+  "recorded": 784,
+  "lock": true,
+  "n": 599,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 185
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::observerAngle": {
+  "lib": "suncalc",
+  "fn": "index.js::observerAngle",
+  "p2_index": 138,
+  "p2_final": "PROVEN",
+  "p2_status": "equal",
+  "p2_cuts": [],
+  "params": [
+   "f64"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/suncalc__observerAngle.exe",
+  "recorded": 520,
+  "lock": true,
+  "n": 181,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 339
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/index.js::wrapPi": {
+  "lib": "suncalc",
+  "fn": "index.js::wrapPi",
+  "p2_index": 139,
+  "p2_final": "UNKNOWN",
+  "p2_status": "unknown",
+  "p2_cuts": [],
+  "p2_why": "solver: timeout",
+  "params": [
+   "f64"
+  ],
+  "ret": "f64",
+  "exe": "C:\\Users\\ilver\\Desktop\\AI/p2/data/rustbin/suncalc__wrapPi.exe",
+  "recorded": 507,
+  "lock": true,
+  "n": 479,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 28
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ }
+}

@@ -1,0 +1,39 @@
+n, train, validation, kept test, excluded, test packages, varied, varied packages: 5407 3442 885 1037 43 64 478 53
+mean primary 0.205507 varied 0.274560 transfer 0.248011 val_micro 0.252191
+full primary 0.033228 varied 0.072918 transfer 0.209216 val_micro 0.046986
+pca1 primary 0.048891 varied 0.109379 transfer 0.215978 val_micro 0.070124
+random1 primary 0.090589 varied 0.191881 transfer 0.223643 val_micro 0.123673
+pca2 primary 0.044517 varied 0.099454 transfer 0.216063 val_micro 0.061984
+random2 primary 0.065269 varied 0.140085 transfer 0.220127 val_micro 0.095946
+pca4 primary 0.041735 varied 0.091625 transfer 0.214045 val_micro 0.055450
+random4 primary 0.048792 varied 0.107047 transfer 0.216239 val_micro 0.069719
+pca8 primary 0.038878 varied 0.085277 transfer 0.213667 val_micro 0.052397
+random8 primary 0.044030 varied 0.098098 transfer 0.215998 val_micro 0.062504
+baseline seconds 1.03
+grow1_1 primary 0.052477 varied 0.117077 transfer 0.216768 val_micro 0.078143
+grow1_2 primary 0.049706 varied 0.108902 transfer 0.216762 val_micro 0.070019
+grow1_4 primary 0.044651 varied 0.098480 transfer 0.215370 val_micro 0.059833
+grow1_8 primary 0.043508 varied 0.095010 transfer 0.215315 val_micro 0.056275
+growth seconds 17.76
+joint1 primary 0.047240 varied 0.105375 transfer 0.215859 val_micro 0.065930
+joint seconds 5.78
+grow2_1 primary 0.052482 varied 0.116968 transfer 0.216861 val_micro 0.078392
+grow2_2 primary 0.050218 varied 0.110487 transfer 0.216953 val_micro 0.071198
+grow2_4 primary 0.045962 varied 0.100923 transfer 0.214785 val_micro 0.062676
+grow2_8 primary 0.041959 varied 0.092496 transfer 0.213830 val_micro 0.056580
+growth seconds 7.28
+joint2 primary 0.045707 varied 0.103218 transfer 0.216450 val_micro 0.065525
+joint seconds 5.35
+grow3_1 primary 0.052549 varied 0.117142 transfer 0.216814 val_micro 0.078159
+grow3_2 primary 0.048674 varied 0.107751 transfer 0.216231 val_micro 0.070031
+grow3_4 primary 0.044032 varied 0.097700 transfer 0.215766 val_micro 0.059374
+grow3_8 primary 0.042063 varied 0.091692 transfer 0.215523 val_micro 0.055399
+growth seconds 7.66
+joint3 primary 0.048379 varied 0.107565 transfer 0.216143 val_micro 0.068734
+joint seconds 6.85
+shuffle primary 0.046260 varied 0.104575 transfer 0.214905 val_micro 0.061129
+error saved vs pca8 -0.003632 95pct package bootstrap [-0.00517843 -0.00227217] wins 22 of 64
+error saved vs full -0.009282 95pct package bootstrap [-0.01296196 -0.00592535] wins 10 of 64
+error saved vs joint 0.004598 95pct package bootstrap [0.00269445 0.00652608] wins 46 of 64
+error saved vs shuffle 0.003749 95pct package bootstrap [0.00202436 0.00575768] wins 55 of 64
+error saved vs random8 0.001520 95pct package bootstrap [-0.00041445  0.00345248] wins 45 of 64

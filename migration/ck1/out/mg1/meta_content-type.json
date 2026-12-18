@@ -1,0 +1,413 @@
+{
+ "lib": "content-type",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "content-type",
+   "file": "dist/index.js",
+   "name": "isTypeValid",
+   "public": true,
+   "calls": [
+    "isTokenCode"
+   ],
+   "deps": [],
+   "params": [
+    "type",
+    "start",
+    "end"
+   ],
+   "types": [
+    "str",
+    "any",
+    "num"
+   ],
+   "why": "type:str[.charCodeAt()]; start:any[]; end:num[arith? arith]",
+   "nProbe": 440,
+   "nGood": 438,
+   "nThrow": 2,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 32,
+   "goodRows": 30,
+   "badRows": 2,
+   "goodShare": 0.94,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "content-type",
+   "file": "dist/index.js",
+   "name": "isTokenValid",
+   "public": true,
+   "calls": [
+    "isTokenCode"
+   ],
+   "deps": [],
+   "params": [
+    "token",
+    "start",
+    "end"
+   ],
+   "types": [
+    "str",
+    "num",
+    "num"
+   ],
+   "why": "token:str[.charCodeAt()]; start:num[arith?]; end:num[arith? arith?]",
+   "nProbe": 453,
+   "nGood": 453,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 28,
+   "goodRows": 28,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "content-type",
+   "file": "dist/index.js",
+   "name": "isTokenCode",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "code"
+   ],
+   "types": [
+    "num"
+   ],
+   "why": "code:num[as-index]",
+   "nProbe": 23,
+   "nGood": 23,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 15,
+   "goodRows": 15,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "content-type",
+   "file": "dist/index.js",
+   "name": "parameterValue",
+   "public": false,
+   "calls": [
+    "isTokenCode"
+   ],
+   "deps": [],
+   "params": [
+    "str"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "str:str[.length .charCodeAt() .charCodeAt() .slice() .slice()]",
+   "nProbe": 43,
+   "nGood": 42,
+   "nThrow": 1,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 31,
+   "goodRows": 30,
+   "badRows": 1,
+   "goodShare": 0.97,
+   "distinctOut": 42,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "content-type",
+   "file": "dist/index.js",
+   "name": "format",
+   "public": true,
+   "calls": [
+    "isTypeValid",
+    "isTokenValid",
+    "parameterValue"
+   ],
+   "deps": [],
+   "params": [
+    "obj"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 77 typed probes (throws 77, hangs 0)",
+   "nProbe": 77,
+   "nGood": 0,
+   "nThrow": 77,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "content-type",
+   "file": "dist/index.js",
+   "name": "parse",
+   "public": true,
+   "calls": [
+    "parseParameters"
+   ],
+   "deps": [],
+   "params": [
+    "header",
+    "options"
+   ],
+   "types": [
+    "str",
+    {
+     "rec": []
+    }
+   ],
+   "why": "header:str[.length .charCodeAt() .charCodeAt() .slice() callee parseParameters]; options:{\"rec\":[]}[.comma .start .parameters]",
+   "nProbe": 353,
+   "nGood": 353,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 80,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "content-type",
+   "file": "dist/index.js",
+   "name": "parseParameters",
+   "public": false,
+   "calls": [
+    "unescapeQuotedPairs"
+   ],
+   "deps": [],
+   "params": [
+    "header",
+    "type",
+    "index",
+    "len",
+    "stopFlags"
+   ],
+   "types": [
+    "str",
+    "any",
+    "num",
+    "num",
+    "num"
+   ],
+   "why": "header:str[.charCodeAt() .charCodeAt() .slice() .charCodeAt() .charCodeAt() .charCodeAt()]; type:any[]; index:num[arith? ++ ++ arith? ++ ++]; len:num[arith? arith? arith? arith? arith? arith?]; stopFlags:num[arith? arith? arith?]",
+   "nProbe": 448,
+   "nGood": 431,
+   "nThrow": 0,
+   "nHang": 17,
+   "hangEx": [
+    [
+     "3.5",
+     [
+      "a",
+      "b"
+     ],
+     1000,
+     {
+      "$num": "Infinity"
+     },
+     255
+    ],
+    [
+     "aa",
+     {
+      "$map": []
+     },
+     {
+      "$num": "-Infinity"
+     },
+     1,
+     8
+    ],
+    [
+     "5",
+     1,
+     8,
+     {
+      "$num": "Infinity"
+     },
+     1
+    ]
+   ],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 350,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "content-type",
+   "file": "dist/index.js",
+   "name": "unescapeQuotedPairs",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "str",
+    "start",
+    "end"
+   ],
+   "types": [
+    "str",
+    "any",
+    "num"
+   ],
+   "why": "str:str[.charCodeAt() .slice() .slice()]; start:any[]; end:num[arith?]",
+   "nProbe": 420,
+   "nGood": 411,
+   "nThrow": 3,
+   "nHang": 6,
+   "hangEx": [
+    [
+     "abc",
+     9,
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     "007",
+     "10",
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     "b",
+     "007",
+     {
+      "$num": "Infinity"
+     }
+    ]
+   ],
+   "nRows": 33,
+   "goodRows": 30,
+   "badRows": 3,
+   "goodShare": 0.91,
+   "distinctOut": 70,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

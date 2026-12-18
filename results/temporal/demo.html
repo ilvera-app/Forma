@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forma · What the last byte hides</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#192f31;font:16px/1.5 system-ui,sans-serif}
+main{width:min(920px,92%);margin:4rem auto}.top,small{font:600 .78rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.11em}
+.top{display:flex;justify-content:space-between;border-top:3px solid;padding-top:1rem}
+h1{font:500 clamp(2.4rem,5vw,4rem)/1.07 Georgia,serif;letter-spacing:-.04em;margin:2.5rem 0 1rem}
+p{max-width:70ch}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem;margin:2rem 0 1rem}
+article{padding:1.6rem;border:1px solid #bbc6bd;background:#fffef9;border-radius:12px}
+h2{font-size:1.1rem;margin:0 0 .4rem}code{font:500 1rem monospace;overflow-wrap:anywhere;display:block;min-height:3rem;padding:.75rem 0}
+output{display:block;font:500 3.5rem/1.2 Georgia,serif}.pair{display:flex;gap:2rem;padding:1rem 0}
+button{color:#193d3b;background:transparent;border:1px solid #69837b;border-radius:7px;cursor:pointer;padding:.8rem 1rem;font:600 .95rem system-ui}
+button:hover,button.primary{background:#124d45;color:white}button.primary:hover{background:#21695a}nav{display:flex;flex-wrap:wrap;gap:.5rem}
+#reading{padding:.9rem 1rem;border-left:4px solid #136553;background:#e1eee7;margin:1.3rem 0}footer{margin-top:2rem;border-top:1px solid #b2bcb5;padding:1rem 0;font-size:.88rem}
+</style>
+<main>
+<div class="top"><span>Forma 1 &nbsp; / &nbsp; Reasoning lab</span><span>UTF-8 · 00</span></div>
+<h1>What the last byte hides</h1>
+<p>Both streams currently show zero characters. Forma predicts that the same next byte can produce different results. Try <b>45</b> to see why it kept two distinct internal states.</p>
+<section><article><h2>A · Fresh decoder</h2><code id="a"></code><small id="sa"></small><div class="pair"><div>Forma<output id="pa"></output></div><div>Browser<output id="ba"></output></div></div></article>
+<article><h2>B · Pending character</h2><code id="b"></code><small id="sb"></small><div class="pair"><div>Forma<output id="pb"></output></div><div>Browser<output id="bb"></output></div></div></article></section>
+<p>Append a byte to both streams</p>
+<nav><button class="primary" data-k="1">45 · E</button><button data-k="0">38 · 8</button><button data-k="2">88 · continuation</button><button data-k="3">CE · lead</button><button id="reset">Reset</button></nav>
+<div id="reading" aria-live="polite"></div>
+<footer>The two numbers count characters emitted by the latest byte only. An empty stream starts at zero. The five-state model below came from the Python trial. Your browser checks it independently with its streaming TextDecoder. This demonstration covers four possible byte values. It cannot predict the text itself.</footer>
+<details><summary>Inspect the learned transitions</summary><pre id="matrix"></pre></details>
+</main>
+<script>
+const model={"edges":[[1,1,1,2],[1,1,1,2],[3,3,1,4],[1,1,1,2],[3,3,1,4]],"sensors":[0,1,0,2,1]};
+const alphabet=[0x38,0x45,0x88,0xce], el=id=>document.getElementById(id);
+let historyBytes=[];
+function show(side,seq){
+ let s=0,n=0,decoder=new TextDecoder('utf-8');
+ for(const k of seq){s=model.edges[s][k]; n=[...decoder.decode(Uint8Array.of(alphabet[k]),{stream:true})].length}
+ el(side).textContent=seq.map(k=>alphabet[k].toString(16).toUpperCase()).join(' ')||'∅';
+ el('s'+side).textContent='Learned state '+s;el('p'+side).textContent=model.sensors[s];el('b'+side).textContent=n;
+ return [s,n,n===model.sensors[s]];
+}
+function draw(){
+ const a=show('a',historyBytes),b=show('b',[3,...historyBytes]);
+ el('reading').textContent=!a[2]||!b[2]?'The browser disagrees with a prediction.':!historyBytes.length?'Same visible output, different predicted futures.':historyBytes.length===1&&historyBytes[0]===1?'A emitted E. B emitted a replacement character for the unfinished sequence, then E. Both predictions matched.':a[0]===b[0]?'Both streams now share a state. Every future continuation has identical predictions.':a[1]!==b[1]?'The same input exposed the hidden difference. Both predictions matched.':'Both predictions matched. Try another continuation.';
+}
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{historyBytes.push(+b.dataset.k);draw()});
+el('reset').onclick=()=>{historyBytes=[];draw()};
+el('matrix').textContent='State   Output    38  45  88  CE\n'+model.edges.map((r,i)=>'  '+i+'        '+model.sensors[i]+'       '+r.join('   ')).join('\n');
+draw();
+</script></html>

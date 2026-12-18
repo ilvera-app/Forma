@@ -1,0 +1,3 @@
+# Follow-up after uncertainty baseline
+
+The direct loss learner lost to a hand-supplied p(1−p) threshold in the main cost scenario. Test whether learning only corrections to that uncertainty estimate or increasing the number of development families helps. Freeze the same folds, tree settings and decisions, all 32-observation action choices, and costs. Train the direct and residual models on identical nested 10%, 33% and 100% sets of the available development families. Center all four targets by the same baseline risk before fitting the residual learner, then add it back. No fresh holdout remains, so this is exploratory. Preserve the threshold as a competitor. A loss at all sizes would still be specific to this architecture, evidence and training recipe.

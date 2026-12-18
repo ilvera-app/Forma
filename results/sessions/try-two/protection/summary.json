@@ -1,0 +1,288 @@
+{
+  "artifacts": {
+    "recheck.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "timeline.json": "9c0e4e9a3b92595e877af1aba705392a06394152f6af536844c2a0d24ce3e2f0",
+    "world.json": "844fcffc47a0396a9ec1f9d38989e6989443f89586621d435cba37f264f9785f"
+  },
+  "attempts": [
+    {
+      "coverage": null,
+      "elapsed": 859.0,
+      "learning": null,
+      "reasons": [
+        "Protected billable(-3, 5) in ferry/wait.py expected 0, predicted 5.",
+        "Caller check invoice(7, 3, 5) in tests/test_billing.py line 20 expected 15, predicted 35. Uses protected billable, charge, invoice."
+      ],
+      "signals": {
+        "concern": 0.5410617516323444,
+        "curiosity": 0.5953576136455745,
+        "delight": 0.023051550662591982,
+        "doubt": 0.8820203453025692,
+        "drive": 0.6028358952709679,
+        "familiarity": 0.47568112295279374,
+        "frustration": 0.26562512502265,
+        "satisfaction": 0.1274009447815943,
+        "surprise": 0.4376528195712981
+      },
+      "stage": "first",
+      "status": "hold",
+      "verified": {
+        "artifacts": {
+          "world.json": "a2b22379fabcf3a05ede5df18a0f0811dce3a8f101b1d43cd405cc5c32014b55"
+        },
+        "checkpoint": "f5ae7258d6bdec9315a1d9cf6557033e2892679e60d82a89b00f1d9fcbc800d7",
+        "decision": "ab750234bd20ea43fabd25b88f13acc9a4fd6acd68a301f9013d2cbe5748a6f5",
+        "episode": "29da244280fc57ad70236dd5340aa4b5b1bc802d4ae14b4df80f86af32d2470b",
+        "project": "Dock",
+        "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932"
+      },
+      "work": {
+        "dreams": 2,
+        "evaluated": 420,
+        "files": 6,
+        "goals": 1,
+        "history": 4,
+        "joint": 6,
+        "latent_rows": 5258,
+        "observations": 0,
+        "opinions": 50,
+        "proposed": 5269,
+        "refutations": 0,
+        "world": 94
+      }
+    },
+    {
+      "coverage": null,
+      "elapsed": 750.0,
+      "learning": null,
+      "reasons": [
+        "Protected billable(-3, 5) in ferry/wait.py expected 0, predicted 5.",
+        "Caller check invoice(7, 3, 5) in tests/test_billing.py line 20 expected 15, predicted 35. Uses protected billable, charge, invoice."
+      ],
+      "signals": {
+        "concern": 0.5508923840123967,
+        "curiosity": 0.5792577770030551,
+        "delight": 0.02246000871624021,
+        "doubt": 0.9056218422920005,
+        "drive": 0.6353626689631686,
+        "familiarity": 0.5451447625251462,
+        "frustration": 0.35683028712605935,
+        "satisfaction": 0.0749926526341775,
+        "surprise": 0.37861247978900114
+      },
+      "stage": "reconsider",
+      "status": "hold",
+      "verified": {
+        "artifacts": {
+          "world.json": "3b92ecad3e2af7d33fd67a941a62d3603bed8625937824a2d44478f474630e9a"
+        },
+        "checkpoint": "85863a83c26b8b3b1f01415312a18e33b4cd958fcadf4b8ae378d257af88a9d4",
+        "decision": "d503e0138d432885434053daee42a97510f02bcc416e8b473765a6db028ff457",
+        "episode": "367e29249b67d2fc74046d4285a74a72c276401e1b3e9bb7e1dcc558b290c8a2",
+        "project": "Dock",
+        "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932"
+      },
+      "work": {
+        "dreams": 2,
+        "evaluated": 86,
+        "files": 6,
+        "goals": 1,
+        "history": 5,
+        "joint": 4,
+        "latent_rows": 3685,
+        "observations": 0,
+        "opinions": 50,
+        "proposed": 3924,
+        "refutations": 0,
+        "world": 70
+      }
+    }
+  ],
+  "brief": "Fix billable and charge. Test invoice and keep its existing interface.",
+  "checkpoint": "af0305d7f038c3c12543c914b92010dcd30ccd71de1066a4c10ba3348cb9a3ca",
+  "conditions": [
+    [
+      "original project still current",
+      true
+    ],
+    [
+      "within time budget",
+      true
+    ],
+    [
+      "candidate accepted by the earlier checks",
+      false
+    ],
+    [
+      "all target roles independently mapped",
+      true
+    ],
+    [
+      "the same patch reconstitutes the checked snapshot",
+      false
+    ],
+    [
+      "fresh execution agrees on all mapped calls",
+      null
+    ],
+    [
+      "no regression in tracked callers or neighboring obligations",
+      null
+    ],
+    [
+      "no contradicting document found",
+      null
+    ],
+    [
+      "review complete",
+      false
+    ]
+  ],
+  "decision": {
+    "authorization": null,
+    "chosen": null,
+    "conflicts": [],
+    "directed": false,
+    "disagreement": false,
+    "earlier": null,
+    "expiry": "03b0eebdc74d6986404837829bb241fd6fa36fda54e6a28c7c65bd99c2c869f9",
+    "external_changes": 0,
+    "general_correctness": "unknown",
+    "prose": "unverified",
+    "reasons": [
+      "Protected billable(-3, 5) in ferry/wait.py expected 0, predicted 5.",
+      "Caller check invoice(7, 3, 5) in tests/test_billing.py line 20 expected 15, predicted 35. Uses protected billable, charge, invoice."
+    ],
+    "recommendation": null,
+    "status": "hold"
+  },
+  "documents": 0,
+  "episode": "03b0eebdc74d6986404837829bb241fd6fa36fda54e6a28c7c65bd99c2c869f9",
+  "forecast": {
+    "priority": [
+      {
+        "context": {
+          "assumptions": "c35f509c50d9a4085e02625d9e9207d83039718b65520ef26c427fe443843df2",
+          "audience": "71bc77fa7ef258d8c2556bbc8870cf322e796ade91874b4d62482b7032580395",
+          "episode": "367e29249b67d2fc74046d4285a74a72c276401e1b3e9bb7e1dcc558b290c8a2",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "a3fb0d17d4d25242842d1a9976a52544bd7ebd61b10a00708b7842df36241d3a",
+          "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932",
+          "roles": [
+            "16d252ff4d3cdb8010c6ceae8405491c183bcb36433c0f4e422fff870d8fcf78",
+            "650161d385d6deb86994b1d8be1e08fcfd10ffb51f5bb18923e9e6f25ba46e7f",
+            "8cba1747bd2aef673b321aa86eadc9ff5de2f495bbc9cde527fa4cd64b6d0272"
+          ]
+        },
+        "cost": 1.0,
+        "id": "e07c4e61d33020222d7b7275d8df187e578fd986b6fb6a805d225f5291e0f85f",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.7941635552726616,
+        "question": "Can billable(-3, 5) meet its example while ferry/wait.py stays protected?",
+        "reason": "A specific example failed or could not be resolved",
+        "source": "367e29249b67d2fc74046d4285a74a72c276401e1b3e9bb7e1dcc558b290c8a2",
+        "status": "active",
+        "surprise": 0.5,
+        "uncertainty": 1.0
+      },
+      {
+        "context": {
+          "assumptions": "c35f509c50d9a4085e02625d9e9207d83039718b65520ef26c427fe443843df2",
+          "audience": "71bc77fa7ef258d8c2556bbc8870cf322e796ade91874b4d62482b7032580395",
+          "episode": "367e29249b67d2fc74046d4285a74a72c276401e1b3e9bb7e1dcc558b290c8a2",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "a3fb0d17d4d25242842d1a9976a52544bd7ebd61b10a00708b7842df36241d3a",
+          "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932",
+          "roles": [
+            "16d252ff4d3cdb8010c6ceae8405491c183bcb36433c0f4e422fff870d8fcf78",
+            "650161d385d6deb86994b1d8be1e08fcfd10ffb51f5bb18923e9e6f25ba46e7f",
+            "8cba1747bd2aef673b321aa86eadc9ff5de2f495bbc9cde527fa4cd64b6d0272"
+          ]
+        },
+        "cost": 1.5,
+        "id": "a3722724aea19222bfdbb2832cde6352032312492615b4e483d14c1487979eaf",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.4642902911515925,
+        "question": "What should charge return on [-1, 10]?",
+        "reason": "2 different predictions remain",
+        "source": "367e29249b67d2fc74046d4285a74a72c276401e1b3e9bb7e1dcc558b290c8a2",
+        "status": "active",
+        "surprise": 0.5,
+        "uncertainty": 0.9989996850131739
+      },
+      {
+        "context": {
+          "assumptions": "c35f509c50d9a4085e02625d9e9207d83039718b65520ef26c427fe443843df2",
+          "audience": "71bc77fa7ef258d8c2556bbc8870cf322e796ade91874b4d62482b7032580395",
+          "episode": "367e29249b67d2fc74046d4285a74a72c276401e1b3e9bb7e1dcc558b290c8a2",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "a3fb0d17d4d25242842d1a9976a52544bd7ebd61b10a00708b7842df36241d3a",
+          "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932",
+          "roles": [
+            "16d252ff4d3cdb8010c6ceae8405491c183bcb36433c0f4e422fff870d8fcf78",
+            "650161d385d6deb86994b1d8be1e08fcfd10ffb51f5bb18923e9e6f25ba46e7f",
+            "8cba1747bd2aef673b321aa86eadc9ff5de2f495bbc9cde527fa4cd64b6d0272"
+          ]
+        },
+        "cost": 2.0,
+        "id": "2a4ea5d2afed36fac9814e299e603ae6232670cdc500ee93e941eb40a3defe37",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.2647990171029073,
+        "question": "Which other caller would change?",
+        "reason": "A joint plan failed its checks",
+        "source": "367e29249b67d2fc74046d4285a74a72c276401e1b3e9bb7e1dcc558b290c8a2",
+        "status": "active",
+        "surprise": 0.8,
+        "uncertainty": 0.8
+      }
+    ]
+  },
+  "goals": 3,
+  "identity": "owner",
+  "learning": 0,
+  "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+  "observations": 0,
+  "original": "8c39a3d3f30b656b43374372a5ec9d63421818296cba0350c134fa4deb227e89",
+  "review": {
+    "fresh": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "issues": null,
+    "trial": {
+      "artifacts": {
+        "world.json": "3b92ecad3e2af7d33fd67a941a62d3603bed8625937824a2d44478f474630e9a"
+      },
+      "checkpoint": "85863a83c26b8b3b1f01415312a18e33b4cd958fcadf4b8ae378d257af88a9d4",
+      "decision": "d503e0138d432885434053daee42a97510f02bcc416e8b473765a6db028ff457",
+      "episode": "367e29249b67d2fc74046d4285a74a72c276401e1b3e9bb7e1dcc558b290c8a2",
+      "project": "Dock",
+      "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932"
+    }
+  },
+  "route": {
+    "diagnose": false,
+    "patterns": "effects",
+    "reason": "Combine previously measured behaviors",
+    "split": true,
+    "study": 0
+  },
+  "source": {
+    "coverage": "selected source files and statically identifiable references",
+    "files": 6,
+    "links": 5,
+    "omitted": 0,
+    "possible_links": 2,
+    "project": "Dock",
+    "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932",
+    "status": {
+      "parsed": 5,
+      "text": 1
+    },
+    "symbols": 6
+  },
+  "study": "partner"
+}

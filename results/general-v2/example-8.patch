@@ -1,0 +1,11 @@
+--- a/src/semver/version.py
++++ b/src/semver/version.py
+@@ -730,6 +730,8 @@
+         if (start is not None and start < 0) or (stop is not None and stop < 0):
+             raise IndexError("Version index cannot be negative")
+ 
++        if not all((p is not None) for p in cast(Iterable, self.to_tuple()[index])):
++            raise IndexError('Version part undefined')
+         part = tuple(
+             filter(lambda p: p is not None, cast(Iterable, self.to_tuple()[index]))
+         )

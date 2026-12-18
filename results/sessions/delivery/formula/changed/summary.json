@@ -1,0 +1,2989 @@
+{
+  "alternatives": [],
+  "artifacts": {
+    "doubt.json": "07689e6e987050fc2c80e9d311b6ee756a0b33c7cd44f1d0495235c748e2f79a",
+    "inverse.patch": "0ce232221da9adb7cd50a84be25fd3e133813b41045446e34d59dbeefa05c8ae",
+    "preview/cost.py": "17a34e785e7161e84a12a407e3329523b2c43f36812b882749d3049f87754be0",
+    "proposal.patch": "b88a4fec1c9de88516001695ee15f06a7ca7fa0313df8902a07a839405261ed3",
+    "recheck.json": "85edea8c95a174f4971cf81dbe200494c682483733d2f19409ad4d34bfb73ca1",
+    "timeline.json": "90ca32efc10b3a89d4e176fbc50cf8e91db001c64ef5d9d654a5e382d3acb4fa",
+    "units/value.py": "fd0fafa914fd3f62e41b9da49e33014c9469a5b1707452a18c7b2d29f0bcf059",
+    "units/value.scope.json": "3dc1105cd7cba825b44f3bdea7ce80be07c694e4c345aafd10ac5793070db7c1",
+    "units/value.wasm": "fd461eea6a253a1c6391fccb6a47d0f452b379dc1af7e64e1c4ef630347b9e34",
+    "units/value.wat": "b633a602afad6365c7f44a0a3647c10416d00b1d6c18c1e2c7f2f697b17557ad",
+    "world.json": "dd34f351c5ca02b4fb7f3535c4ecb2a9674c42cd17cc4a713d36cd8d008767a7"
+  },
+  "attempts": [
+    {
+      "coverage": null,
+      "elapsed": 1156.0,
+      "learning": null,
+      "reasons": [],
+      "signals": {
+        "concern": 0.5384792474340506,
+        "curiosity": 0.5954694574762812,
+        "delight": 0.026553512908601914,
+        "doubt": 0.7099367653324195,
+        "drive": 0.4656406958431905,
+        "familiarity": 0.3368598469299428,
+        "frustration": 0.14488542425484183,
+        "satisfaction": 0.4130191241974623,
+        "surprise": 0.25274410064875463
+      },
+      "stage": "first",
+      "status": "checked preview",
+      "verified": {
+        "artifacts": {
+          "preview/cost.py": "17a34e785e7161e84a12a407e3329523b2c43f36812b882749d3049f87754be0",
+          "proposal.patch": "b88a4fec1c9de88516001695ee15f06a7ca7fa0313df8902a07a839405261ed3",
+          "units/value.py": "fd0fafa914fd3f62e41b9da49e33014c9469a5b1707452a18c7b2d29f0bcf059",
+          "units/value.scope.json": "3dc1105cd7cba825b44f3bdea7ce80be07c694e4c345aafd10ac5793070db7c1",
+          "units/value.wasm": "fd461eea6a253a1c6391fccb6a47d0f452b379dc1af7e64e1c4ef630347b9e34",
+          "units/value.wat": "b633a602afad6365c7f44a0a3647c10416d00b1d6c18c1e2c7f2f697b17557ad",
+          "world.json": "016c2a5225b71f1616b32ba23a0b951939d8304707fcb6cc04b1775ba257a55d"
+        },
+        "checkpoint": "26b42cecb70cf1d5984e569219172f01d440aca8a56de98bec51b1f301da8f04",
+        "decision": "aa1fe6da4be30a4a9117bf686bcdcb740224342f91407d4555b30cbe691cb8f0",
+        "episode": "2f56e0a843fb7badcb0157ef6d9b4689aea382d5fb209ad8154e4d99dfdfa11d",
+        "project": "Prices",
+        "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8"
+      },
+      "work": {
+        "dreams": 1,
+        "evaluated": 389,
+        "files": 2,
+        "goals": 1,
+        "history": 2,
+        "joint": 1,
+        "latent_rows": 2792,
+        "observations": 0,
+        "opinions": 50,
+        "proposed": 3958,
+        "refutations": 0,
+        "world": 31
+      }
+    },
+    {
+      "coverage": {
+        "contradictions": 0,
+        "distinct": 0,
+        "documents": 0,
+        "formal": 1,
+        "proven_user_intent": 0
+      },
+      "elapsed": 156.0,
+      "learning": null,
+      "reasons": [],
+      "signals": {
+        "concern": 0.4777647536610441,
+        "curiosity": 0.5324002073571832,
+        "delight": 0.025109798528310488,
+        "doubt": 0.5317123096615679,
+        "drive": 0.5058014135203575,
+        "familiarity": 0.49485384244707853,
+        "frustration": 0.3105523623552502,
+        "satisfaction": 0.2846079846941373,
+        "surprise": 0.05895304378289405
+      },
+      "stage": "reflect",
+      "status": "no new real outcome",
+      "verified": {
+        "artifacts": {
+          "world.json": "1e9e0b1558cde7fd7352e7d6f8efb7f793be031f69db31630d0a3c316eec757f"
+        },
+        "checkpoint": "2c0e32fb327be81561d48ec97de240ed2872a71413b65c9f664c93381f899988",
+        "decision": "35560446247cff2cc233b2e7198603d504c9f5f4952e417795ea922895ead879",
+        "episode": "2d85adaf1b0ef8949988256f2a78c5a300a06265540f2979a0da2e494a90d609",
+        "project": "Prices",
+        "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8"
+      },
+      "work": null
+    }
+  ],
+  "brief": "Fix value.",
+  "checkpoint": "09e05da9399a05df098eadc557195c990e547378336c140e286c8e577792ed3e",
+  "conditions": [
+    [
+      "original project still current",
+      true
+    ],
+    [
+      "within time budget",
+      true
+    ],
+    [
+      "candidate accepted by the earlier checks",
+      true
+    ],
+    [
+      "all target roles independently mapped",
+      true
+    ],
+    [
+      "the same patch reconstitutes the checked snapshot",
+      true
+    ],
+    [
+      "fresh execution agrees on all mapped calls",
+      true
+    ],
+    [
+      "original caller results independently reproduced",
+      true
+    ],
+    [
+      "no regression in tracked callers or neighboring obligations",
+      true
+    ],
+    [
+      "no contradicting document found",
+      true
+    ],
+    [
+      "review complete",
+      true
+    ]
+  ],
+  "decision": {
+    "authorization": null,
+    "chosen": {
+      "candidate": "836b658c2e00a1ab0da272f18be6abe6e9d9beaab12605b08b80c88a300ac2ce",
+      "effects": {
+        "after": {
+          "cap": false,
+          "checks": [
+            {
+              "args": [
+                -4,
+                4,
+                -4
+              ],
+              "claim": "205689656d774f28c8d0b9b6f7d5cb3b4f8a38f0057f44719778dfba206d406b",
+              "correct": true,
+              "expected": 12,
+              "line": 4,
+              "name": "value",
+              "observed": 12,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                4,
+                6,
+                -5
+              ],
+              "claim": "2951641f635f3a88888f5134a8e434a81151782e8b1315ff000c0fbcc7df9c9c",
+              "correct": true,
+              "expected": 768,
+              "line": 5,
+              "name": "value",
+              "observed": 768,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -1,
+                0,
+                1
+              ],
+              "claim": "f08db582068beaf2e0894e8f2a752e55f3ba3d31f98004d00e282944062221d9",
+              "correct": true,
+              "expected": 328,
+              "line": 6,
+              "name": "value",
+              "observed": 328,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -5,
+                -5,
+                -5
+              ],
+              "claim": "747922d5a7b6ae6cf1f1df38094ea744b524218f92853afed89b81d717801898",
+              "correct": true,
+              "expected": 787,
+              "line": 7,
+              "name": "value",
+              "observed": 787,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                4,
+                3,
+                -5
+              ],
+              "claim": "48ff5139db0e08c708f028b9c6e12ae1b0416a7243c251bca310f834bfa445fc",
+              "correct": true,
+              "expected": 540,
+              "line": 8,
+              "name": "value",
+              "observed": 540,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                7,
+                -1,
+                7
+              ],
+              "claim": "935da302a7a45bcfce5ac01a313a2ee32dd5317bc5f7861cf771a40c447966aa",
+              "correct": true,
+              "expected": 171,
+              "line": 9,
+              "name": "value",
+              "observed": 171,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                3,
+                7,
+                -1
+              ],
+              "claim": "4df1c669e910b598535968aee13bb11a4baf27ea4d98e7a89ff742d76d50285d",
+              "correct": true,
+              "expected": 727,
+              "line": 10,
+              "name": "value",
+              "observed": 727,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                4,
+                0,
+                -5
+              ],
+              "claim": "347f510eafc06d0fcf5920d7a174542ec36aacb0e22cee59e7b675cb0d423148",
+              "correct": true,
+              "expected": 312,
+              "line": 11,
+              "name": "value",
+              "observed": 312,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -2,
+                6,
+                4
+              ],
+              "claim": "93e7589f7ccf144191c3d75642f02fcf1935dc23fd30a823c7e7b013069d7afb",
+              "correct": true,
+              "expected": 88,
+              "line": 12,
+              "name": "value",
+              "observed": 88,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                2,
+                -4,
+                -2
+              ],
+              "claim": "9642b2681a2b7cd126566105ac408b0122287ac783ea68212a65bbd3bd819e33",
+              "correct": true,
+              "expected": 172,
+              "line": 13,
+              "name": "value",
+              "observed": 172,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                0,
+                -4,
+                -4
+              ],
+              "claim": "c1de4d8ee443dd13a23142d9782882c0056119dc0eb79f9ebacba926393eac36",
+              "correct": true,
+              "expected": 316,
+              "line": 14,
+              "name": "value",
+              "observed": 316,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                7,
+                3,
+                -4
+              ],
+              "claim": "3bef2ef021b7f5531e79bfe5a2453a692443845bf1e5765971b8a83f4e56dfc5",
+              "correct": true,
+              "expected": 715,
+              "line": 15,
+              "name": "value",
+              "observed": 715,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -1,
+                7,
+                -1
+              ],
+              "claim": "cde1ef64b7b1c2f0eb7e67cd95d2b25985749da84994467e6a0acf568fa5430f",
+              "correct": true,
+              "expected": 195,
+              "line": 16,
+              "name": "value",
+              "observed": 195,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                0,
+                4,
+                1
+              ],
+              "claim": "f4457aedf21e983b59b18c7d4a29b6ea4c11e4f7af535a34109cc71f52fb773b",
+              "correct": true,
+              "expected": 328,
+              "line": 17,
+              "name": "value",
+              "observed": 328,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                0,
+                -4,
+                4
+              ],
+              "claim": "69df3842a970b454301ff465f92d74bd86b5041ddb30465eff6968224d071496",
+              "correct": true,
+              "expected": 316,
+              "line": 18,
+              "name": "value",
+              "observed": 316,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -3,
+                -3,
+                -4
+              ],
+              "claim": "3b6e12fcf8cbbb9388c0c44a8e76396bbade8e8ca1cd57dc2a1f4446ea8eeeec",
+              "correct": true,
+              "expected": 487,
+              "line": 19,
+              "name": "value",
+              "observed": 487,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            }
+          ],
+          "claim": "modeled direct calls only",
+          "failed": 0,
+          "inspected": 16,
+          "passed": 16,
+          "paths": [
+            "cost.py",
+            "tests/test_cost.py"
+          ],
+          "source": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+          "undecided": 0,
+          "unresolved_ownership_or_syntax": 0
+        },
+        "before": {
+          "cap": false,
+          "checks": [
+            {
+              "args": [
+                -4,
+                4,
+                -4
+              ],
+              "claim": "205689656d774f28c8d0b9b6f7d5cb3b4f8a38f0057f44719778dfba206d406b",
+              "correct": false,
+              "expected": 12,
+              "line": 4,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                4,
+                6,
+                -5
+              ],
+              "claim": "2951641f635f3a88888f5134a8e434a81151782e8b1315ff000c0fbcc7df9c9c",
+              "correct": false,
+              "expected": 768,
+              "line": 5,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -1,
+                0,
+                1
+              ],
+              "claim": "f08db582068beaf2e0894e8f2a752e55f3ba3d31f98004d00e282944062221d9",
+              "correct": false,
+              "expected": 328,
+              "line": 6,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -5,
+                -5,
+                -5
+              ],
+              "claim": "747922d5a7b6ae6cf1f1df38094ea744b524218f92853afed89b81d717801898",
+              "correct": false,
+              "expected": 787,
+              "line": 7,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                4,
+                3,
+                -5
+              ],
+              "claim": "48ff5139db0e08c708f028b9c6e12ae1b0416a7243c251bca310f834bfa445fc",
+              "correct": false,
+              "expected": 540,
+              "line": 8,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                7,
+                -1,
+                7
+              ],
+              "claim": "935da302a7a45bcfce5ac01a313a2ee32dd5317bc5f7861cf771a40c447966aa",
+              "correct": false,
+              "expected": 171,
+              "line": 9,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                3,
+                7,
+                -1
+              ],
+              "claim": "4df1c669e910b598535968aee13bb11a4baf27ea4d98e7a89ff742d76d50285d",
+              "correct": false,
+              "expected": 727,
+              "line": 10,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                4,
+                0,
+                -5
+              ],
+              "claim": "347f510eafc06d0fcf5920d7a174542ec36aacb0e22cee59e7b675cb0d423148",
+              "correct": false,
+              "expected": 312,
+              "line": 11,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -2,
+                6,
+                4
+              ],
+              "claim": "93e7589f7ccf144191c3d75642f02fcf1935dc23fd30a823c7e7b013069d7afb",
+              "correct": false,
+              "expected": 88,
+              "line": 12,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                2,
+                -4,
+                -2
+              ],
+              "claim": "9642b2681a2b7cd126566105ac408b0122287ac783ea68212a65bbd3bd819e33",
+              "correct": false,
+              "expected": 172,
+              "line": 13,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                0,
+                -4,
+                -4
+              ],
+              "claim": "c1de4d8ee443dd13a23142d9782882c0056119dc0eb79f9ebacba926393eac36",
+              "correct": false,
+              "expected": 316,
+              "line": 14,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                7,
+                3,
+                -4
+              ],
+              "claim": "3bef2ef021b7f5531e79bfe5a2453a692443845bf1e5765971b8a83f4e56dfc5",
+              "correct": false,
+              "expected": 715,
+              "line": 15,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -1,
+                7,
+                -1
+              ],
+              "claim": "cde1ef64b7b1c2f0eb7e67cd95d2b25985749da84994467e6a0acf568fa5430f",
+              "correct": false,
+              "expected": 195,
+              "line": 16,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                0,
+                4,
+                1
+              ],
+              "claim": "f4457aedf21e983b59b18c7d4a29b6ea4c11e4f7af535a34109cc71f52fb773b",
+              "correct": false,
+              "expected": 328,
+              "line": 17,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                0,
+                -4,
+                4
+              ],
+              "claim": "69df3842a970b454301ff465f92d74bd86b5041ddb30465eff6968224d071496",
+              "correct": false,
+              "expected": 316,
+              "line": 18,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -3,
+                -3,
+                -4
+              ],
+              "claim": "3b6e12fcf8cbbb9388c0c44a8e76396bbade8e8ca1cd57dc2a1f4446ea8eeeec",
+              "correct": false,
+              "expected": 487,
+              "line": 19,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            }
+          ],
+          "claim": "modeled direct calls only",
+          "failed": 16,
+          "inspected": 16,
+          "passed": 0,
+          "paths": [
+            "cost.py",
+            "tests/test_cost.py"
+          ],
+          "source": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+          "undecided": 0,
+          "unresolved_ownership_or_syntax": 0
+        },
+        "fixed": [
+          {
+            "args": [
+              -4,
+              4,
+              -4
+            ],
+            "claim": "205689656d774f28c8d0b9b6f7d5cb3b4f8a38f0057f44719778dfba206d406b",
+            "correct": true,
+            "expected": 12,
+            "line": 4,
+            "name": "value",
+            "observed": 12,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              4,
+              6,
+              -5
+            ],
+            "claim": "2951641f635f3a88888f5134a8e434a81151782e8b1315ff000c0fbcc7df9c9c",
+            "correct": true,
+            "expected": 768,
+            "line": 5,
+            "name": "value",
+            "observed": 768,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              -1,
+              0,
+              1
+            ],
+            "claim": "f08db582068beaf2e0894e8f2a752e55f3ba3d31f98004d00e282944062221d9",
+            "correct": true,
+            "expected": 328,
+            "line": 6,
+            "name": "value",
+            "observed": 328,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              -5,
+              -5,
+              -5
+            ],
+            "claim": "747922d5a7b6ae6cf1f1df38094ea744b524218f92853afed89b81d717801898",
+            "correct": true,
+            "expected": 787,
+            "line": 7,
+            "name": "value",
+            "observed": 787,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              4,
+              3,
+              -5
+            ],
+            "claim": "48ff5139db0e08c708f028b9c6e12ae1b0416a7243c251bca310f834bfa445fc",
+            "correct": true,
+            "expected": 540,
+            "line": 8,
+            "name": "value",
+            "observed": 540,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              7,
+              -1,
+              7
+            ],
+            "claim": "935da302a7a45bcfce5ac01a313a2ee32dd5317bc5f7861cf771a40c447966aa",
+            "correct": true,
+            "expected": 171,
+            "line": 9,
+            "name": "value",
+            "observed": 171,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              3,
+              7,
+              -1
+            ],
+            "claim": "4df1c669e910b598535968aee13bb11a4baf27ea4d98e7a89ff742d76d50285d",
+            "correct": true,
+            "expected": 727,
+            "line": 10,
+            "name": "value",
+            "observed": 727,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              4,
+              0,
+              -5
+            ],
+            "claim": "347f510eafc06d0fcf5920d7a174542ec36aacb0e22cee59e7b675cb0d423148",
+            "correct": true,
+            "expected": 312,
+            "line": 11,
+            "name": "value",
+            "observed": 312,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              -2,
+              6,
+              4
+            ],
+            "claim": "93e7589f7ccf144191c3d75642f02fcf1935dc23fd30a823c7e7b013069d7afb",
+            "correct": true,
+            "expected": 88,
+            "line": 12,
+            "name": "value",
+            "observed": 88,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              2,
+              -4,
+              -2
+            ],
+            "claim": "9642b2681a2b7cd126566105ac408b0122287ac783ea68212a65bbd3bd819e33",
+            "correct": true,
+            "expected": 172,
+            "line": 13,
+            "name": "value",
+            "observed": 172,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              0,
+              -4,
+              -4
+            ],
+            "claim": "c1de4d8ee443dd13a23142d9782882c0056119dc0eb79f9ebacba926393eac36",
+            "correct": true,
+            "expected": 316,
+            "line": 14,
+            "name": "value",
+            "observed": 316,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              7,
+              3,
+              -4
+            ],
+            "claim": "3bef2ef021b7f5531e79bfe5a2453a692443845bf1e5765971b8a83f4e56dfc5",
+            "correct": true,
+            "expected": 715,
+            "line": 15,
+            "name": "value",
+            "observed": 715,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              -1,
+              7,
+              -1
+            ],
+            "claim": "cde1ef64b7b1c2f0eb7e67cd95d2b25985749da84994467e6a0acf568fa5430f",
+            "correct": true,
+            "expected": 195,
+            "line": 16,
+            "name": "value",
+            "observed": 195,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              0,
+              4,
+              1
+            ],
+            "claim": "f4457aedf21e983b59b18c7d4a29b6ea4c11e4f7af535a34109cc71f52fb773b",
+            "correct": true,
+            "expected": 328,
+            "line": 17,
+            "name": "value",
+            "observed": 328,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              0,
+              -4,
+              4
+            ],
+            "claim": "69df3842a970b454301ff465f92d74bd86b5041ddb30465eff6968224d071496",
+            "correct": true,
+            "expected": 316,
+            "line": 18,
+            "name": "value",
+            "observed": 316,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              -3,
+              -3,
+              -4
+            ],
+            "claim": "3b6e12fcf8cbbb9388c0c44a8e76396bbade8e8ca1cd57dc2a1f4446ea8eeeec",
+            "correct": true,
+            "expected": 487,
+            "line": 19,
+            "name": "value",
+            "observed": 487,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          }
+        ],
+        "inconclusive": false,
+        "lost": [],
+        "protected_checks": [],
+        "regressions": []
+      },
+      "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+      "targets": [
+        {
+          "id": "c0ac44ee98ec6ae45856d9acb31d25ddc6646c1cc4ccbd6974ddbfb471ebb0a3",
+          "judgment": {
+            "comparison": {
+              "agreement": -0.09772042972328986,
+              "continuity": 0.0,
+              "previous": null,
+              "probability": 0.6208603978157043,
+              "weight": 0.48462619709170107
+            },
+            "cost": 1.2334799060470307,
+            "craft": 0.6168298212036571,
+            "disagreement": 0.21243753056548575,
+            "estimated_reliability": 0.6208603978157043,
+            "fit": 0.8981709778308868,
+            "method": {
+              "claim": "operator tokens and syntactic calls only",
+              "constraints": [],
+              "observed": {
+                "*": 3,
+                "+": 1,
+                "-": 1,
+                "abs": 1
+              },
+              "permitted": true,
+              "preference": null
+            },
+            "novelty": 0.8333333333333334,
+            "opinion": 0,
+            "preservation": 0.6260823607444763,
+            "repair": 0.4294281601905823
+          },
+          "name": "value",
+          "parent": "c993bf12b047f67a5161c67a13bda4fca4e2727a70bc4d29225fddc9ef11eec6",
+          "path": "cost.py",
+          "program": "def value(x, y, z):\n    return ((((x * y) * 19) - (abs(z) * 4)) + 332)\n",
+          "relation": [
+            "combine",
+            [
+              "difference",
+              [
+                "product",
+                [
+                  "product",
+                  [
+                    "input",
+                    0
+                  ],
+                  [
+                    "input",
+                    1
+                  ]
+                ],
+                [
+                  "literal",
+                  19
+                ]
+              ],
+              [
+                "product",
+                [
+                  "magnitude",
+                  [
+                    "input",
+                    2
+                  ]
+                ],
+                [
+                  "literal",
+                  4
+                ]
+              ]
+            ],
+            [
+              "literal",
+              332
+            ]
+          ],
+          "role": "joint numerical explanation",
+          "score": 0.563604870600552
+        }
+      ]
+    },
+    "conflicts": [],
+    "directed": false,
+    "disagreement": false,
+    "earlier": "7776e8010a3c22dc75c64a1c35e95fb15ad510fc8f9187ad482617595389203d",
+    "expiry": "50c230bfa16a3bc84943dc08c867dd3f3c8da08a6645027f24e9b96100dacb03",
+    "external_changes": 0,
+    "general_correctness": "unknown",
+    "prose": "unverified",
+    "reasons": [],
+    "recommendation": {
+      "candidate": "836b658c2e00a1ab0da272f18be6abe6e9d9beaab12605b08b80c88a300ac2ce",
+      "effects": {
+        "after": {
+          "cap": false,
+          "checks": [
+            {
+              "args": [
+                -4,
+                4,
+                -4
+              ],
+              "claim": "205689656d774f28c8d0b9b6f7d5cb3b4f8a38f0057f44719778dfba206d406b",
+              "correct": true,
+              "expected": 12,
+              "line": 4,
+              "name": "value",
+              "observed": 12,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                4,
+                6,
+                -5
+              ],
+              "claim": "2951641f635f3a88888f5134a8e434a81151782e8b1315ff000c0fbcc7df9c9c",
+              "correct": true,
+              "expected": 768,
+              "line": 5,
+              "name": "value",
+              "observed": 768,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -1,
+                0,
+                1
+              ],
+              "claim": "f08db582068beaf2e0894e8f2a752e55f3ba3d31f98004d00e282944062221d9",
+              "correct": true,
+              "expected": 328,
+              "line": 6,
+              "name": "value",
+              "observed": 328,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -5,
+                -5,
+                -5
+              ],
+              "claim": "747922d5a7b6ae6cf1f1df38094ea744b524218f92853afed89b81d717801898",
+              "correct": true,
+              "expected": 787,
+              "line": 7,
+              "name": "value",
+              "observed": 787,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                4,
+                3,
+                -5
+              ],
+              "claim": "48ff5139db0e08c708f028b9c6e12ae1b0416a7243c251bca310f834bfa445fc",
+              "correct": true,
+              "expected": 540,
+              "line": 8,
+              "name": "value",
+              "observed": 540,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                7,
+                -1,
+                7
+              ],
+              "claim": "935da302a7a45bcfce5ac01a313a2ee32dd5317bc5f7861cf771a40c447966aa",
+              "correct": true,
+              "expected": 171,
+              "line": 9,
+              "name": "value",
+              "observed": 171,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                3,
+                7,
+                -1
+              ],
+              "claim": "4df1c669e910b598535968aee13bb11a4baf27ea4d98e7a89ff742d76d50285d",
+              "correct": true,
+              "expected": 727,
+              "line": 10,
+              "name": "value",
+              "observed": 727,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                4,
+                0,
+                -5
+              ],
+              "claim": "347f510eafc06d0fcf5920d7a174542ec36aacb0e22cee59e7b675cb0d423148",
+              "correct": true,
+              "expected": 312,
+              "line": 11,
+              "name": "value",
+              "observed": 312,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -2,
+                6,
+                4
+              ],
+              "claim": "93e7589f7ccf144191c3d75642f02fcf1935dc23fd30a823c7e7b013069d7afb",
+              "correct": true,
+              "expected": 88,
+              "line": 12,
+              "name": "value",
+              "observed": 88,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                2,
+                -4,
+                -2
+              ],
+              "claim": "9642b2681a2b7cd126566105ac408b0122287ac783ea68212a65bbd3bd819e33",
+              "correct": true,
+              "expected": 172,
+              "line": 13,
+              "name": "value",
+              "observed": 172,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                0,
+                -4,
+                -4
+              ],
+              "claim": "c1de4d8ee443dd13a23142d9782882c0056119dc0eb79f9ebacba926393eac36",
+              "correct": true,
+              "expected": 316,
+              "line": 14,
+              "name": "value",
+              "observed": 316,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                7,
+                3,
+                -4
+              ],
+              "claim": "3bef2ef021b7f5531e79bfe5a2453a692443845bf1e5765971b8a83f4e56dfc5",
+              "correct": true,
+              "expected": 715,
+              "line": 15,
+              "name": "value",
+              "observed": 715,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -1,
+                7,
+                -1
+              ],
+              "claim": "cde1ef64b7b1c2f0eb7e67cd95d2b25985749da84994467e6a0acf568fa5430f",
+              "correct": true,
+              "expected": 195,
+              "line": 16,
+              "name": "value",
+              "observed": 195,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                0,
+                4,
+                1
+              ],
+              "claim": "f4457aedf21e983b59b18c7d4a29b6ea4c11e4f7af535a34109cc71f52fb773b",
+              "correct": true,
+              "expected": 328,
+              "line": 17,
+              "name": "value",
+              "observed": 328,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                0,
+                -4,
+                4
+              ],
+              "claim": "69df3842a970b454301ff465f92d74bd86b5041ddb30465eff6968224d071496",
+              "correct": true,
+              "expected": 316,
+              "line": 18,
+              "name": "value",
+              "observed": 316,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -3,
+                -3,
+                -4
+              ],
+              "claim": "3b6e12fcf8cbbb9388c0c44a8e76396bbade8e8ca1cd57dc2a1f4446ea8eeeec",
+              "correct": true,
+              "expected": 487,
+              "line": 19,
+              "name": "value",
+              "observed": 487,
+              "path": "tests/test_cost.py",
+              "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            }
+          ],
+          "claim": "modeled direct calls only",
+          "failed": 0,
+          "inspected": 16,
+          "passed": 16,
+          "paths": [
+            "cost.py",
+            "tests/test_cost.py"
+          ],
+          "source": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+          "undecided": 0,
+          "unresolved_ownership_or_syntax": 0
+        },
+        "before": {
+          "cap": false,
+          "checks": [
+            {
+              "args": [
+                -4,
+                4,
+                -4
+              ],
+              "claim": "205689656d774f28c8d0b9b6f7d5cb3b4f8a38f0057f44719778dfba206d406b",
+              "correct": false,
+              "expected": 12,
+              "line": 4,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                4,
+                6,
+                -5
+              ],
+              "claim": "2951641f635f3a88888f5134a8e434a81151782e8b1315ff000c0fbcc7df9c9c",
+              "correct": false,
+              "expected": 768,
+              "line": 5,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -1,
+                0,
+                1
+              ],
+              "claim": "f08db582068beaf2e0894e8f2a752e55f3ba3d31f98004d00e282944062221d9",
+              "correct": false,
+              "expected": 328,
+              "line": 6,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -5,
+                -5,
+                -5
+              ],
+              "claim": "747922d5a7b6ae6cf1f1df38094ea744b524218f92853afed89b81d717801898",
+              "correct": false,
+              "expected": 787,
+              "line": 7,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                4,
+                3,
+                -5
+              ],
+              "claim": "48ff5139db0e08c708f028b9c6e12ae1b0416a7243c251bca310f834bfa445fc",
+              "correct": false,
+              "expected": 540,
+              "line": 8,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                7,
+                -1,
+                7
+              ],
+              "claim": "935da302a7a45bcfce5ac01a313a2ee32dd5317bc5f7861cf771a40c447966aa",
+              "correct": false,
+              "expected": 171,
+              "line": 9,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                3,
+                7,
+                -1
+              ],
+              "claim": "4df1c669e910b598535968aee13bb11a4baf27ea4d98e7a89ff742d76d50285d",
+              "correct": false,
+              "expected": 727,
+              "line": 10,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                4,
+                0,
+                -5
+              ],
+              "claim": "347f510eafc06d0fcf5920d7a174542ec36aacb0e22cee59e7b675cb0d423148",
+              "correct": false,
+              "expected": 312,
+              "line": 11,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -2,
+                6,
+                4
+              ],
+              "claim": "93e7589f7ccf144191c3d75642f02fcf1935dc23fd30a823c7e7b013069d7afb",
+              "correct": false,
+              "expected": 88,
+              "line": 12,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                2,
+                -4,
+                -2
+              ],
+              "claim": "9642b2681a2b7cd126566105ac408b0122287ac783ea68212a65bbd3bd819e33",
+              "correct": false,
+              "expected": 172,
+              "line": 13,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                0,
+                -4,
+                -4
+              ],
+              "claim": "c1de4d8ee443dd13a23142d9782882c0056119dc0eb79f9ebacba926393eac36",
+              "correct": false,
+              "expected": 316,
+              "line": 14,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                7,
+                3,
+                -4
+              ],
+              "claim": "3bef2ef021b7f5531e79bfe5a2453a692443845bf1e5765971b8a83f4e56dfc5",
+              "correct": false,
+              "expected": 715,
+              "line": 15,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -1,
+                7,
+                -1
+              ],
+              "claim": "cde1ef64b7b1c2f0eb7e67cd95d2b25985749da84994467e6a0acf568fa5430f",
+              "correct": false,
+              "expected": 195,
+              "line": 16,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                0,
+                4,
+                1
+              ],
+              "claim": "f4457aedf21e983b59b18c7d4a29b6ea4c11e4f7af535a34109cc71f52fb773b",
+              "correct": false,
+              "expected": 328,
+              "line": 17,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                0,
+                -4,
+                4
+              ],
+              "claim": "69df3842a970b454301ff465f92d74bd86b5041ddb30465eff6968224d071496",
+              "correct": false,
+              "expected": 316,
+              "line": 18,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            },
+            {
+              "args": [
+                -3,
+                -3,
+                -4
+              ],
+              "claim": "3b6e12fcf8cbbb9388c0c44a8e76396bbade8e8ca1cd57dc2a1f4446ea8eeeec",
+              "correct": false,
+              "expected": 487,
+              "line": 19,
+              "name": "value",
+              "observed": 0,
+              "path": "tests/test_cost.py",
+              "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+              "roles": [
+                [
+                  "cost.py",
+                  "value"
+                ],
+                [
+                  "tests/test_cost.py",
+                  "value"
+                ]
+              ],
+              "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+            }
+          ],
+          "claim": "modeled direct calls only",
+          "failed": 16,
+          "inspected": 16,
+          "passed": 0,
+          "paths": [
+            "cost.py",
+            "tests/test_cost.py"
+          ],
+          "source": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+          "undecided": 0,
+          "unresolved_ownership_or_syntax": 0
+        },
+        "fixed": [
+          {
+            "args": [
+              -4,
+              4,
+              -4
+            ],
+            "claim": "205689656d774f28c8d0b9b6f7d5cb3b4f8a38f0057f44719778dfba206d406b",
+            "correct": true,
+            "expected": 12,
+            "line": 4,
+            "name": "value",
+            "observed": 12,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              4,
+              6,
+              -5
+            ],
+            "claim": "2951641f635f3a88888f5134a8e434a81151782e8b1315ff000c0fbcc7df9c9c",
+            "correct": true,
+            "expected": 768,
+            "line": 5,
+            "name": "value",
+            "observed": 768,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              -1,
+              0,
+              1
+            ],
+            "claim": "f08db582068beaf2e0894e8f2a752e55f3ba3d31f98004d00e282944062221d9",
+            "correct": true,
+            "expected": 328,
+            "line": 6,
+            "name": "value",
+            "observed": 328,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              -5,
+              -5,
+              -5
+            ],
+            "claim": "747922d5a7b6ae6cf1f1df38094ea744b524218f92853afed89b81d717801898",
+            "correct": true,
+            "expected": 787,
+            "line": 7,
+            "name": "value",
+            "observed": 787,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              4,
+              3,
+              -5
+            ],
+            "claim": "48ff5139db0e08c708f028b9c6e12ae1b0416a7243c251bca310f834bfa445fc",
+            "correct": true,
+            "expected": 540,
+            "line": 8,
+            "name": "value",
+            "observed": 540,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              7,
+              -1,
+              7
+            ],
+            "claim": "935da302a7a45bcfce5ac01a313a2ee32dd5317bc5f7861cf771a40c447966aa",
+            "correct": true,
+            "expected": 171,
+            "line": 9,
+            "name": "value",
+            "observed": 171,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              3,
+              7,
+              -1
+            ],
+            "claim": "4df1c669e910b598535968aee13bb11a4baf27ea4d98e7a89ff742d76d50285d",
+            "correct": true,
+            "expected": 727,
+            "line": 10,
+            "name": "value",
+            "observed": 727,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              4,
+              0,
+              -5
+            ],
+            "claim": "347f510eafc06d0fcf5920d7a174542ec36aacb0e22cee59e7b675cb0d423148",
+            "correct": true,
+            "expected": 312,
+            "line": 11,
+            "name": "value",
+            "observed": 312,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              -2,
+              6,
+              4
+            ],
+            "claim": "93e7589f7ccf144191c3d75642f02fcf1935dc23fd30a823c7e7b013069d7afb",
+            "correct": true,
+            "expected": 88,
+            "line": 12,
+            "name": "value",
+            "observed": 88,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              2,
+              -4,
+              -2
+            ],
+            "claim": "9642b2681a2b7cd126566105ac408b0122287ac783ea68212a65bbd3bd819e33",
+            "correct": true,
+            "expected": 172,
+            "line": 13,
+            "name": "value",
+            "observed": 172,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              0,
+              -4,
+              -4
+            ],
+            "claim": "c1de4d8ee443dd13a23142d9782882c0056119dc0eb79f9ebacba926393eac36",
+            "correct": true,
+            "expected": 316,
+            "line": 14,
+            "name": "value",
+            "observed": 316,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              7,
+              3,
+              -4
+            ],
+            "claim": "3bef2ef021b7f5531e79bfe5a2453a692443845bf1e5765971b8a83f4e56dfc5",
+            "correct": true,
+            "expected": 715,
+            "line": 15,
+            "name": "value",
+            "observed": 715,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              -1,
+              7,
+              -1
+            ],
+            "claim": "cde1ef64b7b1c2f0eb7e67cd95d2b25985749da84994467e6a0acf568fa5430f",
+            "correct": true,
+            "expected": 195,
+            "line": 16,
+            "name": "value",
+            "observed": 195,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              0,
+              4,
+              1
+            ],
+            "claim": "f4457aedf21e983b59b18c7d4a29b6ea4c11e4f7af535a34109cc71f52fb773b",
+            "correct": true,
+            "expected": 328,
+            "line": 17,
+            "name": "value",
+            "observed": 328,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              0,
+              -4,
+              4
+            ],
+            "claim": "69df3842a970b454301ff465f92d74bd86b5041ddb30465eff6968224d071496",
+            "correct": true,
+            "expected": 316,
+            "line": 18,
+            "name": "value",
+            "observed": 316,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          },
+          {
+            "args": [
+              -3,
+              -3,
+              -4
+            ],
+            "claim": "3b6e12fcf8cbbb9388c0c44a8e76396bbade8e8ca1cd57dc2a1f4446ea8eeeec",
+            "correct": true,
+            "expected": 487,
+            "line": 19,
+            "name": "value",
+            "observed": 487,
+            "path": "tests/test_cost.py",
+            "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+            "roles": [
+              [
+                "cost.py",
+                "value"
+              ],
+              [
+                "tests/test_cost.py",
+                "value"
+              ]
+            ],
+            "source": "e88760fde4ed2318ebc25ae19d77a92f85aa7e62ae1ab6a7ab8a76090e811bcd"
+          }
+        ],
+        "inconclusive": false,
+        "lost": [],
+        "protected_checks": [],
+        "regressions": []
+      },
+      "revision": "1dee79786883a63d80522616fd25ea5cebb27c1dfce98d39ca76e2a0c551d867",
+      "targets": [
+        {
+          "id": "c0ac44ee98ec6ae45856d9acb31d25ddc6646c1cc4ccbd6974ddbfb471ebb0a3",
+          "judgment": {
+            "comparison": {
+              "agreement": -0.09772042972328986,
+              "continuity": 0.0,
+              "previous": null,
+              "probability": 0.6208603978157043,
+              "weight": 0.48462619709170107
+            },
+            "cost": 1.2334799060470307,
+            "craft": 0.6168298212036571,
+            "disagreement": 0.21243753056548575,
+            "estimated_reliability": 0.6208603978157043,
+            "fit": 0.8981709778308868,
+            "method": {
+              "claim": "operator tokens and syntactic calls only",
+              "constraints": [],
+              "observed": {
+                "*": 3,
+                "+": 1,
+                "-": 1,
+                "abs": 1
+              },
+              "permitted": true,
+              "preference": null
+            },
+            "novelty": 0.8333333333333334,
+            "opinion": 0,
+            "preservation": 0.6260823607444763,
+            "repair": 0.4294281601905823
+          },
+          "name": "value",
+          "parent": "c993bf12b047f67a5161c67a13bda4fca4e2727a70bc4d29225fddc9ef11eec6",
+          "path": "cost.py",
+          "program": "def value(x, y, z):\n    return ((((x * y) * 19) - (abs(z) * 4)) + 332)\n",
+          "relation": [
+            "combine",
+            [
+              "difference",
+              [
+                "product",
+                [
+                  "product",
+                  [
+                    "input",
+                    0
+                  ],
+                  [
+                    "input",
+                    1
+                  ]
+                ],
+                [
+                  "literal",
+                  19
+                ]
+              ],
+              [
+                "product",
+                [
+                  "magnitude",
+                  [
+                    "input",
+                    2
+                  ]
+                ],
+                [
+                  "literal",
+                  4
+                ]
+              ]
+            ],
+            [
+              "literal",
+              332
+            ]
+          ],
+          "role": "joint numerical explanation",
+          "score": 0.563604870600552
+        }
+      ]
+    },
+    "status": "checked preview"
+  },
+  "derived": null,
+  "documents": 0,
+  "episode": "50c230bfa16a3bc84943dc08c867dd3f3c8da08a6645027f24e9b96100dacb03",
+  "forecast": {
+    "priority": [
+      {
+        "context": {
+          "assumptions": "8ac5f11e4f21d019ac523a196396504fcd30374146bf97ab56200a3121e42ba0",
+          "audience": "ef1957f8078ca50f742fa691f441585e88e3e9397368ab9c437a62907f7f366a",
+          "episode": "2f56e0a843fb7badcb0157ef6d9b4689aea382d5fb209ad8154e4d99dfdfa11d",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "74277af6f698df7efdd9c71d5ceaef78ac2093e06b7cf9c1ace80d03dce6f63e",
+          "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+          "roles": [
+            "a99f21d1deeb438837d4a3ddd9062452368aa8d2b839656b7ad4391f5d61d84d"
+          ]
+        },
+        "cost": 3.0,
+        "id": "a1014245544590838c3f9c0826190f05634327624e778a8729149d2977cce3ac",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 0.6104348641388866,
+        "question": "Do prior conclusions survive the new revision?",
+        "reason": "1 files affected",
+        "source": "2f56e0a843fb7badcb0157ef6d9b4689aea382d5fb209ad8154e4d99dfdfa11d",
+        "status": "active",
+        "surprise": 0.0,
+        "uncertainty": 0.75
+      }
+    ]
+  },
+  "goals": 1,
+  "identity": "owner",
+  "learning": 0,
+  "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+  "observations": 16,
+  "original": "eaf1bcfaf683d52287bef9334099f30e1341e4c60bdffc8921a005b07e3656cf",
+  "review": {
+    "fresh": "85edea8c95a174f4971cf81dbe200494c682483733d2f19409ad4d34bfb73ca1",
+    "issues": null,
+    "trial": {
+      "artifacts": {
+        "preview/cost.py": "17a34e785e7161e84a12a407e3329523b2c43f36812b882749d3049f87754be0",
+        "proposal.patch": "b88a4fec1c9de88516001695ee15f06a7ca7fa0313df8902a07a839405261ed3",
+        "units/value.py": "fd0fafa914fd3f62e41b9da49e33014c9469a5b1707452a18c7b2d29f0bcf059",
+        "units/value.scope.json": "3dc1105cd7cba825b44f3bdea7ce80be07c694e4c345aafd10ac5793070db7c1",
+        "units/value.wasm": "fd461eea6a253a1c6391fccb6a47d0f452b379dc1af7e64e1c4ef630347b9e34",
+        "units/value.wat": "b633a602afad6365c7f44a0a3647c10416d00b1d6c18c1e2c7f2f697b17557ad",
+        "world.json": "016c2a5225b71f1616b32ba23a0b951939d8304707fcb6cc04b1775ba257a55d"
+      },
+      "checkpoint": "26b42cecb70cf1d5984e569219172f01d440aca8a56de98bec51b1f301da8f04",
+      "decision": "aa1fe6da4be30a4a9117bf686bcdcb740224342f91407d4555b30cbe691cb8f0",
+      "episode": "2f56e0a843fb7badcb0157ef6d9b4689aea382d5fb209ad8154e4d99dfdfa11d",
+      "project": "Prices",
+      "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8"
+    }
+  },
+  "route": {
+    "diagnose": false,
+    "patterns": "off",
+    "reason": "No usable additional observations",
+    "split": false,
+    "study": 0
+  },
+  "source": {
+    "coverage": "selected source files and statically identifiable references",
+    "files": 2,
+    "links": 1,
+    "omitted": 0,
+    "possible_links": 0,
+    "project": "Prices",
+    "revision": "4ab3f5344d9218392a3dbff81ababef31b2b23a4143ff360b5c8a26bfe2e37d8",
+    "status": {
+      "parsed": 2
+    },
+    "symbols": 2
+  },
+  "study": "partner"
+}

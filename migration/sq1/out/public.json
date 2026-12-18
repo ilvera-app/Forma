@@ -1,0 +1,104 @@
+{
+ "color-diff": [
+  "lib/diff.js::ciede2000",
+  "lib/convert.js::rgbaToLab",
+  "lib/convert.js::normalize"
+ ],
+ "compare-versions": [
+  "lib/esm/utils.js::validateAndParse",
+  "lib/esm/utils.js::compareSegments",
+  "lib/esm/compare.js::compare",
+  "lib/esm/validate.js::validate",
+  "lib/esm/validate.js::validateStrict",
+  "lib/esm/satisfies.js::satisfies"
+ ],
+ "content-type": [
+  "dist/index.js::isTypeValid",
+  "dist/index.js::isTokenValid",
+  "dist/index.js::format",
+  "dist/index.js::parse"
+ ],
+ "fast-diff": [
+  "diff.js::diff"
+ ],
+ "jsesc": [
+  "jsesc.js::jsesc"
+ ],
+ "jsonpointer": [
+  "jsonpointer.js::get",
+  "jsonpointer.js::set",
+  "jsonpointer.js::compile"
+ ],
+ "kind-of": [
+  "index.js::module.exports"
+ ],
+ "leb128": [
+  "unsigned.js::read",
+  "unsigned.js::readBn",
+  "unsigned.js::write",
+  "unsigned.js::encode",
+  "unsigned.js::decode",
+  "signed.js::read",
+  "signed.js::readBn",
+  "signed.js::write",
+  "signed.js::encode",
+  "signed.js::decode"
+ ],
+ "markdown-table": [
+  "index.js::markdownTable"
+ ],
+ "minimist": [
+  "index.js::module.exports"
+ ],
+ "ngeohash": [
+  "main.js::encode",
+  "main.js::encode_int",
+  "main.js::decode_bbox",
+  "main.js::decode_bbox_int",
+  "main.js::decode",
+  "main.js::decode_int",
+  "main.js::neighbor",
+  "main.js::neighbor_int",
+  "main.js::neighbors",
+  "main.js::neighbors_int",
+  "main.js::bboxes",
+  "main.js::bboxes_int"
+ ],
+ "parse-link-header": [
+  "index.js::module.exports"
+ ],
+ "percentile": [
+  "lib/index.js::percentile"
+ ],
+ "querystringify": [
+  "index.js::querystring",
+  "index.js::querystringify"
+ ],
+ "range-parser": [
+  "dist/index.js::format",
+  "dist/index.js::parse",
+  "dist/index.js::combineRanges"
+ ],
+ "shell-quote": [
+  "parse.js::module.exports",
+  "quote.js::module.exports"
+ ],
+ "strip-json-comments": [
+  "index.js::stripJsonComments"
+ ],
+ "suncalc": [
+  "index.js::getPosition",
+  "index.js::addTime",
+  "index.js::getTimes",
+  "index.js::getMoonPosition",
+  "index.js::getMoonIllumination",
+  "index.js::getMoonTimes"
+ ],
+ "tinyduration": [
+  "dist/index.js::parse",
+  "dist/index.js::serialize"
+ ],
+ "word-wrap": [
+  "index.js::module.exports"
+ ]
+}

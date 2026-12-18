@@ -1,0 +1,32 @@
+0|Test Harbor.|Leave that out for Vale.|0test 1!test|0
+0|Build Harbor.|Leave that out for Vale.|0build 1!build|0
+2|Translate the menu on Harbor.|Leave that out for Vale.|0translate 1!translate|0
+1|Print Harbor.|Leave that out for Vale.|0print 1!print|0
+0|Benchmark Vale.|Do the same on Lumen, please.|1speed 2speed|0
+1|Restart Vale.|Do the same on Lumen, please.|1restart 2restart|0
+2|Check the design of Vale.|Do the same on Lumen, please.|1design 2design|0
+0|Run tests on Vale.|Do the same on Lumen, please.|1test 2test|0
+1|Run the tests for Lumen.|Skip it for Harbor.|2test 0!test|0
+1|Install Lumen.|Skip it for Harbor.|2install 0!install|0
+0|Back up Lumen.|Skip it for Harbor.|2backup 0!backup|0
+2|Profile Lumen.|Skip it for Harbor.|2speed 0!speed|0
+1|Build Vale and test Harbor.|For Lumen, repeat the earlier task.|1build 0test 2build|0
+1|Test Vale and build Harbor.|For Lumen, repeat the earlier task.|1test 0build 2test|0
+2|Test Vale and build Harbor.|For Lumen, repeat the later task.|1test 0build 2build|1
+2|Build Vale and test Harbor.|For Lumen, repeat the later task.|1build 0test 2test|1
+0|Test Harbor and build Vale.|Do that for Lumen too.|0test 1build|?
+1|Print Vale and test Harbor.|Skip it for Lumen.|1print 0test|?
+0|Edit Harbor. Benchmark Vale.|On Lumen, repeat it.|0edit 1speed|?
+1|Check the layout on Lumen and compile Vale.|Omit that for Harbor.|2design 1build|?
+0|Good morning.|Do that for Lumen too.||?
+1|Thank you for the update.|Skip it for Lumen.||?
+2|Nothing else right now.|On Lumen, repeat it.||?
+1|Just some background about our team.|Omit that for Harbor.||?
+0|Test Harbor.|Please print Vale.|0test 1print|-
+0|Build Harbor.|Please print Vale.|0build 1print|-
+1|Benchmark Vale.|Don't change Lumen.|1speed 2!edit|-
+1|Check the layout of Vale.|Don't change Lumen.|1design 2!edit|-
+0|Translate Harbor.|Do not install Vale.|0translate 1!install|-
+0|Profile Harbor.|Do not install Vale.|0speed 1!install|-
+1|Run the tests on Vale.|Compile Lumen.|1test 2build|-
+1|Print Vale.|Compile Lumen.|1print 2build|-

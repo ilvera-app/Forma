@@ -1,0 +1,169 @@
+{
+ "lib": "markdown-table",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "markdown-table",
+   "file": "index.js",
+   "name": "defaultStringLength",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "value:str[.length]",
+   "nProbe": 35,
+   "nGood": 35,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 7,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "markdown-table",
+   "file": "index.js",
+   "name": "markdownTable",
+   "public": true,
+   "calls": [
+    "serialize",
+    "toAlignment"
+   ],
+   "deps": [],
+   "params": [
+    "table",
+    "options"
+   ],
+   "types": [
+    "str",
+    "any"
+   ],
+   "why": "table:str[.length [i] [i] [i] [i]]; options:any[]",
+   "nProbe": 500,
+   "nGood": 500,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 132,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "markdown-table",
+   "file": "index.js",
+   "name": "serialize",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "value:any[]",
+   "nProbe": 78,
+   "nGood": 78,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 59,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "markdown-table",
+   "file": "index.js",
+   "name": "toAlignment",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "value:any[typeof==string .codePointAt()]",
+   "nProbe": 116,
+   "nGood": 116,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 4,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

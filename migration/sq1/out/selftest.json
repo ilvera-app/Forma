@@ -1,0 +1,336 @@
+{
+ "color-diff": {
+  "jsSame": 250,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 250
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "rgbaToLab:refuted 730/731",
+   "rgbToXyz:refuted 553/555"
+  ]
+ },
+ "compare-versions": {
+  "jsSame": 275,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 275
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "forceType:unresolved 915/919",
+   "compareStrings:unresolved 939/941"
+  ]
+ },
+ "content-type": {
+  "jsSame": 200,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 168
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "isTokenCode:refuted 481/482"
+  ]
+ },
+ "fast-diff": {
+  "jsSame": 475,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 475
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay"
+  ]
+ },
+ "jsesc": {
+  "jsSame": 350,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 350
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "extend:unresolved 921/923",
+   "hexadecimal:unresolved 790/792",
+   "jsesc:unresolved 797/799"
+  ]
+ },
+ "jsonpointer": {
+  "jsSame": 175,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 173
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay"
+  ]
+ },
+ "kind-of": {
+  "jsSame": 250,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 250
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "ctorName:refuted 525/527"
+  ]
+ },
+ "leb128": {
+  "jsSame": 160,
+  "jsDiff": 90,
+  "jsDiffEx": [
+   {
+    "fn": "unsigned.js::read",
+    "in": "[{\"$o\":[[\"buffer\",{\"$t\":[\"Buffer\",[123,72,11]]}],[\"_bytesRead\",0],[\"_bytesWrote\",0]],\"$p\":\"BufferPipe\"}]",
+    "rec": "{\"ok\":\"123\"}",
+    "now": "{\"$throw\":{\"name\":\"TypeError\",\"msg\":\"stream.read is not a function\",\"engine\":true}}"
+   },
+   {
+    "fn": "unsigned.js::read",
+    "in": "[{\"$o\":[[\"buffer\",{\"$t\":[\"Buffer\",[236,22]]}],[\"_bytesRead\",0],[\"_bytesWrote\",0]],\"$p\":\"BufferPipe\"}]",
+    "rec": "{\"ok\":\"2924\"}",
+    "now": "{\"$throw\":{\"name\":\"TypeError\",\"msg\":\"stream.read is not a function\",\"engine\":true}}"
+   },
+   {
+    "fn": "unsigned.js::read",
+    "in": "[{\"$o\":[[\"buffer\",{\"$t\":[\"Buffer\",[220,176]]}],[\"_bytesRead\",0],[\"_bytesWrote\",0]],\"$p\":\"BufferPipe\"}]",
+    "rec": "{\"ok\":\"6236\"}",
+    "now": "{\"$throw\":{\"name\":\"TypeError\",\"msg\":\"stream.read is not a function\",\"engine\":true}}"
+   }
+  ],
+  "rust": {
+   "nofn": 130
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "read:-",
+   "readBn:-",
+   "write:-",
+   "encode:-",
+   "decode:-",
+   "read:-",
+   "readBn:-",
+   "write:-",
+   "encode:-",
+   "decode:-"
+  ]
+ },
+ "markdown-table": {
+  "jsSame": 100,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 100
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "serialize:unresolved 498/499"
+  ]
+ },
+ "minimist": {
+  "jsSame": 100,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 100
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "module.exports:refuted 942/943"
+  ]
+ },
+ "ngeohash": {
+  "jsSame": 375,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 375
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "neighbor:refuted 833/834"
+  ]
+ },
+ "parse-link-header": {
+  "jsSame": 150,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 75,
+   "nofn": 75
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "intoRels:-",
+   "parseLink:-",
+   "module.exports:-"
+  ]
+ },
+ "percentile": {
+  "jsSame": 150,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 149,
+   "diff": 1
+  },
+  "rustBadFns": {
+   "lib/index.js::percentile": 1
+  },
+  "e2eNotClean": [
+   "function:translator replay",
+   "percentile:unresolved 804/817"
+  ]
+ },
+ "querystringify": {
+  "jsSame": 100,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 100
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "encode:unresolved 493/494",
+   "querystring:refuted 471/474"
+  ]
+ },
+ "range-parser": {
+  "jsSame": 100,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 100
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay"
+  ]
+ },
+ "shell-quote": {
+  "jsSame": 195,
+  "jsDiff": 5,
+  "jsDiffEx": [
+   {
+    "fn": "parse.js::getVar",
+    "in": "[{\"$f\":\"\"},[-99,90,{\"$n\":\"-Infinity\"},-93.82745979353786,-99],\"}\"]",
+    "rec": "{\"ok\":\"-99,90,-Infinity,-93.82745979353786,-990\"}",
+    "now": "{\"ok\":\"-99,90,-Infinity,-93.82745979353786,-99\"}"
+   },
+   {
+    "fn": "parse.js::getVar",
+    "in": "[{\"$f\":\"\"},255,false]",
+    "rec": "{\"ok\":255}",
+    "now": "{\"ok\":\"255$\"}"
+   },
+   {
+    "fn": "parse.js::getVar",
+    "in": "[{\"$f\":\"\"},\"; e:&ib|s&((:\",\"t\\\\i|;\"]",
+    "rec": "{\"ok\":\"; e:&ib|s&((:0\"}",
+    "now": "{\"ok\":\"; e:&ib|s&((:\"}"
+   }
+  ],
+  "rust": {
+   "same": 177,
+   "diff": 23
+  },
+  "rustBadFns": {
+   "parse.js::getVar": 3,
+   "parse.js::module.exports": 20
+  },
+  "e2eNotClean": [
+   "function:translator replay",
+   "getVar:unresolved 915/1002",
+   "closesAnsiC:refuted 713/727",
+   "parseInternal:unresolved 970/972",
+   "module.exports:unresolved 398/916"
+  ]
+ },
+ "strip-json-comments": {
+  "jsSame": 100,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 100
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay"
+  ]
+ },
+ "suncalc": {
+  "jsSame": 700,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 700
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "toDays:unresolved 521/522",
+   "toDaysTT:unresolved 520/521",
+   "getPosition:unresolved 887/889",
+   "civilMidnight:unresolved 731/733",
+   "solarDayTransit:unresolved 893/895",
+   "getTimes:unresolved 1157/1159",
+   "getMoonPosition:unresolved 927/929",
+   "getMoonIllumination:unresolved 512/513",
+   "hoursLater:refuted 730/741",
+   "moonHeight:unresolved 1069/1071",
+   "refineMoonCross:refuted 997/998",
+   "moonHourAngle:unresolved 901/903",
+   "moonTransit:unresolved 998/1000",
+   "getMoonTimes:unresolved 1095/1097"
+  ]
+ },
+ "tinyduration": {
+  "jsSame": 125,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 125
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay",
+   "r:unresolved 892/896",
+   "s:unresolved 825/827"
+  ]
+ },
+ "word-wrap": {
+  "jsSame": 100,
+  "jsDiff": 0,
+  "jsDiffEx": [],
+  "rust": {
+   "same": 100
+  },
+  "rustBadFns": {},
+  "e2eNotClean": [
+   "function:translator replay"
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+[
+ {
+  "name": "renameUser",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 89,
+  "cands": 169,
+  "js": "({...v_o, [\"user\"]: ({\"name\": v_n, \"age\": v_o[\"user\"][\"age\"]})})",
+  "size": 7,
+  "src": "(o,n)=>({...o,user:{...o.user,name:n}})",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ }
+]

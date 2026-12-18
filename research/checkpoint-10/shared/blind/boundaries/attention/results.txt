@@ -1,0 +1,42 @@
+fresh 16 standard
+reads {'legacy': 15168, 'cheap': 20052, 'side': 14279, 'density': 13831, 'cost': 15224, 'random': 20935, '32': 15600, '256': 14361, '1338': 14307, 'oracle': 11267}
+seconds {'legacy': 0.323, 'cheap': 0.528, 'side': 0.301, 'density': 0.293, 'cost': 0.378, 'random': 0.386, '32': 0.514, '256': 0.449, '1338': 0.463}
+full minus legacy mean -1.435 95% [-1.98670833 -0.901625  ] wins ties losses 216 179 205
+full minus cheap mean -9.575 95% [-10.32666667  -8.84333333] wins ties losses 422 162 16
+full minus side mean 0.0467 95% [-0.42341667  0.525     ] wins ties losses 174 178 248
+full minus density mean 0.7933 95% [0.34166667 1.238375  ] wins ties losses 145 188 267
+full minus cost mean -1.5283 95% [-1.92166667 -1.145     ] wins ties losses 189 282 129
+full minus random mean -11.0467 95% [-12.11166667 -10.02829167] wins ties losses 425 93 82
+full minus 32 mean -2.155 95% [-2.71333333 -1.635     ] wins ties losses 217 273 110
+full minus 256 mean -0.09 95% [-0.41675     0.23666667] wins ties losses 107 387 106
+full minus 1338 mean 0.0 95% [0. 0.] wins ties losses 0 600 0
+full minus oracle mean 5.0667 95% [4.62158333 5.54170833] wins ties losses 0 172 428
+
+fresh 8 standard
+reads {'legacy': 3876, 'cheap': 7194, 'side': 3876, 'density': 3876, 'cost': 4136, 'random': 11463, '32': 3674, '256': 3604, '1338': 3587, 'oracle': 3414}
+seconds {'legacy': 0.145, 'cheap': 0.29, 'side': 0.146, 'density': 0.145, 'cost': 0.167, 'random': 0.254, '32': 0.185, '256': 0.162, '1338': 0.162}
+
+fresh 24 standard
+reads {'legacy': 21651, 'cheap': 23710, 'side': 18675, 'density': 18452, 'cost': 19900, 'random': 25190, '32': 20661, '256': 19179, '1338': 19286, 'oracle': 14731}
+seconds {'legacy': 0.414, 'cheap': 0.639, 'side': 0.392, 'density': 0.401, 'cost': 0.504, 'random': 0.487, '32': 0.692, '256': 0.615, '1338': 0.632}
+
+fresh 16 xor
+reads {'legacy': 15893, 'cheap': 20694, 'side': 15615, 'density': 15420, 'cost': 16469, 'random': 22015, '32': 17466, '256': 16129, '1338': 16048, 'oracle': 12320}
+seconds {'legacy': 0.4, 'cheap': 0.581, 'side': 0.36, 'density': 0.347, 'cost': 0.424, 'random': 0.406, '32': 0.573, '256': 0.503, '1338': 0.507}
+
+archive 16 standard
+reads {'legacy': 24734, 'cheap': 30959, 'side': 23215, 'density': 22773, 'cost': 24158, 'random': 34998, '32': 24897, '256': 23147, '1338': 23004, 'oracle': 18850}
+seconds {'legacy': 0.567, 'cheap': 0.911, 'side': 0.515, 'density': 0.52, 'cost': 0.669, 'random': 0.728, '32': 0.844, '256': 0.751, '1338': 0.786}
+
+archive 8 standard
+reads {'legacy': 5447, 'cheap': 10096, 'side': 5447, 'density': 5447, 'cost': 5792, 'random': 17601, '32': 5361, '256': 5218, '1338': 5211, 'oracle': 4864}
+seconds {'legacy': 0.231, 'cheap': 0.425, 'side': 0.219, 'density': 0.217, 'cost': 0.246, 'random': 0.403, '32': 0.308, '256': 0.271, '1338': 0.279}
+
+archive 24 standard
+reads {'legacy': 33391, 'cheap': 33414, 'side': 25857, 'density': 25087, 'cost': 27236, 'random': 38462, '32': 27572, '256': 25525, '1338': 25426, 'oracle': 20576}
+seconds {'legacy': 0.672, 'cheap': 1.036, 'side': 0.626, 'density': 0.611, 'cost': 0.793, 'random': 0.799, '32': 1.032, '256': 0.868, '1338': 0.86}
+
+archive 16 xor
+reads {'legacy': 16415, 'cheap': 24669, 'side': 16343, 'density': 16331, 'cost': 17203, 'random': 28156, '32': 18786, '256': 17034, '1338': 16747, 'oracle': 14082}
+seconds {'legacy': 0.413, 'cheap': 0.804, 'side': 0.447, 'density': 0.425, 'cost': 0.482, 'random': 0.6, '32': 0.715, '256': 0.597, '1338': 0.595}
+

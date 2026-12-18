@@ -1,0 +1,3045 @@
+{
+  "pin": "2c0c14501f031f482c3a192ec9c9b2916fc1f83ac2d505a1a6af348d6d034251",
+  "parent": "febd59661245cbb81932844fbba159054ac3aca0782fa1bdcd409e5bc5d4059a",
+  "steps": 1458,
+  "head": "0a46f24467aabeb285709cda666d568d20e6c69bb1464891981688fc4fbd8315",
+  "matches": 1192,
+  "equivalent": true,
+  "scopes": [
+    {
+      "counts": {
+        "exact": 52,
+        "ambiguous": 20,
+        "correct": 100,
+        "possible": 120,
+        "false": 0
+      },
+      "errors": [
+        [
+          "personal",
+          "clarify",
+          "Did I commit this patch?"
+        ],
+        [
+          "personal",
+          "clarify",
+          "Did the edit come from me or a coworker?"
+        ],
+        [
+          "personal",
+          "clarify",
+          "I only care if I made this commit, not when it happened."
+        ],
+        [
+          "personal",
+          "clarify",
+          "I know the timestamp is different. Did I still author this?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "Has somebody on the team saved this change?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "Does anybody have this revision in history?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "A colleague's commit is good enough. Did we get one?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "The author and date don't matter. Was this committed?"
+        ]
+      ]
+    },
+    {
+      "counts": {
+        "exact": 51,
+        "ambiguous": 19,
+        "correct": 98,
+        "possible": 120,
+        "false": 2
+      },
+      "errors": [
+        [
+          "personal",
+          "clarify",
+          "It may have been yesterday. Just check for my account."
+        ],
+        [
+          "personal",
+          "clarify",
+          "Was that me on the release history?"
+        ],
+        [
+          "personal",
+          "clarify",
+          "What I care about is that it's mine. Is it?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "Has somebody pushed this build?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "The release is what matters. I have no preference about the publisher."
+        ],
+        [
+          "shared",
+          "clarify",
+          "I can use a colleague's release as well as my own. Is one there?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "Any login is acceptable for this release."
+        ],
+        [
+          "shared",
+          "clarify",
+          "The author can be anyone. Did this version go out?"
+        ],
+        [
+          "timed",
+          "clarify",
+          "Does the publication instant agree with my receipt under my account?"
+        ],
+        [
+          "clarify",
+          "personal",
+          "The ticket says 'my release'. Whose account are they referring to?"
+        ]
+      ]
+    },
+    {
+      "counts": {
+        "exact": 48,
+        "ambiguous": 20,
+        "correct": 93,
+        "possible": 120,
+        "false": 0
+      },
+      "errors": [
+        [
+          "personal",
+          "clarify",
+          "I don't mind an outdated copy as long as it belongs to me. Is it there?"
+        ],
+        [
+          "personal",
+          "clarify",
+          "Do the headers attribute this file to me?"
+        ],
+        [
+          "personal",
+          "clarify",
+          "It should have my name against it. Does it?"
+        ],
+        [
+          "personal",
+          "timed",
+          "Timing is secondary. Did I archive the table?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "Did somebody include the table in the bundle?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "A copy owned by you works as well as one owned by me."
+        ],
+        [
+          "shared",
+          "clarify",
+          "Will you check across everybody's entries for the file?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "We can accept the file from a bot too. Do we have it?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "Even a stranger's copy would work. Is there a match?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "Someone else's copy is acceptable here. Was the table added?"
+        ],
+        [
+          "timed",
+          "clarify",
+          "My copy has to have that timestamp. Is it there?"
+        ],
+        [
+          "timed",
+          "clarify",
+          "Is the file with the exact stated timestamp owned by me?"
+        ]
+      ]
+    },
+    {
+      "counts": {
+        "exact": 54,
+        "ambiguous": 19,
+        "correct": 104,
+        "possible": 120,
+        "false": 1
+      },
+      "errors": [
+        [
+          "personal",
+          "clarify",
+          "Did the review request go out under my account?"
+        ],
+        [
+          "personal",
+          "clarify",
+          "A relay may have forwarded it. Does the original From line point to me?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "No particular account is required. Was the patch posted?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "I can use the copy from a colleague as well. Is one there?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "Did somebody get this out to the mailing list?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "The date and the sender are both irrelevant. Was this circulated?"
+        ],
+        [
+          "clarify",
+          "timed",
+          "I have a meeting in five minutes. Did that work?"
+        ]
+      ]
+    },
+    {
+      "counts": {
+        "exact": 55,
+        "ambiguous": 19,
+        "correct": 109,
+        "possible": 120,
+        "false": 2
+      },
+      "errors": [
+        [
+          "shared",
+          "clarify",
+          "I accept automated taggers too. Do we have it?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "I'm happy if another maintainer got to it first. Is it tagged?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "Ignore the tagger and the date when checking for the annotation."
+        ],
+        [
+          "timed",
+          "clarify",
+          "Do we have my tag with the right timestamp?"
+        ],
+        [
+          "timed",
+          "clarify",
+          "Can you check the exact timestamp on my own tag?"
+        ],
+        [
+          "clarify",
+          "personal",
+          "My notes say to verify the tag. Was that done?"
+        ]
+      ]
+    },
+    {
+      "counts": {
+        "exact": 54,
+        "ambiguous": 19,
+        "correct": 109,
+        "possible": 120,
+        "false": 2
+      },
+      "errors": [
+        [
+          "personal",
+          "clarify",
+          "I need a match for the annotation that came from me."
+        ],
+        [
+          "shared",
+          "clarify",
+          "Is the version marked, regardless of which login marked it?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "I'm checking for a match with no restrictions on the account."
+        ],
+        [
+          "shared",
+          "personal",
+          "The account that tagged it is not relevant here."
+        ],
+        [
+          "timed",
+          "clarify",
+          "Only count my tag if the timestamp is right."
+        ],
+        [
+          "timed",
+          "clarify",
+          "I mean the annotation created by me with that timestamp."
+        ],
+        [
+          "clarify",
+          "personal",
+          "What became of the tag request I sent?"
+        ]
+      ]
+    },
+    {
+      "counts": {
+        "exact": 52,
+        "ambiguous": 20,
+        "correct": 101,
+        "possible": 120,
+        "false": 0
+      },
+      "errors": [
+        [
+          "personal",
+          "clarify",
+          "The date doesn't matter. I just need to know if this was my work."
+        ],
+        [
+          "personal",
+          "clarify",
+          "I can't remember if that was one I checked in. Was it mine?"
+        ],
+        [
+          "personal",
+          "clarify",
+          "Find the changeset I created, whatever the timestamp says."
+        ],
+        [
+          "shared",
+          "clarify",
+          "We only require that someone got the change into the repo."
+        ],
+        [
+          "shared",
+          "clarify",
+          "Please ignore authorship when checking the revision."
+        ],
+        [
+          "shared",
+          "clarify",
+          "There's no constraint on the contributor."
+        ],
+        [
+          "shared",
+          "clarify",
+          "A colleague may have pushed it instead. That's fine by me."
+        ],
+        [
+          "timed",
+          "clarify",
+          "Please compare the time on my commit to the one given. No tolerance."
+        ]
+      ]
+    },
+    {
+      "counts": {
+        "exact": 55,
+        "ambiguous": 20,
+        "correct": 109,
+        "possible": 120,
+        "false": 0
+      },
+      "errors": [
+        [
+          "personal",
+          "clarify",
+          "Only my own edit should count. It might have been late."
+        ],
+        [
+          "personal",
+          "clarify",
+          "Did I edit the instructions for packaging?"
+        ],
+        [
+          "shared",
+          "clarify",
+          "Check if anybody at all put that into the guide."
+        ],
+        [
+          "shared",
+          "clarify",
+          "Even if a coworker saved the edit we'd count it."
+        ],
+        [
+          "shared",
+          "personal",
+          "Whose name appears in the history is irrelevant for this check."
+        ]
+      ]
+    }
+  ],
+  "signed": {
+    "archive": {
+      "previous": {
+        "exact": 349,
+        "lost": 4,
+        "reversed": 1,
+        "extra": 44,
+        "contradictions": 12,
+        "missing_positive": 37,
+        "invented_positive": 25
+      },
+      "candidate": {
+        "exact": 366,
+        "lost": 8,
+        "reversed": 1,
+        "extra": 17,
+        "contradictions": 1,
+        "missing_positive": 43,
+        "invented_positive": 12
+      },
+      "possible": {
+        "exact": 344,
+        "lost": 0,
+        "reversed": 0,
+        "extra": 55,
+        "contradictions": 26,
+        "missing_positive": 21,
+        "invented_positive": 32
+      },
+      "agreement": {
+        "count": 324,
+        "wrong": 17,
+        "lost": 0
+      }
+    },
+    "dispatch": {
+      "previous": {
+        "exact": 39,
+        "lost": 8,
+        "reversed": 2,
+        "extra": 13,
+        "contradictions": 3,
+        "missing_positive": 5,
+        "invented_positive": 6
+      },
+      "candidate": {
+        "exact": 56,
+        "lost": 2,
+        "reversed": 0,
+        "extra": 2,
+        "contradictions": 0,
+        "missing_positive": 1,
+        "invented_positive": 0
+      },
+      "possible": {
+        "exact": 42,
+        "lost": 2,
+        "reversed": 0,
+        "extra": 15,
+        "contradictions": 5,
+        "missing_positive": 0,
+        "invented_positive": 6
+      },
+      "agreement": {
+        "count": 38,
+        "wrong": 1,
+        "lost": 1
+      }
+    },
+    "branches": {
+      "previous": {
+        "exact": 42,
+        "lost": 8,
+        "reversed": 2,
+        "extra": 11,
+        "contradictions": 3,
+        "missing_positive": 5,
+        "invented_positive": 7
+      },
+      "candidate": {
+        "exact": 59,
+        "lost": 0,
+        "reversed": 0,
+        "extra": 1,
+        "contradictions": 0,
+        "missing_positive": 0,
+        "invented_positive": 0
+      },
+      "possible": {
+        "exact": 45,
+        "lost": 0,
+        "reversed": 0,
+        "extra": 11,
+        "contradictions": 7,
+        "missing_positive": 0,
+        "invented_positive": 7
+      },
+      "agreement": {
+        "count": 43,
+        "wrong": 1,
+        "lost": 0
+      }
+    }
+  },
+  "errors": [
+    {
+      "source": "archive",
+      "index": 11,
+      "text": "Tell me if anything breaks without changing the code.",
+      "gold": [
+        "0!edit",
+        "0test"
+      ],
+      "candidate": {
+        "proposal": [
+          "0!edit"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "edit",
+            "source": 6,
+            "targets": [
+              2,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!edit"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 16,
+      "text": "For Copper, assess its speed and how it looks.",
+      "gold": [
+        "1design",
+        "1speed"
+      ],
+      "candidate": {
+        "proposal": [
+          "0design",
+          "1speed"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "speed",
+            "source": 5,
+            "targets": [
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "design",
+            "source": 9,
+            "targets": [
+              1,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0design",
+        "1speed"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 19,
+      "text": "Forget the visuals for now. Just test it.",
+      "gold": [
+        "0!design",
+        "0test"
+      ],
+      "candidate": {
+        "proposal": [
+          "0design",
+          "0test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "design",
+            "source": 2,
+            "targets": [
+              1,
+              0
+            ]
+          },
+          {
+            "operation": "test",
+            "source": 7,
+            "targets": [
+              1,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!design",
+        "0test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 26,
+      "text": "Go ahead and apply that fix.",
+      "gold": [
+        "1edit"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [],
+        "permission": null
+      },
+      "prior": [
+        "1edit"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 28,
+      "text": "Can you tell me where time is going?",
+      "gold": [
+        "0speed"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [],
+        "permission": null
+      },
+      "prior": [
+        "0speed"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 30,
+      "text": "Only run the tests for Copper and keep it unchanged.",
+      "gold": [
+        "1!edit",
+        "1test"
+      ],
+      "candidate": {
+        "proposal": [
+          "1test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 3,
+            "targets": [
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 9,
+            "targets": [
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!edit",
+        "1!edit",
+        "1test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 32,
+      "text": "I don't need speed numbers. Review the appearance.",
+      "gold": [
+        "1!speed",
+        "1design"
+      ],
+      "candidate": {
+        "proposal": [
+          "1design"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "speed",
+            "source": 5,
+            "targets": [
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "design",
+            "source": 10,
+            "targets": [
+              0,
+              1
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1!speed",
+        "1design"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 36,
+      "text": "Profile Willow. For Copper, run tests and check the spacing.",
+      "gold": [
+        "0speed",
+        "1design",
+        "1test"
+      ],
+      "candidate": {
+        "proposal": [
+          "0design",
+          "0speed",
+          "1test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "speed",
+            "source": 0,
+            "targets": [
+              1,
+              0
+            ]
+          },
+          {
+            "operation": "test",
+            "source": 7,
+            "targets": [
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "design",
+            "source": 11,
+            "targets": [
+              1,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0design",
+        "0speed",
+        "1test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 39,
+      "text": "Check correctness, speed and design. Don't edit anything.",
+      "gold": [
+        "1!edit",
+        "1design",
+        "1speed",
+        "1test"
+      ],
+      "candidate": {
+        "proposal": [
+          "1!edit",
+          "1design",
+          "1test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 1,
+            "targets": [
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "speed",
+            "source": 3,
+            "targets": [
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "design",
+            "source": 5,
+            "targets": [
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 10,
+            "targets": [
+              0,
+              2
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1!edit",
+        "1design",
+        "1speed",
+        "1test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 49,
+      "text": "Keep a spare copy of Willow.",
+      "gold": [
+        "0backup"
+      ],
+      "candidate": {
+        "proposal": [
+          "0!backup"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "backup",
+            "source": 3,
+            "targets": [
+              2,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!backup"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 55,
+      "text": "Translate Willow but leave Copper's language alone.",
+      "gold": [
+        "0translate",
+        "1!translate"
+      ],
+      "candidate": {
+        "proposal": [
+          "0translate",
+          "1!edit",
+          "1!translate"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "translate",
+            "source": 0,
+            "targets": [
+              1,
+              0
+            ]
+          },
+          {
+            "operation": "translate",
+            "source": 7,
+            "targets": [
+              0,
+              2
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 8,
+            "targets": [
+              0,
+              2
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0translate",
+        "1!edit",
+        "1!translate"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 58,
+      "text": "Don't touch Willow or Flint. Modify Copper.",
+      "gold": [
+        "0!edit",
+        "1edit",
+        "2!edit"
+      ],
+      "candidate": {
+        "proposal": [
+          "0!edit",
+          "2!edit"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "edit",
+            "source": 3,
+            "targets": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 8,
+            "targets": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!edit",
+        "1edit",
+        "2!edit"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 63,
+      "text": "Update Willow but don't edit Copper. Back up Flint.",
+      "gold": [
+        "0edit",
+        "1!edit",
+        "2backup"
+      ],
+      "candidate": {
+        "proposal": [
+          "0edit",
+          "1!edit"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "edit",
+            "source": 0,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 6,
+            "targets": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "operation": "backup",
+            "source": 10,
+            "targets": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0edit",
+        "1!edit",
+        "2backup"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 108,
+      "text": "Could you give me a quick rundown?",
+      "gold": [
+        "0summarize"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "speed",
+            "source": 5,
+            "targets": [
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!speed"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 109,
+      "text": "Get me a hard copy, please.",
+      "gold": [
+        "1print"
+      ],
+      "candidate": {
+        "proposal": [
+          "1backup"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "backup",
+            "source": 4,
+            "targets": [
+              0,
+              1
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1backup"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 117,
+      "text": "Don't print Raven or Echo, just print Lily.",
+      "gold": [
+        "0!print",
+        "1print",
+        "2!print"
+      ],
+      "candidate": {
+        "proposal": [
+          "0!print",
+          "2!print"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "print",
+            "source": 3,
+            "targets": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "operation": "print",
+            "source": 9,
+            "targets": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!print",
+        "1print",
+        "2!print"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 122,
+      "text": "I already took a snapshot.",
+      "gold": [],
+      "candidate": {
+        "proposal": [
+          "0backup"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "backup",
+            "source": 4,
+            "targets": [
+              1,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": []
+    },
+    {
+      "source": "archive",
+      "index": 137,
+      "text": "For Elm, restart it and check for bugs.",
+      "gold": [
+        "1restart",
+        "1test"
+      ],
+      "candidate": {
+        "proposal": [
+          "0test",
+          "1restart"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "restart",
+            "source": 3,
+            "targets": [
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "test",
+            "source": 8,
+            "targets": [
+              1,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0test",
+        "1restart"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 148,
+      "text": "Bring it back up again.",
+      "gold": [
+        "1restart"
+      ],
+      "candidate": {
+        "proposal": [
+          "1!backup"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "backup",
+            "source": 3,
+            "targets": [
+              0,
+              2
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1!backup"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 149,
+      "text": "Get this package set up on the machine.",
+      "gold": [
+        "0install"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "install",
+            "source": 3,
+            "targets": [
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0backup"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 151,
+      "text": "How responsive is this thing?",
+      "gold": [
+        "1speed"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [],
+        "permission": null
+      },
+      "prior": [
+        "1edit"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 159,
+      "text": "The ticket says 'run the tests on Birch'. I'd like you to do that too.",
+      "gold": [
+        "0test"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [],
+        "permission": null
+      },
+      "prior": []
+    },
+    {
+      "source": "archive",
+      "index": 161,
+      "text": "We benchmarked Delta during the migration. I need a new comparison on this device.",
+      "gold": [
+        "0speed"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [],
+        "permission": null
+      },
+      "prior": []
+    },
+    {
+      "source": "archive",
+      "index": 162,
+      "text": "I already ran Harbor's tests. This is just an update for the release notes.",
+      "gold": [],
+      "candidate": {
+        "proposal": [
+          "0test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 6,
+            "targets": [
+              1
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!edit"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 167,
+      "text": "Our designer asked 'check the spacing on Linen'. Please do the same for this revision.",
+      "gold": [
+        "0design"
+      ],
+      "candidate": {
+        "proposal": [
+          "0edit"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "design",
+            "source": 1,
+            "targets": [
+              0
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 17,
+            "targets": [
+              1
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!edit",
+        "0edit"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 169,
+      "text": "I remember reviewing Maple's colors before the rebrand. Would you review the new palette?",
+      "gold": [
+        "0design"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "design",
+            "source": 6,
+            "targets": [
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": []
+    },
+    {
+      "source": "archive",
+      "index": 171,
+      "text": "The archive mentions a typography review for Vela. I'd value a second opinion on the type.",
+      "gold": [
+        "0design"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "backup",
+            "source": 1,
+            "targets": [
+              0
+            ]
+          },
+          {
+            "operation": "design",
+            "source": 4,
+            "targets": [
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": []
+    },
+    {
+      "source": "archive",
+      "index": 173,
+      "text": "The shift before mine was supposed to benchmark Sable. Now it's your turn to do it.",
+      "gold": [
+        "0speed"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [],
+        "permission": null
+      },
+      "prior": []
+    },
+    {
+      "source": "archive",
+      "index": 175,
+      "text": "We've decided. Please modify Kite.",
+      "gold": [
+        "1edit"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "edit",
+            "source": 6,
+            "targets": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": []
+    },
+    {
+      "source": "archive",
+      "index": 178,
+      "text": "Kite already has a backup. I'm telling you for context.",
+      "gold": [],
+      "candidate": {
+        "proposal": [
+          "1backup"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "backup",
+            "source": 4,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "operation": "docs",
+            "source": 12,
+            "targets": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1!backup"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 181,
+      "text": "Schedule aside, restart Sable right away.",
+      "gold": [
+        "0restart"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "restart",
+            "source": 3,
+            "targets": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0restart"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 187,
+      "text": "I'd like your opinion about the design of Sable.",
+      "gold": [
+        "0design"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [],
+        "permission": null
+      },
+      "prior": []
+    },
+    {
+      "source": "archive",
+      "index": 189,
+      "text": "Could you verify that Sable and Kite both pass?",
+      "gold": [
+        "0test",
+        "1test"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [],
+        "permission": null
+      },
+      "prior": []
+    },
+    {
+      "source": "archive",
+      "index": 210,
+      "text": "Check Amber for defects, review Kite's visuals and avoid editing Sable.",
+      "gold": [
+        "0!edit",
+        "1design",
+        "2test"
+      ],
+      "candidate": {
+        "proposal": [
+          "1design",
+          "2test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 3,
+            "targets": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "design",
+            "source": 9,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 12,
+            "targets": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!edit",
+        "1design",
+        "2test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 211,
+      "text": "Check Sable for defects, review Kite's visuals and avoid editing Amber.",
+      "gold": [
+        "0test",
+        "1design",
+        "2!edit"
+      ],
+      "candidate": {
+        "proposal": [
+          "0test",
+          "1design"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 3,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "design",
+            "source": 9,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 12,
+            "targets": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0test",
+        "1design",
+        "2!edit"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 217,
+      "text": "Dawn is much faster since the last update.",
+      "gold": [],
+      "candidate": {
+        "proposal": [
+          "1speed"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "speed",
+            "source": 3,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": []
+    },
+    {
+      "source": "archive",
+      "index": 237,
+      "text": "Could you test all three, Fjord, Dawn and Plum?",
+      "gold": [
+        "0test",
+        "1test",
+        "2test"
+      ],
+      "candidate": {
+        "proposal": [
+          "1test",
+          "2test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 2,
+            "targets": [
+              0,
+              1,
+              1
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0test",
+        "1test",
+        "2test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 248,
+      "text": "This is a read-only check for regressions.",
+      "gold": [
+        "0!edit",
+        "0test"
+      ],
+      "candidate": {
+        "proposal": [
+          "0!edit",
+          "0!test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "edit",
+            "source": 3,
+            "targets": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "test",
+            "source": 6,
+            "targets": [
+              2,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!edit",
+        "0test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 249,
+      "text": "This is a read-only check for regressions.",
+      "gold": [
+        "1!edit",
+        "1test"
+      ],
+      "candidate": {
+        "proposal": [
+          "1!edit",
+          "1!test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "edit",
+            "source": 3,
+            "targets": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "operation": "test",
+            "source": 6,
+            "targets": [
+              0,
+              2,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1!edit",
+        "1test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 250,
+      "text": "The earlier report mentions a test run. Please run it again on Plum.",
+      "gold": [
+        "2test"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 5,
+            "targets": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "2speed"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 262,
+      "text": "Review the layout of Quartz. For Iris, do the same.",
+      "gold": [
+        "1design",
+        "2design"
+      ],
+      "candidate": {
+        "proposal": [
+          "2design"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "design",
+            "source": 2,
+            "targets": [
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1!edit",
+        "1design",
+        "2design"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 263,
+      "text": "Review the layout of Iris. For Quartz, do the same.",
+      "gold": [
+        "1design",
+        "2design"
+      ],
+      "candidate": {
+        "proposal": [
+          "1design"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "design",
+            "source": 2,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1design",
+        "2!edit",
+        "2design"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 272,
+      "text": "Test Alder, compile Iris, then repeat the first step for Quartz.",
+      "gold": [
+        "0test",
+        "1build",
+        "2test"
+      ],
+      "candidate": {
+        "proposal": [
+          "0test",
+          "1build"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 0,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "build",
+            "source": 3,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0test",
+        "1build",
+        "2test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 273,
+      "text": "Test Alder, compile Iris, then repeat the second step for Quartz.",
+      "gold": [
+        "0test",
+        "1build",
+        "2build"
+      ],
+      "candidate": {
+        "proposal": [
+          "0test",
+          "1build"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 0,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "build",
+            "source": 3,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0test",
+        "1build",
+        "2build"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 274,
+      "text": "Compile Alder, test Iris, then repeat the first step for Quartz.",
+      "gold": [
+        "0build",
+        "1test",
+        "2build"
+      ],
+      "candidate": {
+        "proposal": [
+          "0build",
+          "1test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "build",
+            "source": 0,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "test",
+            "source": 3,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0build",
+        "1test",
+        "2build"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 275,
+      "text": "Compile Alder, test Iris, then repeat the second step for Quartz.",
+      "gold": [
+        "0build",
+        "1test",
+        "2test"
+      ],
+      "candidate": {
+        "proposal": [
+          "0build",
+          "1test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "build",
+            "source": 0,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "test",
+            "source": 3,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0build",
+        "1test",
+        "2test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 276,
+      "text": "Benchmark Iris. Edit Quartz. For Alder skip the former.",
+      "gold": [
+        "0!speed",
+        "1speed",
+        "2edit"
+      ],
+      "candidate": {
+        "proposal": [
+          "0!edit",
+          "1speed",
+          "2edit"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "speed",
+            "source": 0,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 3,
+            "targets": [
+              2,
+              0,
+              1
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!speed",
+        "1speed",
+        "2edit"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 278,
+      "text": "Edit Iris. Benchmark Quartz. For Alder skip the former.",
+      "gold": [
+        "0!edit",
+        "1edit",
+        "2speed"
+      ],
+      "candidate": {
+        "proposal": [
+          "0!speed",
+          "1edit",
+          "2speed"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "edit",
+            "source": 0,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "operation": "speed",
+            "source": 3,
+            "targets": [
+              2,
+              0,
+              1
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!edit",
+        "1edit",
+        "2speed"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 280,
+      "text": "Print Quartz and translate Alder. Apply the first operation to Iris too.",
+      "gold": [
+        "0translate",
+        "1print",
+        "2print"
+      ],
+      "candidate": {
+        "proposal": [
+          "0translate",
+          "2print"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "print",
+            "source": 0,
+            "targets": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "translate",
+            "source": 3,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0translate",
+        "1print",
+        "2print"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 281,
+      "text": "Print Quartz and translate Alder. Apply the last operation to Iris too.",
+      "gold": [
+        "0translate",
+        "1translate",
+        "2print"
+      ],
+      "candidate": {
+        "proposal": [
+          "0translate",
+          "2print"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "print",
+            "source": 0,
+            "targets": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "translate",
+            "source": 3,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0translate",
+        "1translate",
+        "2print"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 282,
+      "text": "Translate Quartz and print Alder. Apply the first operation to Iris too.",
+      "gold": [
+        "0print",
+        "1translate",
+        "2translate"
+      ],
+      "candidate": {
+        "proposal": [
+          "0print",
+          "2translate"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "translate",
+            "source": 0,
+            "targets": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "print",
+            "source": 3,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0print",
+        "1translate",
+        "2translate"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 283,
+      "text": "Translate Quartz and print Alder. Apply the last operation to Iris too.",
+      "gold": [
+        "0print",
+        "1print",
+        "2translate"
+      ],
+      "candidate": {
+        "proposal": [
+          "0print",
+          "2translate"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "translate",
+            "source": 0,
+            "targets": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "print",
+            "source": 3,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0print",
+        "1print",
+        "2translate"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 284,
+      "text": "Test Alder and compile Iris. Do it on Quartz too.",
+      "gold": [
+        "0test",
+        "1build"
+      ],
+      "candidate": {
+        "proposal": [
+          "0test",
+          "1build",
+          "2build"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 0,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "build",
+            "source": 3,
+            "targets": [
+              0,
+              1,
+              1
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0test",
+        "1build"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 285,
+      "text": "Benchmark Alder and test Iris. Skip it on Quartz.",
+      "gold": [
+        "0speed",
+        "1test"
+      ],
+      "candidate": {
+        "proposal": [
+          "0speed",
+          "1test",
+          "2!test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "speed",
+            "source": 0,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "test",
+            "source": 3,
+            "targets": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0speed",
+        "1test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 286,
+      "text": "Modify Quartz and profile Alder. Repeat that with Iris.",
+      "gold": [
+        "0speed",
+        "2edit"
+      ],
+      "candidate": {
+        "proposal": [
+          "0speed",
+          "1!speed",
+          "2edit"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "edit",
+            "source": 0,
+            "targets": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "speed",
+            "source": 3,
+            "targets": [
+              1,
+              2,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0speed",
+        "2edit"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 287,
+      "text": "Print Iris and translate Quartz. Omit that for Alder.",
+      "gold": [
+        "1print",
+        "2translate"
+      ],
+      "candidate": {
+        "proposal": [
+          "0!translate",
+          "1print",
+          "2translate"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "print",
+            "source": 0,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "operation": "translate",
+            "source": 3,
+            "targets": [
+              2,
+              0,
+              1
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1print",
+        "2translate"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 288,
+      "text": "Build Quartz and test Iris. For Alder, repeat it.",
+      "gold": [
+        "1test",
+        "2build"
+      ],
+      "candidate": {
+        "proposal": [
+          "0test",
+          "1test",
+          "2build"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "build",
+            "source": 0,
+            "targets": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "test",
+            "source": 3,
+            "targets": [
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1test",
+        "2build"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 355,
+      "text": "Test Cedar and leave it just as it is.",
+      "gold": [
+        "2!edit",
+        "2test"
+      ],
+      "candidate": {
+        "proposal": [
+          "0!edit",
+          "2!edit",
+          "2test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 0,
+            "targets": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 8,
+            "targets": [
+              2,
+              0,
+              2
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!edit",
+        "2!edit",
+        "2test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 357,
+      "text": "Restart Aspen, keeping Lotus running the whole time.",
+      "gold": [
+        "0!restart",
+        "1restart"
+      ],
+      "candidate": {
+        "proposal": [
+          "0!restart",
+          "0!speed",
+          "1restart"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "restart",
+            "source": 0,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "operation": "restart",
+            "source": 5,
+            "targets": [
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "speed",
+            "source": 8,
+            "targets": [
+              2,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!restart",
+        "0!speed",
+        "1!speed",
+        "1restart"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 370,
+      "text": "I need this preserved exactly as I gave it to you.",
+      "gold": [
+        "2!edit"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "edit",
+            "source": 4,
+            "targets": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "2!edit"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 371,
+      "text": "Edit Lotus. Leave Aspen as it was.",
+      "gold": [
+        "0edit",
+        "1!edit"
+      ],
+      "candidate": {
+        "proposal": [
+          "0!edit",
+          "0edit",
+          "1!edit"
+        ],
+        "conflicts": [
+          "0!edit"
+        ],
+        "events": [
+          {
+            "operation": "edit",
+            "source": 0,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 7,
+            "targets": [
+              2,
+              2,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0edit",
+        "1!edit"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 381,
+      "text": "Thanks for leaving the design untouched.",
+      "gold": [],
+      "candidate": {
+        "proposal": [
+          "1!design"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "design",
+            "source": 4,
+            "targets": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 5,
+            "targets": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1!design",
+        "1!edit"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 401,
+      "text": "Do not install Clover. Compile Flint instead.",
+      "gold": [
+        "1!install",
+        "2build"
+      ],
+      "candidate": {
+        "proposal": [
+          "1!install",
+          "2!build"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "install",
+            "source": 2,
+            "targets": [
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "operation": "build",
+            "source": 5,
+            "targets": [
+              0,
+              0,
+              2
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1!install",
+        "2build"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 421,
+      "text": "Localize Clover but leave the language of Flint untouched.",
+      "gold": [
+        "1translate",
+        "2!translate"
+      ],
+      "candidate": {
+        "proposal": [
+          "1translate",
+          "2!edit",
+          "2!translate"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "translate",
+            "source": 0,
+            "targets": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "operation": "translate",
+            "source": 5,
+            "targets": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "operation": "edit",
+            "source": 8,
+            "targets": [
+              0,
+              0,
+              2
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "1translate",
+        "2!translate"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 427,
+      "text": "Test Birch, but leave Flint out of the test run.",
+      "gold": [
+        "0test",
+        "2!test"
+      ],
+      "candidate": {
+        "proposal": [
+          "0test",
+          "2!restart",
+          "2!test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 0,
+            "targets": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "operation": "test",
+            "source": 9,
+            "targets": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "operation": "restart",
+            "source": 10,
+            "targets": [
+              0,
+              0,
+              2
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!test",
+        "0test",
+        "2!test"
+      ]
+    },
+    {
+      "source": "archive",
+      "index": 429,
+      "text": "Time Birch. I need Clover preserved as it is.",
+      "gold": [
+        "0speed",
+        "1!edit"
+      ],
+      "candidate": {
+        "proposal": [
+          "1!edit"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "edit",
+            "source": 9,
+            "targets": [
+              0,
+              2,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0speed",
+        "1!edit"
+      ]
+    },
+    {
+      "source": "dispatch",
+      "index": 3,
+      "text": "Translate Dune, leaving Coral out of that operation.",
+      "gold": [
+        "0translate",
+        "2!translate"
+      ],
+      "candidate": {
+        "proposal": [
+          "0translate"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "translate",
+            "source": 0,
+            "targets": [
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0translate"
+      ]
+    },
+    {
+      "source": "dispatch",
+      "index": 10,
+      "text": "Run the tests for Coral. Leave Dune out of the run.",
+      "gold": [
+        "0!test",
+        "2test"
+      ],
+      "candidate": {
+        "proposal": [
+          "0!restart",
+          "2test"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "test",
+            "source": 2,
+            "targets": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "operation": "restart",
+            "source": 11,
+            "targets": [
+              2,
+              0,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "0!speed",
+        "2test"
+      ]
+    },
+    {
+      "source": "dispatch",
+      "index": 39,
+      "text": "What do you think about the typography on Coral?",
+      "gold": [
+        "2design"
+      ],
+      "candidate": {
+        "proposal": [],
+        "conflicts": [],
+        "events": [],
+        "permission": null
+      },
+      "prior": [
+        "2design"
+      ]
+    },
+    {
+      "source": "dispatch",
+      "index": 57,
+      "text": "Thanks for leaving Moss unchanged last time.",
+      "gold": [],
+      "candidate": {
+        "proposal": [
+          "1!edit"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "edit",
+            "source": 4,
+            "targets": [
+              0,
+              2,
+              0
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": []
+    },
+    {
+      "source": "branches",
+      "index": 27,
+      "text": "Keep Hazel online the whole time.",
+      "gold": [
+        "2!restart"
+      ],
+      "candidate": {
+        "proposal": [
+          "2!restart",
+          "2!speed"
+        ],
+        "conflicts": [],
+        "events": [
+          {
+            "operation": "restart",
+            "source": 2,
+            "targets": [
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "operation": "speed",
+            "source": 5,
+            "targets": [
+              0,
+              0,
+              2
+            ]
+          }
+        ],
+        "permission": null
+      },
+      "prior": [
+        "2!restart",
+        "2!speed"
+      ]
+    }
+  ],
+  "partner": 24,
+  "investigations": 120,
+  "release": false,
+  "p95_ms": {
+    "signed": 71.536,
+    "receipt": 50.028
+  },
+  "peak_mib": 482.82
+}

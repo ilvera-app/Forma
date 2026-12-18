@@ -1,0 +1,1620 @@
+[
+ {
+  "step": 0,
+  "name": "initial",
+  "answers": {
+   "A": [
+    200,
+    "c6eb5a02a42b29db7671e1fc5defd8a4835c4095def44c523003bfbc7ac6a28c"
+   ],
+   "B": [
+    200,
+    "f63b901b0b464063037036b3dc2daa104e490518014358960b57d08d9377d4f2"
+   ],
+   "C": [
+    200,
+    "b1b26dfc6a53f2cffcae0ea1573c91671b18a82c8eb0d76dbedd7164139d9972"
+   ],
+   "F": [
+    404,
+    "257d3bf6af9271eee407fd88685bdc6c3cf79bc1df513adb6b4f38dbbf65c4b7"
+   ],
+   "I": [
+    200,
+    "1db694b58cb78fe74b92bcc14e7cfd93c0d9276ea316fed26c010a6254969225"
+   ],
+   "editing": "f02f25d322c97e133cdbebc57df4f17fcccff066346304f4ef45c438a6b4ab57",
+   "writing": "aaad1bf893c0d7dacf8f438f59a403eaa04cf3c22b2bf6db9aa1569105599d34",
+   "project": "320ea32fa9cdbe508747009d803dc1c9d7ad649f94017804879b8120a3c06ac6"
+  },
+  "info": {
+   "head": "63bfa6462399de807d58589f5dfb6ee62614f23955740f27c973e4aef15bb639",
+   "sequence": 0,
+   "dirty": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I"
+   ],
+   "changed": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {},
+   "gap": false
+  },
+  "scan": 0.3412,
+  "lookup": 0.3335,
+  "cost": 527.7071,
+  "open_ms": 6.5892
+ },
+ {
+  "step": 1,
+  "name": "docs",
+  "answers": {
+   "A": [
+    200,
+    "c6eb5a02a42b29db7671e1fc5defd8a4835c4095def44c523003bfbc7ac6a28c"
+   ],
+   "B": [
+    200,
+    "f63b901b0b464063037036b3dc2daa104e490518014358960b57d08d9377d4f2"
+   ],
+   "C": [
+    200,
+    "b1b26dfc6a53f2cffcae0ea1573c91671b18a82c8eb0d76dbedd7164139d9972"
+   ],
+   "F": [
+    404,
+    "257d3bf6af9271eee407fd88685bdc6c3cf79bc1df513adb6b4f38dbbf65c4b7"
+   ],
+   "I": [
+    200,
+    "1db694b58cb78fe74b92bcc14e7cfd93c0d9276ea316fed26c010a6254969225"
+   ],
+   "editing": "f02f25d322c97e133cdbebc57df4f17fcccff066346304f4ef45c438a6b4ab57",
+   "writing": "aaad1bf893c0d7dacf8f438f59a403eaa04cf3c22b2bf6db9aa1569105599d34",
+   "project": "320ea32fa9cdbe508747009d803dc1c9d7ad649f94017804879b8120a3c06ac6"
+  },
+  "info": {
+   "head": "ace573e89975efc5f08f9a6fb2093b0f4de68d3e0b6d9472042e72d5d80377e7",
+   "sequence": 1,
+   "dirty": [],
+   "changed": [],
+   "groups": [],
+   "screen": {
+    "keys": 0,
+    "total": 25,
+    "reasons": {}
+   },
+   "gap": false
+  },
+  "scan": 4.3363,
+  "lookup": 0.3528,
+  "cost": 8.4523,
+  "open_ms": null
+ },
+ {
+  "step": 2,
+  "name": "edit 1",
+  "answers": {
+   "A": [
+    200,
+    "cada93344becdafe02c072749c5dd9acd2cfa03eb039239a7ca258fb0d51321a"
+   ],
+   "B": [
+    200,
+    "f63b901b0b464063037036b3dc2daa104e490518014358960b57d08d9377d4f2"
+   ],
+   "C": [
+    200,
+    "b1b26dfc6a53f2cffcae0ea1573c91671b18a82c8eb0d76dbedd7164139d9972"
+   ],
+   "F": [
+    404,
+    "257d3bf6af9271eee407fd88685bdc6c3cf79bc1df513adb6b4f38dbbf65c4b7"
+   ],
+   "I": [
+    200,
+    "225df04fcbf6c4e441b801520f1e9927eff7df2287850d80e06bed663c56c6b9"
+   ],
+   "editing": "6edc9d2cf95147b9c60f8d26eb4c99dabb51d9f1ca18e3c39bed42ef654bb881",
+   "writing": "d62f5ba13d27cbbd17c45c14c1e97373c302ad69500bbe496ae9e5941ee15838",
+   "project": "ff060c6762fd55175d5036142299d757e0b941839ecb2d0d240e19e3482fccfa"
+  },
+  "info": {
+   "head": "f7ff5109779d24317bb0b36c5f1cd61625a889e27ccac88bb89b177babea8e9d",
+   "sequence": 2,
+   "dirty": [
+    "A",
+    "I"
+   ],
+   "changed": [
+    "A",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 4,
+    "total": 25,
+    "reasons": {
+     "I": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+     ],
+     "A": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.6105,
+  "lookup": 0.8248,
+  "cost": 198.0822,
+  "open_ms": null
+ },
+ {
+  "step": 3,
+  "name": "insert 5",
+  "answers": {
+   "A": [
+    200,
+    "cada93344becdafe02c072749c5dd9acd2cfa03eb039239a7ca258fb0d51321a"
+   ],
+   "B": [
+    200,
+    "f63b901b0b464063037036b3dc2daa104e490518014358960b57d08d9377d4f2"
+   ],
+   "C": [
+    200,
+    "b1b26dfc6a53f2cffcae0ea1573c91671b18a82c8eb0d76dbedd7164139d9972"
+   ],
+   "F": [
+    200,
+    "e34696a20f7d19a21b33785f592ab5048e673db74d41a5989b3e2ed7c0a02e78"
+   ],
+   "I": [
+    200,
+    "a0a5df4e51126b57e8ed02120f2eda8c9f3e391924f232cbbadebdab35f8a94e"
+   ],
+   "editing": "b69aefd4de0dd247319c3ae3b409efb03957abce5c0fe42c94bef92e8abbd33b",
+   "writing": "6705383ed3f8c6ec770f8d5089045071885178cd1d4645e940630f3afab9a5cd",
+   "project": "f117d724b9bc9125b63980c818d4798b8aca47af1c61e9e46e716fa1c36038ce"
+  },
+  "info": {
+   "head": "866717bdcad60462c893268910d6b363934858d4cc46ad9cfc3adcc1d2071909",
+   "sequence": 3,
+   "dirty": [
+    "F",
+    "I"
+   ],
+   "changed": [
+    "F",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 4,
+    "total": 25,
+    "reasons": {
+     "I": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+     ],
+     "F": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 5"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.9661,
+  "lookup": 0.8321,
+  "cost": 212.4293,
+  "open_ms": null
+ },
+ {
+  "step": 4,
+  "name": "edit 2",
+  "answers": {
+   "A": [
+    200,
+    "cada93344becdafe02c072749c5dd9acd2cfa03eb039239a7ca258fb0d51321a"
+   ],
+   "B": [
+    200,
+    "ae6a49b0a81aac42a8cc76d922e01e84a3cbd336b177cb88ac978ab48fdf2293"
+   ],
+   "C": [
+    200,
+    "b1b26dfc6a53f2cffcae0ea1573c91671b18a82c8eb0d76dbedd7164139d9972"
+   ],
+   "F": [
+    200,
+    "e34696a20f7d19a21b33785f592ab5048e673db74d41a5989b3e2ed7c0a02e78"
+   ],
+   "I": [
+    200,
+    "a547b9a9e25ac2c33e5ff2fc483f73dcb6b349ec124f6282e9111380ddf6e86d"
+   ],
+   "editing": "a805d9556a18a65ac3a1cc456ed90c623dfa0d88da930a3ed8aeea15ba047143",
+   "writing": "b5a510208f0c2601707f9b2128298cba146d362c9df39b494a1878b58ed25488",
+   "project": "58ba925be6d8ee977c93e20205f8c00d50b77969a85323402add1f43a6af5623"
+  },
+  "info": {
+   "head": "672e7c43cf1cdcac7bb8d84f0f560bb643abe41383444850138de674edde6e56",
+   "sequence": 4,
+   "dirty": [
+    "B",
+    "I"
+   ],
+   "changed": [
+    "B",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 4,
+    "total": 25,
+    "reasons": {
+     "I": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+     ],
+     "B": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 2"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.9022,
+  "lookup": 0.9178,
+  "cost": 194.6101,
+  "open_ms": null
+ },
+ {
+  "step": 5,
+  "name": "orphan",
+  "answers": {
+   "A": [
+    200,
+    "cada93344becdafe02c072749c5dd9acd2cfa03eb039239a7ca258fb0d51321a"
+   ],
+   "B": [
+    200,
+    "ae6a49b0a81aac42a8cc76d922e01e84a3cbd336b177cb88ac978ab48fdf2293"
+   ],
+   "C": [
+    200,
+    "b1b26dfc6a53f2cffcae0ea1573c91671b18a82c8eb0d76dbedd7164139d9972"
+   ],
+   "F": [
+    200,
+    "e34696a20f7d19a21b33785f592ab5048e673db74d41a5989b3e2ed7c0a02e78"
+   ],
+   "I": [
+    200,
+    "a547b9a9e25ac2c33e5ff2fc483f73dcb6b349ec124f6282e9111380ddf6e86d"
+   ],
+   "editing": "a805d9556a18a65ac3a1cc456ed90c623dfa0d88da930a3ed8aeea15ba047143",
+   "writing": "b5a510208f0c2601707f9b2128298cba146d362c9df39b494a1878b58ed25488",
+   "project": "58ba925be6d8ee977c93e20205f8c00d50b77969a85323402add1f43a6af5623"
+  },
+  "info": {
+   "head": "3f20fbb1a7d8efbebd9d06c593ba22f39a13623a5515d3851f6ee0a601407399",
+   "sequence": 5,
+   "dirty": [],
+   "changed": [],
+   "groups": [],
+   "screen": {
+    "keys": 4,
+    "total": 25,
+    "reasons": {}
+   },
+   "gap": false
+  },
+  "scan": 6.0442,
+  "lookup": 1.2553,
+  "cost": 9.1533,
+  "open_ms": null
+ },
+ {
+  "step": 6,
+  "name": "join",
+  "answers": {
+   "A": [
+    200,
+    "cada93344becdafe02c072749c5dd9acd2cfa03eb039239a7ca258fb0d51321a"
+   ],
+   "B": [
+    200,
+    "ae6a49b0a81aac42a8cc76d922e01e84a3cbd336b177cb88ac978ab48fdf2293"
+   ],
+   "C": [
+    200,
+    "b1b26dfc6a53f2cffcae0ea1573c91671b18a82c8eb0d76dbedd7164139d9972"
+   ],
+   "F": [
+    200,
+    "e34696a20f7d19a21b33785f592ab5048e673db74d41a5989b3e2ed7c0a02e78"
+   ],
+   "I": [
+    200,
+    "670c7ee6b2d305018317722515c75abaf49a84e4ec513c7d4a6f9cee6b65c999"
+   ],
+   "editing": "a805d9556a18a65ac3a1cc456ed90c623dfa0d88da930a3ed8aeea15ba047143",
+   "writing": "b5a510208f0c2601707f9b2128298cba146d362c9df39b494a1878b58ed25488",
+   "project": "d38c3cc71b113e6c38e18cb26aecf5bcec423e434f10d454b65902fec70bc569"
+  },
+  "info": {
+   "head": "1908e8e11694ab0b1ca287953e207dd1432f1cc0e99fcf78ea0487d72bbd47cc",
+   "sequence": 6,
+   "dirty": [
+    "I"
+   ],
+   "changed": [
+    "I",
+    "project"
+   ],
+   "groups": [
+    "project"
+   ],
+   "screen": {
+    "keys": 5,
+    "total": 25,
+    "reasons": {
+     "I": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.8649,
+  "lookup": 1.0227,
+  "cost": 104.5238,
+  "open_ms": null
+ },
+ {
+  "step": 7,
+  "name": "equivalent banner",
+  "answers": {
+   "A": [
+    200,
+    "cada93344becdafe02c072749c5dd9acd2cfa03eb039239a7ca258fb0d51321a"
+   ],
+   "B": [
+    200,
+    "ae6a49b0a81aac42a8cc76d922e01e84a3cbd336b177cb88ac978ab48fdf2293"
+   ],
+   "C": [
+    200,
+    "b1b26dfc6a53f2cffcae0ea1573c91671b18a82c8eb0d76dbedd7164139d9972"
+   ],
+   "F": [
+    200,
+    "e34696a20f7d19a21b33785f592ab5048e673db74d41a5989b3e2ed7c0a02e78"
+   ],
+   "I": [
+    200,
+    "670c7ee6b2d305018317722515c75abaf49a84e4ec513c7d4a6f9cee6b65c999"
+   ],
+   "editing": "a805d9556a18a65ac3a1cc456ed90c623dfa0d88da930a3ed8aeea15ba047143",
+   "writing": "b5a510208f0c2601707f9b2128298cba146d362c9df39b494a1878b58ed25488",
+   "project": "d38c3cc71b113e6c38e18cb26aecf5bcec423e434f10d454b65902fec70bc569"
+  },
+  "info": {
+   "head": "76a4f6593512c0aaee6a8996a1b06fc57cfa0b5e8175f2375fba8fed06376041",
+   "sequence": 7,
+   "dirty": [
+    "I"
+   ],
+   "changed": [],
+   "groups": [],
+   "screen": {
+    "keys": 2,
+    "total": 25,
+    "reasons": {
+     "I": [
+      "exists|flaskr/templates/banner.html"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.9141,
+  "lookup": 0.5535,
+  "cost": 113.4528,
+  "open_ms": null
+ },
+ {
+  "step": 8,
+  "name": "old fallback",
+  "answers": {
+   "project": "d38c3cc71b113e6c38e18cb26aecf5bcec423e434f10d454b65902fec70bc569",
+   "editing": "a805d9556a18a65ac3a1cc456ed90c623dfa0d88da930a3ed8aeea15ba047143",
+   "writing": "b5a510208f0c2601707f9b2128298cba146d362c9df39b494a1878b58ed25488",
+   "C": [
+    200,
+    "b1b26dfc6a53f2cffcae0ea1573c91671b18a82c8eb0d76dbedd7164139d9972"
+   ],
+   "F": [
+    200,
+    "e34696a20f7d19a21b33785f592ab5048e673db74d41a5989b3e2ed7c0a02e78"
+   ],
+   "B": [
+    200,
+    "ae6a49b0a81aac42a8cc76d922e01e84a3cbd336b177cb88ac978ab48fdf2293"
+   ],
+   "I": [
+    200,
+    "670c7ee6b2d305018317722515c75abaf49a84e4ec513c7d4a6f9cee6b65c999"
+   ],
+   "A": [
+    200,
+    "cada93344becdafe02c072749c5dd9acd2cfa03eb039239a7ca258fb0d51321a"
+   ]
+  },
+  "info": {
+   "head": "aef9f862f8eae3b261c57df53266ead60001de53946bd1bff82007889638173f",
+   "sequence": 8,
+   "dirty": [],
+   "changed": [],
+   "groups": [],
+   "screen": {
+    "keys": 1,
+    "total": 24,
+    "reasons": {}
+   },
+   "gap": false
+  },
+  "scan": 3.5939,
+  "lookup": 0.4141,
+  "cost": 11.1911,
+  "open_ms": 7.4153
+ },
+ {
+  "step": 9,
+  "name": "new banner",
+  "answers": {
+   "project": "3c6e51538270459b0b45c100992d244649184e0e428450af007c8db7752b94d0",
+   "editing": "a805d9556a18a65ac3a1cc456ed90c623dfa0d88da930a3ed8aeea15ba047143",
+   "writing": "b5a510208f0c2601707f9b2128298cba146d362c9df39b494a1878b58ed25488",
+   "C": [
+    200,
+    "b1b26dfc6a53f2cffcae0ea1573c91671b18a82c8eb0d76dbedd7164139d9972"
+   ],
+   "F": [
+    200,
+    "e34696a20f7d19a21b33785f592ab5048e673db74d41a5989b3e2ed7c0a02e78"
+   ],
+   "B": [
+    200,
+    "ae6a49b0a81aac42a8cc76d922e01e84a3cbd336b177cb88ac978ab48fdf2293"
+   ],
+   "I": [
+    200,
+    "3157afad1ece5203a3a9b73eb9377f300223de93b23cdc3118a1818075a95f26"
+   ],
+   "A": [
+    200,
+    "cada93344becdafe02c072749c5dd9acd2cfa03eb039239a7ca258fb0d51321a"
+   ]
+  },
+  "info": {
+   "head": "6b14ecf844436a6f21c09b89968853d32a124561b9119c9fadd4ccc25d5be9a1",
+   "sequence": 9,
+   "dirty": [
+    "I"
+   ],
+   "changed": [
+    "I",
+    "project"
+   ],
+   "groups": [
+    "project"
+   ],
+   "screen": {
+    "keys": 3,
+    "total": 24,
+    "reasons": {
+     "I": [
+      "file|flaskr/templates/banner.html"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.5511,
+  "lookup": 0.6819,
+  "cost": 152.5386,
+  "open_ms": null
+ },
+ {
+  "step": 10,
+  "name": "edit form",
+  "answers": {
+   "project": "3c6e51538270459b0b45c100992d244649184e0e428450af007c8db7752b94d0",
+   "editing": "a805d9556a18a65ac3a1cc456ed90c623dfa0d88da930a3ed8aeea15ba047143",
+   "writing": "b5a510208f0c2601707f9b2128298cba146d362c9df39b494a1878b58ed25488",
+   "C": [
+    200,
+    "b1b26dfc6a53f2cffcae0ea1573c91671b18a82c8eb0d76dbedd7164139d9972"
+   ],
+   "F": [
+    200,
+    "e34696a20f7d19a21b33785f592ab5048e673db74d41a5989b3e2ed7c0a02e78"
+   ],
+   "B": [
+    200,
+    "ae6a49b0a81aac42a8cc76d922e01e84a3cbd336b177cb88ac978ab48fdf2293"
+   ],
+   "I": [
+    200,
+    "3157afad1ece5203a3a9b73eb9377f300223de93b23cdc3118a1818075a95f26"
+   ],
+   "A": [
+    200,
+    "cada93344becdafe02c072749c5dd9acd2cfa03eb039239a7ca258fb0d51321a"
+   ]
+  },
+  "info": {
+   "head": "cb05ad7072bde4297d5695f4291bfffef402b32285ed66a5600cda91edec67aa",
+   "sequence": 10,
+   "dirty": [
+    "A",
+    "B",
+    "F"
+   ],
+   "changed": [],
+   "groups": [],
+   "screen": {
+    "keys": 3,
+    "total": 24,
+    "reasons": {
+     "F": [
+      "file|flaskr/templates/blog/update.html"
+     ],
+     "B": [
+      "file|flaskr/templates/blog/update.html"
+     ],
+     "A": [
+      "file|flaskr/templates/blog/update.html"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 4.6751,
+  "lookup": 0.9404,
+  "cost": 251.2394,
+  "open_ms": null
+ },
+ {
+  "step": 11,
+  "name": "parent",
+  "answers": {
+   "project": "68a174fce1a3113ad201b6da361318cea2a652c924692bdc555319520428dc61",
+   "editing": "d4753b3ff26be5e85c22a1c2a1d82b72312a957ce36308a5231a66b56a04f5e8",
+   "writing": "73783cfd54ed36b76c721e60aec573367d4385aad8ed2100c29654bc76f43fc2",
+   "C": [
+    200,
+    "473d74c5ba7b658b5d3ce66f4fc39c2cf73e962af0cf4037821b3a5ae12a471d"
+   ],
+   "F": [
+    200,
+    "4a0d91f6722c957b942017f46d13fa057b94006683bc50e53ce7343a8a3ff5a2"
+   ],
+   "B": [
+    200,
+    "0e48a1213cb17beb0c0450c0d8908f055f65d8dc3d237938c871565034511908"
+   ],
+   "I": [
+    200,
+    "7eea5ddd3764e3ddf9f86ed9eb83392ca878abdda92f044712f8a550e357064a"
+   ],
+   "A": [
+    200,
+    "2d846a97e3ae2189016677581c5166cdf59bb394ffa3da3479a5a7a6d0ce14c8"
+   ]
+  },
+  "info": {
+   "head": "f1916e978e63f35a24e3cad5e65d30c3b98ec8a2e94d1d6bf8087cc8a2fd1556",
+   "sequence": 11,
+   "dirty": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I"
+   ],
+   "changed": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 3,
+    "total": 24,
+    "reasons": {
+     "C": [
+      "file|flaskr/templates/base.html"
+     ],
+     "I": [
+      "file|flaskr/templates/base.html"
+     ],
+     "A": [
+      "file|flaskr/templates/base.html"
+     ],
+     "F": [
+      "file|flaskr/templates/base.html"
+     ],
+     "B": [
+      "file|flaskr/templates/base.html"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.6511,
+  "lookup": 0.635,
+  "cost": 578.9788,
+  "open_ms": null
+ },
+ {
+  "step": 12,
+  "name": "environment",
+  "answers": {
+   "project": "3ec7ab42a7b699f9e6d077e55856363a4b8a86179a2171bbc98a3ab427872dad",
+   "editing": "2ceecaf53ed9ed6258efedadc0e800d2156b522ebbd0885163f51f6b53f86ef6",
+   "writing": "46479dd74a7be2c84e254959826fdcb3a03c8ca7f895d24bdd26215b67ed5346",
+   "C": [
+    200,
+    "b4949a9fc005e46b08042c3e24fd951bb5944d342104fdc7d40971f65c7cc7ea"
+   ],
+   "F": [
+    200,
+    "c2c2e5fc4064947f3de5ea2153ef4cc53816644e68ac04c3975cb26d7cf250c3"
+   ],
+   "B": [
+    200,
+    "06b8081088df00a177419856c6635f3839293b80340dbfe4a1a00272e7905975"
+   ],
+   "I": [
+    200,
+    "6882a77f8ac40d45999018b30f1ef33a026a71fad73a2bb47a524c8223af20e8"
+   ],
+   "A": [
+    200,
+    "c6ae4cd1ccd4681abeafc1eac6a34c9e970c5ce308f00bd41089eaaa49be7e98"
+   ]
+  },
+  "info": {
+   "head": "e051981a99276e0a4c48f56029cc7e358bb64ea22b24a5a90a68f2465c5d14b4",
+   "sequence": 12,
+   "dirty": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I"
+   ],
+   "changed": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 1,
+    "total": 24,
+    "reasons": {
+     "C": [
+      "setting|@FORMA_TEST_PREFIX"
+     ],
+     "I": [
+      "setting|@FORMA_TEST_PREFIX"
+     ],
+     "A": [
+      "setting|@FORMA_TEST_PREFIX"
+     ],
+     "F": [
+      "setting|@FORMA_TEST_PREFIX"
+     ],
+     "B": [
+      "setting|@FORMA_TEST_PREFIX"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.6332,
+  "lookup": 0.3735,
+  "cost": 640.442,
+  "open_ms": null
+ },
+ {
+  "step": 13,
+  "name": "flag",
+  "answers": {
+   "project": "e8d10aa832815db103d3ae4dd30ca8af7a402777d12b52a6299589a2e2bac63d",
+   "editing": "e026895d3dd0f44fddf608370c0e9decd36814d8042400c574b8bbf6f0d0d625",
+   "writing": "aa8ac9ec24cfa9a1501ed9a1d4628deb444edb3e84ad53da565624e78d3d787b",
+   "C": [
+    200,
+    "b49967073cb710d0ec842a43bf0841539489ae008ab80cea8759416015f42eab"
+   ],
+   "F": [
+    200,
+    "29df948790b5534ff49f3b3858778161c3ad434c7873420f563e51982d611cc2"
+   ],
+   "B": [
+    200,
+    "21bd3ce5d0ba2f2061e25635316ce4e3e1b9edf25bdc94eb729982dbda848ec1"
+   ],
+   "I": [
+    200,
+    "d6d40ee6e5b04421d60f2dd8ea7014f285a6745bf91ee3d64b378b69c6ce8186"
+   ],
+   "A": [
+    200,
+    "c78c3d5929372da40dd510b75ee98bd44705cf2b32034d270780ce80d2bb92f2"
+   ]
+  },
+  "info": {
+   "head": "3ec91210a31fde44374c21b61949518ce51345eb66ed007421ba84aeda8b808c",
+   "sequence": 13,
+   "dirty": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I"
+   ],
+   "changed": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 1,
+    "total": 24,
+    "reasons": {
+     "C": [
+      "exists|instance/feature.flag"
+     ],
+     "I": [
+      "exists|instance/feature.flag"
+     ],
+     "A": [
+      "exists|instance/feature.flag"
+     ],
+     "F": [
+      "exists|instance/feature.flag"
+     ],
+     "B": [
+      "exists|instance/feature.flag"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 4.3611,
+  "lookup": 0.5029,
+  "cost": 535.9325,
+  "open_ms": null
+ },
+ {
+  "step": 14,
+  "name": "shadowed setting",
+  "answers": {
+   "project": "e8d10aa832815db103d3ae4dd30ca8af7a402777d12b52a6299589a2e2bac63d",
+   "editing": "e026895d3dd0f44fddf608370c0e9decd36814d8042400c574b8bbf6f0d0d625",
+   "writing": "aa8ac9ec24cfa9a1501ed9a1d4628deb444edb3e84ad53da565624e78d3d787b",
+   "C": [
+    200,
+    "b49967073cb710d0ec842a43bf0841539489ae008ab80cea8759416015f42eab"
+   ],
+   "F": [
+    200,
+    "29df948790b5534ff49f3b3858778161c3ad434c7873420f563e51982d611cc2"
+   ],
+   "B": [
+    200,
+    "21bd3ce5d0ba2f2061e25635316ce4e3e1b9edf25bdc94eb729982dbda848ec1"
+   ],
+   "I": [
+    200,
+    "d6d40ee6e5b04421d60f2dd8ea7014f285a6745bf91ee3d64b378b69c6ce8186"
+   ],
+   "A": [
+    200,
+    "c78c3d5929372da40dd510b75ee98bd44705cf2b32034d270780ce80d2bb92f2"
+   ]
+  },
+  "info": {
+   "head": "e063da38fe7d2a89770f837d8992fbc278f5c552ef10c6d13a16dea853c48a67",
+   "sequence": 14,
+   "dirty": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I"
+   ],
+   "changed": [],
+   "groups": [],
+   "screen": {
+    "keys": 1,
+    "total": 24,
+    "reasons": {
+     "C": [
+      "setting|@FORMA_TEST_PREFIX"
+     ],
+     "I": [
+      "setting|@FORMA_TEST_PREFIX"
+     ],
+     "A": [
+      "setting|@FORMA_TEST_PREFIX"
+     ],
+     "F": [
+      "setting|@FORMA_TEST_PREFIX"
+     ],
+     "B": [
+      "setting|@FORMA_TEST_PREFIX"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.5636,
+  "lookup": 0.3871,
+  "cost": 553.5497,
+  "open_ms": null
+ },
+ {
+  "step": 15,
+  "name": "enable plugin",
+  "answers": {
+   "project": "b0423b44b8100791dff30a80f665688e64e0ad5397c03bfef738ed6f533bb2e1",
+   "editing": "18fcde7fc69ec9354f9502a9c469f92d16414b7eefe9bb4fee3e30db037815bd",
+   "writing": "3fc84735d4433c8e0d3a7783c47f00cfa186ff3f3a64c45f23a57e22e84c3649",
+   "C": [
+    200,
+    "5ff9b1d499133e8123af88f8add4b88265619fefa923cd54d840386737c62554"
+   ],
+   "F": [
+    200,
+    "0469cf4d91e69fbc8216dde15e868389dd545893ed39174c32d5800b63275faa"
+   ],
+   "B": [
+    200,
+    "40e598930611fec42769cfed441ab76aa1eb193470dfc5d143c43bc9ed3ddb20"
+   ],
+   "I": [
+    200,
+    "f345bad82b63243f8cccbe8b1b3fb71a68a0e731e9a5e721a351eb6d0aa5cfb2"
+   ],
+   "A": [
+    200,
+    "5d897c7e96c2c6fa29fefc45a1915840576da2bc7e9b2dd429af133333761990"
+   ]
+  },
+  "info": {
+   "head": "b94a83fca936ae6a44cc3de4e92a7b481b7b39d347a813614f492c7d7ba98547",
+   "sequence": 15,
+   "dirty": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I"
+   ],
+   "changed": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 1,
+    "total": 24,
+    "reasons": {
+     "C": [
+      "listing|instance/plugins"
+     ],
+     "I": [
+      "listing|instance/plugins"
+     ],
+     "A": [
+      "listing|instance/plugins"
+     ],
+     "F": [
+      "listing|instance/plugins"
+     ],
+     "B": [
+      "listing|instance/plugins"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 4.1883,
+  "lookup": 0.5033,
+  "cost": 495.6414,
+  "open_ms": null
+ },
+ {
+  "step": 16,
+  "name": "remove plugin",
+  "answers": {
+   "project": "e8d10aa832815db103d3ae4dd30ca8af7a402777d12b52a6299589a2e2bac63d",
+   "editing": "e026895d3dd0f44fddf608370c0e9decd36814d8042400c574b8bbf6f0d0d625",
+   "writing": "aa8ac9ec24cfa9a1501ed9a1d4628deb444edb3e84ad53da565624e78d3d787b",
+   "C": [
+    200,
+    "b49967073cb710d0ec842a43bf0841539489ae008ab80cea8759416015f42eab"
+   ],
+   "F": [
+    200,
+    "29df948790b5534ff49f3b3858778161c3ad434c7873420f563e51982d611cc2"
+   ],
+   "B": [
+    200,
+    "21bd3ce5d0ba2f2061e25635316ce4e3e1b9edf25bdc94eb729982dbda848ec1"
+   ],
+   "I": [
+    200,
+    "d6d40ee6e5b04421d60f2dd8ea7014f285a6745bf91ee3d64b378b69c6ce8186"
+   ],
+   "A": [
+    200,
+    "c78c3d5929372da40dd510b75ee98bd44705cf2b32034d270780ce80d2bb92f2"
+   ]
+  },
+  "info": {
+   "head": "8708cc11e72bfebf860683dbe407e2eb2f0a8751fce795452335c466876d49f2",
+   "sequence": 16,
+   "dirty": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I"
+   ],
+   "changed": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 1,
+    "total": 24,
+    "reasons": {
+     "C": [
+      "listing|instance/plugins"
+     ],
+     "I": [
+      "listing|instance/plugins"
+     ],
+     "A": [
+      "listing|instance/plugins"
+     ],
+     "F": [
+      "listing|instance/plugins"
+     ],
+     "B": [
+      "listing|instance/plugins"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.9857,
+  "lookup": 0.4974,
+  "cost": 482.8042,
+  "open_ms": null
+ },
+ {
+  "step": 17,
+  "name": "remove flag",
+  "answers": {
+   "project": "a889d94173bfd8df52ad82eeb66833c048c3befa494abfc2204d1739278f6e52",
+   "editing": "db4680362367972426db5a5ba992a38300e1e9563feefe3d51dc3c709f762731",
+   "writing": "f8482f191a3630d650403eccbe1f5139e5d864a23740d589cb6cf0072c57f4a7",
+   "C": [
+    200,
+    "fe9bf037e39461736d77346c7abb2f41ee7f5777723aaf27e0d3eaa6de6ae2da"
+   ],
+   "F": [
+    200,
+    "e89cd25f19c4d84586c8c648c3a92222e61ba6eb780b94d2f8f557a22b10fc5d"
+   ],
+   "B": [
+    200,
+    "41846b700f429958158faf07be6645d6aea414248c00d77f34709516e1298fa1"
+   ],
+   "I": [
+    200,
+    "bd573394c6d4f6efbc819cf8d2515b8139f23c0467f2e4ffd1767c8404c9a42e"
+   ],
+   "A": [
+    200,
+    "8e196535d30165c186e483e28121d2f37176c81794a795d3f6ac119b0a74dfdb"
+   ]
+  },
+  "info": {
+   "head": "8a041edabc4442a0590c89fc660beff48ed2ac219f49de93ef3aa215c0fbfe24",
+   "sequence": 17,
+   "dirty": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I"
+   ],
+   "changed": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 1,
+    "total": 24,
+    "reasons": {
+     "C": [
+      "exists|instance/feature.flag"
+     ],
+     "I": [
+      "exists|instance/feature.flag"
+     ],
+     "A": [
+      "exists|instance/feature.flag"
+     ],
+     "F": [
+      "exists|instance/feature.flag"
+     ],
+     "B": [
+      "exists|instance/feature.flag"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.7131,
+  "lookup": 0.3647,
+  "cost": 479.3841,
+  "open_ms": null
+ },
+ {
+  "step": 18,
+  "name": "account",
+  "answers": {
+   "project": "36fbfe33152ffdd31507bb05fe8ddd38cd6eebf6e8b6598b6391456e4b15795c",
+   "editing": "04ee859ed5f125fb62a19a6e3e4aeb65bf35e638e0b0895f84d5c327a43f930c",
+   "writing": "186579481aaeb43c491ecd03c0e085cc24e1112013b43bd43efbe3c62b27808c",
+   "C": [
+    200,
+    "d8bff17c4a1f57bea36ca9b1fa50bd05ad7dd88444cf57a4a03af209059fde10"
+   ],
+   "F": [
+    200,
+    "36d84d035906b0031d908229ae91edb03750a0350e5c0b5e84c6b32d21264ade"
+   ],
+   "B": [
+    200,
+    "13c3136854dc664d9dc8d02920577446de88df8fd7b10bcc95c73e37f5fed39b"
+   ],
+   "I": [
+    200,
+    "b195e8d8a72d0295746edec49cecd419795a06a4d31e4458057860d011e444bd"
+   ],
+   "A": [
+    200,
+    "05cb642a5e9c9bfb989b5ecc74dcecad1d86507d91fe680adbe0e1f55e02a0bd"
+   ]
+  },
+  "info": {
+   "head": "b189dd2fdb94569e97ef096db7f6676885172f0c17ee1eced8d41043c06ddf2b",
+   "sequence": 18,
+   "dirty": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I"
+   ],
+   "changed": [
+    "A",
+    "B",
+    "C",
+    "F",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 5,
+    "total": 24,
+    "reasons": {
+     "C": [
+      "query|SELECT * FROM user WHERE id = 1"
+     ],
+     "F": [
+      "query|SELECT * FROM user WHERE id = 1",
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 5"
+     ],
+     "B": [
+      "query|SELECT * FROM user WHERE id = 1",
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 2"
+     ],
+     "A": [
+      "query|SELECT * FROM user WHERE id = 1",
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+     ],
+     "I": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.9087,
+  "lookup": 1.0485,
+  "cost": 535.1962,
+  "open_ms": null
+ },
+ {
+  "step": 19,
+  "name": "delete 5",
+  "answers": {
+   "project": "b52152d88e458d5baabe804d6a1a2802f85598a510bf40e4f66389163aa8e54d",
+   "editing": "51a97d9b89e975905c1b6c2e315db94864c2c739a78d24a3a1c9df8156efaa80",
+   "writing": "a10a855a4272fd4e5e506712c4a0b177897c89b51d343d9b91069f1ef86e289e",
+   "C": [
+    200,
+    "d8bff17c4a1f57bea36ca9b1fa50bd05ad7dd88444cf57a4a03af209059fde10"
+   ],
+   "F": [
+    404,
+    "257d3bf6af9271eee407fd88685bdc6c3cf79bc1df513adb6b4f38dbbf65c4b7"
+   ],
+   "B": [
+    200,
+    "13c3136854dc664d9dc8d02920577446de88df8fd7b10bcc95c73e37f5fed39b"
+   ],
+   "I": [
+    200,
+    "12931138a8ebffd868e0e9ea1134876f805c632c5672ffccf27c1609b4646ff8"
+   ],
+   "A": [
+    200,
+    "05cb642a5e9c9bfb989b5ecc74dcecad1d86507d91fe680adbe0e1f55e02a0bd"
+   ]
+  },
+  "info": {
+   "head": "c8426c9b13aa30d5336ec6237ed3e661d02361c5399b5648f0a7da3f1b53966b",
+   "sequence": 19,
+   "dirty": [
+    "F",
+    "I"
+   ],
+   "changed": [
+    "F",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 4,
+    "total": 24,
+    "reasons": {
+     "I": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+     ],
+     "F": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 5"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 5.7213,
+  "lookup": 1.2305,
+  "cost": 207.7565,
+  "open_ms": null
+ },
+ {
+  "step": 20,
+  "name": "edit form again",
+  "answers": {
+   "project": "b52152d88e458d5baabe804d6a1a2802f85598a510bf40e4f66389163aa8e54d",
+   "editing": "51a97d9b89e975905c1b6c2e315db94864c2c739a78d24a3a1c9df8156efaa80",
+   "writing": "a10a855a4272fd4e5e506712c4a0b177897c89b51d343d9b91069f1ef86e289e",
+   "C": [
+    200,
+    "d8bff17c4a1f57bea36ca9b1fa50bd05ad7dd88444cf57a4a03af209059fde10"
+   ],
+   "F": [
+    404,
+    "257d3bf6af9271eee407fd88685bdc6c3cf79bc1df513adb6b4f38dbbf65c4b7"
+   ],
+   "B": [
+    200,
+    "13c3136854dc664d9dc8d02920577446de88df8fd7b10bcc95c73e37f5fed39b"
+   ],
+   "I": [
+    200,
+    "12931138a8ebffd868e0e9ea1134876f805c632c5672ffccf27c1609b4646ff8"
+   ],
+   "A": [
+    200,
+    "05cb642a5e9c9bfb989b5ecc74dcecad1d86507d91fe680adbe0e1f55e02a0bd"
+   ]
+  },
+  "info": {
+   "head": "c91185b319513275d6c34cf49e1b0ff9dff68cdfd338b19435a61142a8be1965",
+   "sequence": 20,
+   "dirty": [
+    "A",
+    "B"
+   ],
+   "changed": [],
+   "groups": [],
+   "screen": {
+    "keys": 3,
+    "total": 24,
+    "reasons": {
+     "B": [
+      "file|flaskr/templates/blog/update.html"
+     ],
+     "A": [
+      "file|flaskr/templates/blog/update.html"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.7229,
+  "lookup": 1.0016,
+  "cost": 233.0343,
+  "open_ms": null
+ },
+ {
+  "step": 21,
+  "name": "unrelated user",
+  "answers": {
+   "project": "b52152d88e458d5baabe804d6a1a2802f85598a510bf40e4f66389163aa8e54d",
+   "editing": "51a97d9b89e975905c1b6c2e315db94864c2c739a78d24a3a1c9df8156efaa80",
+   "writing": "a10a855a4272fd4e5e506712c4a0b177897c89b51d343d9b91069f1ef86e289e",
+   "C": [
+    200,
+    "d8bff17c4a1f57bea36ca9b1fa50bd05ad7dd88444cf57a4a03af209059fde10"
+   ],
+   "F": [
+    404,
+    "257d3bf6af9271eee407fd88685bdc6c3cf79bc1df513adb6b4f38dbbf65c4b7"
+   ],
+   "B": [
+    200,
+    "13c3136854dc664d9dc8d02920577446de88df8fd7b10bcc95c73e37f5fed39b"
+   ],
+   "I": [
+    200,
+    "12931138a8ebffd868e0e9ea1134876f805c632c5672ffccf27c1609b4646ff8"
+   ],
+   "A": [
+    200,
+    "05cb642a5e9c9bfb989b5ecc74dcecad1d86507d91fe680adbe0e1f55e02a0bd"
+   ]
+  },
+  "info": {
+   "head": "f54ee6d6454ba8b3bd159c8539e15d40ca4f05aa725bb1c68fe114608cf7e66d",
+   "sequence": 21,
+   "dirty": [],
+   "changed": [],
+   "groups": [],
+   "screen": {
+    "keys": 5,
+    "total": 24,
+    "reasons": {}
+   },
+   "gap": false
+  },
+  "scan": 4.0029,
+  "lookup": 1.0413,
+  "cost": 8.0934,
+  "open_ms": null
+ },
+ {
+  "step": 22,
+  "name": "empty",
+  "answers": {
+   "project": "4b1b862e506eded63e87ea7411090a7f5159b5669667595406b82ba514cfa8a5",
+   "editing": "80b1ddaf71f00de7412b29ff23a20a9e0ebe3891dc59d37b7e05e0eb0f19fd09",
+   "writing": "a97c0af97daf87f00b7e3a13081674e4e23d46df63074fb2c473bab9b3905228",
+   "C": [
+    200,
+    "d8bff17c4a1f57bea36ca9b1fa50bd05ad7dd88444cf57a4a03af209059fde10"
+   ],
+   "F": [
+    404,
+    "257d3bf6af9271eee407fd88685bdc6c3cf79bc1df513adb6b4f38dbbf65c4b7"
+   ],
+   "B": [
+    404,
+    "a9c1124ab2cefc026480ca9de29e31e1203e15cea2f1da29079fca9e4ffee56a"
+   ],
+   "I": [
+    200,
+    "90f769bbfd30aa41b7767419980268426677d5e94527bd26688f8afba09073fd"
+   ],
+   "A": [
+    404,
+    "787ed3bf9ef8dcdad65fe5d7b034fca87b965c8680062016503b2daeaa827520"
+   ]
+  },
+  "info": {
+   "head": "d85cd63e01760c0c6f2fe9cf91da817d0f326a63e37943afad72405b8af9cebf",
+   "sequence": 24,
+   "dirty": [
+    "A",
+    "B",
+    "I"
+   ],
+   "changed": [
+    "A",
+    "B",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 4,
+    "total": 24,
+    "reasons": {
+     "I": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+     ],
+     "A": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+     ],
+     "B": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 2"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 5.4136,
+  "lookup": 1.1781,
+  "cost": 306.1682,
+  "open_ms": null
+ },
+ {
+  "step": 23,
+  "name": "first row",
+  "answers": {
+   "project": "b30e067a2e1535ecbb1b49159a9fda0cb3a1f478a1c7820a86e7ac214aa9e48b",
+   "editing": "46a059cd0f3fcc1ff26e234a7a58a01c85626940dad07123760e834e9418a6b2",
+   "writing": "34ed6a4483557401c7e0f76ff615e2c21c1a569c2c6abce223a73ef375b5d58b",
+   "C": [
+    200,
+    "d8bff17c4a1f57bea36ca9b1fa50bd05ad7dd88444cf57a4a03af209059fde10"
+   ],
+   "F": [
+    404,
+    "257d3bf6af9271eee407fd88685bdc6c3cf79bc1df513adb6b4f38dbbf65c4b7"
+   ],
+   "B": [
+    404,
+    "a9c1124ab2cefc026480ca9de29e31e1203e15cea2f1da29079fca9e4ffee56a"
+   ],
+   "I": [
+    200,
+    "2645e09295597cefe8d2b070789809039d1269ce24503836e7e5e19b78d48435"
+   ],
+   "A": [
+    200,
+    "23c38667747debc91082b1c16e89bc2932d7e352d79105d10b0ce5265186e722"
+   ]
+  },
+  "info": {
+   "head": "4d13e2b7b2b4797d8d4807191e738c295439ff0e986cb9d2e4b811c08cc62eee",
+   "sequence": 25,
+   "dirty": [
+    "A",
+    "I"
+   ],
+   "changed": [
+    "A",
+    "I",
+    "editing",
+    "project",
+    "writing"
+   ],
+   "groups": [
+    "editing",
+    "project",
+    "writing"
+   ],
+   "screen": {
+    "keys": 4,
+    "total": 22,
+    "reasons": {
+     "I": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+     ],
+     "A": [
+      "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 3.6305,
+  "lookup": 0.9045,
+  "cost": 243.8682,
+  "open_ms": null
+ },
+ {
+  "step": 24,
+  "name": "create template",
+  "answers": {
+   "project": "b30e067a2e1535ecbb1b49159a9fda0cb3a1f478a1c7820a86e7ac214aa9e48b",
+   "editing": "46a059cd0f3fcc1ff26e234a7a58a01c85626940dad07123760e834e9418a6b2",
+   "writing": "34ed6a4483557401c7e0f76ff615e2c21c1a569c2c6abce223a73ef375b5d58b",
+   "C": [
+    200,
+    "d8bff17c4a1f57bea36ca9b1fa50bd05ad7dd88444cf57a4a03af209059fde10"
+   ],
+   "F": [
+    404,
+    "257d3bf6af9271eee407fd88685bdc6c3cf79bc1df513adb6b4f38dbbf65c4b7"
+   ],
+   "B": [
+    404,
+    "a9c1124ab2cefc026480ca9de29e31e1203e15cea2f1da29079fca9e4ffee56a"
+   ],
+   "I": [
+    200,
+    "2645e09295597cefe8d2b070789809039d1269ce24503836e7e5e19b78d48435"
+   ],
+   "A": [
+    200,
+    "23c38667747debc91082b1c16e89bc2932d7e352d79105d10b0ce5265186e722"
+   ]
+  },
+  "info": {
+   "head": "b92876b987b62ae6c6ac1bd57f2139d1558c936884640134b48359d5cbaf0386",
+   "sequence": 26,
+   "dirty": [
+    "C"
+   ],
+   "changed": [],
+   "groups": [],
+   "screen": {
+    "keys": 3,
+    "total": 24,
+    "reasons": {
+     "C": [
+      "file|flaskr/templates/blog/create.html"
+     ]
+    }
+   },
+   "gap": false
+  },
+  "scan": 4.4915,
+  "lookup": 1.0433,
+  "cost": 112.4699,
+  "open_ms": null
+ }
+]

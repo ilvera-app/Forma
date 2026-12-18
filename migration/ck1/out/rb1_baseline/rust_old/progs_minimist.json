@@ -1,0 +1,56 @@
+{
+ "progs": [
+  {
+   "name": "isConstructorOrProto",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "str"
+    ],
+    [
+     "p1",
+     "str"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "not",
+    [
+     "and",
+     [
+      "not",
+      [
+       "eq",
+       [
+        "var",
+        "p1"
+       ],
+       [
+        "lit",
+        "__proto__"
+       ]
+      ]
+     ],
+     [
+      "not",
+      [
+       "eq",
+       [
+        "var",
+        "p1"
+       ],
+       [
+        "lit",
+        "constructor"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "id": "mg1/minimist/index.js::isConstructorOrProto|f0@0",
+   "how": "dnf",
+   "lib": "minimist"
+  }
+ ]
+}

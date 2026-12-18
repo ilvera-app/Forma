@@ -1,0 +1,8 @@
+z3 5.4.1
+bigfixed Counter({'proved': 57, 'refuted': 28}) both sampled perfect 32 both proved 20 any proved 37
+bigblind Counter({'proved': 39, 'refuted': 23}) both sampled perfect 22 both proved 14 any proved 25
+guided Counter({'proved': 83, 'refuted': 26}) both sampled perfect 34 both proved 23 any proved 60
+fuse Counter({'proved': 92, 'refuted': 28}) both sampled perfect 35 both proved 24 any proved 68
+proved examples [(67, ['Or', ['Gt', 'v0', 1], ['Lt', 'v1', 0]], '!((!(x1<0) AND x0<2))'), (1287, ['Or', ['GtE', 'v0', 0], ['Gt', 'v1', 0]], '!((x0<0 AND x1<1))'), (2504, ['Or', ['Gt', 'v0', 1], ['Gt', 'v1', 0]], '!((x1<1 AND x0<2))')]
+refutations [(2953, ['And', 'v0', ['Or', ['Not', 'v1'], ['Gt', 'v1', 'v0']]], '(x0<x1 AND !(x0=0))', [1, 0]), (4427, ['And', ['LtE', 'v0', 25], ['Not', 'v1']], 'x1=0', [26, 0]), (4764, ['Or', ['And', ['GtE', 'v0', 3], 'v1'], ['And', ['Eq', 'v0', 2], ['Not', 'v1']]], '(!(x0<2) AND !(x0=2))', [3, 0])]
+chain_replay Counter({'proved': 84, 'refuted': 26}) both sampled perfect 34 both proved 23 any proved 61

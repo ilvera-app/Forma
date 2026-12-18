@@ -1,0 +1,5 @@
+# Follow-up after the 121-function assessment
+
+Try carrying partial computations through failures, including when there was no complete answer. Use typed effects to fit exact scalar relations, accepting only programs matching every observation. No new primitive or topic route. Compare the same enhanced algorithm with and without history. Both have 4,000 proposals per round and the same frozen shared predictor. Charge historical probes and full hypotheses within that cap. Report any overhead beyond proposal counts. Separately label the reanalysis of exposed tasks.
+
+Reserve the previously excluded one-public-observation functions in the same archive. Same filtering and guest procedure. To bound time, use the first 128 eligible reference jobs in digest order. First known example plus new calls to reach 2, 4 and 8 observations, all remaining calls unseen and at least 16 generated cases available before partitioning. No new source or benchmark-specific handlers. Score abstentions, wrong proposals and every method on the same calls. Extend only if workload fits in the original deadline.

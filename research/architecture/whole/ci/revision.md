@@ -1,0 +1,9 @@
+# Correct environment shift before spending the held-out projects
+
+[Initial development study](dev.json) · [Unchanged primary measures](protocol.md)
+
+The five-seed shared estimator reached 0.876 on the normalized first-failure measure on four development projects. Lexical context reached 0.875. On the second task, the network reached 0.581 while file count reached 0.727. On one project the model assigned a mean failure probability below 1% at a recorded 25%. A status-only neural control produced spurious differences on 3% of the informative comparisons in one project. Its inputs were equal and floating point evaluation in different batches can break those ties. The simple rate control tied every such pair as required. There is no release claim from these runs.
+
+Test an explicit factorization before unblinding. Use a project-local empirical rate for the moving baseline, then estimate how observation of a changed path shifts odds at the same baseline exposure. Aggregate rarity and participant matching before fitting a short residual. Keep the intercept anchored in measured history. Fit the correction on training jobs with nested samples across five independent seeds. Remove the action relation, remove the project-local offset, train on shuffled outcomes and compare both the earlier controls and a separate specialist on each decision. Estimate transfer under exposure matching with the size-only control reported separately. Use the same change-conditioned probabilities untouched for both decisions. Training on the inverse task is reserved for its direct specialist. Test numerical invariance of equal inputs. Preserve unknown support and avoid a mandatory learned component unless both original goals hold.
+
+The estimator cannot infer a regime change that is invisible at its evidence cutoff. An experiment with short gaps on the same records may diagnose this problem separately but cannot replace the original gate.

@@ -1,0 +1,40 @@
+0||The shift before mine was supposed to benchmark Sable.
+0|0speed|The shift before mine was supposed to benchmark Sable. Now it's your turn to do it.
+1||If we ever decide to modify Kite we'll need another review.
+1|1edit|We've decided. Please modify Kite.
+0||Last Monday I asked Jo to test Sable.
+0|0test|Last Monday I asked Jo to test Sable. Would you test it as well?
+1||Kite already has a backup. I'm telling you for context.
+1|1backup|Kite already has a backup. Make another one before lunch.
+0||The handover document lists a restart of Sable at midnight.
+0|0restart|Schedule aside, restart Sable right away.
+1||When I joined, the team used to compile Kite by hand.
+1|1build|Can you compile Kite by hand for me?
+1||Printing Kite was my job this afternoon.
+1|1print|Printing Kite is your job this afternoon.
+0||The discussion was about the design of Sable.
+0|0design|I'd like your opinion about the design of Sable.
+0||QA found that Sable and Kite both passed.
+0|0test 1test|Could you verify that Sable and Kite both pass?
+1||The old requirement was to translate Kite into Italian.
+1|1translate|Translate Kite into Italian, if you would.
+0|0!edit 1edit|Keep Sable intact while you update Kite.
+1|0edit 1!edit|Keep Kite intact while you update Sable.
+0|0test 1!test|Test Sable. Under no circumstances test Kite.
+1|1test 0!test|Test Kite. Under no circumstances test Sable.
+0|0speed 1design|Time Sable, then evaluate the layout of Kite.
+0|1speed 0design|Time Kite, then evaluate the layout of Sable.
+1|0backup 1!backup|I want a snapshot of Sable but no backup of Kite.
+0|1backup 0!backup|I want a snapshot of Kite but no backup of Sable.
+0|0test 1test 2test|Run regression tests across Sable, Kite and Amber.
+0|0!edit 1!edit 2!edit|Please leave Sable, Kite and Amber untouched.
+0|0speed 0!edit|How long does this take? Don't change a thing.
+1|1speed 1!edit|How long does this take? Don't change a thing.
+0|0design 0test|Assess the typography and check that the tests pass.
+1|1design 1test|Assess the typography and check that the tests pass.
+0|0!restart 1install|Install Kite without restarting Sable.
+0|1!restart 0install|Install Sable without restarting Kite.
+0|0print 1summarize|A printout of Sable and a summary of Kite, please.
+0|1print 0summarize|A printout of Kite and a summary of Sable, please.
+1|2test 1design 0!edit|Check Amber for defects, review Kite's visuals and avoid editing Sable.
+1|0test 1design 2!edit|Check Sable for defects, review Kite's visuals and avoid editing Amber.

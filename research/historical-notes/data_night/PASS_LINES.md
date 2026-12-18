@@ -1,0 +1,14 @@
+# PASS LINES for data_night (D1: the night data set), written BEFORE the final build (2026-11-25). Never changed.
+Item = one training row (JSON line). Concept = one real function / class / method read as a black box (kept = has a table and at least one statement, or is a class/method concept like real4). Blur level of a concept: 0 exact, 1 medium, 2 fuzzy (3 items per concept, same group id).
+D1  REPOS: at least 40 NEW public repos (not in tsmeasure/repos) cloned shallow, hash in data_night/VERSIONS.txt, never installed, AND at least 40 of them give >= 1 kept concept (are "read").
+D2  CONCEPTS: distinct real concepts (new repos + the 73 old repos of real4, deduped) >= 1.5 x 4,818 = 7,227 (real4 had 4,818 kept).
+D3  REAL ITEMS: items made from real concepts (all blur levels, train + held-out) >= 3 x 4,818 = 14,454 (the owner's "3x real4"). D2 and D3 are two separate lines; a pass on D3 does not rescue D2.
+D4  LAYERS: at least 99% of kept concepts have all 3 blur items. Level 1 and 2 are made ONLY by dropping rows / statements / detail of level 0 (no new claim), so a true level 0 gives true levels 1 and 2.
+D5  FACT SOURCES present as items, each with its own count: r9 class steps, kept L1 rules (E108 top 10%), Mathlib proven laws, K2 proven facts, rescue pairs (train projects only), runtime primitives. A source that cannot be built is reported as FAIL with the reason, not dropped silently.
+D6  HOLD-OUT: whole repos held out: the 10 repos held out in real4 stay held out, new repos are held out by a fixed hash (fnv("dn|"+repo) mod 100 < 15) chosen before the reading ran; held-out share of all repos is 12-18%. No repo in both files. Rescue pairs: train projects only. No item of the train file has the same exact behaviour key (scope + out + table rows) as a held-out item.
+D7  DEDUPE: 0 exact duplicates inside the train file (key = src, blur, scope, out, table/statement text).
+D8  SIZE MIX: real-concept items are >= 50% of the train items; no other single source is > 25% of the train items; row-count histogram per source is reported next to the real one.
+D9  SPOT CHECK: 2,000 items sampled (seeded, stratified by source) and their labels RE-EVALUATED by running (real concepts: fresh node process re-loads the function from source, replays every table row of the item, re-checks every statement of the item on a fresh seed; other sources: their own checker). 0 wrong. Sources with no re-run checker are listed by name and do NOT count toward the 2,000. At least 1,500 of the 2,000 are real-concept items.
+D10 FORMAT: README.md with the format and the counts; every train/held-out file validates (field names, 3 blur levels per group, scope/out/rows in the factory item format of gpu/lib/prep_fact.py).
+D11 DISK/SAFETY: C: free > 100 GB at the end, data_night < 100 GB, nothing outside data_night changed, no Ilvera OS, at most 2 busy processes, Idle priority.
+A line is PASS only if met exactly. A miss is written FAIL in the report.

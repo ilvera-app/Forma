@@ -1,0 +1,11 @@
+# Which question can the evidence answer?
+
+[Original contract](../contract.md) · [Frozen transfer failures](../linked/README.md)
+
+Keep the three locked transfer decisions unchanged. This is a new development experiment on the existing archive. Create no additional authored receipt test and use no test sentence, label, predicted answer, grade or cohort identity in fitting. Any performance on the 720 exposed questions is regression evidence. A genuine transfer claim needs new, independently authored requests.
+
+**Hypothesis.** Treating an unsettled criterion as another pattern of rejected rows teaches an incorrect relationship between refusing to decide and observing that nothing matches. Split the prediction into whether a criterion is stated, whether actor identity is binding conditional on that criterion and whether time matters conditional on personal identity. Materialize a record hypothesis only after estimating those conditional probabilities. These conditional relationships are a restricted model of the benchmark. Arbitrary goals and a time-only criterion require a larger graph.
+
+Run a matched flat versus conditional comparison on the same small language backbone. Retain the previous local encoder. Change the learned attention computation so that the evidence for one decision can be interpreted in the context of other words. Use the same development training split from earlier runs with an additional source of crossed training examples. Control for new data with a conditional reader on the original 5,053 examples. Report all candidates, including failed ones. The full conditional reader is the primary one. Use the same 0.80 choice rule as the earlier work, without sweeping it on the archive. Rule out any supported dissent on a proposed record by keeping old suggestions as explicitly separate alternatives for review. Score the primary before review and include the result without a threshold as a diagnostic only.
+
+Use all nine groups with the same requirement of 54/60 clear, 20/20 withheld unclear, 108/120 valid, zero false. Report 162/180 extra valid links and zero false as the stress requirement. Also measure held-out accuracy on the existing paired status-versus-rule wording. Do not select a release by aggregate accuracy or write any external state.

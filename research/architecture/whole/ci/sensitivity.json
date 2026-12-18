@@ -1,0 +1,366 @@
+{
+  "fixed": {
+    "attention": 0.8319888656215417,
+    "brier": 0.011394057603529122,
+    "five": 0.6397187540371406,
+    "hit": 0.4501546048283167,
+    "investigate": 0.6117513832624053,
+    "logloss": 0.08044160051858512,
+    "mean_p": 0.0006871926770267193,
+    "pair_ties": 0.022167448060305205,
+    "reads": 14.124370509843123
+  },
+  "recorded": {
+    "attention": 0.8282272053565758,
+    "brier": 0.011448464438503003,
+    "five": 0.6287961980967801,
+    "hit": 0.4312498722743071,
+    "investigate": 0.6611576876278218,
+    "logloss": 0.059840794424007984,
+    "mean_p": 0.009995770182575348,
+    "pair_ties": 0.01735830217973075,
+    "reads": 13.863042088716398
+  },
+  "original_against_simple": {
+    "n": 8,
+    "projects": [
+      "adamfisk@LittleProxy",
+      "eclipse@jetty.project",
+      "DSpace@DSpace",
+      "apache@sling",
+      "brettwooldridge@HikariCP",
+      "dynjs@dynjs",
+      "CloudifySource@cloudify",
+      "facebook@buck"
+    ],
+    "comparator": "spelling",
+    "value": 0.6611576876278218,
+    "difference": 0.11219068185144282,
+    "ci": [
+      -0.04958608224985439,
+      0.25767111409443355
+    ],
+    "wins": 6,
+    "worst": "facebook@buck",
+    "worst_difference": -0.30208333333333337
+  },
+  "original_against_fixed": {
+    "n": 8,
+    "projects": [
+      "adamfisk@LittleProxy",
+      "eclipse@jetty.project",
+      "DSpace@DSpace",
+      "apache@sling",
+      "brettwooldridge@HikariCP",
+      "dynjs@dynjs",
+      "CloudifySource@cloudify",
+      "facebook@buck"
+    ],
+    "comparator": "fixed_roster",
+    "value": 0.6611576876278218,
+    "difference": 0.04940630436541653,
+    "ci": [
+      -0.02086940836940832,
+      0.11169380161202591
+    ],
+    "wins": 5,
+    "worst": "adamfisk@LittleProxy",
+    "worst_difference": -0.15353535353535358
+  },
+  "identical_rosters": {
+    "two": 0.4800866693506493,
+    "drop_job": 0.47798582887445884,
+    "drop_history": 0.4800866693506493,
+    "smoothed": 0.5,
+    "equal_mix": 0.38798648253246754,
+    "original_tree": 0.5041466622077923,
+    "original_inverse": 0.5478676526406926,
+    "original_shuffled": 0.5312539914935065,
+    "original_time_tree": 0.5,
+    "spelling": 0.4666888643506493,
+    "size": 0.5106782083766234,
+    "random": 0.5,
+    "fixed_roster": 0.5049583503463203
+  },
+  "equal_pair_count": 100,
+  "projects": 7,
+  "details": {
+    "adamfisk@LittleProxy": {
+      "visibility": {
+        "without_future": 0.0,
+        "reversed": 0.0,
+        "blocked": true
+      },
+      "fixed_roster": {
+        "attention": 0.6985229104871962,
+        "hit": 0.21619047619047613,
+        "five": 0.6274011702583131,
+        "reads": 5.531150278293135,
+        "investigate": 0.5616161616161617,
+        "pair_ties": 0.08108108108108109,
+        "brier": 0.03894170833721873,
+        "mean_p": 0.0008530993477982253,
+        "logloss": 0.27408536453613797
+      },
+      "same": 11,
+      "same_arms": {
+        "two": 0.5363636363636364,
+        "drop_job": 0.5363636363636364,
+        "drop_history": 0.5363636363636364,
+        "smoothed": 0.5,
+        "equal_mix": 0.4636363636363636,
+        "original_tree": 0.4080808090909091,
+        "original_inverse": 0.4818181818181818,
+        "original_shuffled": 0.4454545454545455,
+        "original_time_tree": 0.5,
+        "spelling": 0.5363636363636364,
+        "size": 0.4818181818181818,
+        "random": 0.5,
+        "fixed_roster": 0.5616161636363637
+      },
+      "job_invariant": 0.0,
+      "history_invariant": 0.0
+    },
+    "eclipse@jetty.project": {
+      "visibility": {
+        "without_future": 0.0,
+        "reversed": 0.0,
+        "blocked": true
+      },
+      "fixed_roster": {
+        "attention": 1.0,
+        "hit": 1.0,
+        "five": 1.0,
+        "reads": 1.0,
+        "investigate": 1.0,
+        "pair_ties": 0.0,
+        "brier": 0.010256139169304311,
+        "mean_p": 0.0006990155084099263,
+        "logloss": 0.062455525759276855
+      },
+      "same": 0,
+      "same_arms": {},
+      "job_invariant": 0.0,
+      "history_invariant": 0.0
+    },
+    "DSpace@DSpace": {
+      "visibility": {
+        "without_future": 0.0,
+        "reversed": 0.0,
+        "blocked": true
+      },
+      "fixed_roster": {
+        "attention": 0.8798721883128456,
+        "hit": 0.48026315789473684,
+        "five": 0.7639318885448917,
+        "reads": 7.371052631578948,
+        "investigate": 0.49206971677559913,
+        "pair_ties": 0.0,
+        "brier": 0.015410834149401632,
+        "mean_p": 0.0006844428923068418,
+        "logloss": 0.11722134493906973
+      },
+      "same": 4,
+      "same_arms": {
+        "two": 0.5,
+        "drop_job": 0.5,
+        "drop_history": 0.5,
+        "smoothed": 0.5,
+        "equal_mix": 0.25,
+        "original_tree": 0.25,
+        "original_inverse": 0.5,
+        "original_shuffled": 0.75,
+        "original_time_tree": 0.5,
+        "spelling": 0.5,
+        "size": 0.625,
+        "random": 0.5,
+        "fixed_roster": 0.25
+      },
+      "job_invariant": 0.0,
+      "history_invariant": 0.0
+    },
+    "apache@sling": {
+      "visibility": {
+        "without_future": 0.0,
+        "reversed": 0.0,
+        "blocked": true
+      },
+      "fixed_roster": {
+        "attention": 0.9306201434678925,
+        "hit": 0.5723793677204659,
+        "five": 0.7339676858312343,
+        "reads": 10.857459789240156,
+        "investigate": 0.5373831775700935,
+        "pair_ties": 0.036734693877551024,
+        "brier": 0.003471210919192305,
+        "mean_p": 0.0005830816191030936,
+        "logloss": 0.02251963643305514
+      },
+      "same": 2,
+      "same_arms": {
+        "two": 0.16666665,
+        "drop_job": 0.16666665,
+        "drop_history": 0.16666665,
+        "smoothed": 0.5,
+        "equal_mix": 0.0,
+        "original_tree": 0.33333335,
+        "original_inverse": 0.66666665,
+        "original_shuffled": 0.33333335,
+        "original_time_tree": 0.5,
+        "spelling": 0.16666665,
+        "size": 0.16666665,
+        "random": 0.5,
+        "fixed_roster": 0.33333335
+      },
+      "job_invariant": 0.0,
+      "history_invariant": 0.0
+    },
+    "brettwooldridge@HikariCP": {
+      "visibility": {
+        "without_future": 0.0,
+        "reversed": 0.0,
+        "blocked": true
+      },
+      "fixed_roster": {
+        "attention": 0.7862518963547699,
+        "hit": 0.4368932038834951,
+        "five": 0.7167128987517337,
+        "reads": 4.567961165048544,
+        "investigate": 0.563358676804055,
+        "pair_ties": 0.031746031746031744,
+        "brier": 0.013695591724960397,
+        "mean_p": 0.0007312640754667766,
+        "logloss": 0.09865188168281884
+      },
+      "same": 60,
+      "same_arms": {
+        "two": 0.61105859,
+        "drop_job": 0.5963527066666666,
+        "drop_history": 0.61105859,
+        "smoothed": 0.5,
+        "equal_mix": 0.593178105,
+        "original_tree": 0.6234710566666667,
+        "original_inverse": 0.5498366033333333,
+        "original_shuffled": 0.5831524283333334,
+        "original_time_tree": 0.5,
+        "spelling": 0.5222222216666667,
+        "size": 0.5361111116666667,
+        "random": 0.5,
+        "fixed_roster": 0.56652661
+      },
+      "job_invariant": 0.0,
+      "history_invariant": 0.0
+    },
+    "dynjs@dynjs": {
+      "visibility": {
+        "without_future": 1.9073486328125e-06,
+        "reversed": 1.9073486328125e-06,
+        "blocked": true
+      },
+      "fixed_roster": {
+        "attention": 0.7892640292875035,
+        "hit": 0.4478114478114478,
+        "five": 0.5388808722142056,
+        "reads": 16.27777777777778,
+        "investigate": 0.625,
+        "pair_ties": 0.0,
+        "brier": 0.006324068611470282,
+        "mean_p": 0.0008105490665806132,
+        "logloss": 0.04578779460325635
+      },
+      "same": 6,
+      "same_arms": {
+        "two": 0.6374269,
+        "drop_job": 0.6374269,
+        "drop_history": 0.6374269,
+        "smoothed": 0.5,
+        "equal_mix": 0.55555555,
+        "original_tree": 0.6666666666666666,
+        "original_inverse": 0.8034187999999999,
+        "original_shuffled": 0.44017095,
+        "original_time_tree": 0.5,
+        "spelling": 0.6324786333333333,
+        "size": 0.5833333333333334,
+        "random": 0.5,
+        "fixed_roster": 0.6666666666666666
+      },
+      "job_invariant": 0.0,
+      "history_invariant": 0.0
+    },
+    "CloudifySource@cloudify": {
+      "visibility": {
+        "without_future": 0.0,
+        "reversed": 0.0,
+        "blocked": true
+      },
+      "fixed_roster": {
+        "attention": 0.6549428277548099,
+        "hit": 0.24586432274059047,
+        "five": 0.45039031286495795,
+        "reads": 11.584516565246789,
+        "investigate": 0.6666666666666666,
+        "pair_ties": 0.027777777777777776,
+        "brier": 0.0023921594977876917,
+        "mean_p": 0.0004416663617687904,
+        "logloss": 0.017686915223877154
+      },
+      "same": 11,
+      "same_arms": {
+        "two": 0.4090909090909091,
+        "drop_job": 0.4090909090909091,
+        "drop_history": 0.4090909090909091,
+        "smoothed": 0.5,
+        "equal_mix": 0.4090909090909091,
+        "original_tree": 0.6363636363636364,
+        "original_inverse": 0.5,
+        "original_shuffled": 0.5,
+        "original_time_tree": 0.5,
+        "spelling": 0.4090909090909091,
+        "size": 0.6818181818181818,
+        "random": 0.5,
+        "fixed_roster": 0.5454545454545454
+      },
+      "job_invariant": 0.0,
+      "history_invariant": 0.0
+    },
+    "facebook@buck": {
+      "visibility": {
+        "without_future": 9.5367431640625e-07,
+        "reversed": 9.5367431640625e-07,
+        "blocked": true
+      },
+      "fixed_roster": {
+        "attention": 0.9164369293073159,
+        "hit": 0.2018348623853211,
+        "five": 0.28646520383178864,
+        "reads": 55.805045871559635,
+        "investigate": 0.44791666666666663,
+        "pair_ties": 0.0,
+        "brier": 0.0006607484188976222,
+        "mean_p": 0.0006944225447794871,
+        "logloss": 0.005124340971188904
+      },
+      "same": 6,
+      "same_arms": {
+        "two": 0.5,
+        "drop_job": 0.5,
+        "drop_history": 0.5,
+        "smoothed": 0.5,
+        "equal_mix": 0.44444445,
+        "original_tree": 0.6111111166666666,
+        "original_inverse": 0.3333333333333333,
+        "original_shuffled": 0.6666666666666666,
+        "original_time_tree": 0.5,
+        "spelling": 0.5,
+        "size": 0.5,
+        "random": 0.5,
+        "fixed_roster": 0.6111111166666666
+      },
+      "job_invariant": 0.0,
+      "history_invariant": 0.0
+    }
+  },
+  "diagnostic_only": true,
+  "original": "8a3eefb884e7fd0373756e53fbbbf13f5f49aa7aafe2a0890d9e96ebcb983c21",
+  "method": "31862ce411de5842e0dc96b639d90d999bcc44ebb3b688f59cf5dbbea691b9ae"
+}

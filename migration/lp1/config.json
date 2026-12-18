@@ -1,0 +1,10 @@
+{
+ "_doc": "Where the AI finds each skill's newest engine. First directory that is READY wins; otherwise the next. READY = its REPORT.md is newer than the baseline's REPORT.md by 10 minutes and its result file exists. Set force to pick by hand.",
+ "typed_dirs": ["t3", "t2"],
+ "translator_dirs": ["t3", "t2"],
+ "prover_dirs": ["pv2", "p2"],
+ "baseline": {"t3": "t2", "pv2": "p2"},
+ "force": {"t3": false, "pv2": false},
+ "p2_timeout_s": 240,
+ "p2_budget_s_per_lib": 900
+}

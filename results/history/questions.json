@@ -1,0 +1,27 @@
+{
+  "inspection": {
+    "audit": 50,
+    "directed": "tested preview",
+    "first": "no new real outcome",
+    "inspection": "isolated preview",
+    "second": "no new real outcome"
+  },
+  "rotation": {
+    "cap": 48,
+    "changes": 500,
+    "people": 10,
+    "questions": 1477
+  },
+  "switch": {
+    "audited": 48,
+    "blocked": [
+      "Protected billable(2, 8) in ferry/wait.py expected 2, predicted 8.",
+      "Caller check invoice(7, 3, 5) in tests/test_billing.py line 20 expected 15, predicted 35. Uses protected billable."
+    ],
+    "earlier": "72d9ff89fdbf584889f1d0d2964649fc0547497d432dbc525829d6bc8f8b80c4",
+    "historical": true,
+    "later": "e505f192a27cd66143aa52b3092ec98a5ccfeb37ce24c1922c2da49da9faf3f4",
+    "revised": true,
+    "source_unchanged": true
+  }
+}

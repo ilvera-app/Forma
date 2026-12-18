@@ -1,0 +1,496 @@
+{
+ "word-wrap/index.js::trimEnd": {
+  "id": "word-wrap/index.js::trimEnd",
+  "lib": "word-wrap",
+  "kind": "fn",
+  "fn": "index.js::trimEnd",
+  "file": "index.js",
+  "name": "trimEnd",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 530,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/word-wrap__trimEnd.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/word-wrap__trimEnd.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "str",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "trim_end",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_word_wrap",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 379,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 151,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 523,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 13,
+     "cap": 74
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "word-wrap/index.js::trimTabAndSpaces": {
+  "id": "word-wrap/index.js::trimTabAndSpaces",
+  "lib": "word-wrap",
+  "kind": "fn",
+  "fn": "index.js::trimTabAndSpaces",
+  "file": "index.js",
+  "name": "trimTabAndSpaces",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 429,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/word-wrap__trimTabAndSpaces.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/word-wrap__trimTabAndSpaces.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "str",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "trim_tab_and_spaces",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_word_wrap",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 402,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 27,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 429,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": "unsupported: string method split",
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 12,
+     "cap": 65
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "word-wrap/index.js::identity": {
+  "id": "word-wrap/index.js::identity",
+  "lib": "word-wrap",
+  "kind": "fn",
+  "fn": "index.js::identity",
+  "file": "index.js",
+  "name": "identity",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 516,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/word-wrap__identity.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/word-wrap__identity.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "str",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "identity",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_word_wrap",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 210,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 306,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 509,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "word-wrap/index.js::module.exports": {
+  "id": "word-wrap/index.js::module.exports",
+  "lib": "word-wrap",
+  "kind": "fn",
+  "fn": "index.js::module.exports",
+  "file": "index.js",
+  "name": "module.exports",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 754,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "function used as a value"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "module_exports",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_word_wrap",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 740,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 14,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 132,
+     "cap": 140
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "LIB:word-wrap": {
+  "id": "LIB:word-wrap",
+  "lib": "word-wrap",
+  "kind": "lib",
+  "assembled": 1,
+  "built": 1,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/word-wrap/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "word-wrap/index.js::trimEnd": "typed",
+   "word-wrap/index.js::trimTabAndSpaces": "typed",
+   "word-wrap/index.js::identity": "typed",
+   "word-wrap/index.js::module.exports": "dynamic"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 3,
+   "failed": 0,
+   "tail": "unning tests\\t_index_trim_end.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_index_trim_end-35610c274d969550.exe)\n     Running tests\\t_index_trim_tab_and_spaces.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_index_trim_tab_and_spaces-833ceb1a7029d7f0.exe)\n   Doc-tests word_wrap_rs\n"
+  },
+  "tests_written": "tests written 3, skipped 0",
+  "crate_name": "word_wrap_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/word-wrap/crate/",
+  "mods": {
+   "index": [
+    "word-wrap/index.js::trimEnd",
+    "word-wrap/index.js::trimTabAndSpaces",
+    "word-wrap/index.js::identity",
+    "word-wrap/index.js::module.exports"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/word_wrap_rs_check.exe",
+  "clippy_dirty": {},
+  "clippy_counts": {},
+  "clippy_lines": {}
+ }
+}

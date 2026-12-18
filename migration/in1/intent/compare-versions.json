@@ -1,0 +1,184 @@
+{
+ "library": "compare-versions",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "valid semver",
+  "any string",
+  "valid release semver",
+  "strings",
+  "outside (non-string)",
+  "release versions, npm ranges",
+  "strict semver"
+ ],
+ "facts": [
+  {
+   "id": "cv.antisym",
+   "function": "compareVersions",
+   "fact": "compare(a,b) = -compare(b,a) for valid semver",
+   "source": "README + law",
+   "confidence": "high",
+   "domain": "valid semver",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cv.refl",
+   "function": "compareVersions",
+   "fact": "compare(a,a)=0",
+   "source": "law",
+   "confidence": "high",
+   "domain": "valid semver",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cv.trans",
+   "function": "compareVersions",
+   "fact": "compare is transitive",
+   "source": "law",
+   "confidence": "high",
+   "domain": "valid semver",
+   "trials": 3000,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cv.meta",
+   "function": "compareVersions",
+   "fact": "build metadata (+x) ignored; prerelease < release",
+   "source": "semver.org spec (README says semver)",
+   "confidence": "high",
+   "domain": "valid semver",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cv.valid_nothrow",
+   "function": "validate",
+   "fact": "validate(v)==true => compareVersions(v,..) does not throw",
+   "source": "cross-function rule",
+   "confidence": "high",
+   "domain": "any string",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cv.ops",
+   "function": "compare",
+   "fact": "compare(a,b,op) agrees with compareVersions",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid semver",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cv.sat_self",
+   "function": "satisfies",
+   "fact": "a version satisfies its own exact range, >=v, <=v, ^v, ~v, *",
+   "source": "README+law",
+   "confidence": "high",
+   "domain": "valid release semver",
+   "trials": 1500,
+   "violations": 3,
+   "status": "REAL-INSIDE"
+  },
+  {
+   "id": "cv.sat_vs_compare",
+   "function": "satisfies",
+   "fact": "satisfies(v,\">=a\") == compare>=0; \"<a\" same",
+   "source": "cross-function rule",
+   "confidence": "high",
+   "domain": "valid release semver",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cv.sat_range",
+   "function": "satisfies",
+   "fact": "\">=a <b\" is AND of both; \"||\" is OR",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid release semver",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cv.validate_total",
+   "function": "validate",
+   "fact": "validate never throws on strings and returns boolean",
+   "source": "name + law",
+   "confidence": "high",
+   "domain": "strings",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cv.validate_nonstring",
+   "function": "validate",
+   "fact": "validate(non-string) returns false",
+   "source": "README",
+   "confidence": "medium",
+   "domain": "outside (non-string)",
+   "trials": 6,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "cv.oracle_sat",
+   "function": "satisfies",
+   "fact": "satisfies(v, range) equals npm semver.satisfies for release versions and npm ranges",
+   "source": "README claims npm version ranges; oracle = npm semver",
+   "confidence": "high",
+   "domain": "release versions, npm ranges",
+   "trials": 4500,
+   "violations": 25,
+   "status": "REAL-INSIDE"
+  },
+  {
+   "id": "cv.oracle_cmp",
+   "function": "compareVersions",
+   "fact": "compareVersions equals semver.compare for strict versions (with prerelease)",
+   "source": "semver.org; oracle=npm semver",
+   "confidence": "high",
+   "domain": "strict semver",
+   "trials": 3000,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [
+  {
+   "fact": "cv.sat_self",
+   "verdict": "REAL-INSIDE",
+   "function": "satisfies",
+   "input": "\"2.7.8\"",
+   "original_output": "Error: Invalid argument not valid semver ('*' received)",
+   "why_unintended": "Same root cause as cv.oracle_sat: satisfies(v,\"*\") throws \"Invalid argument not valid semver\".",
+   "proposed_fix": "Accept \"*\".",
+   "reported_reason": "checker threw Error: Invalid argument not valid semver ('*' received)",
+   "inside_intended_domain": true
+  },
+  {
+   "fact": "cv.oracle_sat",
+   "verdict": "REAL-INSIDE",
+   "function": "satisfies",
+   "input": "[\"2.1.0\",\"*\"]",
+   "original_output": "Invalid argument not valid semver ('*' received)",
+   "why_unintended": "satisfies(\"1.1.1\",\"1.x\") is false (npm: true). compareSegments pads missing segments with \"0\", so partial versions behave as x.y.0 and \"x\" only wildcards its own slot. \"*\" and \"x\" alone throw (validateAndParse). README claims npm ranges.",
+   "proposed_fix": "Treat missing segments after a wildcard/partial range as wildcards; accept \"*\" / \"x\" / \"\" as any-version.",
+   "reported_reason": "throws on npm range \"*\"",
+   "inside_intended_domain": true
+  }
+ ],
+ "own_tests": null
+}

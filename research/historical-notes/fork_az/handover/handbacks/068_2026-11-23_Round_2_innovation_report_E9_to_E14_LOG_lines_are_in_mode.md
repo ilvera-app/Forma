@@ -1,0 +1,21 @@
+time: 2026-11-23T22:46:42.249Z
+source: agent-a39a01ca9f99f3585.jsonl
+(helper output, saved verbatim; not owner text)
+
+Round 2 innovation report (E9 to E14). LOG lines are in model/innov/LOG.md. Harness: model/innov/e9run.ts cuts the 40 big data1 programs (size 26-40) by a rule and builds the boxes with the tiny1 TinyGen. It composes the boxes, runs the counter-example loop (up to 6 rounds), and judges on 1500 fresh inputs plus edge inputs. Oracle cut at RS=4 gives 35/40 right with 1 WRONG. Other files: e11.ts, e11s.ts, e12.py, e13.ts, e14.ts, e14b.ts, summ.py, the e9_*/e11_* results and the e9go*.sh scripts. I did not touch the builders' folders or Ilvera OS, and I killed only my own processes.
+
+NEW LOG LINES
+- E9 | The cut rule does not change the result; only the largest region does. Same 40 programs, 35/40 for the oracle cut (RS=4) and for a random cut with every region at most 4 nodes (same 12.3 boxes). A random cut with regions at most 6 gives 28/40. A balanced best-of-30 (at most 6) gives 30/40. Right by largest region: 4 nodes 32/32, 5 nodes 34/36, 6 nodes 90/117, 8 nodes 0/15. KEEP.
+- E10 | Cutting by "simple" intermediate tables (best of 30 by table description length) gives 28/40, the same as random at the same cap (28/40). It prefers fewer holes (7.9 boxes). DROP.
+- E11a | Finding the cut without the oracle by enumeration (guess a small hole table h of at most 4 nodes, then ask whether the rest is realisable in 7 nodes or fewer) found 0 of 8 programs (400 to 500 candidates each). Sanity check: of 4 true cuts the enumerator realised 0. The enumerator is too weak at 7+ nodes with records and lists, so this measures the builder limit, not the idea. DROP as measured.
+- E13 | Cheap statistics do not rank the true intermediate tables. Over 39 programs (171 true tables, about 641 small candidates each), the mean percentile of the true tables was 0.60 for conditional entropy and 0.60 for impurity (random is 0.53). The distinct-value score gave 0.74, so true tables have more distinct values, not fewer. Only 8% of true tables landed in the top 5% (7% for impurity). KEEP as a clear negative.
+- E14 | Cutting by peeling the output, with no oracle. Over 653 test programs, 55% have lcat at the top, 17% if, and 11% list or rec. Peeling reaches only 4.7% of nodes in total. For lcat roots, the first part's length is constant in 66%, the second part's in 13%, and it equals the length of a list parameter in 4%. So about 43% of programs get their top cut from the output by trying k=0,1,2. Caveat: the generator favours lcat, and realisability of the k choice is untested. KEEP as a proposal.
+- E12 | Re-test of E4 on the graphs in model/spec/out. real_* has no child concepts, and long30 has only 14 heldout sibling pairs. Op bits: parent only 1.219, plus previous sibling 1.256. No gain from siblings, which agrees with E4 (parallel is fine). Too little data, so redo it when the toy graphs exist (there is no toy set in out/ yet). KEEP weak.
+- E11b | Redrawing a random cut after a failed try (at most 4 tries, no scorer) lifts regions at most 6 from 28/40 to 35/40, equal to the oracle's 35/40. Of the 12 programs that failed the first cut, 7 became right, 1 stayed WRONG, and 4 never built for any cut. Each failed try costs a full builder timeout of about 20 s, so a cap of 4 is cheaper than retries. KEEP.
+
+TOP 3
+1. What matters is the biggest region, not which subtrees get cut. With every region at most 4 nodes, a random cut matches the oracle (35/40). The scorers (table simplicity, balance) add nothing beyond the cap. Hard rule for the CUT head: cap region size at 4 and let the checker retry.
+2. The hard problem is knowing the intermediate value tables without the old program. Cheap statistics do not find them (E13, E10), and enumeration is too weak (E11a). The signal has to come from the learned thinker or from meaning, or from the output structure (E14: the top cut of about 43% of toy programs, deeper nodes not peelable).
+3. The 4-5 programs of 40 that fail for every cut fail at the box level, so the box builder is the remaining limit for the 90% claim. Random redraws give nothing beyond the oracle (E11b).
+
+Not done: E12 on real toy graphs (they are not in out/ yet) and a test of E14's k-guess for realisability.

@@ -1,0 +1,10 @@
+claims 20000, start term size 12, steps per claim up to 60
+  proposer (untrusted) generating claims: 18.056642 s
+  total steps 1199665, average final term size 104
+  KERNEL, one thread: 1.663918 s
+  accepted 20000 of 20000 (all must be accepted)
+  kernel speed: 720988.074297 steps/s, 12019.823439 claims/s, 1386.985493 ns/step
+  KERNEL, two threads: 1.289429 s
+  accepted 20000; speedup over one thread: 1.290430x
+MUTANTS of valid claims: tested 5000, refused 4990, still accepted 10, accepted but meanings DIFFER 0 (must be 0)
+HOSTILE random proposals: 200000, accepted 0, accepted but meanings DIFFER 0 (must be 0)

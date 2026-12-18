@@ -1,0 +1,45 @@
+repositories 213 score cases 214016
+cost old proposals milliseconds [0.         1.66683349] coverage wrong tables 0.79488 0.06675 0
+cost bigfixed proposals milliseconds [2.04532746e+05 3.59843993e+01] coverage wrong tables 0.90402 0.0454 0
+cost bigblind proposals milliseconds [2.12992000e+05 4.05836872e+01] coverage wrong tables 0.90144 0.04881 0
+cost guided proposals milliseconds [16339.29186603    18.08082656] coverage wrong tables 0.93206 0.04813 0
+cost fuse proposals milliseconds [33665.57296651    47.10473947] coverage wrong tables 0.92891 0.04352 103
+cost chain_replay proposals milliseconds [0.         9.85529785] coverage wrong tables 0.92966 0.04708 0
+all 16 418 owners 195
+old 0.100636 0.876534 perfect 5
+bigfixed 0.082324 0.901872 perfect 19
+bigblind 0.086567 0.895566 perfect 17
+guided 0.08351 0.902399 perfect 17
+fuse 0.080691 0.904864 perfect 17
+chain_replay 0.082809 0.903138 perfect 17
+all 32 418 owners 195
+old 0.092025 0.890906 perfect 5
+fuse minus old [-0.037994 -0.044537 -0.03149 ] owner wins/losses 169 26 exact gains/losses 30 0
+bigfixed 0.061556 0.928525 perfect 32
+fuse minus bigfixed [-0.007525 -0.011482 -0.003723] owner wins/losses 126 65 exact gains/losses 12 9
+bigblind 0.064527 0.924168 perfect 22
+fuse minus bigblind [-0.010496 -0.014142 -0.00691 ] owner wins/losses 141 54 exact gains/losses 18 5
+guided 0.058985 0.933198 perfect 34
+fuse minus guided [-0.004954 -0.007588 -0.002452] owner wins/losses 120 63 exact gains/losses 2 1
+fuse 0.054031 0.938612 perfect 35
+chain_replay 0.057577 0.934183 perfect 34
+fuse minus chain_replay [-0.003545 -0.00517  -0.002194] owner wins/losses 141 37 exact gains/losses 1 0
+balanced 16 188 owners 114
+old 0.124172 0.8448 perfect 2
+bigfixed 0.106331 0.872358 perfect 6
+bigblind 0.111342 0.864161 perfect 5
+guided 0.105067 0.876568 perfect 5
+fuse 0.100872 0.879011 perfect 5
+chain_replay 0.105343 0.876003 perfect 5
+balanced 32 188 owners 114
+old 0.119859 0.85603 perfect 2
+fuse minus old [-0.05538  -0.067042 -0.044651] owner wins/losses 100 14 exact gains/losses 11 0
+bigfixed 0.080793 0.905122 perfect 11
+fuse minus bigfixed [-0.016314 -0.024656 -0.009517] owner wins/losses 89 23 exact gains/losses 5 3
+bigblind 0.082711 0.902585 perfect 7
+fuse minus bigblind [-0.018232 -0.024335 -0.012927] owner wins/losses 93 20 exact gains/losses 8 2
+guided 0.07208 0.916715 perfect 12
+fuse minus guided [-0.007601 -0.012853 -0.003071] owner wins/losses 76 31 exact gains/losses 1 0
+fuse 0.064479 0.926728 perfect 13
+chain_replay 0.070596 0.917913 perfect 12
+fuse minus chain_replay [-0.006117 -0.009562 -0.003393] owner wins/losses 85 17 exact gains/losses 1 0

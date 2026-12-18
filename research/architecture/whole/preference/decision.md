@@ -1,0 +1,9 @@
+# Fixed prediction and decision rules for 15 held-out groups
+
+14 December 2026 · [Protocol](protocol.md) · [Estimators](estimators.md) · [Development results](development.json)
+
+The fixed main method is **remember**. Pool fit ratings over the five people on each track, center within each four-way presentation and fit a kernel regression for each axis on visual features and similarities of the briefs. Estimate a common factor from fit responses using their first singular vector oriented toward preference. Mix the common and single-axis forecast equally, then add half the same assessor's predicted departure from the mean. This gives 59.02% on 1,020 development comparisons. An equally weighted pooled and common model without the personal term gives 57.75%. Keep the original thresholds even though they are missed in development. Cyclically exchange reviewers' profiles, score the other personal variants as controls and preserve all results.
+
+Use 10,000 paired resamples of complete connected groups with equal group weights. Retain the common controls, individual and population popularity, alternatives using the original measurements, probes for encoding and source recovery, and owner swaps. A personal advantage also requires beating the strongest combined control with a positive lower bound. Independently refit the prediction path with reversed held-out display order and require the scores to move with the items, within 0.0000001. Report how many designers benefit, show disagreement in both tracks, and disclose the limits of using just two panels of five designers. The learned common factor estimates shared responses. It is not a hard craft criterion. Do not select one track, person or axis after looking at grades.
+
+All model choices and the development panel are now open. The untouched TASTE test is local and grouped by brief. It does not replace the required prospective human study across code and websites.

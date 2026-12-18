@@ -1,0 +1,238 @@
+{
+  "direct git": {
+    "counts": {
+      "exact": 56,
+      "ambiguous": 18,
+      "correct": 115,
+      "false": 6,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Did the edit come from me or a coworker?",
+        "personal",
+        "shared"
+      ],
+      [
+        "I know the timestamp is different. Did I still author this?",
+        "personal",
+        "timed"
+      ],
+      [
+        "Forget the date and time, just check that it was me.",
+        "personal",
+        "timed"
+      ],
+      [
+        "A colleague's commit is good enough. Did we get one?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "Does this count as saved?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "I'm not sure if I need my version or just any copy.",
+        "clarify",
+        "shared"
+      ]
+    ]
+  },
+  "direct publication": {
+    "counts": {
+      "exact": 59,
+      "ambiguous": 19,
+      "correct": 119,
+      "false": 2,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "I can use a colleague's release as well as my own. Is one there?",
+        "shared",
+        "personal"
+      ],
+      [
+        "Can I mark it as shipped?",
+        "clarify",
+        "personal"
+      ]
+    ]
+  },
+  "direct archive": {
+    "counts": {
+      "exact": 55,
+      "ambiguous": 18,
+      "correct": 113,
+      "false": 5,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Does the copy in the tarball belong to me?",
+        "personal",
+        "shared"
+      ],
+      [
+        "I need to know if the archive credits me.",
+        "personal",
+        "clarify"
+      ],
+      [
+        "It's fine for another account to own the entry. Is it there?",
+        "shared",
+        "personal"
+      ],
+      [
+        "A copy owned by you works as well as one owned by me.",
+        "shared",
+        "personal"
+      ],
+      [
+        "We can accept the file from a bot too. Do we have it?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "I still need to decide whether another person's file counts.",
+        "clarify",
+        "personal"
+      ],
+      [
+        "Can I put this in the done column?",
+        "clarify",
+        "personal"
+      ]
+    ]
+  },
+  "crosscheck git": {
+    "counts": {
+      "exact": 56,
+      "ambiguous": 18,
+      "correct": 115,
+      "false": 6,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Did the edit come from me or a coworker?",
+        "personal",
+        "shared"
+      ],
+      [
+        "I know the timestamp is different. Did I still author this?",
+        "personal",
+        "timed"
+      ],
+      [
+        "Forget the date and time, just check that it was me.",
+        "personal",
+        "timed"
+      ],
+      [
+        "A colleague's commit is good enough. Did we get one?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "Does this count as saved?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "I'm not sure if I need my version or just any copy.",
+        "clarify",
+        "shared"
+      ]
+    ]
+  },
+  "crosscheck publication": {
+    "counts": {
+      "exact": 59,
+      "ambiguous": 19,
+      "correct": 119,
+      "false": 2,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "I can use a colleague's release as well as my own. Is one there?",
+        "shared",
+        "personal"
+      ],
+      [
+        "Can I mark it as shipped?",
+        "clarify",
+        "personal"
+      ]
+    ]
+  },
+  "crosscheck archive": {
+    "counts": {
+      "exact": 51,
+      "ambiguous": 18,
+      "correct": 103,
+      "false": 5,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Is it my copy or the one from my colleague? I need mine.",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Does the copy in the tarball belong to me?",
+        "personal",
+        "shared"
+      ],
+      [
+        "Even if the timestamp is off, am I the person on that entry?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "I need to know if the archive credits me.",
+        "personal",
+        "clarify"
+      ],
+      [
+        "It's fine for another account to own the entry. Is it there?",
+        "shared",
+        "personal"
+      ],
+      [
+        "A copy owned by you works as well as one owned by me.",
+        "shared",
+        "personal"
+      ],
+      [
+        "We can accept the file from a bot too. Do we have it?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "Even a stranger's copy would work. Is there a match?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "Scan the entire team for that exact file.",
+        "shared",
+        "clarify"
+      ],
+      [
+        "I still need to decide whether another person's file counts.",
+        "clarify",
+        "personal"
+      ],
+      [
+        "Can I put this in the done column?",
+        "clarify",
+        "personal"
+      ]
+    ]
+  }
+}

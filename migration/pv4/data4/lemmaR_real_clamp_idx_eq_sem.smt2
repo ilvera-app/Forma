@@ -1,0 +1,18 @@
+(set-logic ALL)
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun xbits () (_ BitVec 64))
+(declare-fun nb () (_ BitVec 64))
+(assert
+ (let ((?x21 ((_ to_fp 11 53) xbits)))
+(let ((?x157 (fp.roundToIntegral roundTowardZero ?x21)))
+(let (($x25 (fp.isInfinite ?x21)))
+(let (($x23 (fp.isNaN ?x21)))
+(let ((?x254 (ite $x23 (_ +zero 11 53) (ite $x25 ?x21 (fp.add roundNearestTiesToEven ?x157 (_ +zero 11 53))))))
+(let (($x106 (or (fp.isInfinite ?x254) (fp.geq (fp.abs ?x254) ((_ to_fp 11 53) (_ bv4845873199050653696 64))))))
+(let ((?x108 ((_ fp.to_sbv 64) roundTowardZero (ite $x106 (_ +zero 11 53) ?x254))))
+(let ((?x115 (ite $x106 (ite (fp.isNegative ?x254) (_ bv0 64) nb) (ite (bvslt ?x108 (_ bv0 64)) (_ bv0 64) (ite (bvsgt ?x108 nb) nb ?x108)))))
+(let ((?x38712 (ite (fp.geq ?x254 (fp #b0 #b10000111111 #x0000000000000)) (_ bv18446744073709551615 64) (ite (fp.leq ?x254 (fp #b1 #b01111111111 #x0000000000000)) (_ bv0 64) ((_ fp.to_ubv 64) roundTowardZero ?x254)))))
+(let ((?x270 (ite (fp.gt ?x254 ((_ to_fp_unsigned 11 53) roundNearestTiesToEven nb)) nb (ite (fp.isNaN ?x254) (_ bv0 64) ?x38712))))
+(and (bvult nb (_ bv4294967296 64)) (not (= (ite (fp.lt ?x254 (_ +zero 11 53)) (_ bv0 64) ?x270) ?x115))))))))))))))
+(check-sat)

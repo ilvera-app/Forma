@@ -1,0 +1,552 @@
+[
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 2,
+  "kind": "neg0",
+  "desc": "x >>> 0 -> (x >>> 0) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 2,
+  "kind": "arith",
+  "desc": ">>> -> >>",
+  "caught": true,
+  "by": [
+   "toUint32=65"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 2,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "toUint32=143"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 2,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "toUint32=143"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 3,
+  "kind": "neg0",
+  "desc": "x | 0 -> (x | 0) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 3,
+  "kind": "arith",
+  "desc": "| -> ^",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 3,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "toInt32=131"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 3,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "toInt32=196"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 6,
+  "kind": "arith",
+  "desc": ">>> -> >>",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "popcount=77"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "popcount=137"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "popcount=206"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "popcount=206"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 7,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "popcount=138"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 7,
+  "kind": "arith",
+  "desc": "& -> |",
+  "caught": true,
+  "by": [
+   "popcount=132"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "popcount=135"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "popcount=138"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "popcount=123"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "popcount=205"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 8,
+  "kind": "neg0",
+  "desc": "c -> (c) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 12,
+  "kind": "arith",
+  "desc": "| -> ^",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 12,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=74"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 12,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 13,
+  "kind": "logic",
+  "desc": "&& -> ||",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=132"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=66"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 13,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=16"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=7"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=66"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 13,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=80"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 13,
+  "kind": "arith",
+  "desc": "& -> |",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 13,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=13"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=7"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "isPowerOfTwo=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 17,
+  "kind": "arith",
+  "desc": "& -> |",
+  "caught": true,
+  "by": [
+   "rotl=392"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "31 -> 32",
+  "caught": true,
+  "by": [
+   "rotl=276"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "31 -> 30",
+  "caught": true,
+  "by": [
+   "rotl=165"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 18,
+  "kind": "neg0",
+  "desc": "((x << s) | (x >>> (32 - s))) >>> 0 -> (((x << s) | (x >>> (32 - s))) >>> 0) + ",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 18,
+  "kind": "arith",
+  "desc": ">>> -> >>",
+  "caught": true,
+  "by": [
+   "rotl=166"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 18,
+  "kind": "arith",
+  "desc": "| -> ^",
+  "caught": true,
+  "by": [
+   "rotl=177"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 18,
+  "kind": "arith",
+  "desc": ">>> -> >>",
+  "caught": true,
+  "by": [
+   "rotl=59"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 18,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "rotl=204"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "32 -> 33",
+  "caught": true,
+  "by": [
+   "rotl=319"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "32 -> 31",
+  "caught": true,
+  "by": [
+   "rotl=150"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "rotl=470"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t20_bits.ts",
+  "file": "t20_bits.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "rotl=470"
+  ],
+  "err": null
+ }
+]

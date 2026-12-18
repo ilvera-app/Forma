@@ -1,0 +1,5 @@
+# Supplementary question · Should connection strength be conditioned on the request?
+
+Freeze before opening any expansion grades. Keep all primary comparisons and their thresholds. The main expansion spends fixed slots on related files. Here use the same learned relation score to reorder the shortlist, conditioning on request evidence. Do not select or refit after scoring.
+
+Preserve the leading two files. For the others combine the first reader's reciprocal rank with normalized query relevance (body, declaration and path BM25) and percentile of relation strength to the leading file. Use the same rule across repositories and budgets. Compare query only, query plus learned relation, and randomly misaligned relations using the existing rotation. No file count labels at inference. The new comparison earns adoption only by clearing the same five-file thresholds as the primary experiment including the single-file loss cap, and beating the query-only control for complete multi-file recovery. Report total and per-cohort scores regardless of the result. Additional comparisons are not fresh evidence.

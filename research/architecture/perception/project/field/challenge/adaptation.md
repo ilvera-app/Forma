@@ -1,0 +1,3 @@
+# Exploratory shift recovery
+
+Freeze after inspecting the initial drop. Feed 256 newly generated shifted cases with complete diagnoses to the same estimator. Repeat 20 seeds. Evaluate each policy on 1,000 further draws per seed. Compare with frozen learner, original heuristic and a two-choice baseline selecting the original heuristic or the same heuristic with receipt and journal exchanged based on feedback. Report means and worst seed. The repeated trace pool and known shift make this a diagnostic only. No reinforcement or automated authority. Test a replay audit of commit order and field ownership from raw records separately.

@@ -1,0 +1,484 @@
+{
+ "libs": {
+  "word-wrap": {
+   "facts": 6,
+   "viol": 0,
+   "real_inside": 0,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": []
+  },
+  "compare-versions": {
+   "facts": 13,
+   "viol": 2,
+   "real_inside": 2,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": [
+    {
+     "fact": "cv.sat_self",
+     "verdict": "REAL-INSIDE",
+     "function": "satisfies",
+     "input": "\"2.7.8\"",
+     "original_output": "Error: Invalid argument not valid semver ('*' received)",
+     "why_unintended": "Same root cause as cv.oracle_sat: satisfies(v,\"*\") throws \"Invalid argument not valid semver\".",
+     "proposed_fix": "Accept \"*\".",
+     "reported_reason": "checker threw Error: Invalid argument not valid semver ('*' received)",
+     "inside_intended_domain": true
+    },
+    {
+     "fact": "cv.oracle_sat",
+     "verdict": "REAL-INSIDE",
+     "function": "satisfies",
+     "input": "[\"2.1.0\",\"*\"]",
+     "original_output": "Invalid argument not valid semver ('*' received)",
+     "why_unintended": "satisfies(\"1.1.1\",\"1.x\") is false (npm: true). compareSegments pads missing segments with \"0\", so partial versions behave as x.y.0 and \"x\" only wildcards its own slot. \"*\" and \"x\" alone throw (validateAndParse). README claims npm ranges.",
+     "proposed_fix": "Treat missing segments after a wildcard/partial range as wildcards; accept \"*\" / \"x\" / \"\" as any-version.",
+     "reported_reason": "throws on npm range \"*\"",
+     "inside_intended_domain": true
+    }
+   ]
+  },
+  "content-type": {
+   "facts": 4,
+   "viol": 0,
+   "real_inside": 0,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": []
+  },
+  "range-parser": {
+   "facts": 4,
+   "viol": 0,
+   "real_inside": 0,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": []
+  },
+  "parse-link-header": {
+   "facts": 3,
+   "viol": 0,
+   "real_inside": 0,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": []
+  },
+  "querystringify": {
+   "facts": 6,
+   "viol": 2,
+   "real_inside": 1,
+   "real_outside": 0,
+   "design": 1,
+   "false_alarm": 0,
+   "bugs": [
+    {
+     "fact": "qs.roundtrip_proto",
+     "verdict": "DESIGN",
+     "function": "stringify/parse",
+     "input": "{\"__proto__\":\"v\"}",
+     "original_output": "{}",
+     "why_unintended": "parse uses `key in result` so keys like constructor/toString/__proto__ are dropped. Source comment says this is on purpose (security), but it also drops legit keys.",
+     "proposed_fix": "Use hasOwnProperty plus a null-prototype result object.",
+     "reported_reason": "key \"__proto__\" lost in round trip (parse uses `key in result`)",
+     "inside_intended_domain": false
+    },
+    {
+     "fact": "qs.emptykey",
+     "verdict": "REAL-INSIDE",
+     "function": "stringify/parse",
+     "input": "{\"\":\"v\"}",
+     "original_output": "{\"v\":\"\"} via =v",
+     "why_unintended": "stringify({\"\":\"v\"}) gives \"=v\"; parse regex needs 1+ key chars so \"=v\" parses as {v:\"\"}: key and value swapped.",
+     "proposed_fix": "Parse \"=v\" as key \"\" value \"v\" (or have stringify skip empty keys).",
+     "reported_reason": "empty key lost",
+     "inside_intended_domain": true
+    }
+   ]
+  },
+  "tinyduration": {
+   "facts": 4,
+   "viol": 2,
+   "real_inside": 1,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 1,
+   "bugs": [
+    {
+     "fact": "td.roundtrip",
+     "verdict": "FALSE-ALARM",
+     "function": "parse/serialize",
+     "input": "{\"years\":0,\"negative\":true}",
+     "original_output": "{\"seconds\":0} via PT0S",
+     "why_unintended": "{years:0,negative:true} serialises to PT0S: negative zero has no meaning. Harmless.",
+     "proposed_fix": "",
+     "reported_reason": "round trip differs",
+     "inside_intended_domain": false
+    },
+    {
+     "fact": "td.reject_invalid",
+     "verdict": "REAL-INSIDE",
+     "function": "parse",
+     "input": "P1Dxyz",
+     "original_output": "{\"days\":1}",
+     "why_unintended": "Regex in tinyduration dist/index.js has no ^ or $ anchors, so junk before/after and repeated or out-of-order units are ignored. README: throws InvalidDurationError for invalid strings.",
+     "proposed_fix": "Anchor the regex (^...$) and reject duplicate/out-of-order units.",
+     "reported_reason": "invalid duration accepted (silently drops/ignores part of the text)",
+     "inside_intended_domain": true
+    }
+   ]
+  },
+  "fast-diff": {
+   "facts": 8,
+   "viol": 5,
+   "real_inside": 0,
+   "real_outside": 4,
+   "design": 0,
+   "false_alarm": 1,
+   "bugs": [
+    {
+     "fact": "fd.reconstruct",
+     "verdict": "REAL-OUTSIDE",
+     "function": "diff",
+     "input": "[\"b😀 😀c\\ude00b\\ud83d\",\"\\nca\\n\\n\\ud83db \\ud83d\"]",
+     "original_output": "RangeError: Maximum call stack size exceeded",
+     "why_unintended": "Same stack overflow, hit via lone-surrogate inputs.",
+     "proposed_fix": "",
+     "reported_reason": "checker threw RangeError: Maximum call stack size exceeded",
+     "inside_intended_domain": false
+    },
+    {
+     "fact": "fd.normalform",
+     "verdict": "REAL-OUTSIDE",
+     "function": "diff",
+     "input": "[\"😀\\nb\\ude00\\ud83dé\\ud83da\",\"\\ud83d \\ude00\\n\\nc\"]",
+     "original_output": "RangeError: Maximum call stack size exceeded",
+     "why_unintended": "Same stack overflow, hit via lone-surrogate inputs.",
+     "proposed_fix": "",
+     "reported_reason": "checker threw RangeError: Maximum call stack size exceeded",
+     "inside_intended_domain": false
+    },
+    {
+     "fact": "fd.cursor",
+     "verdict": "REAL-OUTSIDE",
+     "function": "diff",
+     "input": "[\"\\ud83dé\\ude00\\nc\\ude00\\n😀\",\"😀😀  \",6]",
+     "original_output": "Maximum call stack size exceeded",
+     "why_unintended": "Same stack overflow with cursor_pos and lone surrogates.",
+     "proposed_fix": "",
+     "reported_reason": "throws with cursor",
+     "inside_intended_domain": false
+    },
+    {
+     "fact": "fd.prefix",
+     "verdict": "FALSE-ALARM",
+     "function": "diff",
+     "input": "[\"ab\",\"acbcab\"]",
+     "original_output": "[[1,\"acbc\"],[0,\"ab\"]]",
+     "why_unintended": "diff(\"ab\",\"acbcab\") = [[1,\"acbc\"],[0,\"ab\"]] is a valid diff; common prefix need not be kept. My fact was wrong.",
+     "proposed_fix": "",
+     "reported_reason": "common prefix not kept equal",
+     "inside_intended_domain": false
+    },
+    {
+     "fact": "fd.lone_nocrash",
+     "verdict": "REAL-OUTSIDE",
+     "function": "diff",
+     "input": "[\"\\ude00😀\\ud83d\\ud83dé\\ud83d\",\"😀\\ud83d\"]",
+     "original_output": "Maximum call stack size exceeded",
+     "why_unintended": "diff(\"😀\",\"\\ud83d \\ude00\") (second string has lone surrogates) -> RangeError: Maximum call stack size exceeded. Infinite recursion on small input. Well-formed inputs never crashed (fd.wf_nocrash 12000 trials).",
+     "proposed_fix": "Guard the surrogate-pair helpers against lone surrogates.",
+     "reported_reason": "throws on string with lone surrogate",
+     "inside_intended_domain": false
+    }
+   ]
+  },
+  "minimist": {
+   "facts": 5,
+   "viol": 1,
+   "real_inside": 0,
+   "real_outside": 0,
+   "design": 1,
+   "false_alarm": 0,
+   "bugs": [
+    {
+     "fact": "mm.bigint",
+     "verdict": "DESIGN",
+     "function": "parse",
+     "input": "--a=12345678901234567890",
+     "original_output": "{\"_\":[],\"a\":12345678901234567000}",
+     "why_unintended": "Numbers beyond 2^53 are rounded to float: documented number parsing.",
+     "proposed_fix": "",
+     "reported_reason": "silently rounded to a float",
+     "inside_intended_domain": false
+    }
+   ]
+  },
+  "strip-json-comments": {
+   "facts": 7,
+   "viol": 0,
+   "real_inside": 0,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": []
+  },
+  "shell-quote": {
+   "facts": 6,
+   "viol": 2,
+   "real_inside": 1,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 1,
+   "bugs": [
+    {
+     "fact": "sq.roundtrip",
+     "verdict": "REAL-INSIDE",
+     "function": "quote/parse",
+     "input": "[\")b]*(]\"]",
+     "original_output": "[{\"op\":\"glob\",\"pattern\":\")b]*(]\"}] via \\)b\\]\\*\\(\\]",
+     "why_unintended": "parse sets isGlob before checking the escape flag (parse.js line 264), so an escaped \\* or \\? is reported as {op:\"glob\"}. quote() escapes * ? so parse(quote([s])) is not [s].",
+     "proposed_fix": "Compute isGlob only when not escaped.",
+     "reported_reason": "round trip differs",
+     "inside_intended_domain": true
+    },
+    {
+     "fact": "sq.bash_parse",
+     "verdict": "FALSE-ALARM",
+     "function": "parse",
+     "input": "\"\\\\\"",
+     "original_output": "\"[x][]\"",
+     "why_unintended": "Only a dangling trailing backslash differs (bash treats it as line continuation). Garbage input; oracle artefact.",
+     "proposed_fix": "",
+     "reported_reason": "bash gives \"[x]\"",
+     "inside_intended_domain": false
+    }
+   ]
+  },
+  "jsesc": {
+   "facts": 10,
+   "viol": 1,
+   "real_inside": 1,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": [
+    {
+     "fact": "js.opts_combo",
+     "verdict": "REAL-INSIDE",
+     "function": "jsesc",
+     "input": "{\"v\":289165.4116101563,\"o\":{\"es6\":false,\"lowercaseHex\":true,\"escapeEverything\":true,\"compact\":true,\"quotes\":\"double\",\"numbers\":\"binary\"}}",
+     "original_output": "{\"es6\":false,\"lowercaseHex\":true,\"escapeEverything\":true,\"compact\":true,\"quotes\":\"double\",\"numbers\":\"binary\"} 0b1000110100110001101.0110100101011111010010001 -> \"__undef__\"",
+     "why_unintended": "numbers:\"hexadecimal\"/\"binary\"/\"octal\" on a NEGATIVE integer gives 0x-3 / 0b-0.1 (invalid JS). README: integer literals. Fractions also give invalid output (outside: README says integers).",
+     "proposed_fix": "Emit \"-0x3\" (sign before prefix).",
+     "reported_reason": "option combo breaks value",
+     "inside_intended_domain": true
+    }
+   ]
+  },
+  "color-diff": {
+   "facts": 7,
+   "viol": 0,
+   "real_inside": 0,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": []
+  },
+  "markdown-table": {
+   "facts": 5,
+   "viol": 0,
+   "real_inside": 0,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": []
+  },
+  "jsonpointer": {
+   "facts": 8,
+   "viol": 2,
+   "real_inside": 1,
+   "real_outside": 1,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": [
+    {
+     "fact": "jp.nulldoc",
+     "verdict": "REAL-OUTSIDE",
+     "function": "get",
+     "input": "get(null,\"/a\")",
+     "original_output": "Cannot read properties of null (reading 'a')",
+     "why_unintended": "typeof null === \"object\" passes the guard, then obj[x] throws a raw TypeError.",
+     "proposed_fix": "Reject null with the same \"Invalid input object.\" error.",
+     "reported_reason": "null passes the object guard then crashes with raw TypeError",
+     "inside_intended_domain": false
+    },
+    {
+     "fact": "jp.proto",
+     "verdict": "REAL-INSIDE",
+     "function": "get",
+     "input": "get({}, \"/constructor\")",
+     "original_output": "function",
+     "why_unintended": "get({}, \"/constructor\") returns Object. set() refuses constructor/prototype/__proto__ but get() has no guard (no hasOwnProperty).",
+     "proposed_fix": "Return undefined for non-own properties.",
+     "reported_reason": "returns inherited constructor (set() refuses these names, get does not)",
+     "inside_intended_domain": true
+    }
+   ]
+  },
+  "ngeohash": {
+   "facts": 14,
+   "viol": 2,
+   "real_inside": 1,
+   "real_outside": 1,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": [
+    {
+     "fact": "gh.badinput",
+     "verdict": "REAL-OUTSIDE",
+     "function": "encode",
+     "input": "[\"100\",\"0\"]",
+     "original_output": "gzzzzz",
+     "why_unintended": "encode never validates: lat 100, lon 200, NaN return a hash silently.",
+     "proposed_fix": "Throw or clamp explicitly; reject NaN.",
+     "reported_reason": "silently returns hash gzzzzz (decodes to 90.00,-0.01)",
+     "inside_intended_domain": false
+    },
+    {
+     "fact": "gh.pole_neighbors",
+     "verdict": "REAL-INSIDE",
+     "function": "neighbors",
+     "input": "hash czbzu (lat 89.99)",
+     "original_output": "neighbors=czbzu,czbzv,czbzv,czbzt,czbzs,czbze,czbzg,czbzg ; north/south neighbour=czbzu",
+     "why_unintended": "neighbor() clamps latitude to +-90 so the north neighbour of a top-row cell encodes back to the SAME cell; neighbors() then lists the cell itself and duplicates.",
+     "proposed_fix": "Drop or mark non-existent polar neighbours (return null) instead of the cell itself.",
+     "reported_reason": "polar cell returned as its own neighbour (lat clamped, duplicates in neighbors list)",
+     "inside_intended_domain": true
+    }
+   ]
+  },
+  "suncalc": {
+   "facts": 14,
+   "viol": 1,
+   "real_inside": 0,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 1,
+   "bugs": [
+    {
+     "fact": "sc.polar",
+     "verdict": "FALSE-ALARM",
+     "function": "getTimes",
+     "input": "{\"d\":\"2020-11-24T12:42:54.543Z\",\"lat\":-68.38760616257787,\"lng\":-70.86993318982422}",
+     "original_output": "[-68.38760616257787,-70.86993318982422,\"2020-11-24T12:42:54.543Z\",\"2020-11-24T04:58:03.210Z\",null]",
+     "why_unintended": "sunset is null because it falls just outside the solar-day window while sunsetStart is inside; d.ts says null when the event does not occur. Flags alwaysUp/Down not required.",
+     "proposed_fix": "",
+     "reported_reason": "sunrise/sunset missing without alwaysUp/Down",
+     "inside_intended_domain": false
+    }
+   ]
+  },
+  "leb128": {
+   "facts": 5,
+   "viol": 1,
+   "real_inside": 0,
+   "real_outside": 1,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": [
+    {
+     "fact": "leb.truncated",
+     "verdict": "REAL-OUTSIDE",
+     "function": "decode",
+     "input": "80",
+     "original_output": "\"0\"",
+     "why_unintended": "decode of bytes whose last byte has the continuation bit reads undefined and returns \"0\" (unsigned) instead of failing.",
+     "proposed_fix": "Throw on end of input.",
+     "reported_reason": "unsigned.decode of truncated bytes returns a value",
+     "inside_intended_domain": false
+    }
+   ]
+  },
+  "kind-of": {
+   "facts": 3,
+   "viol": 0,
+   "real_inside": 0,
+   "real_outside": 0,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": []
+  },
+  "percentile": {
+   "facts": 7,
+   "viol": 2,
+   "real_inside": 0,
+   "real_outside": 2,
+   "design": 0,
+   "false_alarm": 0,
+   "bugs": [
+    {
+     "fact": "pc.empty",
+     "verdict": "REAL-OUTSIDE",
+     "function": "percentile",
+     "input": "percentile(50,[])",
+     "original_output": "undefined",
+     "why_unintended": "percentile(50,[]) returns undefined with no error.",
+     "proposed_fix": "Throw or document.",
+     "reported_reason": "empty list gives undefined silently (no error)",
+     "inside_intended_domain": false
+    },
+    {
+     "fact": "pc.null_p",
+     "verdict": "REAL-OUTSIDE",
+     "function": "percentile",
+     "input": "null on [3,1,2]",
+     "original_output": "undefined",
+     "why_unintended": "validateInput accepts p=\"0\", null, false, \"\" (Number(p)==0) but getPsValue tests p===0 so they return undefined instead of the minimum.",
+     "proposed_fix": "Use Number(p) in getPsValue.",
+     "reported_reason": "validated as number 0..100 but result is undefined (expected 1)",
+     "inside_intended_domain": false
+    }
+   ]
+  }
+ },
+ "verdicts": {
+  "REAL-INSIDE": 8,
+  "DESIGN": 2,
+  "FALSE-ALARM": 4,
+  "REAL-OUTSIDE": 9
+ },
+ "unreviewed": [],
+ "totalFacts": 139,
+ "totalTrials": 156267,
+ "own": [
+  {
+   "lib": "minimist",
+   "files": 15,
+   "assertions": 153,
+   "failed": []
+  },
+  {
+   "lib": "leb128",
+   "files": 1,
+   "assertions": 18,
+   "failed": []
+  },
+  {
+   "lib": "parse-link-header",
+   "files": 1,
+   "assertions": 10,
+   "failed": []
+  },
+  {
+   "lib": "ngeohash",
+   "files": 1,
+   "assertions": 609,
+   "failed": []
+  }
+ ]
+}

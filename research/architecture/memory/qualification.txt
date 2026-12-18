@@ -1,0 +1,17 @@
+review.py
+Checkpoints second requester without evidence: eligible = False permission = None PASS
+ownership.py
+Checkpoints reverse 40 supported, 40 wrong owners blocked, 40 missing owners blocked, six saved selector omissions blocked. Fault controls passed.
+scale/stress.py
+claim state comparisons 150
+consequences/stress.py
+missing observation trigger blocked publication and refresh
+consequences/audit.py
+before and after memory bytes 188416 552960
+recall/audit.py
+gate True
+connected.py
+Restart, pinned history, proposal conflict, exact recovery, two loss controls, counterexample and resume gates passed.
+combined_cost.py
+{'paths': 5000, 'updates': 128, 'open_ms': 13.4641, 'seed_ms': 98.7704, 'reopen_ms': 33.9904, 'times_ms': {'indexed': [2.818, 6.5507, 13.0425], 'full': [23.2379, 30.5555, 58.9272], 'local': [7.9859, 10.9647, 974.8977], 'broad': [43.8593, 2059.183, 2059.183], 'evicted': [24.3088, 27.9508, 27.9508], 'repair': [37.5989, 45.0305, 45.0305]}, 'sample_counts': {'indexed': 128, 'full': 128, 'local': 120, 'broad': 8, 'evicted': 9, 'repair': 9}, 'disk_bytes': 4730880, 'process_read_bytes': 240302499, 'peak_mib': 43.4765625, 'passed': True}
+Chapter 3 development gates passed.

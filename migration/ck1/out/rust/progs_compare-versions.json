@@ -1,0 +1,90 @@
+{
+ "progs": [
+  {
+   "name": "isWildcard",
+   "group": "lib_esm_utils",
+   "scope": [
+    [
+     "p0",
+     "str"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "or",
+    [
+     "or",
+     [
+      "eq",
+      [
+       "var",
+       "p0"
+      ],
+      [
+       "lit",
+       "*"
+      ]
+     ],
+     [
+      "eq",
+      [
+       "var",
+       "p0"
+      ],
+      [
+       "lit",
+       "X"
+      ]
+     ]
+    ],
+    [
+     "eq",
+     [
+      "var",
+      "p0"
+     ],
+     [
+      "lit",
+      "x"
+     ]
+    ]
+   ],
+   "id": "mg1/compare-versions/lib/esm/utils.js::isWildcard|f0@0",
+   "how": "dnf",
+   "lib": "compare-versions"
+  },
+  {
+   "name": "validateStrict",
+   "group": "lib_esm_validate",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "if",
+    [
+     "typeis",
+     "rec",
+     [
+      "var",
+      "p0"
+     ]
+    ],
+    [
+     "lit",
+     false
+    ],
+    [
+     "lit",
+     false
+    ]
+   ],
+   "id": "mg1/compare-versions/lib/esm/validate.js::validateStrict|f0@0",
+   "how": "dec",
+   "lib": "compare-versions"
+  }
+ ]
+}

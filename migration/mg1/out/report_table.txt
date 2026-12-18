@@ -1,0 +1,31 @@
+| library | functions | FT1 rebuilt | ft1like rebuilt (ablation) | MG1 rebuilt | MG1 READ usable | MG1 call-using |
+| string-similarity | 3 | 0/3 | 0 | 0 | 3 | 0 |
+| fill-range | 17 | 3/17 | 3 | 4 | 16 | 0 |
+| dequal | 7 | 0/7 | 0 | 0 | 7 | 0 |
+| js-levenshtein | 1 | not run | 0 | 0 | 1 | 0 |
+| ini | 6 | not run | 0 | 0 | 6 | 0 |
+| parse-numeric-range | 1 | not run | 0 | 0 | 1 | 0 |
+| ALL 6 | 35 | - | 3 | 4 | | |
+| FT1 3 libs | 27 | 3 | 3 | 4 | | |
+
+MG1 can't reasons (ranked):
+   loops 18
+   string-building/coercion 4
+   closure/callbacks 3
+   recursion 2
+   checker-weak (demoted) 1
+   no-table 1
+   no program found (no loop / recursion / Map in the source) 1
+   regex 1
+ft1like can't reasons:
+   not-run (stopped for time) 11
+   dependency 7
+   loops 5
+   no-table 2
+   closure/callbacks 2
+   string-building/coercion 2
+   table-outside-language 1
+   no program found (no loop / recursion / Map in the source) 1
+   recursion 1
+rebuilt MG1: [('fill-range', 'isObject'), ('fill-range', 'isValidValue'), ('fill-range', 'invalidRange'), ('fill-range', 'invalidStep')]
+rebuilt ft1like: [('fill-range', 'isObject'), ('fill-range', 'isValidValue'), ('fill-range', 'invalidStep')]

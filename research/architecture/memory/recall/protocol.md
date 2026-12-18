@@ -1,0 +1,11 @@
+# Frozen development protocol · 13 December 2026
+
+Can persisted behavior recall the right duplicate-handling experience when language, domain, data layout and architecture change?
+
+Source is a new Python SQLite invoice ledger with eight policies for the sum of amounts. Count every row, first per key, last per key, largest per key, smallest per key, unique key and amount, first of each adjacent key run, first two per key. Three positive integer columns include one irrelevant field. Persist code and actual outcomes using Chapter 3 Memory. Terminate before retrieval.
+
+Target is a new Node streaming telemetry accumulator. Run all six column orders per policy, with misleading names from a different policy. Add four absent policies (last two, global unique value, first per key until a seventh event then count all, last per key until a seventh event then count all). Include one missing discovery result and one missing verification result per column order on known policies. Total 84. Each case must stand alone.
+
+Budget per case is 32 discovery batches (seed 31213, lengths 2 to 6), then 32 disjoint fresh checks (seed 41213, lengths 7 to 15). Fields are independent integers 1 through 4. Search every column mapping. Require one exact policy and mapping or withhold. Lock suggestions to disk before generating verification answers. Reject missing or unequal observations. Record first contradiction. Never select a second candidate after verification. Hold the answer key outside retrieval. Use actual execution for both languages. Compare top one against token TF-IDF, behavior with fixed column order and discovery without verification. Count ties as withheld.
+
+Minimum useful outcome is 40/48 known accepted correct with at least 12 more correct than either text or fixed order, zero wrong accepted, zero absent or incomplete accepted. Verify all source records on restart, retain counterexamples after another restart, fail closed on damaged evidence. Report cold load, warm lookup, verification cost and disk. No retries on the same fixtures for qualification. This is a paired development test with designed examples, no independent benchmark or proof of general equivalence. Batch alignment, observation type, reset, candidate policy implementations and probe distribution supplied. No mapping or labels supplied to behavioral search.

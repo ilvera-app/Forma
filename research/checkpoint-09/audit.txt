@@ -1,0 +1,11 @@
+scalar 214016 operations {'1001': 7, '1000': 27, '0010': 17, '0100': 7, '1101': 9, '0111': 20, '1110': 6, '0001': 6, '0110': 4}
+Counter({'parsed': 8360, 'both same top': 101, 'replays': 47, 'both top exact': 35, 'new perfect': 27, 'gained 16-32': 18, 'old candidate': 13, 'perfect with table in at least one top': 1, 'lost 16-32': 0})
+new exact with two correct top programs 27
+(498, 'brianhie/scanorama', ['Or', ['Lt', 'v0', 'v1'], ['Gt', 'v2', 0]], '!((!(x0<x1) AND x2<1))', '!((x2<1 AND !(x0<x1)))')
+(522, 'HiPERCAM/hcam_widgets', ['Or', ['And', ['NotEq', 'v0', 0], ['Lt', 'v0', 'v1']], ['Gt', 'v0', 'v2']], '!((!((x0<x1 AND !(x0=0))) AND !(x2<x0)))', '!((!((!((!(x2<x0) AND !(x0<x1))) AND !(x0=0))) AND !(x2<x0)))')
+(1141, 'CloudGenix/sdk-python', ['And', ['GtE', 'v0', 'v1'], ['Gt', 'v2', 'v3']], '(x3<x2 AND !(x0<x1))', '(x3<x2 AND !(x0<x1))')
+(1241, 'spacetelescope/synphot_refactor', ['And', ['Or', ['And', 'v0', 'v1'], ['Not', 'v2']], 'v3'], 'op1000(x3=0,(!((!(x0=0) AND !(x1=0))) AND !(x2=0)))', 'op0111((!(x3=0) AND x2=0),((!(x3=0) AND !(x0=0)) AND !(x1=0)))')
+(1241, 'spacetelescope/synphot_refactor', ['And', ['Or', ['And', 'v0', 'v1'], ['Not', 'v2']], 'v3'], 'op1000(x3=0,(!((!(x0=0) AND !(x1=0))) AND !(x2=0)))', 'op0111((!(x3=0) AND x2=0),((!(x3=0) AND !(x0=0)) AND !(x1=0)))')
+(np.float64(-0.10908812024928283), 1109, 'zsethna/OLGA', ['Eq', ['Mod', ['Sub', 'v0', 'v1'], 3], 0], 'x0=1')
+(np.float64(-0.0941524012034781), 8969, 'PmagPy/PmagPy', ['And', ['Lt', ['Add', 1, ['Mult', ['Mult', 4, 'v0'], 'v1']], 'v2'], ['Gt', 'v3', 1]], 'op0010(x0<-1,x3<2)')
+(np.float64(-0.08093992043647447), 7813, 'fananimi/pyzk', ['GtE', 'v0', ['Add', 'v1', 32]], 'x1=4')

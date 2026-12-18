@@ -1,0 +1,108 @@
+functions: 8435, files: date-fns,ky,swr,trpc,zod
+lines per function: median 6, p90 30, max 857, total 119365
+chars total 3848795 (about 962199 tokens)
+
+FEATURE FREQUENCY (share of functions using it)
+  object        6388  75.7%
+  outer         6185  73.3%
+  prop          5777  68.5%
+  funcvalue     5723  67.8%
+  string        4696  55.7%
+  dynamic       4423  52.4%
+  methodcall    4265  50.6%
+  callouter     3421  40.6%
+  array         2069  24.5%
+  closure       1599  19.0%
+  globalobj     1324  15.7%
+  optional      1180  14.0%
+  index          975  11.6%
+  new            917  10.9%
+  destructure    892  10.6%
+  spread         776  9.2%
+  dynamicop      649  7.7%
+  loop           620  7.4%
+  this           618  7.3%
+  length         519  6.2%
+  forof          458  5.4%
+  math           399  4.7%
+  unresolved     394  4.7%
+  throw          310  3.7%
+  async          292  3.5%
+  calllocal      291  3.4%
+  regex          165  2.0%
+  calldynamic    152  1.8%
+  try            149  1.8%
+  div            137  1.6%
+  mod             88  1.0%
+  generator       69  0.8%
+  floatlit        33  0.4%
+  forin           32  0.4%
+  looseeq         27  0.3%
+  bitwise         27  0.3%
+  bigint          19  0.2%
+  pow              4  0.0%
+
+functions using NONE of these features (pure numbers/booleans, ifs, locals): 243 (2.9%)
+
+GREEDY: add one feature at a time, always the one that makes the most functions expressible
+step  feature        covered   cumulative
+0     (nothing)         243   2.9%
+1     dynamic           289   3.4%
+2     string            356   4.2%
+3     object            435   5.2%
+4     prop              665   7.9%
+5     outer             876   10.4%
+6     methodcall       1112   13.2%
+7     funcvalue        1709   20.3%
+8     callouter        2476   29.4%
+9     closure          2926   34.7%
+10    array            3275   38.8%
+11    destructure      3579   42.4%
+12    optional         3902   46.3%
+13    this             4211   49.9%
+14    index            4510   53.5%
+15    globalobj        4816   57.1%
+16    unresolved       5124   60.7%
+17    dynamicop        5431   64.4%
+18    spread           5738   68.0%
+19    new              6209   73.6%
+20    math             6437   76.3%
+21    length           6649   78.8%
+22    throw            6814   80.8%
+23    async            6982   82.8%
+24    calllocal        7137   84.6%
+25    regex            7275   86.2%
+26    calldynamic      7401   87.7%
+27    try              7520   89.2%
+28    loop             7622   90.4%
+29    forof            8035   95.3%
+30    div              8143   96.5%
+31    mod              8227   97.5%
+32    generator        8296   98.4%
+33    floatlit         8327   98.7%
+34    forin            8358   99.1%
+35    looseeq          8385   99.4%
+36    bitwise          8412   99.7%
+37    bigint           8431   100.0%
+38    pow              8435   100.0%
+
+PER REPO coverage when the first N greedy features are supported
+  N=0 []  date-fns:14.9%  ky:1.1%  swr:1.9%  trpc:1.3%  zod:0.6%
+  N=3 [dynamic,string,object]  date-fns:17.0%  ky:4.9%  swr:2.5%  trpc:3.4%  zod:3.1%
+  N=6 [dynamic,string,object,prop,outer,methodcall]  date-fns:19.4%  ky:6.0%  swr:19.0%  trpc:12.5%  zod:11.8%
+  N=10 [dynamic,string,object,prop,outer,methodcall,funcvalue,callouter,closure,array]  date-fns:34.6%  ky:24.2%  swr:50.6%  trpc:36.8%  zod:42.8%
+  N=15 [dynamic,string,object,prop,outer,methodcall,funcvalue,callouter,closure,array,destructure,optional,this,index,globalobj]  date-fns:55.9%  ky:43.4%  swr:63.3%  trpc:56.2%  zod:59.0%
+
+SAMPLE of functions needing no feature at all (check by hand):
+  date-fns/pkgs/core/src/parse/_lib/parsers/StandAloneMonthParser.ts:11 <anon> (1 lines) sig=number ret=number
+  date-fns/pkgs/core/src/locale/gu/_lib/localize/index.ts:172 <anon> (1 lines) sig=number ret=number
+  date-fns/pkgs/core/src/locale/fy/_lib/match/index.ts:111 <anon> (1 lines) sig=number ret=number
+  date-fns/pkgs/core/src/locale/be-tarask/_lib/match/index.ts:121 <anon> (1 lines) sig=number ret=number
+  date-fns/pkgs/core/src/locale/ms/_lib/localize/index.ts:151 <anon> (1 lines) sig=number ret=number
+  date-fns/pkgs/core/src/locale/sr-Latn/_lib/localize/index.ts:203 <anon> (1 lines) sig=number ret=number
+  trpc/packages/server/src/vendor/unpromise/unpromise.ts:23 <anon> (3 lines) sig= ret=nullish
+  date-fns/pkgs/core/src/locale/sk/_lib/localize/index.ts:181 <anon> (1 lines) sig=number ret=number
+  date-fns/pkgs/core/src/locale/nn/_lib/localize/index.ts:112 <anon> (1 lines) sig=number ret=number
+  date-fns/pkgs/core/src/locale/de/_lib/localize/index.ts:170 <anon> (1 lines) sig=number ret=number
+  date-fns/pkgs/core/src/locale/nl-BE/_lib/match/index.ts:109 <anon> (1 lines) sig=number ret=number
+  date-fns/pkgs/core/src/locale/mk/_lib/localize/index.ts:109 <anon> (1 lines) sig=number ret=number

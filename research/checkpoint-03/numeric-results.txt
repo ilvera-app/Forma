@@ -1,0 +1,13 @@
+size 2 distinct new predictions 11
+size 3 distinct new predictions 64
+size 4 distinct new predictions 206
+size 5 distinct new predictions 1107
+size 6 distinct new predictions 4612
+expressions 6007 seconds 0.4529999999977008 eligible 462 packages 76
+copy {'train': 0, 'accepted': 0, 'ordinary_hits': 314, 'edge_hits': 559, 'all_test': 0, 'accepted_survive': 0}
+nearest {'train': 462, 'accepted': 1, 'ordinary_hits': 1071, 'edge_hits': 522, 'all_test': 0, 'accepted_survive': 0}
+linear {'train': 462, 'accepted': 5, 'ordinary_hits': 3121, 'edge_hits': 751, 'all_test': 3, 'accepted_survive': 3}
+expression {'train': 55, 'accepted': 53, 'ordinary_hits': 1478, 'edge_hits': 1293, 'all_test': 26, 'accepted_survive': 25}
+ordinary / edge denominators 7392 8316
+examples {'miss': ('@ac-kit/math-scalar', 'angleNormalizeRad', 'x', 1696), 'survives': ('@ac-kit/math-scalar', 'cubicIn', '(x*(x*x))', 1704), 'fails_after_check': ('@ctrl/tinycolor', 'parseIntFromHex', 'trunc(x)', 662)}
+formula counts [('(0+trunc(x))', 7), ('trunc(x)', 5), ('floor(x)', 5), ('abs(x)', 4), ('(x*ceil((x/10)))', 4), ('floor(abs(x))', 4), ('(x*(2-x))', 2), ('(x*(x*x))', 1), ('(x*x)', 1), ('(x+(x/3))', 1), ('(neg(1)-trunc(x))', 1), ('floor((x/(1+3)))', 1)]

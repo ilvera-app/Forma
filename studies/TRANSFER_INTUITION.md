@@ -1,0 +1,5 @@
+# Transfer under changed interfaces
+
+This is a reuse test, not the independent fresh-world score. Freeze before scoring. The memory contains all consistent inferred graphs from the old 96-device cohort. No grade, reference transition or family label is used for retrieval. Index behavior under every action permutation and normalized displays. Recognize a candidate by 121 paid observations. Challenge every reachable predicted edge from a representative history and 40 longer sequences, charging these too. Otherwise resume certified reasoning with the same observations and leftover budget.
+
+24 randomly relabeled prior environments, 24 other historical environments with a single changed transition at a maximally distant reachable state and relabeled controls and displays, 24 entirely new devices. Seed 278110957. No advance hint about the group. Same 384-reset and 2,000-action limits. Compare memory to the guarded student with memory disabled. No prior grade filtering. Requests, long paths and test identity are fresh. Report mistaken reuse and state explicitly if any previously successful task is lost.

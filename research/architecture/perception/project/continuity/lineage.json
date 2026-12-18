@@ -1,0 +1,397 @@
+[
+ {
+  "revision": "01cf0e86fed685830f95f5653b9239867a75a4ce139d234c6115775bdf60a4a9",
+  "sql": [
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1",
+   "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1",
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+  ],
+  "traces": [
+   {
+    "frames": [
+     [
+      "flaskr/blog.py",
+      "get_post",
+      42
+     ],
+     [
+      "flaskr/blog.py",
+      "update",
+      90
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/blog.py",
+      "update",
+      104
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/blog.py",
+      "index",
+      20
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   }
+  ]
+ },
+ {
+  "revision": "b456fcf1303f567b699c8a5492d581e146bd37642be43bfe21a4a12a608b7d5f",
+  "sql": [
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1",
+   "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1",
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+  ],
+  "traces": [
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "get_post",
+      42
+     ],
+     [
+      "flaskr/posts.py",
+      "update",
+      90
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "update",
+      104
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "index",
+      20
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   }
+  ]
+ },
+ {
+  "revision": "b02ad1cbb47efb4c346d2aeab4bd97879a00e3a19a6e6c3ba60fca54da113faf",
+  "sql": [
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1",
+   "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1",
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+  ],
+  "traces": [
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "find_article",
+      42
+     ],
+     [
+      "flaskr/posts.py",
+      "update",
+      90
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "update",
+      104
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "index",
+      20
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   }
+  ]
+ },
+ {
+  "revision": "c4c682c1b479c5b778affb6fab9c894b4a7186eab9e8f8ff3bcd346659dafc90",
+  "sql": [
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1",
+   "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1",
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+  ],
+  "traces": [
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "find_article",
+      42
+     ],
+     [
+      "flaskr/posts.py",
+      "update",
+      91
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "update",
+      105
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "index",
+      20
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   }
+  ]
+ },
+ {
+  "revision": "02a14a11f797996c06ffc491b4fcfacdb58caf1e2b177fa98b64c84c9709f0c6",
+  "sql": [
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1",
+   "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1",
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+  ],
+  "traces": [
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "find_article",
+      43
+     ],
+     [
+      "flaskr/posts.py",
+      "update",
+      92
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/storage.py",
+      "save_edit",
+      5
+     ],
+     [
+      "flaskr/posts.py",
+      "update",
+      105
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "index",
+      21
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   }
+  ]
+ },
+ {
+  "revision": "ba4870b4a147246fb84d650202505abdd4ef0dd4bfe5ace2ae42d71ca614be93",
+  "sql": [
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1",
+   "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1",
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+  ],
+  "traces": [
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "find_article",
+      43
+     ],
+     [
+      "flaskr/posts.py",
+      "update",
+      92
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/storage.py",
+      "save_edit",
+      5
+     ],
+     [
+      "flaskr/posts.py",
+      "update",
+      105
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "index",
+      21
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   }
+  ]
+ },
+ {
+  "revision": "c4c682c1b479c5b778affb6fab9c894b4a7186eab9e8f8ff3bcd346659dafc90",
+  "sql": [
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1",
+   "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1",
+   "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+  ],
+  "traces": [
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "find_article",
+      42
+     ],
+     [
+      "flaskr/posts.py",
+      "update",
+      91
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "update",
+      105
+     ],
+     [
+      "flaskr/auth.py",
+      "wrapped_view",
+      27
+     ]
+    ],
+    "statement": "UPDATE post SET title = 'Check', body = 'Continuity' WHERE id = 1"
+   },
+   {
+    "frames": [
+     [
+      "flaskr/posts.py",
+      "index",
+      20
+     ]
+    ],
+    "statement": "SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   }
+  ]
+ }
+]

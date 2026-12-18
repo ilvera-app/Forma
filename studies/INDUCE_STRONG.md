@@ -1,0 +1,7 @@
+# Additional independent stress test before opening scores
+
+Apply the same intervention as the CodingBat check to the LeetCode examples. Use two different community reference repositories. Process all 761 primary problem slugs without a difficulty or topic filter. Only plain methods which can be isolated under the guest restrictions qualify. Strip annotations, the unused self parameter and docstrings. Allow standard library imports that pass the existing guest policy. Exclude unresolved dependencies or unsupported programs. Do not execute repository code on the host.
+
+Require each reference to match every published observation under strict typing. Generate fresh inputs without inspecting any output. Use deterministic perturbations of the visible inputs, bounded to keep the workload tractable. Keep calls on which both references run and agree. Require at least eight new agreed calls. Offer at most six and withhold the rest. Never route on name, reference, difficulty, class or topic. Lock both programs and outcomes separately before scoring. Report initial and assisted outcomes on all published and agreed calls, as well as an identical untouched subset. The additional observations provide real information and cost. Agreement is not ground truth and generated calls may be outside original preconditions. Never combine this subset with the official judge or representative claims.
+
+The supplementary check is limited to the existing frozen student and controls. No weight update. Other post-score diagnostic changes must be identified as exploratory.

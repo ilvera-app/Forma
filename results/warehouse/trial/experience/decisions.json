@@ -1,0 +1,618 @@
+[
+  {
+    "assets": [
+      "dae713f85c94b9240af01b0c46c8eb88f079c14e90ec7ddc6da0b606b2cff868"
+    ],
+    "before": "e7ddd8ec970c64dab7beb159ba5015e525ceeadcc841dc4e48af68de8ca398fb",
+    "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+    "head": "217eaba61b30eabcfa430c5fdc6d12c0da7f8375ea7b2c86996e0f72d1db0ab7",
+    "origin": "session",
+    "payload": {
+      "budget": {
+        "checks_only": true,
+        "discover": false,
+        "edits": 64,
+        "fresh": false,
+        "learn_changes": false,
+        "methods": [
+          "full"
+        ],
+        "parallel": 1,
+        "study": 1,
+        "subjects": 4
+      },
+      "request": "Find disagreements with existing examples. Report only. Test earlier integer sequence behavior as a reusable hypothesis."
+    },
+    "permission": null,
+    "phase": "start",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "217eaba61b30eabcfa430c5fdc6d12c0da7f8375ea7b2c86996e0f72d1db0ab7",
+    "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+    "head": "b64a422daf6cd99da6f87128c29480d2ee0a8d1fbc37273938ad6b4886aff11f",
+    "origin": "observed",
+    "payload": {
+      "change": {
+        "affected": [],
+        "changed": [],
+        "exclusions_changed": false,
+        "prior": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+      },
+      "evidence": {
+        "agreed": 4,
+        "digest": "a74329a5e98d6092f63f17f676b668879fc2f6d92f23bee2336f05d152dfb28b",
+        "disagreed": 0,
+        "observations": 4,
+        "performance": {
+          "reused": 1,
+          "seconds": 0.0
+        },
+        "project": "warehouse",
+        "reader": "a5d4a859772b88658092828883d5b2054d46ae7c3a26603abc8639a1f1d9944e",
+        "reported_errors": 0,
+        "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+        "states": {
+          "agree": 1
+        },
+        "total": 4
+      },
+      "project": {
+        "conflicts": [],
+        "coverage": {
+          "assert": 4,
+          "assertions_seen": 4,
+          "conflicts": 0,
+          "executable": 1,
+          "functions": 1,
+          "modules": 1,
+          "subjects": 1,
+          "unique_inputs": 4
+        },
+        "excluded": {},
+        "omissions": [],
+        "project": {
+          "coverage": "selected source files and statically identifiable references",
+          "files": 1,
+          "links": 0,
+          "omitted": 0,
+          "possible_links": 0,
+          "project": "warehouse",
+          "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+          "status": {
+            "parsed": 1
+          },
+          "symbols": 1
+        },
+        "scope": "literal positive examples and statically owned Python projections",
+        "signature": "a5be2d8017e833bac20455576dc7340f91408f8bc34198f1850ec4f9597b1f1b"
+      }
+    },
+    "permission": null,
+    "phase": "observe",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "b64a422daf6cd99da6f87128c29480d2ee0a8d1fbc37273938ad6b4886aff11f",
+    "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+    "head": "a79ad05790565d54dcd57f859c87696837a8e5b0f792695fac1f0c6bda8a143e",
+    "origin": "proposed",
+    "payload": {
+      "advisories": [],
+      "conflicts": 0,
+      "failures": 0,
+      "goal": "6001164c233b97fc7f83f33b44d26fb86169596dcf5d2245a6f573cf875cc7d5",
+      "open": 0,
+      "release": false,
+      "source": "explicit operation"
+    },
+    "permission": null,
+    "phase": "interpret",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "a79ad05790565d54dcd57f859c87696837a8e5b0f792695fac1f0c6bda8a143e",
+    "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+    "head": "c6a8b7b5379845bc733ea8782cfb9d876cf1bfce3a12f079ae6ae03754613af0",
+    "origin": "proposed",
+    "payload": {
+      "attention": [
+        {
+          "affected": [
+            "stock.py"
+          ],
+          "depends_on": [],
+          "path": "stock.py",
+          "probability": 0.023817718029022217,
+          "query_score": 0.0,
+          "source": "f038e0606900fbe2ce7063adb2c40b42702794db54f1627f79e3b0ed73245d6f",
+          "spans": [
+            [
+              "storage_charge",
+              4,
+              10
+            ]
+          ]
+        }
+      ],
+      "pressure": {
+        "after": {
+          "concern": 0.43449855769409595,
+          "curiosity": 0.40562933685304997,
+          "delight": 0.03539050479559351,
+          "doubt": 0.45761585821797357,
+          "drive": 0.32041046371807624,
+          "familiarity": 0.4223790337282104,
+          "frustration": 0.04316106058647142,
+          "satisfaction": 0.07883111564094429,
+          "surprise": 0.021570517154643455
+        },
+        "before": {
+          "concern": 0.37102378948384,
+          "curiosity": 0.454697953652,
+          "delight": 0.04835323710000001,
+          "doubt": 0.22073947811199998,
+          "drive": 0.35538554272199996,
+          "familiarity": 0.232346492844,
+          "frustration": 0.052280357888,
+          "satisfaction": 0.10201785170400002,
+          "surprise": 0.023931576192000002
+        },
+        "inputs": {
+          "chance_to_learn": 0.5,
+          "conflict": 0.0,
+          "estimate": 0.5,
+          "impact": 0.8,
+          "measured": null,
+          "novelty": 0.0,
+          "obstruction": 0.0,
+          "preference": null,
+          "uncertainty": 0.6
+        },
+        "step": 3
+      },
+      "subjects": [],
+      "unknown": {}
+    },
+    "permission": null,
+    "phase": "focus",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "c6a8b7b5379845bc733ea8782cfb9d876cf1bfce3a12f079ae6ae03754613af0",
+    "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+    "head": "b1ae740a87da8d38aed41fbe0ba8f68739065de14ca17a0896fe40f194787f08",
+    "origin": "imagined",
+    "payload": {
+      "combined": [],
+      "cost": [],
+      "omissions": [],
+      "subjects": []
+    },
+    "permission": null,
+    "phase": "imagine",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "b1ae740a87da8d38aed41fbe0ba8f68739065de14ca17a0896fe40f194787f08",
+    "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+    "head": "274a3cbd3038d9c475c48d772c8f112e5e407391028ce2081734b8904f8724bc",
+    "origin": "measured",
+    "payload": {
+      "admission": {
+        "permission": null,
+        "requirements": [
+          {
+            "against_origins": [
+              "snapshot comparison"
+            ],
+            "for_origins": [],
+            "name": "at least one proposed edit",
+            "positive": true,
+            "state": "no"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "snapshot comparison"
+            ],
+            "name": "protected files and edit reversal",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "snapshot comparison"
+            ],
+            "name": "retained checks",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "new or identical execution evidence"
+            ],
+            "name": "no lost prior success",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [],
+            "name": "all selected outcomes remeasured",
+            "positive": true,
+            "state": "unknown"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "independent execution and source agreement"
+            ],
+            "name": "no conflicting judgments",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [
+              "source version"
+            ],
+            "name": "unchanged working project",
+            "positive": true,
+            "state": "yes"
+          },
+          {
+            "against_origins": [],
+            "for_origins": [],
+            "name": "no lost mapped caller result",
+            "positive": true,
+            "state": "unknown"
+          }
+        ],
+        "satisfaction": "no",
+        "satisfied": false,
+        "scope": "650165c586601e9f9f6457dbe15affbed542c9c0c5bac8969a10ddb4649aa50f",
+        "witnesses": [
+          "12525efbeb07468d7a39a7227e69052102e793de5a05d74631673083dc85a542",
+          "49c51d0d2ed1859f43feee597abcc9c81114ebb6b2c8986004dec669467cff94",
+          "7bc65c84e2a41434e4f1d44e0823467aa9b2c0850c1efd3163aa32cb41dea277",
+          "e8a07efb28afb0ddfb978f2e8dcaa6792f6c57f18bd7d4c1470a387ef2d75642",
+          "f2089413ae5600fb65ae8e22fb53a5528e994f24c831aecd81c8647150b18207",
+          "fa731a473c52cb4009c66f4388d0001a2c30c26d370d558a7ef4b3433ba2d6ab"
+        ]
+      },
+      "conflict": false,
+      "coverage": {
+        "agreed": 4,
+        "digest": "a74329a5e98d6092f63f17f676b668879fc2f6d92f23bee2336f05d152dfb28b",
+        "disagreed": 0,
+        "observations": 4,
+        "performance": {
+          "reused": 1,
+          "seconds": 0.0
+        },
+        "project": "warehouse",
+        "reader": "a5d4a859772b88658092828883d5b2054d46ae7c3a26603abc8639a1f1d9944e",
+        "reported_errors": 0,
+        "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+        "states": {
+          "agree": 1
+        },
+        "total": 4
+      },
+      "lost": [],
+      "regressed": []
+    },
+    "permission": null,
+    "phase": "check",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "274a3cbd3038d9c475c48d772c8f112e5e407391028ce2081734b8904f8724bc",
+    "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+    "head": "1a127da40f79ed32239d5d090a40d9afd8a4b2ff89c35b46a9fb7a19e5f795e8",
+    "origin": "recommendation",
+    "payload": {
+      "chosen": null,
+      "external_changes": 0,
+      "general_correctness": "unknown",
+      "limitations": [],
+      "permission": null,
+      "questions": 0,
+      "remaining": [],
+      "status": "inspection only",
+      "unknown": [],
+      "unverified": []
+    },
+    "permission": null,
+    "phase": "decide",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [
+      "8997fbfd0cdad69c95746213dae0bed7b8fcce666c288879911d583cf3228d00",
+      "6330d011efd26716c668907003cb42e2d2a865a890d73da2d7755fa73848b120",
+      "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "dd4b3a58eddc1e7ef7999a3653a2942d9da9d37bb266d43e3b4b10b77da216bb"
+    ],
+    "before": "1a127da40f79ed32239d5d090a40d9afd8a4b2ff89c35b46a9fb7a19e5f795e8",
+    "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+    "head": "50be7ddbbe90740b5d59f6981e209dfd4ca26d01a07d11c4a1d6b4854623de62",
+    "origin": "measured",
+    "payload": {
+      "live_write": false,
+      "outputs": {
+        "confirmation.json": "dd4b3a58eddc1e7ef7999a3653a2942d9da9d37bb266d43e3b4b10b77da216bb",
+        "inspection.json": "8997fbfd0cdad69c95746213dae0bed7b8fcce666c288879911d583cf3228d00",
+        "learning.json": "6330d011efd26716c668907003cb42e2d2a865a890d73da2d7755fa73848b120",
+        "search.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "world.json": "f1a4674303e363be61ba70dd322b0d6e1b914a5d506021b78a98a46de9fd6883"
+      }
+    },
+    "permission": null,
+    "phase": "render",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "50be7ddbbe90740b5d59f6981e209dfd4ca26d01a07d11c4a1d6b4854623de62",
+    "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+    "head": "cd6da569ce0a93c8c2fdf0311768b7f02c4fd62bfc7dc1ef97b424244635e440",
+    "origin": "memory",
+    "payload": {
+      "changes": {
+        "checks_unchanged": true,
+        "conflicts": 0,
+        "different": [],
+        "lost": [],
+        "modified": [],
+        "preserved": true
+      },
+      "discoveries": [
+        {
+          "confirmed": {
+            "claim": "b61c31f24cc0c18dc1a650e47ab66ced8bbc8bc437eb517d2757a3feaccc1e0a",
+            "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+            "limit": "A predictive hypothesis tested on the measured sequences. New uses require new evidence.",
+            "observation": "9a9e7997d6d8c2882d4d6a8347e77b11191e9ddc0b627bc8753549c10e992bd1",
+            "permission": null,
+            "source": "5597ffdf428d8d9a325f5b265f1e0a7a2ccba8d579ed1d41ccf0442f2fce325b",
+            "subject": "24fe90f23caa866a16cec209da6c33a8da1f380231f7a2c847783b38cd74c4da",
+            "version": "0b973b9cc37fcf21559591172f91198d23bc0ac5ca21d5ee99d64882f027c11c"
+          },
+          "skill": {
+            "ancestry": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+            "authority": null,
+            "confirmation": "44566e639131842abbd26bbb3fffe929ab6ce5da6dfc1e0949e57acb7c32ce07",
+            "id": "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a",
+            "origin": "observed sequence update",
+            "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+            "relation": [
+              "history",
+              [
+                "input",
+                0
+              ],
+              "[\"linear-history.1\",[0,0,5],[[[5,0,0],[5,5,0],[0,0,5]],[[0,0,0],[0,0,0],[5,3,0]]],5,[1,0,0],1]"
+            ],
+            "result": "integer",
+            "roles": [
+              {
+                "kind": "sequence",
+                "profile": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.25,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "source": "0b973b9cc37fcf21559591172f91198d23bc0ac5ca21d5ee99d64882f027c11c"
+          }
+        }
+      ],
+      "feeling": {
+        "after": {
+          "concern": 0.37553116457090446,
+          "curiosity": 0.36824770838866366,
+          "delight": 0.029405356936723137,
+          "doubt": 0.19891019418924138,
+          "drive": 0.2748330785041131,
+          "familiarity": 0.45205711888455835,
+          "frustration": 0.036206943175695866,
+          "satisfaction": 0.06342774680074133,
+          "surprise": 0.020975547667114285
+        },
+        "before": {
+          "concern": 0.43449855769409595,
+          "curiosity": 0.40562933685304997,
+          "delight": 0.03539050479559351,
+          "doubt": 0.45761585821797357,
+          "drive": 0.32041046371807624,
+          "familiarity": 0.4223790337282104,
+          "frustration": 0.04316106058647142,
+          "satisfaction": 0.07883111564094429,
+          "surprise": 0.021570517154643455
+        },
+        "inputs": {
+          "chance_to_learn": 0.5,
+          "conflict": 0.0,
+          "estimate": 0.5,
+          "impact": 0.8,
+          "measured": null,
+          "novelty": 0.4,
+          "obstruction": 0.0,
+          "preference": null,
+          "uncertainty": 0.0
+        },
+        "step": 4
+      },
+      "measurement_link": {
+        "asset": "8997fbfd0cdad69c95746213dae0bed7b8fcce666c288879911d583cf3228d00",
+        "authority": null,
+        "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+        "person": "1b8427b6cc5609a8cbc01bc4fa185cf2275a1854e51e0a9b8679d2e61338189a",
+        "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+        "reader": "a5d4a859772b88658092828883d5b2054d46ae7c3a26603abc8639a1f1d9944e",
+        "version": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+        "when": "50be7ddbbe90740b5d59f6981e209dfd4ca26d01a07d11c4a1d6b4854623de62"
+      },
+      "prior_observations": {
+        "ms": 1.497,
+        "previous": "9cfc5e2cb1e7b081215a392ce46ff098372ddeb25b8d66482d6afa14c977633a",
+        "reason": "restored original measurements",
+        "restored": 1
+      },
+      "recall": {
+        "changes": null,
+        "context": {
+          "assumptions": "fc8af6554433033940772ab226144cac969916d5cfa92371f95d40f962ee7037",
+          "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+          "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+          "family": "inspection",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+          "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+          "roles": []
+        },
+        "decision": "427db8102b16c82c2efd5cf0400565c9c43b7436f125e8877e4b45de125def3f",
+        "kind": "inspection",
+        "latent": [
+          -0.8670238852500916,
+          0.6146838068962097,
+          0.15191471576690674,
+          -0.85219806432724,
+          0.9992625117301941,
+          -0.9937999248504639,
+          0.9592505693435669,
+          -0.9838676452636719,
+          -0.6830886006355286,
+          -0.19001349806785583,
+          0.8104651570320129,
+          0.2243584394454956,
+          -0.9970474243164062,
+          0.9960882663726807,
+          -0.40518897771835327,
+          0.8483152389526367,
+          -0.9927883744239807,
+          -0.6856541037559509,
+          0.9763868451118469,
+          0.11958807706832886,
+          0.5631694793701172,
+          -0.878929078578949,
+          0.41875559091567993,
+          0.9971370100975037,
+          -0.9995632171630859,
+          0.9852770566940308,
+          0.9887880682945251,
+          0.7015313506126404,
+          -0.9282737970352173,
+          -0.9988656640052795,
+          -0.016110418364405632,
+          -0.9890251159667969,
+          0.6865156888961792,
+          -0.8243470788002014,
+          -0.7780984044075012,
+          -0.9572077393531799,
+          0.948515772819519,
+          -0.8442639708518982,
+          -0.8065431118011475,
+          0.9973535537719727,
+          -0.41538533568382263,
+          -0.9756636619567871,
+          -0.9999254941940308,
+          -0.8452595472335815,
+          -0.9970517754554749,
+          0.9124335050582886,
+          -0.31092938780784607,
+          -0.9976238012313843
+        ],
+        "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+        "outcome": "inspection only",
+        "request": "9c6a5aea46c34d8a037c158244483a99fba7ac0bb7acac12cd3bfd4e0c373a73",
+        "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+        "source": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b"
+      }
+    },
+    "permission": null,
+    "phase": "remember",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "cd6da569ce0a93c8c2fdf0311768b7f02c4fd62bfc7dc1ef97b424244635e440",
+    "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+    "head": "47832f155a3bc9d97d801a440c7cde6972a8cdb5df4b38f5422c8efdf15a902a",
+    "origin": "inferred",
+    "payload": {
+      "agenda": {
+        "archived": 0,
+        "context": {
+          "assumptions": "fc8af6554433033940772ab226144cac969916d5cfa92371f95d40f962ee7037",
+          "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+          "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+          "family": "inspection",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+          "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+          "roles": []
+        },
+        "pending": 0,
+        "permission": null,
+        "shelved": 0,
+        "transitions": []
+      },
+      "considered": 0,
+      "forecast": {
+        "estimated": 0.5,
+        "exposure": "local measurements only",
+        "observed": 0,
+        "previous_error": null,
+        "prior": 0.5
+      },
+      "questions": []
+    },
+    "permission": null,
+    "phase": "reflect",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [
+      "f1a4674303e363be61ba70dd322b0d6e1b914a5d506021b78a98a46de9fd6883"
+    ],
+    "before": "47832f155a3bc9d97d801a440c7cde6972a8cdb5df4b38f5422c8efdf15a902a",
+    "episode": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+    "head": "927cb27bcb504b1bef7029d40ff2b03d535b34c759437de42c09d65244af980d",
+    "origin": "session",
+    "payload": {
+      "artifacts": {
+        "confirmation.json": "dd4b3a58eddc1e7ef7999a3653a2942d9da9d37bb266d43e3b4b10b77da216bb",
+        "inspection.json": "8997fbfd0cdad69c95746213dae0bed7b8fcce666c288879911d583cf3228d00",
+        "learning.json": "6330d011efd26716c668907003cb42e2d2a865a890d73da2d7755fa73848b120",
+        "search.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "world.json": "f1a4674303e363be61ba70dd322b0d6e1b914a5d506021b78a98a46de9fd6883"
+      },
+      "external_changes": 0,
+      "status": "inspection only"
+    },
+    "permission": null,
+    "phase": "finish",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  }
+]

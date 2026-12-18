@@ -1,0 +1,9 @@
+# New shapes, missing evidence and exposed code problems
+
+[Mechanism](QUANTITIES.md) · [Timing amendment](QUANTITY_COST.md)
+
+Repeat on the exposed [anonymous measurement study](DOUBT.md). Take every earlier development and challenge function, 81 and 538 respectively. Give all methods the same 13 measurements, including all 10 previously available inquiries. Admit for the numerical test only cases with a varying integer reply, three different values and five different inputs. Report all exclusions. This covers 38 and 54 functions respectively. Score each chosen program on the earlier 24 withheld calls. Earlier evaluations and method design used this archive. Report development evidence only.
+
+Prepare 120 additional, fresh numerical cases with the same number of observations. Use 30 examples for each of four families. Use a collection or text, a second role and at least one distractor. Draw unseen coefficients between 251 and 3072 in magnitude. Mix lengths, counts, extrema, sums, integer arguments, or real effects of operations in the current vocabulary. For a fourth group, introduce a delayed change only at longer lengths. This distinguishes extrapolation from understanding and specifically tests whether unsupported predictions get through. Include these mistakes in the total. Never learn a policy on the hidden outputs.
+
+Compare ordinary search, an exact fit to raw inputs only, greedy fitting to the same observations, and the complete projected search under 420 evaluations per attempt. A baseline-alone first proposal must be kept if one exists, then allow an equal second attempt using ordinary decomposition and pattern transfer with each estimator. Score the actual generated Python if it compiles and runs under the guest. Report a larger single-task budget as an additional baseline if relevant. Assistance from supplied measurements and the controlled nature of this study are material.

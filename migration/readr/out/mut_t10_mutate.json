@@ -1,0 +1,266 @@
+[
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 3,
+  "kind": "surrogate",
+  "desc": "items -> (items as any).split?.('') ?? items",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 3,
+  "kind": "method",
+  "desc": "push -> unshift",
+  "caught": true,
+  "by": [
+   "pushAll=621"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 4,
+  "kind": "neg0",
+  "desc": "arr.length -> (arr.length) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 12,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "sortNumeric=203"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 16,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "removeAt=134"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 16,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "removeAt=78"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 16,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "removeAt=253"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "removeAt=124"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "removeAt=54"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": ">= -> >",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 16,
+  "kind": "compare",
+  "desc": ">= -> <=",
+  "caught": true,
+  "by": [
+   "removeAt=197"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "removeAt=116"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "removeAt=210"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "removeAt=210"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "removeAt=210"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "fillZero=8"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 21,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "fillZero=22"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 21,
+  "kind": "method",
+  "desc": "isNaN -> isFinite",
+  "caught": true,
+  "by": [
+   "fillZero=349"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "fillZero=22"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t10_mutate.ts",
+  "file": "t10_mutate.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "fillZero=22"
+  ],
+  "err": null
+ }
+]

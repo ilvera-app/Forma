@@ -1,0 +1,134 @@
+{
+ "lib": "string-similarity",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": true,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "string-similarity",
+   "file": "src/index.js",
+   "name": "compareTwoStrings",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "first",
+    "second"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "first:str[.replace() .length .length .substring() .length]; second:str[.replace() .length .length .substring() .length]",
+   "nProbe": 376,
+   "nGood": 376,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 8,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "string-similarity",
+   "file": "src/index.js",
+   "name": "findBestMatch",
+   "public": true,
+   "calls": [
+    "areArgsValid",
+    "compareTwoStrings"
+   ],
+   "deps": [],
+   "params": [
+    "mainString",
+    "targetStrings"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "mainString:any[callee areArgsValid callee compareTwoStrings]; targetStrings:any[callee areArgsValid .length [i]]",
+   "nProbe": 466,
+   "nGood": 54,
+   "nThrow": 412,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 15,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "string-similarity",
+   "file": "src/index.js",
+   "name": "areArgsValid",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "mainString",
+    "targetStrings"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "mainString:any[typeof==string]; targetStrings:any[isArray .length .find()]",
+   "nProbe": 484,
+   "nGood": 484,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

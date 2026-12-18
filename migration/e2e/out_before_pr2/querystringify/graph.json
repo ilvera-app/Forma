@@ -1,0 +1,470 @@
+{
+ "querystringify/index.js::decode": {
+  "id": "querystringify/index.js::decode",
+  "lib": "querystringify",
+  "kind": "fn",
+  "fn": "index.js::decode",
+  "file": "index.js",
+  "name": "decode",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 442,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/querystringify__decode.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/querystringify__decode.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "Nul<str>",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "decode",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_querystringify",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 419,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 23,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 442,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": "unsupported: the Rust file does not compile",
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 15,
+     "cap": 71
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "querystringify/index.js::encode": {
+  "id": "querystringify/index.js::encode",
+  "lib": "querystringify",
+  "kind": "fn",
+  "fn": "index.js::encode",
+  "file": "index.js",
+  "name": "encode",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 501,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/querystringify__encode.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/querystringify__encode.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "Nul<str>",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "encode",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_querystringify",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 203,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 298,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 494,
+   "bad": 1,
+   "state": "unresolved",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": "unsupported: the Rust file does not compile",
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 9,
+     "cap": 71
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "querystringify/index.js::querystring": {
+  "id": "querystringify/index.js::querystring",
+  "lib": "querystringify",
+  "kind": "fn",
+  "fn": "index.js::querystring",
+  "file": "index.js",
+  "name": "querystring",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 481,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "regex method exec (flags unknown)"
+  },
+  "dyn": {
+   "status": "refuted",
+   "why": null,
+   "unit": "u0",
+   "rname": "querystring",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_querystringify",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 474,
+   "bad": 3,
+   "state": "refuted",
+   "skipped": 7,
+   "rows": [
+    {
+     "input": [
+      "constructor"
+     ],
+     "expected": "{}",
+     "got": "{\"constructor\":s\"\"}",
+     "where": "out|after",
+     "id": "2d585a0c20"
+    },
+    {
+     "input": [
+      "__proto__"
+     ],
+     "expected": "{}",
+     "got": "{\"__proto__\":s\"\"}",
+     "where": "out|after",
+     "id": "37f193a241"
+    }
+   ],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": null,
+  "form": "none",
+  "gate": {
+   "passed": false,
+   "why": "no candidate: typed: regex method exec (flags unknown); translator: refuted; translator replay refuted (3 of 474 differ)",
+   "rules": {}
+  },
+  "level": "REFUTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "querystringify/index.js::querystringify": {
+  "id": "querystringify/index.js::querystringify",
+  "lib": "querystringify",
+  "kind": "fn",
+  "fn": "index.js::querystringify",
+  "file": "index.js",
+  "name": "querystringify",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 905,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "statement forin"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "querystringify",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_querystringify",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 877,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 93,
+     "cap": 110
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "LIB:querystringify": {
+  "id": "LIB:querystringify",
+  "lib": "querystringify",
+  "kind": "lib",
+  "assembled": 2,
+  "built": 2,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/querystringify/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "querystringify/index.js::decode": "typed",
+   "querystringify/index.js::encode": "typed",
+   "querystringify/index.js::querystring": "none",
+   "querystringify/index.js::querystringify": "dynamic"
+  },
+  "test_result": null,
+  "tests_written": "tests written 0, skipped 2",
+  "crate_name": "querystringify_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/querystringify/crate/",
+  "mods": {
+   "index": [
+    "querystringify/index.js::decode",
+    "querystringify/index.js::encode",
+    "querystringify/index.js::querystring",
+    "querystringify/index.js::querystringify"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/querystringify_rs_check.exe",
+  "clippy_dirty": {
+   "src/dynamic.rs": [
+    [
+     64,
+     "unneeded `return` statement"
+    ],
+    [
+     78,
+     "unneeded `return` statement"
+    ],
+    [
+     104,
+     "unneeded `return` statement"
+    ],
+    [
+     114,
+     "unneeded `return` statement"
+    ]
+   ]
+  },
+  "clippy_counts": {
+   "src/dynamic.rs": 4
+  },
+  "clippy_lines": {
+   "src/dynamic.rs": [
+    64,
+    78,
+    104,
+    114
+   ]
+  }
+ }
+}

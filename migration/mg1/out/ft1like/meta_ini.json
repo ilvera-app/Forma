@@ -1,0 +1,273 @@
+{
+ "lib": "ini",
+ "mode": "ft1like",
+ "fns": [
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": true,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ini",
+   "file": "lib/ini.js",
+   "name": "encode",
+   "public": true,
+   "calls": [
+    "safe",
+    "splitSections"
+   ],
+   "deps": [],
+   "params": [
+    "obj",
+    "opt"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 378,
+   "nThrow": 72,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 79,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ini",
+   "file": "lib/ini.js",
+   "name": "splitSections",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "str",
+    "separator"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 95,
+   "nThrow": 352,
+   "nHang": 3,
+   "hangEx": [
+    [
+     "A0é ",
+     []
+    ],
+    [
+     [
+      ""
+     ],
+     ""
+    ],
+    [
+     "--aé-",
+     []
+    ]
+   ],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 22,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ini",
+   "file": "lib/ini.js",
+   "name": "decode",
+   "public": true,
+   "calls": [
+    "unsafe",
+    "splitSections"
+   ],
+   "deps": [],
+   "params": [
+    "str",
+    "opt"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 35,
+   "nThrow": 415,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 20,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ini",
+   "file": "lib/ini.js",
+   "name": "isQuoted",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 165,
+   "nGood": 24,
+   "nThrow": 141,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 18,
+   "goodRows": 14,
+   "badRows": 4,
+   "goodShare": 0.78,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ini",
+   "file": "lib/ini.js",
+   "name": "safe",
+   "public": true,
+   "calls": [
+    "isQuoted"
+   ],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 165,
+   "nGood": 159,
+   "nThrow": 6,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 36,
+   "goodRows": 30,
+   "badRows": 6,
+   "goodShare": 0.83,
+   "distinctOut": 102,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ini",
+   "file": "lib/ini.js",
+   "name": "unsafe",
+   "public": true,
+   "calls": [
+    "isQuoted"
+   ],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 165,
+   "nGood": 28,
+   "nThrow": 137,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 35,
+   "goodRows": 28,
+   "badRows": 7,
+   "goodShare": 0.8,
+   "distinctOut": 24,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

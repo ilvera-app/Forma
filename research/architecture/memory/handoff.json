@@ -1,0 +1,265 @@
+{
+  "snapshot": "967e43e11decf791ba0e06211b80791c8812c7345892bb78a47e2f3bc47bae6c",
+  "base": "ee99ecbd2672800c131ec2b462d2ddd33729d096634c5a450798fe8c992472d7",
+  "project": "2c1b30d0503cfb064f1cb252e6614a06915a362a",
+  "branch": "main",
+  "paths": 27,
+  "routes": {
+    "A": "/1/update",
+    "B": "/2/update",
+    "C": "/create",
+    "F": "/5/update",
+    "I": "/"
+  },
+  "generation": 26,
+  "coverage": "Managed preview and supplied receipt history only",
+  "archived_research_request": "yes this suggests good results, after we finish all the chapters we need a chapter where have a prolonged gpu trained with alot of data. so we can actually stress test everything. but we only do this after we know its a worthy architecture. And yes tackle that gap",
+  "supplied_save_goal": "Protect the edit against a newer write, and check whether this submission committed after a lost reply.",
+  "goal": "Identify the active index template before revising the banner.",
+  "goal_origin": "supplied test",
+  "creative_direction_origin": "supplied test",
+  "analogy_origin": "supplied telemetry query",
+  "preview": {
+    "claim": {
+      "context": "preview",
+      "identity": {
+        "digest": "2645e09295597cefe8d2b070789809039d1269ce24503836e7e5e19b78d48435",
+        "route": "/",
+        "status": 200
+      },
+      "requires": [
+        "route",
+        "status",
+        "digest"
+      ],
+      "scope": {
+        "generation": 26,
+        "project": "2c1b30d0503cfb064f1cb252e6614a06915a362a",
+        "revision": "ee99ecbd2672800c131ec2b462d2ddd33729d096634c5a450798fe8c992472d7",
+        "schema": "preview-v1"
+      }
+    },
+    "conditions": {
+      "route": "supported",
+      "status": "supported",
+      "digest": "supported"
+    },
+    "branch": "main",
+    "supported": true,
+    "eligible": true,
+    "permission": null
+  },
+  "save": {
+    "claim": {
+      "identity": [
+        1,
+        1,
+        "c8e93365b19cf1f134fcac87c2b5b76e",
+        "0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+        7
+      ],
+      "question": "Was my submission saved?",
+      "reason": "A receipt must establish the owner even when two users have the same request ID.",
+      "requires": [
+        "requester",
+        "document",
+        "submission",
+        "content",
+        "revision"
+      ]
+    },
+    "conditions": {
+      "requester": "retired",
+      "document": "retired",
+      "submission": "retired",
+      "content": "retired",
+      "revision": "retired"
+    },
+    "branch": "main",
+    "supported": false,
+    "eligible": false,
+    "permission": null
+  },
+  "exact": {
+    "banner": {
+      "ref": "2b065c7c9ce466e5ebcad757987d5d660ee4c9ea708bc62c43444b53334738ba",
+      "length": 5
+    },
+    "html": {
+      "ref": "2645e09295597cefe8d2b070789809039d1269ce24503836e7e5e19b78d48435",
+      "length": 642
+    },
+    "reader": {
+      "ref": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+      "length": 3305
+    }
+  },
+  "source_index": "3eb988727855ce891653b3b3503aec5719fb6a184b0dac4066baf3d52addb20c",
+  "project_history": [
+    {
+      "head": "86d7263d6e18541084dc90cbda79961506b6aaf9f9ff04e89386652cfe9df5fa",
+      "sources": [
+        "file|flaskr/templates/alt.html"
+      ],
+      "output": [
+        200,
+        "670c7ee6b2d305018317722515c75abaf49a84e4ec513c7d4a6f9cee6b65c999"
+      ]
+    },
+    {
+      "head": "2180c78c37f4ba04c5d2f4ff01a834f113b8315c128956d3db19326022fcda83",
+      "sources": [
+        "file|flaskr/templates/banner.html"
+      ],
+      "output": [
+        200,
+        "670c7ee6b2d305018317722515c75abaf49a84e4ec513c7d4a6f9cee6b65c999"
+      ]
+    },
+    {
+      "head": "f16b33e8d50e6e0ecfcd431beafb908981cbe14bf78721a8a0068fd5748dbef7",
+      "sources": [
+        "file|flaskr/templates/banner.html"
+      ],
+      "output": [
+        200,
+        "670c7ee6b2d305018317722515c75abaf49a84e4ec513c7d4a6f9cee6b65c999"
+      ]
+    },
+    {
+      "head": "291d13eac7a662de8e7b96f364ef7b00596660af536681430a35092f32e42069",
+      "sources": [
+        "file|flaskr/templates/banner.html"
+      ],
+      "output": [
+        200,
+        "3157afad1ece5203a3a9b73eb9377f300223de93b23cdc3118a1818075a95f26"
+      ]
+    }
+  ],
+  "analogy": {
+    "origin": "260c8eb45aafc8d784379fa68ddf89422ede770eb3faaf29444dce3e041118f7",
+    "episode": "episode/opening",
+    "permutation": 4,
+    "original": "select amount from lines group by account having min(id)",
+    "observations": [
+      4,
+      3,
+      4,
+      5,
+      7,
+      13,
+      7,
+      3,
+      9,
+      5,
+      9,
+      8,
+      13,
+      9,
+      10,
+      4,
+      4,
+      5,
+      3,
+      5,
+      7,
+      9,
+      11,
+      4,
+      8,
+      7,
+      9,
+      8,
+      2,
+      11,
+      4,
+      8
+    ],
+    "example": [
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        4,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        3,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        4,
+        3
+      ],
+      [
+        3,
+        3,
+        2
+      ],
+      [
+        3,
+        1,
+        4
+      ],
+      [
+        3,
+        2,
+        4
+      ]
+    ],
+    "predicted": 10,
+    "observed": 23,
+    "status": "rejected"
+  },
+  "proposals": [
+    {
+      "choice": "keep preferred banner",
+      "parent": "154c90a37a7b216cbdcacab32cc74d9948272151dd183dced257902f863d844a"
+    },
+    {
+      "choice": "restore fallback",
+      "parent": "154c90a37a7b216cbdcacab32cc74d9948272151dd183dced257902f863d844a"
+    }
+  ],
+  "pending": {
+    "alternatives": [
+      "preferred banner selected",
+      "fallback still selected"
+    ],
+    "brief": "cinematic full-bleed photography",
+    "cost": 1,
+    "goal": "Identify the active index template before revising the banner.",
+    "next": "Check which banner the index reads at this revision.",
+    "stop": "Goal, brief or snapshot changed, or budget or permission unavailable.",
+    "tried": [
+      "86d7263d6e18541084dc90cbda79961506b6aaf9f9ff04e89386652cfe9df5fa",
+      "2180c78c37f4ba04c5d2f4ff01a834f113b8315c128956d3db19326022fcda83",
+      "f16b33e8d50e6e0ecfcd431beafb908981cbe14bf78721a8a0068fd5748dbef7",
+      "291d13eac7a662de8e7b96f364ef7b00596660af536681430a35092f32e42069"
+    ],
+    "trigger": "A changed template can leave the page identical."
+  },
+  "brief": "cinematic full-bleed photography",
+  "recommendation": "quiet opening",
+  "brand": "restrained typography and palette",
+  "outcome": null,
+  "scope": "launch only",
+  "permission": null,
+  "extra_paths": 0
+}

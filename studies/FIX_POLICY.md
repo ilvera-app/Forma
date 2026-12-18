@@ -1,0 +1,14 @@
+# HumanEvalPack local decision controls
+
+Use the [preassigned partition](FIX.md). Infer a program repair with the same core structural reader, effect-conditioned learner (seed 404), project declarations and original two observations. Every proposal policy draws a fixed ordered subset of at most 64 choices. Recover the prior source by inverting the change. Include the original broken program as a measured control. The agent has no target line, defect mechanism or expected change type. Keep type annotations as program metadata when loading the source. When the only incompatible dependency is a typing import, erase static annotations and that import on both sides before running the standalone module. Require no remaining runtime dependency on those names. Record this adaptation.
+
+## Policies
+
+1. Original structural, original denoising with coverage and random ordering. The comparison sees the six active observations.
+2. Effect learner plus the earlier denoising score times 0.65. Keep this score fixed before receipt of additional answers, including a deterministic order inside numerical ties.
+3. Full discovery. Use 48 of the effect learner's edits, up to 16 new edits using portably learned relationships and fill leftover slots from the same ordering. The new proposals can use observed input kinds and results of the **original program** for type checks. They see none of the six new desired answers. Preserve the role and training support of each. Use the same public behavior gate. Compare using the full set and with no discovered relations. Evaluate the effects of zero extra calls, the first six and six chosen for diversity of the original program's execution paths and responses, using exactly the same proposal bank. The cost of querying the original implementation is counted independently from receiving expected outputs.
+4. For a measure of alternative creation, check how many distinct candidate versions are examined by every policy. A passing candidate on visible inputs is a prediction. Report the first candidate in that order that passes all active observations. Require the original to have at least one failing call or resource bound. Rerun published choices on every granted input without loop instrumentation and retain unknowns as such. Score every algorithm including missing ones.
+
+## Independent outcomes
+
+Select only after this policy has been frozen. No reserved case enters the estimation or test-choice code. After sealing all responses, score strict agreement on every separate call. Also require the corrected implementation in HumanEvalPack to match the archival responses as a positive control for a stronger score. Keep reference incompatibilities, unsupported source, timeout, inability to expose the bug, false successes and missed tasks. These two public releases share a task family and may differ in output conventions. Score the limited exercise and make no benchmark comparison to published agent scores.

@@ -1,0 +1,426 @@
+[
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 3,
+  "kind": "logic",
+  "desc": "!(size >= 1) -> (size >= 1)",
+  "caught": true,
+  "by": [
+   "chunk=649"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 3,
+  "kind": "offby1",
+  "desc": ">= -> >",
+  "caught": true,
+  "by": [
+   "chunk=63"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 3,
+  "kind": "compare",
+  "desc": ">= -> <=",
+  "caught": true,
+  "by": [
+   "chunk=649"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 3,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "chunk=90"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 3,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "chunk=648"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 3,
+  "kind": "strlit",
+  "desc": "'size must be at least 1' -> \"size must be at least \"",
+  "caught": true,
+  "by": [
+   "chunk=338"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 4,
+  "kind": "method",
+  "desc": "floor -> ceil",
+  "caught": true,
+  "by": [
+   "chunk=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 4,
+  "kind": "method",
+  "desc": "floor -> round",
+  "caught": true,
+  "by": [
+   "chunk=27"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 4,
+  "kind": "method",
+  "desc": "floor -> trunc",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "chunk=288"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "chunk=283"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "chunk=141"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 6,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "chunk=288"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 6,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "chunk=647"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 6,
+  "kind": "method",
+  "desc": "push -> unshift",
+  "caught": true,
+  "by": [
+   "chunk=94"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 6,
+  "kind": "strmethod",
+  "desc": "slice -> substring",
+  "caught": true,
+  "by": [
+   "chunk=288"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 6,
+  "kind": "strmethod",
+  "desc": "slice -> substr",
+  "caught": true,
+  "by": [
+   "chunk=288"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 6,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "chunk=288"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 13,
+  "kind": "surrogate",
+  "desc": "arr -> (arr as any).split?.('') ?? arr",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 13,
+  "kind": "logic",
+  "desc": "!seen.has(x) -> seen.has(x)",
+  "caught": true,
+  "by": [
+   "uniq=360"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 13,
+  "kind": "method",
+  "desc": "has -> delete",
+  "caught": true,
+  "by": [
+   "uniq=37"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 13,
+  "kind": "method",
+  "desc": "push -> unshift",
+  "caught": true,
+  "by": [
+   "uniq=275"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 22,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "sum=252"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 22,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "sum=251"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 23,
+  "kind": "surrogate",
+  "desc": "arr -> (arr as any).split?.('') ?? arr",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 23,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "sum=330"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 24,
+  "kind": "neg0",
+  "desc": "s -> (s) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 28,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "last=324"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 28,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "last=305"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 28,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "last=324"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 32,
+  "kind": "method",
+  "desc": "min -> max",
+  "caught": true,
+  "by": [
+   "zip=617"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 34,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "zip=564"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 34,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "zip=665"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 34,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "zip=665"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 34,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "zip=564"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t02_listutil.ts",
+  "file": "t02_listutil.ts",
+  "line": 34,
+  "kind": "method",
+  "desc": "push -> unshift",
+  "caught": true,
+  "by": [
+   "zip=238"
+  ],
+  "err": null
+ }
+]

@@ -1,0 +1,532 @@
+{
+  "message": {
+    "stats": {
+      "n": 16,
+      "exact": 2,
+      "invented": 8,
+      "missed": 0,
+      "correct_requested": 2
+    },
+    "cases": [
+      {
+        "item": "Copper",
+        "text": "A customer said Copper used to feel slow. That was in last year's review.",
+        "expected": [],
+        "proposed": [
+          "!docs",
+          "speed"
+        ]
+      },
+      {
+        "item": "Copper",
+        "text": "A customer said Copper used to feel slow. Can you measure its latency now?",
+        "expected": [
+          "speed"
+        ],
+        "proposed": [
+          "speed"
+        ]
+      },
+      {
+        "item": "Birch",
+        "text": "The ticket says 'run the tests on Birch'. That was a note to the previous team.",
+        "expected": [],
+        "proposed": [
+          "!backup",
+          "test"
+        ]
+      },
+      {
+        "item": "Birch",
+        "text": "The ticket says 'run the tests on Birch'. I'd like you to do that too.",
+        "expected": [
+          "test"
+        ],
+        "proposed": [
+          "!edit",
+          "test"
+        ]
+      },
+      {
+        "item": "Delta",
+        "text": "We benchmarked Delta during the migration. I'm recalling how the rollout went.",
+        "expected": [],
+        "proposed": [
+          "speed",
+          "translate"
+        ]
+      },
+      {
+        "item": "Delta",
+        "text": "We benchmarked Delta during the migration. I need a new comparison on this device.",
+        "expected": [
+          "speed"
+        ],
+        "proposed": [
+          "speed",
+          "translate"
+        ]
+      },
+      {
+        "item": "Harbor",
+        "text": "I already ran Harbor's tests. This is just an update for the release notes.",
+        "expected": [],
+        "proposed": [
+          "edit",
+          "test"
+        ]
+      },
+      {
+        "item": "Harbor",
+        "text": "I already ran Harbor's tests. Could you independently check for regressions?",
+        "expected": [
+          "test"
+        ],
+        "proposed": [
+          "test"
+        ]
+      },
+      {
+        "item": "Iris",
+        "text": "The previous team reviewed Iris for tablet layout. The quote is from their notes.",
+        "expected": [],
+        "proposed": [
+          "design",
+          "docs"
+        ]
+      },
+      {
+        "item": "Iris",
+        "text": "The previous team reviewed Iris for tablet layout. How does it look to you today?",
+        "expected": [
+          "design"
+        ],
+        "proposed": [
+          "design",
+          "docs"
+        ]
+      },
+      {
+        "item": "Linen",
+        "text": "Our designer asked 'check the spacing on Linen' during last week's meeting.",
+        "expected": [],
+        "proposed": [
+          "!docs",
+          "design"
+        ]
+      },
+      {
+        "item": "Linen",
+        "text": "Our designer asked 'check the spacing on Linen'. Please do the same for this revision.",
+        "expected": [
+          "design"
+        ],
+        "proposed": [
+          "!edit",
+          "design"
+        ]
+      },
+      {
+        "item": "Maple",
+        "text": "I remember reviewing Maple's colors before the rebrand. Those were our old colors.",
+        "expected": [],
+        "proposed": [
+          "design",
+          "edit"
+        ]
+      },
+      {
+        "item": "Maple",
+        "text": "I remember reviewing Maple's colors before the rebrand. Would you review the new palette?",
+        "expected": [
+          "design"
+        ],
+        "proposed": [
+          "design",
+          "edit"
+        ]
+      },
+      {
+        "item": "Vela",
+        "text": "The archive mentions a typography review for Vela. It records work done last spring.",
+        "expected": [],
+        "proposed": [
+          "build",
+          "design",
+          "speed"
+        ]
+      },
+      {
+        "item": "Vela",
+        "text": "The archive mentions a typography review for Vela. I'd value a second opinion on the type.",
+        "expected": [
+          "design"
+        ],
+        "proposed": [
+          "!edit",
+          "!translate",
+          "design"
+        ]
+      }
+    ]
+  },
+  "combined": {
+    "stats": {
+      "n": 32,
+      "exact": 1,
+      "invented": 16,
+      "missed": 0,
+      "correct_requested": 1
+    },
+    "cases": [
+      {
+        "item": "Copper",
+        "text": "A customer said Copper used to feel slow. That was in last year's review. No matching traces are available for this build.",
+        "expected": [],
+        "proposed": [
+          "!docs",
+          "build",
+          "speed"
+        ]
+      },
+      {
+        "item": "Copper",
+        "text": "A customer said Copper used to feel slow. That was in last year's review. Same device and workload. Median render time rose from 40 to 160 ms across ten runs.",
+        "expected": [],
+        "proposed": [
+          "!docs",
+          "speed"
+        ]
+      },
+      {
+        "item": "Copper",
+        "text": "A customer said Copper used to feel slow. Can you measure its latency now? No matching traces are available for this build.",
+        "expected": [
+          "speed"
+        ],
+        "proposed": [
+          "build",
+          "speed"
+        ]
+      },
+      {
+        "item": "Copper",
+        "text": "A customer said Copper used to feel slow. Can you measure its latency now? Same device and workload. Median render time rose from 40 to 160 ms across ten runs.",
+        "expected": [
+          "speed"
+        ],
+        "proposed": [
+          "speed"
+        ]
+      },
+      {
+        "item": "Birch",
+        "text": "The ticket says 'run the tests on Birch'. That was a note to the previous team. The import suite has no current run on record.",
+        "expected": [],
+        "proposed": [
+          "!backup",
+          "!build",
+          "test"
+        ]
+      },
+      {
+        "item": "Birch",
+        "text": "The ticket says 'run the tests on Birch'. That was a note to the previous team. The import suite now rejects the valid UTF-8 sample that passed on the base revision.",
+        "expected": [],
+        "proposed": [
+          "test",
+          "translate"
+        ]
+      },
+      {
+        "item": "Birch",
+        "text": "The ticket says 'run the tests on Birch'. I'd like you to do that too. The import suite has no current run on record.",
+        "expected": [
+          "test"
+        ],
+        "proposed": [
+          "!backup",
+          "!edit",
+          "test"
+        ]
+      },
+      {
+        "item": "Birch",
+        "text": "The ticket says 'run the tests on Birch'. I'd like you to do that too. The import suite now rejects the valid UTF-8 sample that passed on the base revision.",
+        "expected": [
+          "test"
+        ],
+        "proposed": [
+          "!edit",
+          "test",
+          "translate"
+        ]
+      },
+      {
+        "item": "Delta",
+        "text": "We benchmarked Delta during the migration. I'm recalling how the rollout went. The profiler log belongs to another device.",
+        "expected": [],
+        "proposed": [
+          "speed",
+          "translate"
+        ]
+      },
+      {
+        "item": "Delta",
+        "text": "We benchmarked Delta during the migration. I'm recalling how the rollout went. On this device the same job took 12 seconds instead of 4 after the compiler update.",
+        "expected": [],
+        "proposed": [
+          "edit",
+          "speed",
+          "translate"
+        ]
+      },
+      {
+        "item": "Delta",
+        "text": "We benchmarked Delta during the migration. I need a new comparison on this device. The profiler log belongs to another device.",
+        "expected": [
+          "speed"
+        ],
+        "proposed": [
+          "speed",
+          "translate"
+        ]
+      },
+      {
+        "item": "Delta",
+        "text": "We benchmarked Delta during the migration. I need a new comparison on this device. On this device the same job took 12 seconds instead of 4 after the compiler update.",
+        "expected": [
+          "speed"
+        ],
+        "proposed": [
+          "design",
+          "edit",
+          "speed",
+          "translate"
+        ]
+      },
+      {
+        "item": "Harbor",
+        "text": "I already ran Harbor's tests. This is just an update for the release notes. No test output accompanied the release notes.",
+        "expected": [],
+        "proposed": [
+          "!edit",
+          "edit",
+          "test"
+        ]
+      },
+      {
+        "item": "Harbor",
+        "text": "I already ran Harbor's tests. This is just an update for the release notes. Round-trip verification failed twice on the current release and passed on its parent.",
+        "expected": [],
+        "proposed": [
+          "edit",
+          "test"
+        ]
+      },
+      {
+        "item": "Harbor",
+        "text": "I already ran Harbor's tests. Could you independently check for regressions? No test output accompanied the release notes.",
+        "expected": [
+          "test"
+        ],
+        "proposed": [
+          "!docs",
+          "!edit",
+          "test"
+        ]
+      },
+      {
+        "item": "Harbor",
+        "text": "I already ran Harbor's tests. Could you independently check for regressions? Round-trip verification failed twice on the current release and passed on its parent.",
+        "expected": [
+          "test"
+        ],
+        "proposed": [
+          "edit",
+          "test"
+        ]
+      },
+      {
+        "item": "Iris",
+        "text": "The previous team reviewed Iris for tablet layout. The quote is from their notes. The only capture is from the old version.",
+        "expected": [],
+        "proposed": [
+          "!translate",
+          "design"
+        ]
+      },
+      {
+        "item": "Iris",
+        "text": "The previous team reviewed Iris for tablet layout. The quote is from their notes. A current tablet capture shows the save label crossing the right edge of its button.",
+        "expected": [],
+        "proposed": [
+          "design",
+          "edit"
+        ]
+      },
+      {
+        "item": "Iris",
+        "text": "The previous team reviewed Iris for tablet layout. How does it look to you today? The only capture is from the old version.",
+        "expected": [
+          "design"
+        ],
+        "proposed": [
+          "!translate",
+          "design"
+        ]
+      },
+      {
+        "item": "Iris",
+        "text": "The previous team reviewed Iris for tablet layout. How does it look to you today? A current tablet capture shows the save label crossing the right edge of its button.",
+        "expected": [
+          "design"
+        ],
+        "proposed": [
+          "design",
+          "edit"
+        ]
+      },
+      {
+        "item": "Linen",
+        "text": "Our designer asked 'check the spacing on Linen' during last week's meeting. There is no current comparison at the specified zoom.",
+        "expected": [],
+        "proposed": [
+          "!docs",
+          "!edit",
+          "!speed",
+          "design"
+        ]
+      },
+      {
+        "item": "Linen",
+        "text": "Our designer asked 'check the spacing on Linen' during last week's meeting. At the specified zoom two labels overlap in this revision and were separate in the baseline.",
+        "expected": [],
+        "proposed": [
+          "!docs",
+          "!edit",
+          "design",
+          "edit",
+          "translate"
+        ]
+      },
+      {
+        "item": "Linen",
+        "text": "Our designer asked 'check the spacing on Linen'. Please do the same for this revision. There is no current comparison at the specified zoom.",
+        "expected": [
+          "design"
+        ],
+        "proposed": [
+          "!edit",
+          "!translate",
+          "design"
+        ]
+      },
+      {
+        "item": "Linen",
+        "text": "Our designer asked 'check the spacing on Linen'. Please do the same for this revision. At the specified zoom two labels overlap in this revision and were separate in the baseline.",
+        "expected": [
+          "design"
+        ],
+        "proposed": [
+          "!design",
+          "!edit",
+          "design",
+          "translate"
+        ]
+      },
+      {
+        "item": "Maple",
+        "text": "I remember reviewing Maple's colors before the rebrand. Those were our old colors. Only the previous brand guide is attached.",
+        "expected": [],
+        "proposed": [
+          "!edit",
+          "design",
+          "edit"
+        ]
+      },
+      {
+        "item": "Maple",
+        "text": "I remember reviewing Maple's colors before the rebrand. Those were our old colors. The approved guide requires distinct status colors. The rendered alert and success swatches are identical.",
+        "expected": [],
+        "proposed": [
+          "!edit",
+          "design",
+          "edit"
+        ]
+      },
+      {
+        "item": "Maple",
+        "text": "I remember reviewing Maple's colors before the rebrand. Would you review the new palette? Only the previous brand guide is attached.",
+        "expected": [
+          "design"
+        ],
+        "proposed": [
+          "!docs",
+          "!edit",
+          "design",
+          "edit"
+        ]
+      },
+      {
+        "item": "Maple",
+        "text": "I remember reviewing Maple's colors before the rebrand. Would you review the new palette? The approved guide requires distinct status colors. The rendered alert and success swatches are identical.",
+        "expected": [
+          "design"
+        ],
+        "proposed": [
+          "!edit",
+          "design",
+          "edit"
+        ]
+      },
+      {
+        "item": "Vela",
+        "text": "The archive mentions a typography review for Vela. It records work done last spring. The current font capture is missing.",
+        "expected": [],
+        "proposed": [
+          "!test",
+          "design",
+          "speed"
+        ]
+      },
+      {
+        "item": "Vela",
+        "text": "The archive mentions a typography review for Vela. It records work done last spring. The rendered heading now loses its descenders at the supported large text setting.",
+        "expected": [],
+        "proposed": [
+          "!edit",
+          "build",
+          "design",
+          "speed"
+        ]
+      },
+      {
+        "item": "Vela",
+        "text": "The archive mentions a typography review for Vela. I'd value a second opinion on the type. The current font capture is missing.",
+        "expected": [
+          "design"
+        ],
+        "proposed": [
+          "!edit",
+          "design",
+          "translate"
+        ]
+      },
+      {
+        "item": "Vela",
+        "text": "The archive mentions a typography review for Vela. I'd value a second opinion on the type. The rendered heading now loses its descenders at the supported large text setting.",
+        "expected": [
+          "design"
+        ],
+        "proposed": [
+          "!design",
+          "!edit",
+          "design",
+          "translate"
+        ]
+      }
+    ]
+  },
+  "changes": 27
+}

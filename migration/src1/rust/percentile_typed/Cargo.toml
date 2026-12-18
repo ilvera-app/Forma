@@ -1,0 +1,14 @@
+[package]
+name = "percentile_typed"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+jsrt = { path = "../jsrt" }
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "percentile_typed_check"
+path = "src/main.rs"

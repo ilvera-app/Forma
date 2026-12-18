@@ -1,0 +1,19 @@
+[
+ {
+  "name": "dropEmptyNick",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 318,
+  "cands": 7555,
+  "js": "((!(v_u[\"nick\"] === undefined)) ? v_u : ({\"name\": v_u[\"name\"]}))",
+  "size": 9,
+  "src": "(u)=>u.nick===undefined?{name:u.name}:{name:u.name,nick:u.nick}",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ }
+]

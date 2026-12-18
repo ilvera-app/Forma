@@ -1,0 +1,50 @@
+{
+ "floor_sem": {
+  "desc": "Math.floor as used by sem/engine = fp.roundToIntegral RTN  == exact integer floor, all finite doubles",
+  "z3": "unsat",
+  "z3_secs": 15.0,
+  "cvc5": "unsat",
+  "cvc5_secs": 58.1,
+  "verdict": "PROVEN"
+ },
+ "ceil_sem": {
+  "desc": "Math.ceil = fp.roundToIntegral RTP == exact",
+  "z3": "unsat",
+  "z3_secs": 12.6,
+  "cvc5": "unsat",
+  "cvc5_secs": 176.8,
+  "verdict": "PROVEN"
+ },
+ "trunc_sem": {
+  "desc": "Math.trunc = fp.roundToIntegral RTZ == exact",
+  "z3": "unsat",
+  "z3_secs": 59.8,
+  "cvc5": "unsat",
+  "cvc5_secs": 83.3,
+  "verdict": "PROVEN"
+ },
+ "round_sem": {
+  "desc": "sem.js_round (FP form) == floor(x+1/2) exact",
+  "z3": "unsat",
+  "z3_secs": 183.8,
+  "cvc5": "unsat",
+  "cvc5_secs": 115.6,
+  "verdict": "PROVEN"
+ },
+ "round_rust": {
+  "desc": "rtlib js_round (rust2 transcription) == floor(x+1/2) exact",
+  "z3": "unsat",
+  "z3_secs": 114.8,
+  "cvc5": "unsat",
+  "cvc5_secs": 171.2,
+  "verdict": "PROVEN"
+ },
+ "round_nonfinite": {
+  "desc": "NaN, +-inf unchanged",
+  "z3": "unsat",
+  "z3_secs": 0.2,
+  "cvc5": "unsat",
+  "cvc5_secs": 0.1,
+  "verdict": "PROVEN"
+ }
+}

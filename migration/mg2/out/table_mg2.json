@@ -1,0 +1,1282 @@
+[
+ {
+  "lib": "string-similarity",
+  "file": "src/index.js",
+  "name": "compareTwoStrings",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "mapset": true,
+   "regex": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "string-similarity",
+  "file": "src/index.js",
+  "name": "findBestMatch",
+  "public": true,
+  "calls": [
+   "areArgsValid",
+   "compareTwoStrings"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "objects": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "string-similarity",
+  "file": "src/index.js",
+  "name": "areArgsValid",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "callbacks": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "closure/callbacks",
+  "why": "net + checker found no program (lost_after_cex); a candidate was REFUTED by the real function: {\"in\": [{\"$stub\": {\"k\": \"sum\"}}, [\"A-bA\", \"\", \"AA-\", \"1\\u00e9cA\"]], \"want\": false, \"got\": true}",
+  "realiser": "lost_after_cex",
+  "n_objfield": 0
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "isObject",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "rebuilt",
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dnf",
+  "expr": [
+   "or",
+   [
+    "or",
+    [
+     "typeis",
+     "rec",
+     [
+      "var",
+      "p0"
+     ]
+    ],
+    [
+     "typeis",
+     "set",
+     [
+      "var",
+      "p0"
+     ]
+    ]
+   ],
+   [
+    "typeis",
+    "map",
+    [
+     "var",
+     "p0"
+    ]
+   ]
+  ],
+  "tree": null,
+  "realiser": "exact-checked",
+  "n_objfield": 0
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "transform@c1",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "closure": true,
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "bool",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "closure/callbacks",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "isValidValue",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "rebuilt",
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dnf",
+  "expr": [
+   "or",
+   [
+    "typeis",
+    "num",
+    [
+     "var",
+     "p0"
+    ]
+   ],
+   [
+    "and",
+    [
+     "not",
+     [
+      "eq",
+      [
+       "var",
+       "p0"
+      ],
+      [
+       "lit",
+       ""
+      ]
+     ]
+    ],
+    [
+     "typeis",
+     "str",
+     [
+      "var",
+      "p0"
+     ]
+    ]
+   ]
+  ],
+  "tree": null,
+  "realiser": "exact-checked",
+  "n_objfield": 0
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "isNumber",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.97,
+  "nHang": 0,
+  "before": "cant",
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "guard+dec",
+  "expr": [
+   "if",
+   [
+    "typeis",
+    "big",
+    [
+     "var",
+     "p0"
+    ]
+   ],
+   [
+    "throw"
+   ],
+   [
+    "prim",
+    "n_isInteger",
+    [
+     "tonum",
+     [
+      "var",
+      "p0"
+     ]
+    ]
+   ]
+  ],
+  "tree": null,
+  "realiser": "exact-checked",
+  "n_objfield": 0
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "zeros",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "stringify",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dnf",
+  "expr": [
+   "or",
+   [
+    "or",
+    [
+     "typeis",
+     "str",
+     [
+      "var",
+      "p1"
+     ]
+    ],
+    [
+     "typeis",
+     "str",
+     [
+      "var",
+      "p0"
+     ]
+    ]
+   ],
+   [
+    "eq",
+    [
+     "oget",
+     [
+      "var",
+      "p2"
+     ],
+     [
+      "lit",
+      "stringify"
+     ]
+    ],
+    [
+     "lit",
+     true
+    ]
+   ]
+  ],
+  "tree": null,
+  "realiser": "exact-checked",
+  "n_objfield": 162
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "pad",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "num",
+   "bool"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "toMaxLen",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 7,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "toSequence",
+  "public": false,
+  "calls": [
+   "toMaxLen"
+  ],
+  "deps": [],
+  "features": {
+   "callbacks": true,
+   "strbuild": true,
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   {
+    "rec": []
+   },
+   "num"
+  ],
+  "goodShare": 0.79,
+  "nHang": 4,
+  "before": "cant",
+  "status": "cant",
+  "code": "closure/callbacks",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 2500
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "toRange",
+  "public": false,
+  "calls": [],
+  "deps": [
+   "to-regex-range"
+  ],
+  "features": {
+   "strbuild": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "num",
+   "num",
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "toRegex",
+  "public": false,
+  "calls": [],
+  "deps": [
+   "to-regex-range"
+  ],
+  "features": {
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 448
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "rangeError",
+  "public": false,
+  "calls": [],
+  "deps": [
+   "util"
+  ],
+  "features": {},
+  "read": false,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "no-table",
+  "why": "fewer than 4 good rows after 74 typed probes (throws 0, hangs 0)",
+  "realiser": null,
+  "n_objfield": null
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "invalidRange",
+  "public": false,
+  "calls": [
+   "rangeError"
+  ],
+  "deps": [],
+  "features": {
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "before": "rebuilt",
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "guard+const",
+  "expr": [
+   "if",
+   [
+    "eq",
+    [
+     "oget",
+     [
+      "var",
+      "p2"
+     ],
+     [
+      "lit",
+      "strictRanges"
+     ]
+    ],
+    [
+     "lit",
+     true
+    ]
+   ],
+   [
+    "throw"
+   ],
+   [
+    "lit",
+    []
+   ]
+  ],
+  "tree": null,
+  "realiser": "exact-checked",
+  "n_objfield": 138
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "invalidStep",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "strbuild": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "before": "rebuilt",
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "guard+const",
+  "expr": [
+   "if",
+   [
+    "eq",
+    [
+     "oget",
+     [
+      "var",
+      "p1"
+     ],
+     [
+      "lit",
+      "strictRanges"
+     ]
+    ],
+    [
+     "lit",
+     true
+    ]
+   ],
+   [
+    "throw"
+   ],
+   [
+    "lit",
+    []
+   ]
+  ],
+  "tree": null,
+  "realiser": "exact-checked",
+  "n_objfield": 114
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "fillNumbers",
+  "public": false,
+  "calls": [
+   "rangeError",
+   "zeros",
+   "stringify",
+   "transform",
+   "toRange",
+   "toMaxLen",
+   "pad",
+   "toSequence",
+   "toRegex"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "objects": true,
+   "throws": true,
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   "num",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 960
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "fillLetters",
+  "public": false,
+  "calls": [
+   "isNumber",
+   "invalidRange",
+   "toRange",
+   "toRegex"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str",
+   "num",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.79,
+  "nHang": 7,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 480
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "fill",
+  "public": true,
+  "calls": [
+   "isValidValue",
+   "invalidRange",
+   "isObject",
+   "isNumber",
+   "invalidStep",
+   "fillNumbers",
+   "fillLetters"
+  ],
+  "deps": [],
+  "features": {
+   "recursion": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   "any",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.86,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "recursion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 960
+ },
+ {
+  "lib": "dequal",
+  "file": "src/index.js",
+  "name": "find",
+  "public": false,
+  "calls": [
+   "dequal"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "dequal",
+  "file": "src/index.js",
+  "name": "dequal",
+  "public": true,
+  "calls": [
+   "find"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "dequal",
+  "file": "src/lite.js",
+  "name": "dequal",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "dequal",
+  "file": "src/alts.js",
+  "name": "v227",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "recursion": true,
+   "callbacks": true
+  },
+  "read": true,
+  "types": [
+   {
+    "list": "any"
+   },
+   {
+    "list": "any"
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "recursion",
+  "why": "net + checker found no program (lost_after_cex); a candidate was REFUTED by the real function: {\"in\": [[\"A\\u00e91\", {\"$absent\": 1}], [[], {\"$absent\": 1}]], \"want\": false, \"got\": true}",
+  "realiser": "lost_after_cex",
+  "n_objfield": 0
+ },
+ {
+  "lib": "dequal",
+  "file": "src/alts.js",
+  "name": "v255",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "dequal",
+  "file": "src/alts.js",
+  "name": "v246",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "dequal",
+  "file": "src/alts.js",
+  "name": "v225",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "js-levenshtein",
+  "file": "index.js",
+  "name": "module.exports",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "ini",
+  "file": "lib/ini.js",
+  "name": "encode",
+  "public": true,
+  "calls": [
+   "safe",
+   "splitSections"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true,
+   "callbacks": true,
+   "strbuild": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "any"
+  ],
+  "goodShare": 0.91,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "ini",
+  "file": "lib/ini.js",
+  "name": "splitSections",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 11,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "ini",
+  "file": "lib/ini.js",
+  "name": "decode",
+  "public": true,
+  "calls": [
+   "unsafe",
+   "splitSections"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "regex": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 480
+ },
+ {
+  "lib": "ini",
+  "file": "lib/ini.js",
+  "name": "isQuoted",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "no program found",
+  "why": "net + checker found no program (refuted); a candidate was REFUTED by the real function: {\"in\": [\"n\\\"\"], \"want\": false, \"got\": true}",
+  "realiser": "refuted",
+  "n_objfield": 0
+ },
+ {
+  "lib": "ini",
+  "file": "lib/ini.js",
+  "name": "safe",
+  "public": true,
+  "calls": [
+   "isQuoted"
+  ],
+  "deps": [],
+  "features": {
+   "regex": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.97,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "regex",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "ini",
+  "file": "lib/ini.js",
+  "name": "unsafe",
+  "public": true,
+  "calls": [
+   "isQuoted"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "parse-numeric-range",
+  "file": "index.js",
+  "name": "parsePart",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "regex": true,
+   "callbacks": true,
+   "strbuild": true,
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": "cant",
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": 0
+ },
+ {
+  "lib": "escape-html",
+  "file": "index.js",
+  "name": "escapeHtml",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "before": null,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": null
+ },
+ {
+  "lib": "fast-json-stable-stringify",
+  "file": "index.js",
+  "name": "module.exports",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "closure": true,
+   "strbuild": true,
+   "objects": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0.86,
+  "nHang": 0,
+  "before": null,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": null
+ },
+ {
+  "lib": "rfdc",
+  "file": "index.js",
+  "name": "copyBuffer",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": false,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "before": null,
+  "status": "cant",
+  "code": "no-table",
+  "why": "fewer than 4 good rows after 51 typed probes (throws 44, hangs 0)",
+  "realiser": null,
+  "n_objfield": null
+ },
+ {
+  "lib": "rfdc",
+  "file": "index.js",
+  "name": "rfdc",
+  "public": true,
+  "calls": [
+   "rfdcCircles",
+   "copyBuffer"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "mapset": true,
+   "callbacks": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.8,
+  "nHang": 0,
+  "before": null,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": null
+ },
+ {
+  "lib": "rfdc",
+  "file": "index.js",
+  "name": "rfdcCircles",
+  "public": false,
+  "calls": [
+   "copyBuffer"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "mapset": true,
+   "callbacks": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.8,
+  "nHang": 0,
+  "before": null,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open",
+  "n_objfield": null
+ }
+]

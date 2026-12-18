@@ -1,0 +1,192 @@
+{
+ "progs": [
+  {
+   "name": "isWildcard",
+   "group": "lib_esm_utils",
+   "scope": [
+    [
+     "p0",
+     "str"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "or",
+    [
+     "or",
+     [
+      "eq",
+      [
+       "var",
+       "p0"
+      ],
+      [
+       "lit",
+       "*"
+      ]
+     ],
+     [
+      "eq",
+      [
+       "var",
+       "p0"
+      ],
+      [
+       "lit",
+       "X"
+      ]
+     ]
+    ],
+    [
+     "eq",
+     [
+      "var",
+      "p0"
+     ],
+     [
+      "lit",
+      "x"
+     ]
+    ]
+   ],
+   "id": "mg1/compare-versions/lib/esm/utils.js::isWildcard|f0@0",
+   "how": "dnf",
+   "lib": "compare-versions"
+  },
+  {
+   "name": "validateStrict",
+   "group": "lib_esm_validate",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "prim",
+    "a_includes:s",
+    [
+     "case",
+     [
+      "var",
+      "p0"
+     ],
+     [
+      [
+       "L<num>",
+       "q24716c0",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "L<str>",
+       "q24716c1",
+       [
+        "var",
+        "q24716c1"
+       ]
+      ],
+      [
+       "R{a:num,b:str}",
+       "q24716c2",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "absent",
+       "q24716c3",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "big",
+       "q24716c4",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "bool",
+       "q24716c5",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "cls",
+       "q24716c6",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "fn",
+       "q24716c7",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "map",
+       "q24716c8",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "null",
+       "q24716c9",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "num",
+       "q24716c10",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "set",
+       "q24716c11",
+       [
+        "list",
+        "str"
+       ]
+      ],
+      [
+       "str",
+       "q24716c12",
+       [
+        "list",
+        "str"
+       ]
+      ]
+     ]
+    ],
+    [
+     "lit",
+     "m"
+    ]
+   ],
+   "id": "mg1/compare-versions/lib/esm/validate.js::validateStrict|f0@0",
+   "how": "dec",
+   "lib": "compare-versions"
+  }
+ ]
+}

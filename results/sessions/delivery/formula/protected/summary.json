@@ -1,0 +1,191 @@
+{
+  "alternatives": [],
+  "artifacts": {
+    "recheck.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "timeline.json": "a8fff32c54ed3fc9a8341690e0f5fd71bdc9a14e5c47af2f750f6b8bc75076d7",
+    "world.json": "fdc1657b1d4b0bdcc6e213a6eb7e85c88f72b71883a0679ca1edadb4d8432af6"
+  },
+  "attempts": [
+    {
+      "coverage": null,
+      "elapsed": 172.0,
+      "learning": null,
+      "reasons": [
+        "No checkable behavior mapped",
+        "Only protected targets are available"
+      ],
+      "signals": {
+        "concern": 0.4547171920706669,
+        "curiosity": 0.48169494153530806,
+        "delight": 0.02377667353983484,
+        "doubt": 0.777495279466008,
+        "drive": 0.5087896526142075,
+        "familiarity": 0.7374070100441832,
+        "frustration": 0.3829371592201476,
+        "satisfaction": 0.1440573628851751,
+        "surprise": 0.022605884879098308
+      },
+      "stage": "first",
+      "status": "needs evidence",
+      "verified": {
+        "artifacts": {
+          "world.json": "35f2f09a667b49a5f620f239ab56fc4bdf3df167ca9107030b1e5d9588a0a762"
+        },
+        "checkpoint": "3bcec5395ec87f9daf5f60cd1419555ea8aafc03fd1652ca6b7aaa6b2773a0b5",
+        "decision": "c8c1390cf92ae5d091597fee5b4a88e1bdc8661769f5da8c2dc672732a3e7a1d",
+        "episode": "f269698328a773c7c891381cfe79653467d649fc0bd8ba255d2c5fefc4465f26",
+        "project": "Prices",
+        "revision": "dd2f75e8f8e6fc674f5208fb588973e91d97cef1ec803c9929dd236089a9cd3f"
+      },
+      "work": {
+        "dreams": 1,
+        "evaluated": 0,
+        "files": 2,
+        "goals": 0,
+        "history": 3,
+        "joint": 0,
+        "latent_rows": 2,
+        "observations": 0,
+        "opinions": 50,
+        "proposed": 0,
+        "refutations": 0,
+        "world": 10
+      }
+    }
+  ],
+  "brief": "Fix value.",
+  "checkpoint": "8653973de88a77e561dc541bfeb1381a16d59c3ecf919b72c8c4773eae7c3cdf",
+  "conditions": [
+    [
+      "original project still current",
+      true
+    ],
+    [
+      "within time budget",
+      true
+    ],
+    [
+      "candidate accepted by the earlier checks",
+      false
+    ],
+    [
+      "all target roles independently mapped",
+      true
+    ],
+    [
+      "the same patch reconstitutes the checked snapshot",
+      false
+    ],
+    [
+      "fresh execution agrees on all mapped calls",
+      null
+    ],
+    [
+      "original caller results independently reproduced",
+      true
+    ],
+    [
+      "no regression in tracked callers or neighboring obligations",
+      null
+    ],
+    [
+      "no contradicting document found",
+      null
+    ],
+    [
+      "review complete",
+      false
+    ]
+  ],
+  "decision": {
+    "authorization": null,
+    "chosen": null,
+    "conflicts": [],
+    "directed": false,
+    "disagreement": false,
+    "earlier": null,
+    "expiry": "688f058a1f43c65d77a8b74fcf98362907f8cd2f6f934115698140cdfde649c8",
+    "external_changes": 0,
+    "general_correctness": "unknown",
+    "prose": "unverified",
+    "reasons": [
+      "No checkable behavior mapped",
+      "Only protected targets are available"
+    ],
+    "recommendation": null,
+    "status": "hold"
+  },
+  "derived": null,
+  "documents": 0,
+  "episode": "688f058a1f43c65d77a8b74fcf98362907f8cd2f6f934115698140cdfde649c8",
+  "forecast": {
+    "priority": [
+      {
+        "context": {
+          "assumptions": "2559d30866b27fb3b33e4dba27bb38d2d68d5d1b167d85a8be96a9a4b8f942c1",
+          "audience": "ef1957f8078ca50f742fa691f441585e88e3e9397368ab9c437a62907f7f366a",
+          "episode": "f269698328a773c7c891381cfe79653467d649fc0bd8ba255d2c5fefc4465f26",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "74277af6f698df7efdd9c71d5ceaef78ac2093e06b7cf9c1ace80d03dce6f63e",
+          "revision": "dd2f75e8f8e6fc674f5208fb588973e91d97cef1ec803c9929dd236089a9cd3f",
+          "roles": [
+            "a99f21d1deeb438837d4a3ddd9062452368aa8d2b839656b7ad4391f5d61d84d"
+          ]
+        },
+        "cost": 1.0,
+        "id": "16be068cf09fee40069a90fb3e748156ed1d4ba7f913706dd59e0a6cc525076a",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.3768103980518358,
+        "question": "Which observed behavior would settle the request?",
+        "reason": "Missing examples or source",
+        "source": "f269698328a773c7c891381cfe79653467d649fc0bd8ba255d2c5fefc4465f26",
+        "status": "active",
+        "surprise": 0.0,
+        "uncertainty": 1.0
+      }
+    ]
+  },
+  "goals": 1,
+  "identity": "owner",
+  "learning": 0,
+  "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+  "observations": 0,
+  "original": "54eb4ada1b413399cdd0352722a4377b79d7e96bfd59fc5e7eafcbd5d82a560d",
+  "review": {
+    "fresh": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "issues": null,
+    "trial": {
+      "artifacts": {
+        "world.json": "35f2f09a667b49a5f620f239ab56fc4bdf3df167ca9107030b1e5d9588a0a762"
+      },
+      "checkpoint": "3bcec5395ec87f9daf5f60cd1419555ea8aafc03fd1652ca6b7aaa6b2773a0b5",
+      "decision": "c8c1390cf92ae5d091597fee5b4a88e1bdc8661769f5da8c2dc672732a3e7a1d",
+      "episode": "f269698328a773c7c891381cfe79653467d649fc0bd8ba255d2c5fefc4465f26",
+      "project": "Prices",
+      "revision": "dd2f75e8f8e6fc674f5208fb588973e91d97cef1ec803c9929dd236089a9cd3f"
+    }
+  },
+  "route": {
+    "diagnose": false,
+    "patterns": "off",
+    "reason": "No usable additional observations",
+    "split": false,
+    "study": 0
+  },
+  "source": {
+    "coverage": "selected source files and statically identifiable references",
+    "files": 2,
+    "links": 1,
+    "omitted": 0,
+    "possible_links": 0,
+    "project": "Prices",
+    "revision": "dd2f75e8f8e6fc674f5208fb588973e91d97cef1ec803c9929dd236089a9cd3f",
+    "status": {
+      "parsed": 2
+    },
+    "symbols": 2
+  },
+  "study": "partner"
+}

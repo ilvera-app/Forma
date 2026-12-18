@@ -1,0 +1,753 @@
+{
+ "assisted": {
+  "aesthetics_rating": {
+   "apps": 174,
+   "cases": 201,
+   "families": 170,
+   "large_gaps": 2947,
+   "pairs": 16847,
+   "scores": {
+    "critique": {
+     "mae": 0.7302914262896457,
+     "predicted_tie": 0,
+     "rate": 0.5063216002849172,
+     "score": 8530.0,
+     "strong": 0.5765184933831015
+    },
+    "first_rating": {
+     "mae": 0.9947318007662834,
+     "predicted_tie": 6005,
+     "rate": 0.511693476583368,
+     "score": 8620.5,
+     "strong": 0.5564981336952833
+    },
+    "informed": {
+     "mae": 0.8044037152871497,
+     "predicted_tie": 0,
+     "rate": 0.5322609366652816,
+     "score": 8967.0,
+     "strong": 0.6019681031557517
+    },
+    "initial": {
+     "mae": 0.7193284977192895,
+     "predicted_tie": 0,
+     "rate": 0.5334480916483647,
+     "score": 8987.0,
+     "strong": 0.6006107906345436
+    },
+    "shuffled": {
+     "mae": 0.7312430436322109,
+     "predicted_tie": 0,
+     "rate": 0.47450584673829166,
+     "score": 7994.0,
+     "strong": 0.493722429589413
+    },
+    "updated": {
+     "mae": 0.7226168651014578,
+     "predicted_tie": 0,
+     "rate": 0.5271561702380245,
+     "score": 8881.0,
+     "strong": 0.6121479470648117
+    }
+   },
+   "ties": 3221
+  },
+  "design_quality_rating": {
+   "apps": 174,
+   "cases": 201,
+   "families": 170,
+   "large_gaps": 2164,
+   "pairs": 16505,
+   "scores": {
+    "critique": {
+     "mae": 0.6458130419600633,
+     "predicted_tie": 0,
+     "rate": 0.5163283853377765,
+     "score": 8522.0,
+     "strong": 0.6113678373382625
+    },
+    "first_rating": {
+     "mae": 0.9415708812260535,
+     "predicted_tie": 5861,
+     "rate": 0.4825507421993335,
+     "score": 7964.5,
+     "strong": 0.5198706099815157
+    },
+    "informed": {
+     "mae": 0.736694880393637,
+     "predicted_tie": 0,
+     "rate": 0.5029385034837928,
+     "score": 8301.0,
+     "strong": 0.5582255083179297
+    },
+    "initial": {
+     "mae": 0.6376455561362316,
+     "predicted_tie": 0,
+     "rate": 0.5360799757649197,
+     "score": 8848.0,
+     "strong": 0.6127541589648798
+    },
+    "shuffled": {
+     "mae": 0.6486919932797836,
+     "predicted_tie": 0,
+     "rate": 0.47022114510754315,
+     "score": 7761.0,
+     "strong": 0.47689463955637706
+    },
+    "updated": {
+     "mae": 0.6389168142324433,
+     "predicted_tie": 0,
+     "rate": 0.5323841260224175,
+     "score": 8787.0,
+     "strong": 0.6409426987060998
+    }
+   },
+   "ties": 3563,
+   "uncertainty": {
+    "advantage": [
+     -0.05595220907152106,
+     0.05092769395601592
+    ],
+    "against": [
+     "initial",
+     "shuffled"
+    ],
+    "primary": "updated",
+    "rate": [
+     0.46539484814673365,
+     0.5949816325044912
+    ]
+   }
+  },
+  "efficency": {
+   "apps": 174,
+   "cases": 201,
+   "families": 170,
+   "large_gaps": null,
+   "pairs": 14384,
+   "scores": {
+    "critique": {
+     "mae": 0.3799333202072887,
+     "predicted_tie": 0,
+     "rate": 0.5039627363737486,
+     "score": 7249.0,
+     "strong": null
+    },
+    "first_rating": {
+     "mae": 0.5929118773946359,
+     "predicted_tie": 6900,
+     "rate": 0.5104977753058955,
+     "score": 7343.0,
+     "strong": null
+    },
+    "informed": {
+     "mae": 0.43033019927789196,
+     "predicted_tie": 0,
+     "rate": 0.5712597330367074,
+     "score": 8217.0,
+     "strong": null
+    },
+    "initial": {
+     "mae": 0.3579971789123307,
+     "predicted_tie": 0,
+     "rate": 0.6011540600667408,
+     "score": 8647.0,
+     "strong": null
+    },
+    "shuffled": {
+     "mae": 0.36325519462480854,
+     "predicted_tie": 0,
+     "rate": 0.5514460511679644,
+     "score": 7932.0,
+     "strong": null
+    },
+    "updated": {
+     "mae": 0.36366732780665423,
+     "predicted_tie": 0,
+     "rate": 0.5550611790878754,
+     "score": 7984.0,
+     "strong": null
+    }
+   },
+   "ties": 5684
+  },
+  "learnability": {
+   "apps": 174,
+   "cases": 201,
+   "families": 170,
+   "large_gaps": null,
+   "pairs": 14267,
+   "scores": {
+    "critique": {
+     "mae": 0.3827585702302204,
+     "predicted_tie": 0,
+     "rate": 0.5270904885399874,
+     "score": 7520.0,
+     "strong": null
+    },
+    "first_rating": {
+     "mae": 0.5239463601532567,
+     "predicted_tie": 9117,
+     "rate": 0.48114530034344993,
+     "score": 6864.5,
+     "strong": null
+    },
+    "informed": {
+     "mae": 0.4227750714805623,
+     "predicted_tie": 0,
+     "rate": 0.5710380598584145,
+     "score": 8147.0,
+     "strong": null
+    },
+    "initial": {
+     "mae": 0.3605573531198152,
+     "predicted_tie": 0,
+     "rate": 0.6353122590593677,
+     "score": 9064.0,
+     "strong": null
+    },
+    "shuffled": {
+     "mae": 0.36509978243513747,
+     "predicted_tie": 0,
+     "rate": 0.58736945398472,
+     "score": 8380.0,
+     "strong": null
+    },
+    "updated": {
+     "mae": 0.36597584791506127,
+     "predicted_tie": 0,
+     "rate": 0.6133735193102965,
+     "score": 8751.0,
+     "strong": null
+    }
+   },
+   "ties": 5801
+  },
+  "usability_rating": {
+   "apps": 174,
+   "cases": 201,
+   "families": 170,
+   "large_gaps": 3012,
+   "pairs": 16895,
+   "scores": {
+    "critique": {
+     "mae": 0.7083682492703779,
+     "predicted_tie": 0,
+     "rate": 0.5261911808227286,
+     "score": 8890.0,
+     "strong": 0.5856573705179283
+    },
+    "first_rating": {
+     "mae": 0.9822796934865899,
+     "predicted_tie": 5879,
+     "rate": 0.4870967741935484,
+     "score": 8229.5,
+     "strong": 0.4946879150066401
+    },
+    "informed": {
+     "mae": 0.7759292537954849,
+     "predicted_tie": 0,
+     "rate": 0.5116306599585676,
+     "score": 8644.0,
+     "strong": 0.5444887118193891
+    },
+    "initial": {
+     "mae": 0.7066076051321835,
+     "predicted_tie": 0,
+     "rate": 0.548091151228174,
+     "score": 9260.0,
+     "strong": 0.6165338645418327
+    },
+    "shuffled": {
+     "mae": 0.7106194253213228,
+     "predicted_tie": 0,
+     "rate": 0.4992601361349512,
+     "score": 8435.0,
+     "strong": 0.5418326693227091
+    },
+    "updated": {
+     "mae": 0.7019315576994595,
+     "predicted_tie": 0,
+     "rate": 0.5441254809115122,
+     "score": 9193.0,
+     "strong": 0.6248339973439575
+    }
+   },
+   "ties": 3173
+  }
+ },
+ "opposite_axes": {
+  "both_right": 101,
+  "cases": 1657,
+  "predicted_split": 184
+ },
+ "release": false,
+ "screen": {
+  "aesthetics_rating": {
+   "apps": 174,
+   "cases": 201,
+   "families": 170,
+   "large_gaps": 937,
+   "pairs": 17152,
+   "scores": {
+    "blend": {
+     "mae": 0.5352357683159675,
+     "predicted_tie": 0,
+     "rate": 0.546758395522388,
+     "score": 9378.0,
+     "strong": 0.656350053361793
+    },
+    "hierarchy": {
+     "mae": 0.5448327166195664,
+     "predicted_tie": 0,
+     "rate": 0.5253614738805971,
+     "score": 9011.0,
+     "strong": 0.5933831376734259
+    },
+    "mean": {
+     "mae": 0.5331571471323382,
+     "predicted_tie": 17152,
+     "rate": 0.5,
+     "score": 8576.0,
+     "strong": 0.5
+    },
+    "old_features": {
+     "mae": 0.5314071061002761,
+     "predicted_tie": 0,
+     "rate": 0.531191697761194,
+     "score": 9111.0,
+     "strong": 0.5538954108858057
+    },
+    "permuted": {
+     "mae": 0.5447726067091336,
+     "predicted_tie": 0,
+     "rate": 0.49877565298507465,
+     "score": 8555.0,
+     "strong": 0.4204909284951974
+    },
+    "popular": {
+     "mae": 0.5239632291425589,
+     "predicted_tie": 0,
+     "rate": 0.5451259328358209,
+     "score": 9350.0,
+     "strong": 0.6254002134471718
+    },
+    "solo": {
+     "mae": 0.5376732122630683,
+     "predicted_tie": 0,
+     "rate": 0.5293843283582089,
+     "score": 9080.0,
+     "strong": 0.5624332977588047
+    },
+    "spatial": {
+     "mae": 0.5374017497047595,
+     "predicted_tie": 0,
+     "rate": 0.5383628731343284,
+     "score": 9234.0,
+     "strong": 0.6616862326574173
+    },
+    "tech": {
+     "mae": 0.5318310069013761,
+     "predicted_tie": 25,
+     "rate": 0.5250991138059702,
+     "score": 9006.5,
+     "strong": 0.4487726787620064
+    },
+    "tree": {
+     "mae": 0.5341770550669241,
+     "predicted_tie": 0,
+     "rate": 0.5483325559701493,
+     "score": 9405.0,
+     "strong": 0.6264674493062967
+    },
+    "typical": {
+     "mae": 0.5275043577523105,
+     "predicted_tie": 0,
+     "rate": 0.535097947761194,
+     "score": 9178.0,
+     "strong": 0.608324439701174
+    }
+   },
+   "ties": 2916
+  },
+  "design_quality_rating": {
+   "apps": 174,
+   "cases": 201,
+   "controls": {
+    "advantage": [
+     -0.021532252418879697,
+     0.03507571021456576
+    ],
+    "against": [
+     "old_features",
+     "tech",
+     "solo"
+    ],
+    "primary": "blend",
+    "rate": [
+     0.49740740436794995,
+     0.61340459424324
+    ]
+   },
+   "families": 170,
+   "large_gaps": 631,
+   "pairs": 16789,
+   "scores": {
+    "blend": {
+     "mae": 0.4627987476040155,
+     "predicted_tie": 0,
+     "rate": 0.5558401334206922,
+     "score": 9332.0,
+     "strong": 0.6513470681458003
+    },
+    "hierarchy": {
+     "mae": 0.47169262772332565,
+     "predicted_tie": 0,
+     "rate": 0.5376139138721782,
+     "score": 9026.0,
+     "strong": 0.6323296354992076
+    },
+    "mean": {
+     "mae": 0.46633547454362345,
+     "predicted_tie": 16789,
+     "rate": 0.5,
+     "score": 8394.5,
+     "strong": 0.5
+    },
+    "old_features": {
+     "mae": 0.46117435510447274,
+     "predicted_tie": 0,
+     "rate": 0.5335040800524152,
+     "score": 8957.0,
+     "strong": 0.5039619651347068
+    },
+    "permuted": {
+     "mae": 0.4732025090818026,
+     "predicted_tie": 0,
+     "rate": 0.5131931621895288,
+     "score": 8616.0,
+     "strong": 0.3486529318541997
+    },
+    "popular": {
+     "mae": 0.45883923981526864,
+     "predicted_tie": 0,
+     "rate": 0.5348144618500208,
+     "score": 8979.0,
+     "strong": 0.6687797147385103
+    },
+    "solo": {
+     "mae": 0.46049586750354515,
+     "predicted_tie": 0,
+     "rate": 0.5404133658943355,
+     "score": 9073.0,
+     "strong": 0.6386687797147385
+    },
+    "spatial": {
+     "mae": 0.4699020157055915,
+     "predicted_tie": 0,
+     "rate": 0.5494073500506284,
+     "score": 9224.0,
+     "strong": 0.7179080824088748
+    },
+    "tech": {
+     "mae": 0.46888278071821354,
+     "predicted_tie": 26,
+     "rate": 0.4803740544404074,
+     "score": 8065.0,
+     "strong": 0.4595879556259905
+    },
+    "tree": {
+     "mae": 0.4599360442169426,
+     "predicted_tie": 0,
+     "rate": 0.5564357615105129,
+     "score": 9342.0,
+     "strong": 0.6053882725832013
+    },
+    "typical": {
+     "mae": 0.4615784204744104,
+     "predicted_tie": 0,
+     "rate": 0.5268330454464233,
+     "score": 8845.0,
+     "strong": 0.6465927099841522
+    }
+   },
+   "ties": 3279,
+   "uncertainty": {
+    "advantage": [
+     -0.048207470540223625,
+     0.08720771822676884
+    ],
+    "against": [
+     "typical",
+     "popular"
+    ],
+    "primary": "blend",
+    "rate": [
+     0.49740740436794995,
+     0.61340459424324
+    ]
+   }
+  },
+  "efficency": {
+   "apps": 174,
+   "cases": 201,
+   "families": 170,
+   "large_gaps": null,
+   "pairs": 15312,
+   "scores": {
+    "blend": {
+     "mae": 0.28641321231510203,
+     "predicted_tie": 0,
+     "rate": 0.6172936259143156,
+     "score": 9452.0,
+     "strong": null
+    },
+    "hierarchy": {
+     "mae": 0.2826546973687657,
+     "predicted_tie": 0,
+     "rate": 0.6248693834900731,
+     "score": 9568.0,
+     "strong": null
+    },
+    "mean": {
+     "mae": 0.2887009007414153,
+     "predicted_tie": 15312,
+     "rate": 0.5,
+     "score": 7656.0,
+     "strong": null
+    },
+    "old_features": {
+     "mae": 0.2903404640438474,
+     "predicted_tie": 0,
+     "rate": 0.5748432601880877,
+     "score": 8802.0,
+     "strong": null
+    },
+    "permuted": {
+     "mae": 0.30372056579319384,
+     "predicted_tie": 0,
+     "rate": 0.5028735632183908,
+     "score": 7700.0,
+     "strong": null
+    },
+    "popular": {
+     "mae": 0.3009150992068,
+     "predicted_tie": 0,
+     "rate": 0.5266457680250783,
+     "score": 8064.0,
+     "strong": null
+    },
+    "solo": {
+     "mae": 0.2871719103057156,
+     "predicted_tie": 0,
+     "rate": 0.5973092998955067,
+     "score": 9146.0,
+     "strong": null
+    },
+    "spatial": {
+     "mae": 0.2972643665340562,
+     "predicted_tie": 0,
+     "rate": 0.5758228840125392,
+     "score": 8817.0,
+     "strong": null
+    },
+    "tech": {
+     "mae": 0.29400336481591577,
+     "predicted_tie": 25,
+     "rate": 0.4873628526645768,
+     "score": 7462.5,
+     "strong": null
+    },
+    "tree": {
+     "mae": 0.2876510830566371,
+     "predicted_tie": 0,
+     "rate": 0.6111546499477534,
+     "score": 9358.0,
+     "strong": null
+    },
+    "typical": {
+     "mae": 0.30433303816881846,
+     "predicted_tie": 0,
+     "rate": 0.5134535005224661,
+     "score": 7862.0,
+     "strong": null
+    }
+   },
+   "ties": 4756
+  },
+  "learnability": {
+   "apps": 174,
+   "cases": 201,
+   "families": 170,
+   "large_gaps": null,
+   "pairs": 14682,
+   "scores": {
+    "blend": {
+     "mae": 0.2612454595341891,
+     "predicted_tie": 0,
+     "rate": 0.6236888707260592,
+     "score": 9157.0,
+     "strong": null
+    },
+    "hierarchy": {
+     "mae": 0.26535430268479326,
+     "predicted_tie": 0,
+     "rate": 0.6105435226808337,
+     "score": 8964.0,
+     "strong": null
+    },
+    "mean": {
+     "mae": 0.25367809769482635,
+     "predicted_tie": 14682,
+     "rate": 0.5,
+     "score": 7341.0,
+     "strong": null
+    },
+    "old_features": {
+     "mae": 0.2623136157165069,
+     "predicted_tie": 0,
+     "rate": 0.5677019479634927,
+     "score": 8335.0,
+     "strong": null
+    },
+    "permuted": {
+     "mae": 0.27672564227353297,
+     "predicted_tie": 0,
+     "rate": 0.48515188666394227,
+     "score": 7123.0,
+     "strong": null
+    },
+    "popular": {
+     "mae": 0.27609930781207925,
+     "predicted_tie": 0,
+     "rate": 0.5207737365481542,
+     "score": 7646.0,
+     "strong": null
+    },
+    "solo": {
+     "mae": 0.2656773740541726,
+     "predicted_tie": 0,
+     "rate": 0.588271352676747,
+     "score": 8637.0,
+     "strong": null
+    },
+    "spatial": {
+     "mae": 0.2658435766324529,
+     "predicted_tie": 0,
+     "rate": 0.6258002996866912,
+     "score": 9188.0,
+     "strong": null
+    },
+    "tech": {
+     "mae": 0.26210404049967373,
+     "predicted_tie": 23,
+     "rate": 0.5229873314262362,
+     "score": 7678.5,
+     "strong": null
+    },
+    "tree": {
+     "mae": 0.26261543205269255,
+     "predicted_tie": 0,
+     "rate": 0.6049584525269037,
+     "score": 8882.0,
+     "strong": null
+    },
+    "typical": {
+     "mae": 0.27902450094508957,
+     "predicted_tie": 0,
+     "rate": 0.5038141942514643,
+     "score": 7397.0,
+     "strong": null
+    }
+   },
+   "ties": 5386
+  },
+  "usability_rating": {
+   "apps": 174,
+   "cases": 201,
+   "families": 170,
+   "large_gaps": 877,
+   "pairs": 17093,
+   "scores": {
+    "blend": {
+     "mae": 0.4998955465903869,
+     "predicted_tie": 0,
+     "rate": 0.5609898788977944,
+     "score": 9589.0,
+     "strong": 0.6533637400228051
+    },
+    "hierarchy": {
+     "mae": 0.4964756225297378,
+     "predicted_tie": 0,
+     "rate": 0.5611068858597087,
+     "score": 9591.0,
+     "strong": 0.6545039908779932
+    },
+    "mean": {
+     "mae": 0.5025795683016577,
+     "predicted_tie": 17093,
+     "rate": 0.5,
+     "score": 8546.5,
+     "strong": 0.5
+    },
+    "old_features": {
+     "mae": 0.5013570386813248,
+     "predicted_tie": 0,
+     "rate": 0.5220265605803546,
+     "score": 8923.0,
+     "strong": 0.5188141391106044
+    },
+    "permuted": {
+     "mae": 0.5000960184643518,
+     "predicted_tie": 0,
+     "rate": 0.5300415374714795,
+     "score": 9060.0,
+     "strong": 0.43443557582668185
+    },
+    "popular": {
+     "mae": 0.5114187671778497,
+     "predicted_tie": 0,
+     "rate": 0.502252384016849,
+     "score": 8585.0,
+     "strong": 0.6020524515393386
+    },
+    "solo": {
+     "mae": 0.4968340534806651,
+     "predicted_tie": 0,
+     "rate": 0.5526823846018838,
+     "score": 9447.0,
+     "strong": 0.6305587229190421
+    },
+    "spatial": {
+     "mae": 0.512008615215919,
+     "predicted_tie": 0,
+     "rate": 0.5478265956824431,
+     "score": 9364.0,
+     "strong": 0.6887115165336374
+    },
+    "tech": {
+     "mae": 0.5068956670176943,
+     "predicted_tie": 23,
+     "rate": 0.48022582343649445,
+     "score": 8208.5,
+     "strong": 0.5057012542759407
+    },
+    "tree": {
+     "mae": 0.5015085601830542,
+     "predicted_tie": 0,
+     "rate": 0.5474755747967004,
+     "score": 9358.0,
+     "strong": 0.5963511972633979
+    },
+    "typical": {
+     "mae": 0.5158039157145968,
+     "predicted_tie": 0,
+     "rate": 0.49072719826829697,
+     "score": 8388.0,
+     "strong": 0.5758266818700114
+    }
+   },
+   "ties": 2975
+  }
+ }
+}

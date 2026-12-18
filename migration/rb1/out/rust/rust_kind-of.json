@@ -1,0 +1,57 @@
+{
+ "skipped": [
+  {
+   "name": "isDate",
+   "why": "type outside the Rust printer (obj -> bool)"
+  },
+  {
+   "name": "isRegexp",
+   "why": "type outside the Rust printer (obj -> bool)"
+  },
+  {
+   "name": "isGeneratorFn",
+   "why": "type outside the Rust printer (obj U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str> -> bool)"
+  },
+  {
+   "name": "isGeneratorObj",
+   "why": "type outside the Rust printer (obj -> bool)"
+  },
+  {
+   "name": "isArguments",
+   "why": "type outside the Rust printer (obj -> bool)"
+  },
+  {
+   "name": "isBuffer_26",
+   "why": "type outside the Rust printer (obj -> bool)"
+  }
+ ],
+ "lib": "kind-of",
+ "nProgs": 1,
+ "printed": [
+  "isArray"
+ ],
+ "cant": [],
+ "compileOk": true,
+ "compileErrors": 0,
+ "log": "",
+ "tree": "crate gen8\n  types.rs  (record structs: 1)\n  index.rs  (1 fn: 1 pub, 0 private)\n",
+ "clippyFirstOk": true,
+ "clippyFirstLints": [],
+ "clippyOk": true,
+ "clippyN": 0,
+ "clippyLog": "",
+ "testsPass": true,
+ "testLine": "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+ "cases": 1539,
+ "badBy": {},
+ "first": [],
+ "runOk": true,
+ "runErr": "",
+ "perFn": {
+  "isArray": {
+   "cases": 1539,
+   "realFail": 0,
+   "encFail": 0
+  }
+ }
+}

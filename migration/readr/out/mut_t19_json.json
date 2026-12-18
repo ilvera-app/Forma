@@ -1,0 +1,50 @@
+[
+ {
+  "module": "tests\\t19_json.ts",
+  "file": "t19_json.ts",
+  "line": 11,
+  "kind": "neg0",
+  "desc": "typeof v === 'number' ? v : d -> (typeof v === 'number' ? v : d) + 0",
+  "caught": true,
+  "by": [
+   "parseNumberOr=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t19_json.ts",
+  "file": "t19_json.ts",
+  "line": 11,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "parseNumberOr=25"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t19_json.ts",
+  "file": "t19_json.ts",
+  "line": 11,
+  "kind": "strlit",
+  "desc": "'number' -> \"numbe\"",
+  "caught": true,
+  "by": [
+   "parseNumberOr=20"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t19_json.ts",
+  "file": "t19_json.ts",
+  "line": 13,
+  "kind": "neg0",
+  "desc": "d -> (d) + 0",
+  "caught": true,
+  "by": [
+   "parseNumberOr=15"
+  ],
+  "err": null
+ }
+]

@@ -1,0 +1,9 @@
+# Cross-check a learned transition
+
+15 December 2026 · [Earlier questions](CONDITIONAL.md)
+
+Generate 120 previously unobserved, deterministic integer machines without any application text. Each starts at zero and takes one integer at a time. Use 30 examples for each of four guard families, from single comparisons through comparison of two independent arithmetic features. Each step has two ordinary candidate updates. Include laws whose branches coincide on the small starting set. The test generator uses arithmetic operators the learner already has. It does not import candidate operators or inspect the learner’s results. Neither the problem number nor the hidden program is an input to inference.
+
+Supply each learner with the 128 predeclared prefix observations. Their inputs are identical. Each receives only (earlier output, new event, next output) transitions deduplicated from these measurements. Cap each at 1,536 expression evaluations. Compare the earlier learned composer, the new split search with fixed ordering and that search with learned ordering. Record full costs separately. The search procedures have different overheads. All three are given the same hypothesis that visible state could suffice, and the same zero initialization. Distinguish correctly predicting a step in isolation from the entire behavior of a printed loop.
+
+Freeze candidates before examining outcomes on 128 independent pairs, including larger magnitudes, and 24 sequences of length 10 to 33. Check the latter against actual emitted Python in the separate guest and independently compare simulator outputs. Count changes found, experiment count, failures, successful novel cases, and latency. This is a deliberately controlled challenge. Only the separate project experiment tests actual software. No source-specific adjustments or new primitives on failure.

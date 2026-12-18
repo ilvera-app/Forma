@@ -1,0 +1,487 @@
+{
+ "lib": "leb128",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "leb128",
+   "file": "unsigned.js",
+   "name": "read",
+   "public": true,
+   "calls": [
+    "readBn"
+   ],
+   "deps": [],
+   "params": [
+    "stream"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "fewer than 4 good rows after 44 typed probes (throws 44, hangs 0)",
+   "nProbe": 44,
+   "nGood": 0,
+   "nThrow": 44,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "leb128",
+   "file": "unsigned.js",
+   "name": "readBn",
+   "public": true,
+   "calls": [],
+   "deps": [
+    {
+     "local": "Bn",
+     "module": "bn.js",
+     "kind": "pkg"
+    }
+   ],
+   "params": [
+    "stream"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "fewer than 4 good rows after 13 typed probes (throws 13, hangs 0)",
+   "nProbe": 13,
+   "nGood": 0,
+   "nThrow": 13,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "leb128",
+   "file": "unsigned.js",
+   "name": "write",
+   "public": true,
+   "calls": [],
+   "deps": [
+    {
+     "local": "Bn",
+     "module": "bn.js",
+     "kind": "pkg"
+    }
+   ],
+   "params": [
+    "number",
+    "stream"
+   ],
+   "types": [
+    "any",
+    {
+     "rec": []
+    }
+   ],
+   "why": "fewer than 4 good rows after 314 typed probes (throws 314, hangs 0)",
+   "nProbe": 314,
+   "nGood": 0,
+   "nThrow": 314,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "leb128",
+   "file": "unsigned.js",
+   "name": "encode",
+   "public": true,
+   "calls": [
+    "write"
+   ],
+   "deps": [
+    {
+     "local": "Pipe",
+     "module": "buffer-pipe",
+     "kind": "pkg"
+    }
+   ],
+   "params": [
+    "num"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 77 typed probes (throws 77, hangs 0)",
+   "nProbe": 77,
+   "nGood": 0,
+   "nThrow": 77,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "leb128",
+   "file": "unsigned.js",
+   "name": "decode",
+   "public": true,
+   "calls": [
+    "read"
+   ],
+   "deps": [
+    {
+     "local": "Pipe",
+     "module": "buffer-pipe",
+     "kind": "pkg"
+    }
+   ],
+   "params": [
+    "buffer"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "buffer:any[]",
+   "nProbe": 77,
+   "nGood": 43,
+   "nThrow": 34,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 33,
+   "goodRows": 26,
+   "badRows": 7,
+   "goodShare": 0.79,
+   "distinctOut": 4,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "leb128",
+   "file": "signed.js",
+   "name": "read",
+   "public": true,
+   "calls": [
+    "readBn"
+   ],
+   "deps": [],
+   "params": [
+    "stream"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "fewer than 4 good rows after 44 typed probes (throws 44, hangs 0)",
+   "nProbe": 44,
+   "nGood": 0,
+   "nThrow": 44,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "leb128",
+   "file": "signed.js",
+   "name": "readBn",
+   "public": true,
+   "calls": [],
+   "deps": [
+    {
+     "local": "Bn",
+     "module": "bn.js",
+     "kind": "pkg"
+    }
+   ],
+   "params": [
+    "stream"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "fewer than 4 good rows after 13 typed probes (throws 13, hangs 0)",
+   "nProbe": 13,
+   "nGood": 0,
+   "nThrow": 13,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "leb128",
+   "file": "signed.js",
+   "name": "write",
+   "public": true,
+   "calls": [],
+   "deps": [
+    {
+     "local": "Bn",
+     "module": "bn.js",
+     "kind": "pkg"
+    }
+   ],
+   "params": [
+    "number",
+    "stream"
+   ],
+   "types": [
+    "any",
+    {
+     "rec": []
+    }
+   ],
+   "why": "fewer than 4 good rows after 312 typed probes (throws 312, hangs 0)",
+   "nProbe": 312,
+   "nGood": 0,
+   "nThrow": 312,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "leb128",
+   "file": "signed.js",
+   "name": "encode",
+   "public": true,
+   "calls": [
+    "write"
+   ],
+   "deps": [
+    {
+     "local": "Pipe",
+     "module": "buffer-pipe",
+     "kind": "pkg"
+    }
+   ],
+   "params": [
+    "num"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 77 typed probes (throws 77, hangs 0)",
+   "nProbe": 77,
+   "nGood": 0,
+   "nThrow": 77,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "leb128",
+   "file": "signed.js",
+   "name": "decode",
+   "public": true,
+   "calls": [
+    "read"
+   ],
+   "deps": [
+    {
+     "local": "Pipe",
+     "module": "buffer-pipe",
+     "kind": "pkg"
+    }
+   ],
+   "params": [
+    "buffer"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "buffer:any[]",
+   "nProbe": 77,
+   "nGood": 43,
+   "nThrow": 34,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 33,
+   "goodRows": 26,
+   "badRows": 7,
+   "goodShare": 0.79,
+   "distinctOut": 4,
+   "status": "read"
+  }
+ ],
+ "deps": [
+  {
+   "module": "bn.js",
+   "status": "not-a-function-or-missing",
+   "kind": "pkg"
+  },
+  {
+   "module": "buffer-pipe",
+   "status": "not-a-function-or-missing",
+   "kind": "pkg"
+  }
+ ],
+ "missing": [
+  "safe-buffer"
+ ]
+}

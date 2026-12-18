@@ -1,0 +1,5 @@
+# Confirmation following shortcut errors
+
+No further training. New generation seeds 340275501 and 295185276. Use a fresh cohort of 72 mixed systems, 12 per group, and 32 further reciprocal systems. Same physical ceilings, new generation probabilities, fresh requests and reference paths. Reject all prior training and test prefixes. The four mixed arms are the previous expensive policy, fixed lower-bound pruning, the proof-only control with incremental lower bounds, and the learned strategy gated by witnesses of infeasibility. No skipping solely on a learned score. Inspect exact graph identities, measurements, all forecast and plan changes, CPU time and owner wall time. Count the systems where the certificate permitted the suggested shortcut.
+
+On reciprocal systems compare the original coupled solver with the same 48-slot schedule pruned by updated incompatibility witnesses. Include the short learned ranking from the first study as a speed/quality control. Never extend the slots or replace a failure on the basis of test performance. Same no-loss test as before. No claim that a faster search method automatically implies that the student was responsible.

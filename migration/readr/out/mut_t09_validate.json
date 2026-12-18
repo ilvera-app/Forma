@@ -1,0 +1,212 @@
+[
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 4,
+  "kind": "offby1",
+  "desc": "8 -> 9",
+  "caught": true,
+  "by": [
+   "passwordScore=21"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 4,
+  "kind": "offby1",
+  "desc": "8 -> 7",
+  "caught": true,
+  "by": [
+   "passwordScore=19"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 10,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "passwordScore=259"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 10,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "passwordScore=259"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 11,
+  "kind": "offby1",
+  "desc": ">= -> >",
+  "caught": true,
+  "by": [
+   "passwordScore=17"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 11,
+  "kind": "compare",
+  "desc": ">= -> <=",
+  "caught": true,
+  "by": [
+   "passwordScore=242"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 12,
+  "kind": "offby1",
+  "desc": ">= -> >",
+  "caught": true,
+  "by": [
+   "passwordScore=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 12,
+  "kind": "compare",
+  "desc": ">= -> <=",
+  "caught": true,
+  "by": [
+   "passwordScore=257"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 12,
+  "kind": "arith",
+  "desc": "* -> /",
+  "caught": true,
+  "by": [
+   "passwordScore=144"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 12,
+  "kind": "offby1",
+  "desc": "2 -> 3",
+  "caught": true,
+  "by": [
+   "passwordScore=8"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 12,
+  "kind": "offby1",
+  "desc": "2 -> 1",
+  "caught": true,
+  "by": [
+   "passwordScore=70"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 13,
+  "kind": "logic",
+  "desc": "&& -> ||",
+  "caught": true,
+  "by": [
+   "passwordScore=131"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 16,
+  "kind": "neg0",
+  "desc": "score -> (score) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 19,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "isBlank=249"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 19,
+  "kind": "strmethod",
+  "desc": "trim -> trimStart",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 19,
+  "kind": "strmethod",
+  "desc": "trim -> trimEnd",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "isBlank=30"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t09_validate.ts",
+  "file": "t09_validate.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "isBlank=6"
+  ],
+  "err": null
+ }
+]

@@ -1,0 +1,11 @@
+--- a/benedict/dicts/keypath/keypath_dict.py
++++ b/benedict/dicts/keypath/keypath_dict.py
+@@ -49,6 +49,8 @@
+         self._keypath_separator = state["_keypath_separator"]
+ 
+     def _parse_key(self, key: _K) -> _K:
++        if isinstance(key, str) and super().__contains__(key):
++            return key
+         keys = keypath_util.parse_keys(key, self._keypath_separator)
+         keys_count = len(keys)
+         if keys_count == 0:

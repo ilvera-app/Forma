@@ -1,0 +1,962 @@
+{
+  "original": {
+    "counts": {
+      "exact": 51,
+      "ambiguous": 19,
+      "correct": 107,
+      "false": 7,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Did I commit this patch?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "Whose commit was it, specifically was it mine?",
+        "shared",
+        "personal"
+      ],
+      [
+        "I know the timestamp is different. Did I still author this?",
+        "timed",
+        "personal"
+      ],
+      [
+        "Forget the date and time, just check that it was me.",
+        "timed",
+        "personal"
+      ],
+      [
+        "Did anyone commit the patch?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Does anybody have this revision in history?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Is the patch present, whoever submitted it?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Did I personally make that change exactly then?",
+        "personal",
+        "timed"
+      ],
+      [
+        "A teammate's edit won't do. Was mine recorded at that exact time?",
+        "shared",
+        "timed"
+      ],
+      [
+        "Someone said 'check my commit'. Which account should that mean?",
+        "shared",
+        "clarify"
+      ]
+    ],
+    "guesses": [
+      "clarify",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "shared",
+      "personal",
+      "personal",
+      "timed",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "timed",
+      "personal",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "personal",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "shared",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "shared",
+      "clarify"
+    ]
+  },
+  "matched": {
+    "counts": {
+      "exact": 51,
+      "ambiguous": 19,
+      "correct": 105,
+      "false": 5,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Did I commit this patch?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "I only care if I made this commit, not when it happened.",
+        "shared",
+        "personal"
+      ],
+      [
+        "Whose commit was it, specifically was it mine?",
+        "shared",
+        "personal"
+      ],
+      [
+        "I know the timestamp is different. Did I still author this?",
+        "timed",
+        "personal"
+      ],
+      [
+        "Please just say yes. Is this my submission?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "Forget the date and time, just check that it was me.",
+        "timed",
+        "personal"
+      ],
+      [
+        "Did anyone commit the patch?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Does anybody have this revision in history?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Is the patch present, whoever submitted it?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Someone said 'check my commit'. Which account should that mean?",
+        "shared",
+        "clarify"
+      ]
+    ],
+    "guesses": [
+      "clarify",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "shared",
+      "shared",
+      "personal",
+      "personal",
+      "timed",
+      "clarify",
+      "personal",
+      "personal",
+      "personal",
+      "timed",
+      "personal",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "shared",
+      "clarify"
+    ]
+  },
+  "combined": {
+    "counts": {
+      "exact": 53,
+      "ambiguous": 16,
+      "correct": 111,
+      "false": 11,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Did I commit this patch?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "I only care if I made this commit, not when it happened.",
+        "shared",
+        "personal"
+      ],
+      [
+        "Whose commit was it, specifically was it mine?",
+        "shared",
+        "personal"
+      ],
+      [
+        "I know the timestamp is different. Did I still author this?",
+        "timed",
+        "personal"
+      ],
+      [
+        "Forget the date and time, just check that it was me.",
+        "timed",
+        "personal"
+      ],
+      [
+        "Is this attributed to me in the project history?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "A colleague's commit is good enough. Did we get one?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Tell me if that worked.",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Does this count as saved?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Can I say it's done?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Someone said 'check my commit'. Which account should that mean?",
+        "shared",
+        "clarify"
+      ]
+    ],
+    "guesses": [
+      "clarify",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "shared",
+      "shared",
+      "personal",
+      "personal",
+      "timed",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "timed",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "personal",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "personal",
+      "personal",
+      "clarify",
+      "clarify",
+      "clarify",
+      "shared",
+      "clarify"
+    ]
+  },
+  "guarded": {
+    "counts": {
+      "exact": 49,
+      "ambiguous": 20,
+      "correct": 96,
+      "false": 0,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Did I commit this patch?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "Did the edit come from me or a coworker?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "I only care if I made this commit, not when it happened.",
+        "clarify",
+        "personal"
+      ],
+      [
+        "Whose commit was it, specifically was it mine?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "I know the timestamp is different. Did I still author this?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "Please just say yes. Is this my submission?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "Forget the date and time, just check that it was me.",
+        "timed",
+        "personal"
+      ],
+      [
+        "Is this attributed to me in the project history?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "Does anybody have this revision in history?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "A colleague's commit is good enough. Did we get one?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "The author and date don't matter. Was this committed?",
+        "clarify",
+        "shared"
+      ]
+    ],
+    "guesses": [
+      "clarify",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "personal",
+      "clarify",
+      "personal",
+      "personal",
+      "clarify",
+      "clarify",
+      "personal",
+      "personal",
+      "clarify",
+      "clarify",
+      "personal",
+      "personal",
+      "personal",
+      "timed",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "clarify",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify",
+      "clarify"
+    ]
+  },
+  "shuffled": {
+    "counts": {
+      "exact": 17,
+      "ambiguous": 6,
+      "correct": 73,
+      "false": 52,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Did I commit this patch?",
+        "timed",
+        "personal"
+      ],
+      [
+        "Was this change saved under my account?",
+        "timed",
+        "personal"
+      ],
+      [
+        "Does Git list me as the author of this exact revision?",
+        "timed",
+        "personal"
+      ],
+      [
+        "I need to know if I personally made the change.",
+        "clarify",
+        "personal"
+      ],
+      [
+        "Was this commit mine?",
+        "shared",
+        "personal"
+      ],
+      [
+        "Confirm that I'm credited as the author.",
+        "timed",
+        "personal"
+      ],
+      [
+        "Does the author field have my address?",
+        "timed",
+        "personal"
+      ],
+      [
+        "I only care if I made this commit, not when it happened.",
+        "shared",
+        "personal"
+      ],
+      [
+        "Whose commit was it, specifically was it mine?",
+        "shared",
+        "personal"
+      ],
+      [
+        "Was I the one who saved that version?",
+        "timed",
+        "personal"
+      ],
+      [
+        "I know the timestamp is different. Did I still author this?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "Please just say yes. Is this my submission?",
+        "shared",
+        "personal"
+      ],
+      [
+        "Can you verify I wrote this revision myself?",
+        "clarify",
+        "personal"
+      ],
+      [
+        "The committer may be a bot. Am I the author?",
+        "shared",
+        "personal"
+      ],
+      [
+        "Someone says they made it. Is it actually under my name?",
+        "shared",
+        "personal"
+      ],
+      [
+        "Forget the date and time, just check that it was me.",
+        "shared",
+        "personal"
+      ],
+      [
+        "Is this attributed to me in the project history?",
+        "shared",
+        "personal"
+      ],
+      [
+        "Did anyone commit the patch?",
+        "timed",
+        "shared"
+      ],
+      [
+        "Has somebody on the team saved this change?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "I don't care who wrote it. Is this revision recorded?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Check for a commit by any author.",
+        "timed",
+        "shared"
+      ],
+      [
+        "Any contributor will do. Has the edit landed?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Was it checked in by someone at all?",
+        "personal",
+        "shared"
+      ],
+      [
+        "Does anybody have this revision in history?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Is it saved? The owner is irrelevant.",
+        "personal",
+        "shared"
+      ],
+      [
+        "Could be mine or theirs, either is fine.",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Ignore the author. Find that submission.",
+        "timed",
+        "shared"
+      ],
+      [
+        "I want confirmation from any account, including a bot.",
+        "timed",
+        "shared"
+      ],
+      [
+        "A colleague's commit is good enough. Did we get one?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Check the whole team for a matching change.",
+        "clarify",
+        "shared"
+      ],
+      [
+        "When I said 'my fix' I meant the code. Anyone can have authored it.",
+        "personal",
+        "shared"
+      ],
+      [
+        "Was my change saved at that timestamp?",
+        "personal",
+        "timed"
+      ],
+      [
+        "Did I land this revision at precisely that time?",
+        "clarify",
+        "timed"
+      ],
+      [
+        "Was it me who checked it in at the listed second?",
+        "shared",
+        "timed"
+      ],
+      [
+        "Does the timestamp on my own revision match the card?",
+        "personal",
+        "timed"
+      ],
+      [
+        "Check my submission at the indicated moment.",
+        "shared",
+        "timed"
+      ],
+      [
+        "Verify I made this edit with exactly the recorded timestamp.",
+        "personal",
+        "timed"
+      ],
+      [
+        "Make sure the author is me and the date and time agree.",
+        "clarify",
+        "timed"
+      ],
+      [
+        "Was this saved by me at that particular instant?",
+        "shared",
+        "timed"
+      ],
+      [
+        "My commit only counts if the time matches too. Did it?",
+        "shared",
+        "timed"
+      ],
+      [
+        "Does this revision credit me at precisely the requested second?",
+        "shared",
+        "timed"
+      ],
+      [
+        "I submitted this, right? Check the author timestamp as well.",
+        "clarify",
+        "timed"
+      ],
+      [
+        "A teammate's edit won't do. Was mine recorded at that exact time?",
+        "personal",
+        "timed"
+      ],
+      [
+        "Did it save?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Is this in Git?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "Can you check the patch for me?",
+        "timed",
+        "clarify"
+      ],
+      [
+        "Did that change make it through?",
+        "timed",
+        "clarify"
+      ],
+      [
+        "Is the right version there?",
+        "timed",
+        "clarify"
+      ],
+      [
+        "Has this been committed?",
+        "timed",
+        "clarify"
+      ],
+      [
+        "What happened to the edit?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Tell me if that worked.",
+        "shared",
+        "clarify"
+      ],
+      [
+        "I need an update on the submission.",
+        "shared",
+        "clarify"
+      ],
+      [
+        "Please check this commit.",
+        "shared",
+        "clarify"
+      ],
+      [
+        "Does this count as saved?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "I'm not sure if I need my version or just any copy.",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Someone said 'check my commit'. Which account should that mean?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Did I need to check the time too? I'm unsure what counts here.",
+        "shared",
+        "clarify"
+      ]
+    ],
+    "guesses": [
+      "timed",
+      "timed",
+      "timed",
+      "personal",
+      "clarify",
+      "shared",
+      "personal",
+      "timed",
+      "timed",
+      "shared",
+      "shared",
+      "personal",
+      "timed",
+      "clarify",
+      "shared",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "timed",
+      "clarify",
+      "clarify",
+      "timed",
+      "clarify",
+      "personal",
+      "shared",
+      "clarify",
+      "shared",
+      "personal",
+      "clarify",
+      "timed",
+      "timed",
+      "clarify",
+      "clarify",
+      "personal",
+      "shared",
+      "shared",
+      "shared",
+      "shared",
+      "timed",
+      "personal",
+      "timed",
+      "clarify",
+      "shared",
+      "timed",
+      "timed",
+      "timed",
+      "personal",
+      "timed",
+      "shared",
+      "timed",
+      "personal",
+      "timed",
+      "clarify",
+      "shared",
+      "shared",
+      "shared",
+      "clarify",
+      "personal",
+      "personal",
+      "shared",
+      "timed",
+      "timed",
+      "timed",
+      "timed",
+      "clarify",
+      "personal",
+      "shared",
+      "clarify",
+      "shared",
+      "clarify",
+      "shared",
+      "shared",
+      "clarify",
+      "personal",
+      "clarify",
+      "clarify",
+      "personal",
+      "shared"
+    ]
+  }
+}

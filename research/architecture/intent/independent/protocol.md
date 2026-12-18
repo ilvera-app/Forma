@@ -1,0 +1,24 @@
+# Independent human preference transfer
+
+13 December 2026 · [Chapter 4 contract](../contract.md) · [Earlier review method](../closure/taste-review.md)
+
+## Decision before opening the evaluation choices
+
+Test whether a learned preference transfers to **existing, externally collected choices**. Keep previously frozen work unchanged. The research question is whether a small reader of candidate artifacts, without identities or preference outcomes, predicts the choices on unseen jobs. It has no execution rights. No public dataset here supplies new prospective votes separately on craft, fit and liking in both domains. Preserve that gap even in the event of a numerical pass. This is supplementary evidence for D.
+
+Use the original numerical target on the pooled comparison, also report each domain and the unweighted domain average. Require 70% agreement and 10 percentage points over the better of popularity and convention. Report exact denominators, tied model scores, all available labels and the label selection conditions of the sources. No fabricated votes, replacement of a losing primary or selection on the evaluation labels. A tie in the learned score or a comparator gets half credit. Score all pair orders symmetrically. Report grouped uncertainty. Keep native repetitions from one design job together.
+
+## Sources and split
+
+- Use [Contra Labs, Frontier Design Benchmark](https://huggingface.co/datasets/contralabs/Frontier-Design-Benchmark) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use only pairs on published briefs with both sites present. The 12 published briefs have 120 votes on 11 jobs. The others cannot be graded against site features. Reserve B04, B06, B09, B11, B18 and B22. This gives six distinct jobs and 60 votes, selected using counts before grading. Use all 60 remaining eligible votes for training. A rater may have judged multiple jobs. Keep the vote as cast, including self-reported mistakes.
+- Use [LMSYS Chatbot Arena human preference data](https://huggingface.co/datasets/lmarena-ai/arena-human-preference-55k) as the training source for Python. Use one-turn pairs with Python-like code on both sides. Extract code statically, exclude undirected votes and avoid operationally sensitive domains. Do not retain prompts or programs in the model. This predicts general response choices from code signals and is a noisy training proxy.
+- Use only the human-preference partition of [Amazon CodePrefBench](https://huggingface.co/datasets/amazon/CodePrefBench) as an external evaluation, never as training data. The [study](https://arxiv.org/abs/2410.03837) retains 145 tasks with three consistent annotations each. Evaluate all 145 once each. Tied and disagreeing annotator cases were filtered at source. Keep these [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) materials in the local noncommercial research comparison. No distribution or inclusion in model weights. The code collections are tasks, not 145 independently verified repositories.
+- Data collection preceded this study. Metadata and schemas were inspected to define the cohorts. The published cards and previews are public. No held-out winners, rationales, annotator identities or test accuracy enter fitting or selection. Lock exact predictions before scoring. Training and evaluation stay separate by published brief, or by source for Python, with exact code duplicate checks. No external code is executed, no third-party model is invoked, no submissions are posted.
+
+## Comparisons
+
+For websites, compare an artifact-only model on static markup and CSS, an assisted score from the supplied design rubric, the rubric by itself, historical popularity of the builder on other briefs and closeness to the median design on the same brief. Treat a rubric as supplied evidence. No claim that Forma itself saw the pixels or discovered visual craft from a scoring table. Mark high-quality atypical examples separately using the published craft score above the within-brief median and distance from the brief's style center above its median. This is a proxy for unfamiliar style, pending human confirmation.
+
+For code, compare a model on structural differences and prompt fit with similarity to prior winners, a typical-style comparator, length and parse success. Source identities are withheld from the learner. The projects' own style guides are unavailable. The medians used as conventions are proxies. Include the older direct style baselines for context.
+
+Use regularized, swap-symmetric pairwise logistic regression on feature differences in both domains. Include secondary comparisons for an assisted scorer and explicit craft and fit measurements without labeling these as separate human votes. The primary web model is artifact-only. The primary code model is fitted on Python comparisons from Arena. Record the limitations regardless of the outcome.

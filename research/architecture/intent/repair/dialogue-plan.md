@@ -1,0 +1,7 @@
+# Cross-turn reference stress
+
+The initial 60 cases are exposed. Keep those numbers. Test whether a reader that resolves links within a sentence can use its own earlier events after a restart. No manual target action, span or action list as input. Use raw turns, the supplied object manifest, selected item and earlier support cards. Never carry earlier permission. Require unchanged session, project revision and identity mapping before consulting a prior utterance. Wrong project, revision, or missing evidence must not inherit anything.
+
+Compare (1) follow-up alone, (2) resolved against independently encoded earlier events, (3) re-encode the prior utterance together with the follow-up, and (4) re-encode under three fixed anonymous vocabularies and average logits. The new name control is a development response to the observed instability. Use manifest order and its reverse as a control, order aliases by first mention so the input order is immaterial. Compare whole context and stored events separately. Include an ablation that removes the first turn and ensure identical second turns can require different actions.
+
+Freeze a new 32-pair test. Require 15/16 clear links, 8/8 unresolved with earlier actions preserved and 8/8 non-reference controls, no new lost vetoes. Record use of source and target by stable identity. Score the final combined requirements, including earlier commitments. No award for a correct edge set if the linked operation came from the wrong earlier source. Do not treat authored test results as external validation.

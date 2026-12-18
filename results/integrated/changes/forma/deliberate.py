@@ -1,0 +1,372 @@
+"""Explore behavior, evaluate crafts and obligations, assemble a joint decision."""
+from __future__ import annotations
+
+from dataclasses import dataclass,field
+import heapq
+import itertools
+import math
+import time
+
+import numpy as np
+
+from .concepts import Term,kind,same,execute,Outside
+from .intent import Goal
+from .paths import canonical,require,key,digest
+from .imagine import Situation,propose,rerank_features,diversity,generalization,Unobserved
+from .python_edge import definition
+from .targets import Unit,guest,finite
+from .taste import text_style,fit_hint,Panel
+from .reason import guide,interventions,distinguish,grid
+from .effects import overlay,impact,changes,Connections
+from .requirements import examine
+from .quality import plan as compose_plan,default_models
+
+
+@dataclass
+class Option:
+    term:Term
+    program:str
+    trace:dict
+    latent:np.ndarray
+    utility:float
+    measures:dict=field(default_factory=dict)
+    candidate:str|None=None
+
+    def summary(self):
+        return dict(**self.trace,unit=self.program,scores=self.measures,utility=self.utility)
+
+
+@dataclass
+class Board:
+    goal:Goal
+    sit:Situation
+    options:list
+    search:object
+    taste:dict
+    questions:list
+    recalled:list
+    invalid:list
+    origin:str|None=None
+
+    def describe(self):
+        result=self.search
+        return dict(goal=self.goal.name,calls=len(self.sit.rows),source=self.goal.identity,origin=self.origin,
+                    alternatives=[c.summary()for c in self.options],skipped=self.invalid,
+                    useful_near_misses=[p.outline() for p in result.alternatives[:2]],
+                    imagined_checks=self.questions,attitude=self.taste,recalled=self.recalled,
+                    search=dict(evaluated=result.evaluated,offered=result.offered,concepts=result.concepts,
+                                rounds=result.rounds,stop=result.reason))
+
+
+def similarity(program,typical):
+    if not typical:
+        return .5
+    x=text_style(program)
+    z=text_style(typical)
+    return 1-float(np.linalg.norm(x-z)/(np.linalg.norm(x)+np.linalg.norm(z)+1.e-6))
+
+
+def imagine(goal,mind,library,project,brief,word_view,control,scope,panel,preferences,skills,
+            method="shared",maximum=6,deadline=None,*,requirements=(),readings=(),extended=True):
+    sit=Situation(goal.examples)
+    source=goal.old.term if goal.old else None
+    recalled,reasons=library.suggest(mind,sit,word_view,skills,method="off" if method=="no_memory"else"full")
+    estimation={}
+    if extended and method not in ("literal","random"):
+        grounding,quality=default_models()
+        if hasattr(mind,"branch"):
+            quality=mind.branch("survive")
+        result,estimation=compose_plan(mind,sit,brief,word_view,source,recalled,control["attempts"],
+                                    control["exploration"],method,deadline,models=(grounding,quality))
+    else:
+        result=propose(mind,sit,source,recalled,budget=control["attempts"],method=method,
+                       curiosity=control["exploration"],deadline=deadline,max_matches=maximum*2)
+    chosen=[]
+    proposals=[]
+    rejected=[]
+    for p in result.matches:
+        try:
+            code=definition(goal.name,goal.names,p.t)
+        except ValueError as err:
+            rejected.append(dict(id=p.t.identity,reason=str(err)))
+            continue
+        constraints=examine(code,requirements,readings)
+        if not constraints["permitted"]:
+            rejected.append(dict(id=p.t.identity,reason="method constraint",evidence=constraints))
+            continue
+        if code not in proposals:
+            chosen.append(p)
+            proposals.append(code)
+            if len(chosen)==maximum:
+                break
+    if not chosen:
+        return Board(goal,sit,[],result,{},[],reasons,rejected)
+    reference=goal.old.declaration if goal.old else ""
+    styles=[text_style(s) for s in proposals]
+    hints=[fit_hint(brief,t,reference)for t in proposals]
+    taste=panel.assess(mind,styles,hints,scope,preferences)
+    blind=[Unobserved(c.t) for c in chosen]
+    facts=rerank_features(sit,blind,source)
+    prediction=generalization(mind,sit,chosen)
+    before=execute(source,sit.rows) if source else None
+    continuity=None
+    if before is not None:
+        original=Situation(list(zip(sit.rows,before,strict=True)))
+        continuity=mind.read("preserve",rerank_features(original,blind,source))
+    repairs=mind.read("repair",facts)
+    labels=[]
+    base_names=[{n.name for n in source.parts()}] if source else []
+    options=[]
+    for i,p in enumerate(chosen):
+        craft=taste["estimate"][i]
+        novelty=diversity(p,base_names)
+        # A description pays for each operation. A long expression should not
+        # become effectively free just because it has already grown large.
+        cost=math.log2(1+p.t.size)/3.
+        fit=similarity(proposals[i],reference)
+        changed=bool(source and p.t.identity!=source.identity)
+        expectation=estimation.get(p.t.identity)
+        work=expectation["probability"] if expectation else float(prediction.p[i])
+        survives=float(continuity.p[i]) if continuity is not None else .5
+        improves=float(repairs.p[i])
+        technical=.64*work+.18*(survives+improves) if source else work
+        audience=.68*craft+.32*fit
+        if method=="no_taste":
+            audience=.5
+        utility=.61*technical+.21*audience-.18*cost+.11*control["innovation"]*novelty
+        if expectation:
+            utility=.78*expectation["weight"]+.15*audience+.10*technical+.05*novelty*control["innovation"]
+        if source and not changed:
+            # When the observations require no change, prefer preserving working behavior.
+            utility+=.8
+        if method in ("literal","random"):
+            utility=-float(p.t.size) if method=="literal" else -float(i)
+        limits=examine(proposals[i],requirements,readings)
+        if limits["preference"] is not None:
+            utility+=.15*limits["preference"]
+        rating=dict(estimated_reliability=work,preservation=survives if continuity else None,
+                    method=limits,comparison=expectation,
+                    repair=improves if source else None,craft=craft,fit=fit,novelty=novelty,cost=cost,
+                    disagreement=taste["disagreement"][i],opinion=i)
+        options.append(Option(p.t,proposals[i],p.outline(),prediction.latent[i],float(utility),rating))
+    options.sort(key=lambda c:(-c.utility,c.term.size,c.term.identity))
+    probes=guide(sit,[c.term for c in options],mind,control,maximum=1+int(control["verify"]*4))
+    for q in probes:
+        q["concepts"]=[c.term.identity for c in options]
+    return Board(goal,sit,options,result,taste,probes,reasons,rejected)
+
+
+def register(scene,intent_id,board):
+    board.origin=scene.relate("expected behavior","intent",board.goal.describe(),dict(brief=intent_id))
+    # Reconsider the predicted favorite if a cheaper candidate has the same
+    # mathematical effect. Preserve the comparison and its exact domain.
+    if board.options:
+        favorite=board.options[0]
+        old=board.goal.old.term if board.goal.old else None
+        args=tuple(t.identity for t in old.args) if old else ()
+        def compactness(c):
+            moved=bool(args and args!=tuple(t.identity for t in c.term.args))
+            return c.term.size,moved
+        for item in sorted(board.options,key=compactness):
+            if compactness(item)>=compactness(favorite):
+                break
+            test=distinguish(favorite.term,item.term,tuple(kind(x)for x in board.sit.rows[0]))
+            scene.relate("compare forms","measurement",test,dict(goal=board.origin))
+            if test["result"]=="equivalent within bound":
+                item.measures.update(equivalence=test,prior_score=item.utility)
+                item.utility=favorite.utility+.000001
+                board.options.sort(key=lambda c:-c.utility)
+                break
+    for c in board.options:
+        c.candidate=scene.relate("change","hypothesis",c.summary(),dict(goal=board.origin),latent=c.latent)
+        scene.relate("expected quality","prediction",c.measures,dict(change=c.candidate))
+        scene.matter(c.candidate,[("generated expression matches input examples",True),
+                                  ("operator and call obligations",True),
+                                  ("emitted Python matches examples",True),
+                                  ("emission agrees with simulation",True)])
+    for question in board.questions:
+        scene.relate("different consequences","simulation",question,
+                     {f"option{j}":c.candidate for j,c in enumerate(board.options)})
+
+
+def verify(scene,boards,control):
+    """Check all short-listed units in the same disposable guest, once per deliberation."""
+    queue=[]
+    for b in boards:
+        probes=[tuple(q["call"])for q in b.questions]
+        extra=interventions(b.sit,limit=1+int(control["verify"]*7))
+        for row in extra:
+            if key(row)not in {key(x) for x in probes}:
+                probes.append(row)
+        for option in b.options:
+            valid=[r for r in probes if execute(option.term,[r]) is not None]
+            unit=Unit(b.goal.name,b.goal.names,option.term,(*b.sit.rows,*valid))
+            queue.append((b,option,unit))
+    if not queue:
+        return {},dict(state="no executable proposals")
+    units=[u for b,c,u in queue]
+    try:
+        replies,receipt=guest().evaluate(units)
+    except (ValueError,TypeError,OverflowError)as err:
+        replies=[None]*len(queue)
+        receipt=dict(state="unsupported batch",reason=str(err))
+    outcomes={}
+    for (board,c,unit),response in zip(queue,replies,strict=True):
+        sit=board.sit
+        predicted=execute(c.term,unit.inputs)
+        expected=sit.target
+        basic=bool(predicted is not None and all(same(v,t)for v,t in zip(predicted[:len(expected)],expected,strict=True)))
+        matches=all(same(v,t)for v,t in zip(response[:len(expected)],expected,strict=True)) if response is not None else None
+        same_behavior=(all(same(v,t)for v,t in zip(predicted,response,strict=True))
+                       if response is not None and predicted is not None else None)
+        scene.measure(c.candidate,"generated expression matches input examples",basic,"concept-execution",
+                      dict(inputs=sit.source,result=predicted,concept=c.term.identity))
+        signed=c.measures["method"]["constraints"]
+        check=examine(unit.text(),[{k:v for k,v in c0.items()if k in ("symbol","required","source","confirmed")}
+                                   for c0 in signed])
+        scene.measure(c.candidate,"operator and call obligations",check["permitted"],"emitted syntax",check)
+        proof=dict(run=receipt.get("program"),code=digest(unit.text().encode()),inputs=unit.inputs,
+                   target=expected,output=response,interpreter=receipt.get("interpreter"))
+        scene.measure(c.candidate,"emitted Python matches examples",matches,"guest",proof)
+        scene.measure(c.candidate,"emission agrees with simulation",same_behavior,"comparison",dict(
+                      proof=key(proof),predicted=predicted,observed=response))
+        outcomes[c.candidate]=dict(decision=scene.assess(c.candidate),proof=proof,
+                               probes=len(unit.inputs)-len(expected),examples=len(expected))
+    return outcomes,receipt
+
+
+def combinations(choices,maximum):
+    """Lazy best-first joint plans. The invitation to combine does not force a full product."""
+    if not choices or any(not c for c in choices):
+        return
+    todo=[]
+    seen=set()
+    def add(ids):
+        if ids in seen:
+            return
+        seen.add(ids)
+        heapq.heappush(todo,(-sum(o[i].utility for i,o in zip(ids,choices)),ids))
+    add((0,)*len(choices))
+    for j in range(maximum):
+        if not todo:
+            break
+        score,ids=heapq.heappop(todo)
+        yield tuple(c[i]for c,i in zip(choices,ids))
+        for i,k in enumerate(ids):
+            if k+1<len(choices[i]):
+                add((*ids[:i],k+1,*ids[i+1:]))
+
+
+def select(boards,checks,direction):
+    usable=[]
+    for board in boards:
+        items=[c for c in board.options if checks[c.candidate]["decision"]["satisfied"]]
+        forced=direction.get(board.goal.name)
+        if forced:
+            if forced=="shortest" and items:
+                items=[min(items,key=lambda c:(c.term.size,-c.utility))]
+            elif forced=="closest" and items:
+                items=[max(items,key=lambda c:c.measures["fit"])]
+            else:
+                items=[c for c in items if c.term.identity==forced]
+        usable.append(items)
+    return usable
+
+
+def decide(scene,project,boards,checked,protected=(),direction=None,maximum=24,watch=()):
+    """A joint intervention may reveal a conflict even when every unit passed separately."""
+    trials=[]
+    targets={(b.goal.path,b.goal.name)for b in boards}
+    memory={}
+    def explore(instructions):
+        choices=select(boards,checked,instructions)
+        if not set(instructions).issubset({b.goal.name for b in boards}):
+            return None
+        for items in combinations(choices,maximum):
+            ids=tuple(c.candidate for c in items)
+            if ids in memory:
+                if memory[ids] is not None:
+                    return memory[ids]
+                continue
+            plans=list(zip([b.goal for b in boards],[c.term for c in items]))
+            profile=dict(plans=list(ids),goals=[b.goal.name for b in boards],source=project.revision)
+            candidate=scene.relate("joint realization","hypothesis",profile,
+                                   {f"participant{k}":c.candidate for k,c in enumerate(items)})
+            scene.matter(candidate,[("compiles in scope",True),("mapped assertions agree",True),
+                                   ("read-only obligations met",True),
+                                   ("earlier successes retained",True)])
+            profile["candidate"]=candidate
+            branch=None
+            try:
+                branch=overlay(project,plans,protected)
+            except (TypeError,ValueError,UnicodeError,IndexError,RecursionError)as err:
+                profile["error"]=str(err)
+            scene.measure(candidate,"compiles in scope",branch is not None,"source compiler",
+                          dict(source=project.revision,target=branch.revision if branch else None,
+                               reason=profile.get("error"),protected=list(protected)))
+            if branch:
+                evidence=impact(project,branch,targets)
+                after=evidence["after"]
+                profile["effects"]=evidence
+                observer=Connections(branch)
+                watched=[]
+                for g in watch:
+                    for row,y in g.examples:
+                        z=observer.observe(g.path,g.name,row)
+                        watched.append(dict(path=g.path,name=g.name,args=row,expected=y,observed=z,
+                                            correct=same(y,z) if z is not None else None))
+                ok=[w["correct"] for w in watched]
+                evidence["protected_checks"]=watched
+                scene.measure(candidate,"read-only obligations met",
+                              False if False in ok else None if None in ok else True,
+                              "static call composition",dict(revision=branch.revision,rows=watched))
+                scene.measure(candidate,"mapped assertions agree",
+                    False if after["failed"] else None if after["undecided"]or after["cap"] else True,
+                    "static call composition",dict(revision=branch.revision,rows=after["checks"],
+                                                   outside=after["unresolved_ownership_or_syntax"]))
+                scene.measure(candidate,"earlier successes retained",
+                    False if evidence["regressions"] else None if evidence["lost"]else True,
+                    "comparison",dict(lost=evidence["lost"],regressions=evidence["regressions"],
+                                      before=project.revision,after=branch.revision))
+                profile["revision"]=branch.revision
+            profile["decision"]=scene.assess(candidate)
+            trials.append(profile)
+            memory[ids]=None
+            if profile["decision"]["satisfied"]:
+                memory[ids]=(branch,items,profile)
+                return memory[ids]
+        return None
+    recommended=explore({})
+    selected=explore(direction)if direction else recommended
+    return recommended,selected,trials
+
+
+def render_targets(branch,boards,chosen,*,radius=4):
+    """Return real artifact bytes for the isolated branch. Missing backends remain visible."""
+    data={}
+    evidence=[]
+    for b,c in zip(boards,chosen,strict=True):
+        goal=b.goal
+        item=dict(name=goal.name,path=goal.path,revision=branch.revision,relation=c.term.identity,
+                  unit=digest(c.program.encode()),binding=branch.manifest[goal.path])
+        data[f"units/{goal.name}.py"]=c.program.encode()
+        inputs=b.sit.rows
+        types=tuple(kind(x)for x in inputs[0])
+        others=[p for p in b.options if p is not c]
+        if others:
+            item["comparison"]=distinguish(c.term,others[0].term,types)
+        domain=grid(types,radius)
+        unit=Unit(goal.name,goal.names,c.term,inputs)
+        try:
+            rows=list({key(r):r for r in [*inputs,*domain]}.values())
+            binary,stats=finite(unit,rows)
+            stats.update(grid_radius=radius if domain else None,grid_count=len(domain),
+                         measured_examples=len(inputs))
+            if stats["equivalent"]:
+                data[f"units/{goal.name}.wat"]=binary.wat.encode()
+                data[f"units/{goal.name}.wasm"]=binary.binary
+            item["wasm"]=stats
+        except Outside as err:
+            item["wasm"]=dict(equivalent=None,unsupported=str(err))
+        evidence.append(item)
+    return data,evidence

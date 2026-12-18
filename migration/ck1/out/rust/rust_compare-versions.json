@@ -1,0 +1,14 @@
+{
+ "skipped": [],
+ "lib": "compare-versions",
+ "nProgs": 2,
+ "printed": [
+  "isWildcard",
+  "validateStrict"
+ ],
+ "cant": [],
+ "compileOk": false,
+ "compileErrors": 2,
+ "log": "     Locking 1 package to latest compatible version\n   Compiling jsrt v0.1.0 (C:\\Users\\ilver\\Desktop\\AI\\model\\innov\\e104\\jsrt)\n   Compiling compare_versions v0.1.0 (C:\\Users\\ilver\\Desktop\\AI\\ck1\\crates\\compare_versions)\nerror[E0425]: cannot find type `Any` in this scope\n --> src\\main.rs:8:77\n  |\n8 | ...   \"validateStrict\" => { let a0 = { let mut p = Parser::new(args[0]); <Any as Dec>::dec(&mut p) }; let r = gen8::lib_esm_validate:...\n  |                                                                           ^^^ not found in this scope\n  |\nhelp: consider importing this trait\n  |\n1 + use std::any::Any;\n  |\n\nFor more information about this error, try `rustc --explain E0425`.\nerror: could not compile `compare_versions` (bin \"harness\") due to 1 previous error\n",
+ "tree": "crate gen8\n  types.rs  (record structs: 1)\n  lib_esm_utils.rs  (1 fn: 1 pub, 0 private)\n  lib_esm_validate.rs  (1 fn: 1 pub, 0 private)\n"
+}

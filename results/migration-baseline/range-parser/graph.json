@@ -1,0 +1,499 @@
+{
+ "range-parser/dist/index.js::format": {
+  "id": "range-parser/dist/index.js::format",
+  "lib": "range-parser",
+  "kind": "fn",
+  "fn": "dist/index.js::format",
+  "file": "dist/index.js",
+  "name": "format",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 452,
+  "intent": {
+   "facts": 1,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/range-parser__format.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/range-parser__format.exe",
+   "types": [
+    "{type:str,ranges:Vec<{start:num,end:num}>}"
+   ],
+   "ret": "str",
+   "throws": true,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "format",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_range_parser",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 21,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 431,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 445,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": "unsupported: type ['{type:str,ranges:Vec<{start:num,end:num}>}'] -> str",
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": "baseline written"
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 73,
+     "cap": 113
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "range-parser/dist/index.js::parse": {
+  "id": "range-parser/dist/index.js::parse",
+  "lib": "range-parser",
+  "kind": "fn",
+  "fn": "dist/index.js::parse",
+  "file": "dist/index.js",
+  "name": "parse",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 862,
+  "intent": {
+   "facts": 3,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/range-parser__parse.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/range-parser__parse.exe",
+   "types": [
+    "num",
+    "str"
+   ],
+   "ret": "{code:num,type:str,ranges:Vec<{start:num,end:num}>}",
+   "throws": true,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "parse",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_range_parser",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 563,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 299,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 848,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 14,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": "unsupported: type ['num', 'str'] -> {code:num,type:str,ranges:Vec<{start:num,end:num}>}",
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 142,
+     "cap": 302
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "range-parser/dist/index.js::parsePos": {
+  "id": "range-parser/dist/index.js::parsePos",
+  "lib": "range-parser",
+  "kind": "fn",
+  "fn": "dist/index.js::parsePos",
+  "file": "dist/index.js",
+  "name": "parsePos",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 955,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/range-parser__parsePos.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/range-parser__parsePos.exe",
+   "types": [
+    "str",
+    "num",
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "parse_pos",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_range_parser",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 133,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 822,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 941,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 14,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": "solver: timeout on 16 of 17 goals",
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 17,
+     "cap": 80
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 395,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "range-parser/dist/index.js::combineRanges": {
+  "id": "range-parser/dist/index.js::combineRanges",
+  "lib": "range-parser",
+  "kind": "fn",
+  "fn": "dist/index.js::combineRanges",
+  "file": "dist/index.js",
+  "name": "combineRanges",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 544,
+  "intent": {
+   "facts": 1,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "assignment to a member"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "combine_ranges",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_range_parser",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 537,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "140 Rust lines > cap 113 (3 x 21 + 50)",
+     "rust_lines": 140,
+     "cap": 113
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "LIB:range-parser": {
+  "id": "LIB:range-parser",
+  "lib": "range-parser",
+  "kind": "lib",
+  "assembled": 1,
+  "built": 1,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/range-parser/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "range-parser/dist/index.js::format": "typed",
+   "range-parser/dist/index.js::parse": "typed",
+   "range-parser/dist/index.js::parsePos": "typed",
+   "range-parser/dist/index.js::combineRanges": "dynamic"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 1,
+   "failed": 0,
+   "tail": "e886.exe)\n     Running unittests src\\main.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\range_parser_rs_check-adf8af9ccbc6664b.exe)\n     Running tests\\t_index_parse_pos.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_index_parse_pos-b6b46254bb8f12b7.exe)\n   Doc-tests range_parser_rs\n"
+  },
+  "tests_written": "tests written 1, skipped 2",
+  "crate_name": "range_parser_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/range-parser/crate/",
+  "mods": {
+   "index": [
+    "range-parser/dist/index.js::format",
+    "range-parser/dist/index.js::parse",
+    "range-parser/dist/index.js::parsePos",
+    "range-parser/dist/index.js::combineRanges"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/range_parser_rs_check.exe",
+  "clippy_dirty": {},
+  "clippy_counts": {},
+  "clippy_lines": {}
+ }
+}

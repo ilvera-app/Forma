@@ -1,0 +1,32 @@
+new|0|0restart|Could you restart the app please?
+new|1|1install|Install this for me.
+new|0|0restart 1install|Restart Pine and install Elm.
+new|0|1restart 0install|Restart Elm and install Pine.
+new|1|0!restart 1install|Do not restart Pine. Install Elm.
+new|0|1!install 0restart|Please don't install Elm, just restart Pine.
+new|0|0install 0test|Install this and run the tests.
+new|1|0restart 1speed|Reboot Pine and benchmark Elm.
+new|0|0restart 0!edit|Relaunch Pine but don't modify it.
+new|1|1!restart|Don't reboot this yet.
+new|0|0install 1install|Install both Pine and Elm.
+new|1|0restart 1restart|Restart Pine and Elm.
+new|0|1install 0!install|Install Elm, never install Pine.
+new|0|1restart 1test|For Elm, restart it and check for bugs.
+new|1|1!install 0test|No need to install Elm. Test Pine.
+new|0|0restart 1!restart|Restart Pine, but leave Elm running.
+known|0|0test 1speed|Test Pine and profile Elm.
+known|1|1test 0speed|Test Elm and profile Pine.
+known|1|1!edit 0edit|Edit Pine, but do not edit Elm.
+known|0|0design 0test|Review the layout and check for bugs.
+known|1|0!edit 1test|Run tests on Elm. Leave Pine unchanged.
+known|0|0!edit|Keep this read-only.
+known|0|0test 1test|Test Pine and Elm please.
+known|1|1design 0speed|Review the design of Elm and check performance on Pine.
+paraphrase|1|1restart|Bring it back up again.
+paraphrase|0|0install|Get this package set up on the machine.
+paraphrase|0|0!edit|I need it left precisely the way it was.
+paraphrase|1|1speed|How responsive is this thing?
+none|1||An engineer wrote "restart Elm". I was quoting them.
+none|0||Thank you for installing this last week.
+none|0||Yesterday I ran tests on Pine.
+none|1||That's everything for now.

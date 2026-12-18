@@ -1,0 +1,490 @@
+{
+ "parse-link-header/index.js::hasRel": {
+  "id": "parse-link-header/index.js::hasRel",
+  "lib": "parse-link-header",
+  "kind": "fn",
+  "fn": "index.js::hasRel",
+  "file": "index.js",
+  "name": "hasRel",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 494,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "recursive type"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "has_rel",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_parse_link_header",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 487,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 12,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "parse-link-header/index.js::intoRels": {
+  "id": "parse-link-header/index.js::intoRels",
+  "lib": "parse-link-header",
+  "kind": "fn",
+  "fn": "index.js::intoRels",
+  "file": "index.js",
+  "name": "intoRels",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 774,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "assignment to a member"
+  },
+  "dyn": {
+   "status": "none",
+   "why": "calls a dependency package (xtend)",
+   "unit": "u0",
+   "rname": null,
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_parse_link_header",
+   "claim": null,
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": null,
+  "proof": null,
+  "clippy": null,
+  "form": "none",
+  "gate": {
+   "passed": false,
+   "why": "no candidate: typed: assignment to a member; translator: calls a dependency package (xtend)",
+   "rules": {}
+  },
+  "level": "NONE",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "parse-link-header/index.js::createObjects": {
+  "id": "parse-link-header/index.js::createObjects",
+  "lib": "parse-link-header",
+  "kind": "fn",
+  "fn": "index.js::createObjects",
+  "file": "index.js",
+  "name": "createObjects",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 830,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "assignment to a member"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "create_objects",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_parse_link_header",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 816,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 14,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 27,
+     "cap": 65
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "parse-link-header/index.js::parseLink": {
+  "id": "parse-link-header/index.js::parseLink",
+  "lib": "parse-link-header",
+  "kind": "fn",
+  "fn": "index.js::parseLink",
+  "file": "index.js",
+  "name": "parseLink",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 488,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "index of Option<Vec<Option<str>>>"
+  },
+  "dyn": {
+   "status": "none",
+   "why": "calls a dependency package (url.parse)",
+   "unit": "u0",
+   "rname": null,
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_parse_link_header",
+   "claim": null,
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": null,
+  "proof": null,
+  "clippy": null,
+  "form": "none",
+  "gate": {
+   "passed": false,
+   "why": "no candidate: typed: index of Option<Vec<Option<str>>>; translator: calls a dependency package (url.parse)",
+   "rules": {}
+  },
+  "level": "NONE",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "parse-link-header/index.js::checkHeader": {
+  "id": "parse-link-header/index.js::checkHeader",
+  "lib": "parse-link-header",
+  "kind": "fn",
+  "fn": "index.js::checkHeader",
+  "file": "index.js",
+  "name": "checkHeader",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 538,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/parse-link-header__checkHeader.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/parse-link-header__checkHeader.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "bool",
+   "throws": true,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "check_header",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_parse_link_header",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 396,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 142,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 531,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 28,
+     "cap": 83
+    },
+    "G6": {
+     "ok": false,
+     "why": "original has throw but no recorded failing case"
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "parse-link-header/index.js::module.exports": {
+  "id": "parse-link-header/index.js::module.exports",
+  "lib": "parse-link-header",
+  "kind": "fn",
+  "fn": "index.js::module.exports",
+  "file": "index.js",
+  "name": "module.exports",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 458,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "index of Option<Vec<Option<str>>>"
+  },
+  "dyn": {
+   "status": "none",
+   "why": "calls parseLink, which cannot be printed (calls a dependency package (url.parse))",
+   "unit": "u0",
+   "rname": null,
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_parse_link_header",
+   "claim": null,
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": null,
+  "proof": null,
+  "clippy": null,
+  "form": "none",
+  "gate": {
+   "passed": false,
+   "why": "no candidate: typed: index of Option<Vec<Option<str>>>; translator: calls parseLink, which cannot be printed (calls a dependency package (url.parse))",
+   "rules": {}
+  },
+  "level": "NONE",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "LIB:parse-link-header": {
+  "id": "LIB:parse-link-header",
+  "lib": "parse-link-header",
+  "kind": "lib",
+  "assembled": 1,
+  "built": 1,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/parse-link-header/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "parse-link-header/index.js::hasRel": "dynamic",
+   "parse-link-header/index.js::intoRels": "none",
+   "parse-link-header/index.js::createObjects": "dynamic",
+   "parse-link-header/index.js::parseLink": "none",
+   "parse-link-header/index.js::checkHeader": "typed",
+   "parse-link-header/index.js::module.exports": "none"
+  },
+  "test_result": null,
+  "tests_written": "tests written 0, skipped 1",
+  "crate_name": "parse_link_header_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/parse-link-header/crate/",
+  "mods": {
+   "index": [
+    "parse-link-header/index.js::hasRel",
+    "parse-link-header/index.js::intoRels",
+    "parse-link-header/index.js::createObjects",
+    "parse-link-header/index.js::parseLink",
+    "parse-link-header/index.js::checkHeader",
+    "parse-link-header/index.js::module.exports"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/parse_link_header_rs_check.exe",
+  "clippy_dirty": {},
+  "clippy_counts": {},
+  "clippy_lines": {}
+ }
+}

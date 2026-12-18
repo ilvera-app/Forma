@@ -1,0 +1,17 @@
+# Investigation record and remaining decisions
+
+14 December 2026 · [Current decisions](STATUS.md) · [Unchanged contracts](../chapters.md)
+
+## Order of work
+
+1. **Contracts and data boundaries.** The ten chapters are still the release tests. The build order is now driven by the information a decision consumes. Use a single versioned history, local proposals, measured consequences and separately reviewed learning. No claim that a real approval or a trustworthy witness can be learned from the shape of an artifact.
+2. **Real effects and actual judgments.** The two uses of a change forecast failed jointly. Both visual preference studies failed. Preserve the controls, the stronger alternatives and the measured limitations. Personal history and anonymous opinion have different uses. Code readability is one measurable craft axis to check separately. A rating is never a proof of behavior.
+3. **One connected engineer.** The [project replay](runtime/joined.json) links the first four chapters to proposed actions, scheduling, physical observations and restart. [Faults](runtime/challenge.json) and [operating costs](runtime/times.json) are separate. A second audit must ensure no score, fictitious goal or future outcome is passed as independent confirmation. Keep all existing tests intact.
+4. **Mathematical models under test.** [Constrained search](program/math.md), [minimal witnesses](program/witness.md), [question choice and bounded errors](program/questions.md) and [differentiable rehearsal](program/rehearsal.md) address different failure modes. Check training size, multiple seeds, loss, coverage, cost, calibration, wrong target and removal controls. The mistakes on the real template questions demand evidence about negation, scope and participant selection. Preserve the first failure whichever method improves.
+5. **A learning round.** The student must keep the original predictor available. The teacher selects bounded practice on training evidence only. Compare to replay, random and simple strategies at equal cost. Reuse must help another decision about the same underlying evidence. Independent judges can reject a learned update. Only a separate, untouched cohort can justify promotion.
+6. **Frozen evaluation.** Bind all model decisions before evaluating any official test answer. Preserve unsupported cases. Report behavioral equivalence, exact role structure, actual answer matching, cases outside the candidate set, exposure to near repeats, and the added information required by a simulated clarification. Calibrate on development only. No reuse of these grades to improve a published score.
+7. **Integration and external limits.** Rerun prior contracts and compare to their own baselines. Consolidate the architecture and stop rules in the main map. Keep new, independent human request and preference collection distinct from archival or simulated data. Later architecture research can proceed in a sandbox without releasing a chapter. Chapter 9 still needs actual code changes in independent projects against equally resourced agents. Chapter 10 still requires qualification and an approved budget.
+
+## What counts as a useful change
+
+One experiment can reveal a mathematical obstruction, a reusable ability, a counterexample to a design decision or a dependence on information outside the system. Keep the scope of each result. A new component needs an explicit consumer in the architecture and a test that would remove it. No extra regions or deployment permissions follow from the number of successful scripts.

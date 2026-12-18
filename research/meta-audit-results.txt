@@ -1,0 +1,28 @@
+no hidden test outcome used by allocation: PASS
+train, meta, test, packages, budget: 3442 885 1037 64 259
+policy, calls upgraded, Brier, package Brier, varied Brier, starting error of selected, selected improved, selected worsened
+never 0 0.047618 0.047861 0.099145 0.0 0.0 0.0
+always 1037 0.03256 0.033228 0.066632 0.047618 874.0 163.0
+random 259 0.043857 0.044207 0.091025 0.047618 218.289296 40.710704
+different 259 0.046749 0.047119 0.097453 0.007817 240.413417 18.586583
+uncertain 259 0.038512 0.038937 0.079177 0.12307 185.230769 73.769231
+error 259 0.03844 0.038445 0.079013 0.124165 182.076923 76.923077
+gain 259 0.03825 0.038655 0.078595 0.121003 184.538462 74.461538
+hindsight 259 0.030769 0.031618 0.063264 0.123993 259.0 0.0
+gain savings vs random 0.005607 paired package 95% [0.00382074 0.00739003]
+gain savings vs different 0.008499 paired package 95% [0.00589744 0.01108316]
+gain savings vs uncertain 0.000262 paired package 95% [-0.00048532  0.00101763]
+gain savings vs error 0.00019 paired package 95% [-0.00058928  0.00088704]
+fraction of total error selected uncertain 0.6455
+fraction of total error selected error 0.6513
+fraction of total error selected gain 0.6347
+near-endpoint predictions, errors, functions affected 75379 524 93
+error forecast mean, true mean, correlation 0.04092273391325346 0.047617643582459485 0.7295774392371355
+gain forecast mean, true mean, correlation 0.011398281415842437 0.015057751049136401 0.2976717504727764
+views, signatures, largest group, empirical lower bound 8 53 641 0.036217182080156
+rows sharing a signature with opposite gain sign 975
+near-endpoint mistakes with contradictory outcomes on identical cheap signatures 269
+largest signature: equal comparisons, improved, worse, estimated error, min/max actual 0 595 46 0.0060421964731432005 0.000803522632932881 0.3178645990266429
+package, cheap loss, detailed loss @amritk/api 0.000803522632932881 7.707366913665904e-05
+package, cheap loss, detailed loss name-similarity 0.3178645990266429 0.03346401324822629
+views, signatures, largest group, empirical lower bound 32 158 561 0.016087502549769126

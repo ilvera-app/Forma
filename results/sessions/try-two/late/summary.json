@@ -1,0 +1,218 @@
+{
+  "artifacts": {
+    "recheck.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "timeline.json": "ff659ee26be7dcac347f224bec7c122b79a6cc3045c4f9c0af34bb12c661efae",
+    "world.json": "58f1c3c646ee5d16f8f033b9390f78602658902bfd0474de3d3a26f153ccd7f4"
+  },
+  "attempts": [
+    {
+      "coverage": null,
+      "elapsed": 187.0,
+      "learning": null,
+      "reasons": [
+        "No matching expression for billable",
+        "No matching expression for charge",
+        "Decision time expired"
+      ],
+      "signals": {
+        "concern": 0.5589148857507333,
+        "curiosity": 0.5915299987653021,
+        "delight": 0.024300004342202298,
+        "doubt": 0.9022182358173847,
+        "drive": 0.6404188975315734,
+        "familiarity": 0.4722632457015783,
+        "frustration": 0.33449238163813494,
+        "satisfaction": 0.07790221934758357,
+        "surprise": 0.3787609676984599
+      },
+      "stage": "first",
+      "status": "hold",
+      "verified": {
+        "artifacts": {
+          "world.json": "d6e540e9d3df01ac1e9c537931019cdc59dee076aa55f7c7c5fbb382a4883a81"
+        },
+        "checkpoint": "92cdf0260a9dc819a0bc30617951376c12c3275e2a19cd25b806a0fbbd37e10a",
+        "decision": "503bf66b54271a2f1442b3afac001078b684a3565a811639d4917bb5cecca2bb",
+        "episode": "58f0b8dadd1bf74307c777ae546aa1725a1ae4a23493927ef138b734d6bf1eeb",
+        "project": "Dock",
+        "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932"
+      },
+      "work": {
+        "dreams": 2,
+        "evaluated": 0,
+        "files": 6,
+        "goals": 2,
+        "history": 3,
+        "joint": 0,
+        "latent_rows": 98,
+        "observations": 0,
+        "opinions": 50,
+        "proposed": 88,
+        "refutations": 0,
+        "world": 13
+      }
+    }
+  ],
+  "brief": "Fix billable and charge. Test invoice and keep its existing interface.",
+  "checkpoint": "bbc5fcd1f13f01e169a072d869a37c356dba3b341462d983f09a9ac111f2c63e",
+  "conditions": [
+    [
+      "original project still current",
+      true
+    ],
+    [
+      "within time budget",
+      false
+    ],
+    [
+      "candidate accepted by the earlier checks",
+      false
+    ],
+    [
+      "all target roles independently mapped",
+      true
+    ],
+    [
+      "the same patch reconstitutes the checked snapshot",
+      false
+    ],
+    [
+      "fresh execution agrees on all mapped calls",
+      null
+    ],
+    [
+      "no regression in tracked callers or neighboring obligations",
+      null
+    ],
+    [
+      "no contradicting document found",
+      null
+    ],
+    [
+      "review complete",
+      false
+    ]
+  ],
+  "decision": {
+    "authorization": null,
+    "chosen": null,
+    "conflicts": [],
+    "directed": false,
+    "disagreement": false,
+    "earlier": null,
+    "expiry": "a4d8ec21df30ba47b08b1aeb36b26a93db9b6b619ba80a289ae4db1c190bece9",
+    "external_changes": 0,
+    "general_correctness": "unknown",
+    "prose": "unverified",
+    "reasons": [
+      "No matching expression for billable",
+      "No matching expression for charge",
+      "Decision time expired",
+      "The review ran out of time"
+    ],
+    "recommendation": null,
+    "status": "hold"
+  },
+  "documents": 0,
+  "episode": "a4d8ec21df30ba47b08b1aeb36b26a93db9b6b619ba80a289ae4db1c190bece9",
+  "forecast": {
+    "priority": [
+      {
+        "context": {
+          "assumptions": "92f229218eec8bea248a350e0fea99cb419692a4d709687efbbccd64a26d56ac",
+          "audience": "71bc77fa7ef258d8c2556bbc8870cf322e796ade91874b4d62482b7032580395",
+          "episode": "58f0b8dadd1bf74307c777ae546aa1725a1ae4a23493927ef138b734d6bf1eeb",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "a3fb0d17d4d25242842d1a9976a52544bd7ebd61b10a00708b7842df36241d3a",
+          "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932",
+          "roles": [
+            "16d252ff4d3cdb8010c6ceae8405491c183bcb36433c0f4e422fff870d8fcf78",
+            "650161d385d6deb86994b1d8be1e08fcfd10ffb51f5bb18923e9e6f25ba46e7f",
+            "8cba1747bd2aef673b321aa86eadc9ff5de2f495bbc9cde527fa4cd64b6d0272"
+          ]
+        },
+        "cost": 1.0,
+        "id": "7335bcec548635046c30ec384dd44b1bd31a060907c25b0d2a9fe57f5884889b",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.7771172512137128,
+        "question": "Which assumption blocked charge?",
+        "reason": "Unresolved behavior",
+        "source": "58f0b8dadd1bf74307c777ae546aa1725a1ae4a23493927ef138b734d6bf1eeb",
+        "status": "active",
+        "surprise": 0.5,
+        "uncertainty": 1.0
+      },
+      {
+        "context": {
+          "assumptions": "92f229218eec8bea248a350e0fea99cb419692a4d709687efbbccd64a26d56ac",
+          "audience": "71bc77fa7ef258d8c2556bbc8870cf322e796ade91874b4d62482b7032580395",
+          "episode": "58f0b8dadd1bf74307c777ae546aa1725a1ae4a23493927ef138b734d6bf1eeb",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "a3fb0d17d4d25242842d1a9976a52544bd7ebd61b10a00708b7842df36241d3a",
+          "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932",
+          "roles": [
+            "16d252ff4d3cdb8010c6ceae8405491c183bcb36433c0f4e422fff870d8fcf78",
+            "650161d385d6deb86994b1d8be1e08fcfd10ffb51f5bb18923e9e6f25ba46e7f",
+            "8cba1747bd2aef673b321aa86eadc9ff5de2f495bbc9cde527fa4cd64b6d0272"
+          ]
+        },
+        "cost": 1.0,
+        "id": "ff028f01914cb10e677b5c7a64e6120a98eb010436f56d5cabe76ca12b051503",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.7771172512137128,
+        "question": "Which assumption blocked billable?",
+        "reason": "Unresolved behavior",
+        "source": "58f0b8dadd1bf74307c777ae546aa1725a1ae4a23493927ef138b734d6bf1eeb",
+        "status": "active",
+        "surprise": 0.5,
+        "uncertainty": 1.0
+      }
+    ]
+  },
+  "goals": 3,
+  "identity": "owner",
+  "learning": 0,
+  "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+  "observations": 0,
+  "original": "e50a319149c47b50a41698f20a055cb3f02fc5ffddf2162aad7e36991a2caea0",
+  "review": {
+    "fresh": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "issues": null,
+    "trial": {
+      "artifacts": {
+        "world.json": "d6e540e9d3df01ac1e9c537931019cdc59dee076aa55f7c7c5fbb382a4883a81"
+      },
+      "checkpoint": "92cdf0260a9dc819a0bc30617951376c12c3275e2a19cd25b806a0fbbd37e10a",
+      "decision": "503bf66b54271a2f1442b3afac001078b684a3565a811639d4917bb5cecca2bb",
+      "episode": "58f0b8dadd1bf74307c777ae546aa1725a1ae4a23493927ef138b734d6bf1eeb",
+      "project": "Dock",
+      "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932"
+    }
+  },
+  "route": {
+    "diagnose": false,
+    "patterns": "off",
+    "reason": "No usable additional observations",
+    "split": false,
+    "study": 0
+  },
+  "source": {
+    "coverage": "selected source files and statically identifiable references",
+    "files": 6,
+    "links": 5,
+    "omitted": 0,
+    "possible_links": 2,
+    "project": "Dock",
+    "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932",
+    "status": {
+      "parsed": 5,
+      "text": 1
+    },
+    "symbols": 6
+  },
+  "study": "partner"
+}

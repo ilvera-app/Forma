@@ -1,0 +1,107 @@
+[
+ {
+  "name": "V_abs_sum__join_neg_0",
+  "cls": "V",
+  "size": 30,
+  "hidden": "fold(xs, {a: -5, b: \"\"}, (acc, x) => (let a = acc.a in (let b = acc.b in {a: if(lt(x, 0), sub(a, x), add(a, x)), b: if(lt(x, 0), cat(b, \"-\"), b)})))",
+  "W": {
+   "built": false,
+   "cant": "skipped",
+   "wrong": null,
+   "ms": 0
+  },
+  "S": {
+   "built": false,
+   "cant": "step box: out of time",
+   "stepSize": 0,
+   "wrong": null,
+   "ms": 3235,
+   "asked": 104,
+   "prog": null
+  }
+ },
+ {
+  "name": "V_abs_sum__keep_1",
+  "cls": "V",
+  "size": 23,
+  "hidden": "fold(xs, {a: 0, b: \"\"}, (acc, x) => (let a = acc.a in (let b = acc.b in {a: if(lt(x, 0), sub(a, x), add(a, x)), b: b})))",
+  "W": {
+   "built": false,
+   "cant": "skipped",
+   "wrong": null,
+   "ms": 0
+  },
+  "S": {
+   "built": false,
+   "cant": "step box: no legal move",
+   "stepSize": 0,
+   "wrong": null,
+   "ms": 940,
+   "asked": 94,
+   "prog": null
+  }
+ },
+ {
+  "name": "V_sum_above_n__join_all_2",
+  "cls": "V",
+  "size": 23,
+  "hidden": "fold(xs, {a: 0, b: \"\"}, (acc, x) => (let a = acc.a in (let b = acc.b in {a: if(lt(n, x), add(a, x), a), b: cat(b, \".\")})))",
+  "W": {
+   "built": false,
+   "cant": "skipped",
+   "wrong": null,
+   "ms": 0
+  },
+  "S": {
+   "built": false,
+   "cant": "step box: out of time",
+   "stepSize": 0,
+   "wrong": null,
+   "ms": 3119,
+   "asked": 108,
+   "prog": null
+  }
+ },
+ {
+  "name": "V_abs_sum__keep_3",
+  "cls": "V",
+  "size": 23,
+  "hidden": "fold(xs, {a: -5, b: \"\"}, (acc, x) => (let a = acc.a in (let b = acc.b in {a: if(lt(x, 0), sub(a, x), add(a, x)), b: b})))",
+  "W": {
+   "built": false,
+   "cant": "skipped",
+   "wrong": null,
+   "ms": 0
+  },
+  "S": {
+   "built": false,
+   "cant": "step box: out of time",
+   "stepSize": 0,
+   "wrong": null,
+   "ms": 3060,
+   "asked": 97,
+   "prog": null
+  }
+ },
+ {
+  "name": "P_horner__flag_big_4",
+  "cls": "P",
+  "size": 24,
+  "hidden": "fold(xs, {a: 0, b: \"\"}, (acc, x) => (let a = acc.a in (let b = acc.b in {a: add(mul(a, 2), x), b: if(lt(n, x), \"big\", b)}))).a",
+  "W": {
+   "built": false,
+   "cant": "skipped",
+   "wrong": null,
+   "ms": 0
+  },
+  "S": {
+   "built": false,
+   "cant": "step box: out of time",
+   "stepSize": 0,
+   "wrong": null,
+   "ms": 3034,
+   "asked": 95,
+   "prog": null
+  }
+ }
+]

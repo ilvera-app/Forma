@@ -1,0 +1,26 @@
+[
+ {
+  "module": "tests\\t24_echo.ts",
+  "file": "t24_echo.ts",
+  "line": 2,
+  "kind": "neg0",
+  "desc": "x -> (x) + 0",
+  "caught": true,
+  "by": [
+   "echoNum=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t24_echo.ts",
+  "file": "t24_echo.ts",
+  "line": 6,
+  "kind": "neg0",
+  "desc": "-x -> (-x) + 0",
+  "caught": true,
+  "by": [
+   "negate=1"
+  ],
+  "err": null
+ }
+]

@@ -1,0 +1,1520 @@
+{
+ "mode": "pub",
+ "N": 300,
+ "libs": {
+  "color-diff": {
+   "keys": [
+    "lib/diff.js::ciede2000",
+    "lib/convert.js::rgbaToLab",
+    "lib/convert.js::normalize"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3234,
+   "refArgs": 3205,
+   "litArgs": 3273,
+   "why": {},
+   "rust": {
+    "same": 300
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 19
+  },
+  "compare-versions": {
+   "keys": [
+    "lib/esm/utils.js::validateAndParse",
+    "lib/esm/utils.js::compareSegments",
+    "lib/esm/compare.js::compare",
+    "lib/esm/validate.js::validate",
+    "lib/esm/validate.js::validateStrict",
+    "lib/esm/satisfies.js::satisfies"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3187,
+   "refArgs": 1943,
+   "litArgs": 3378,
+   "why": {},
+   "rust": {
+    "same": 300
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 20
+  },
+  "content-type": {
+   "keys": [
+    "dist/index.js::isTypeValid",
+    "dist/index.js::isTokenValid",
+    "dist/index.js::format",
+    "dist/index.js::parse"
+   ],
+   "seqs": 300,
+   "compared": 176,
+   "stepsCompared": 845,
+   "refArgs": 759,
+   "litArgs": 1156,
+   "why": {
+    "unrepresentable-cut": 263,
+    "too-short-after-cut": 124
+   },
+   "rust": {
+    "same": 176
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 17
+  },
+  "fast-diff": {
+   "keys": [
+    "diff.js::diff"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3353,
+   "refArgs": 6401,
+   "litArgs": 7011,
+   "why": {},
+   "rust": {
+    "same": 300
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 14
+  },
+  "jsesc": {
+   "keys": [
+    "jsesc.js::jsesc"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3244,
+   "refArgs": 3290,
+   "litArgs": 3198,
+   "why": {},
+   "rust": {
+    "same": 300
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 10
+  },
+  "jsonpointer": {
+   "keys": [
+    "jsonpointer.js::get",
+    "jsonpointer.js::set",
+    "jsonpointer.js::compile"
+   ],
+   "seqs": 300,
+   "compared": 282,
+   "stepsCompared": 2405,
+   "refArgs": 2178,
+   "litArgs": 2644,
+   "why": {
+    "unrepresentable-cut": 108,
+    "too-short-after-cut": 18
+   },
+   "rust": {
+    "same": 275,
+    "diff": 7
+   },
+   "diffs": [],
+   "sigs": {
+    "dyn|jsonpointer.js::set|out": {
+     "n": 7,
+     "known": false,
+     "shrunk": [
+      {
+       "origLen": 15,
+       "diffAt": 6,
+       "len": 1,
+       "oneCall": true,
+       "checks": 7,
+       "steps": [
+        {
+         "fn": "jsonpointer.js::set",
+         "args": [
+          {
+           "v": [
+            "~`#@^​`#@^​!Z\r\n"
+           ]
+          },
+          {
+           "v": [
+            781,
+            2147483648
+           ]
+          },
+          {
+           "v": {
+            "$o": [
+             [
+              "id",
+              "g__proto__Invalid JSON pointer for set."
+             ]
+            ]
+           }
+          }
+         ]
+        }
+       ],
+       "lit": {
+        "fn": "jsonpointer.js::set",
+        "args": [
+         {
+          "v": [
+           "~`#@^​`#@^​!Z\r\n"
+          ]
+         },
+         {
+          "v": [
+           781,
+           2147483648
+          ]
+         },
+         {
+          "v": {
+           "$o": [
+            [
+             "id",
+             "g__proto__Invalid JSON pointer for set."
+            ]
+           ]
+          }
+         }
+        ]
+       },
+       "rust": {
+        "status": "diff",
+        "step": 0,
+        "fn": "jsonpointer.js::set",
+        "kind": "out",
+        "want": "U",
+        "got": "throw err(RangeError:Invalid array length)",
+        "wantAfter": "[[],[n781,n2147483648],{\"id\":s\"g__proto__Invalid JSON pointer for set.\"}]",
+        "gotAfter": "[[s\"~`#@^\\u200b`#@^\\u200b!Z\\u000d\\u000a\"],[n781,n2147483648],{\"id\":s\"g__proto__Invalid JSON pointer for set.\"}]"
+       },
+       "js": [
+        {
+         "out": {
+          "ok": {
+           "$u": 1
+          }
+         },
+         "after": [
+          {
+           "$a": [],
+           "$len": 2147483649,
+           "$sp": [
+            [
+             0,
+             "~`#@^​`#@^​!Z\r\n"
+            ],
+            [
+             2147483648,
+             {
+              "$o": [
+               [
+                "id",
+                "g__proto__Invalid JSON pointer for set."
+               ]
+              ]
+             }
+            ]
+           ]
+          },
+          [
+           781,
+           2147483648
+          ],
+          {
+           "$o": [
+            [
+             "id",
+             "g__proto__Invalid JSON pointer for set."
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "origLen": 8,
+       "diffAt": 5,
+       "len": 1,
+       "oneCall": true,
+       "checks": 6,
+       "steps": [
+        {
+         "fn": "jsonpointer.js::set",
+         "args": [
+          {
+           "v": {
+            "$o": [
+             [
+              "get",
+              {
+               "$f": "get"
+              }
+             ],
+             [
+              "set",
+              {
+               "$f": "set"
+              }
+             ]
+            ]
+           }
+          },
+          {
+           "v": [
+            124,
+            10,
+            9007199254740992,
+            7,
+            -433
+           ]
+          },
+          {
+           "v": "rrvei  I"
+          }
+         ]
+        }
+       ],
+       "lit": {
+        "fn": "jsonpointer.js::set",
+        "args": [
+         {
+          "v": {
+           "$o": [
+            [
+             "get",
+             {
+              "$f": "get"
+             }
+            ],
+            [
+             "set",
+             {
+              "$f": "set"
+             }
+            ]
+           ]
+          }
+         },
+         {
+          "v": [
+           124,
+           10,
+           9007199254740992,
+           7,
+           -433
+          ]
+         },
+         {
+          "v": "rrvei  I"
+         }
+        ]
+       },
+       "rust": {
+        "status": "diff",
+        "step": 0,
+        "fn": "jsonpointer.js::set",
+        "kind": "out",
+        "want": "U",
+        "got": "throw err(TypeError:Cannot read properties of undefined (reading '7'))",
+        "wantAfter": "[{\"10\":[],\"get\":fn,\"set\":fn},[n124,n10,n9007199254740992,n7,n-433],s\"rrvei  I\"]",
+        "gotAfter": "[{\"10\":[]+{\"9007199254740992\":[]},\"get\":fn,\"set\":fn},[n124,n10,n9007199254740992,n7,n-433],s\"rrvei  I\"]"
+       },
+       "js": [
+        {
+         "out": {
+          "ok": {
+           "$u": 1
+          }
+         },
+         "after": [
+          {
+           "$o": [
+            [
+             "10",
+             []
+            ],
+            [
+             "get",
+             {
+              "$f": "get"
+             }
+            ],
+            [
+             "set",
+             {
+              "$f": "set"
+             }
+            ]
+           ]
+          },
+          [
+           124,
+           10,
+           9007199254740992,
+           7,
+           -433
+          ],
+          "rrvei  I"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "sec": 8
+  },
+  "kind-of": {
+   "keys": [
+    "index.js::module.exports"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3342,
+   "refArgs": 1691,
+   "litArgs": 1651,
+   "why": {},
+   "rust": {
+    "same": 300
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 7
+  },
+  "leb128": {
+   "keys": [],
+   "seqs": 0,
+   "compared": 0,
+   "stepsCompared": 0,
+   "refArgs": 0,
+   "litArgs": 0,
+   "why": {},
+   "rust": {},
+   "diffs": [],
+   "sigs": {}
+  },
+  "markdown-table": {
+   "keys": [
+    "index.js::markdownTable"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3266,
+   "refArgs": 3245,
+   "litArgs": 3274,
+   "why": {},
+   "rust": {
+    "same": 300
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 23
+  },
+  "minimist": {
+   "keys": [
+    "index.js::module.exports"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3392,
+   "refArgs": 3362,
+   "litArgs": 3197,
+   "why": {},
+   "rust": {
+    "same": 298,
+    "diff": 2
+   },
+   "diffs": [],
+   "sigs": {
+    "dyn|index.js::module.exports|out": {
+     "n": 2,
+     "known": true,
+     "shrunk": [
+      {
+       "origLen": 19,
+       "diffAt": 13,
+       "len": 1,
+       "oneCall": true,
+       "checks": 14,
+       "steps": [
+        {
+         "fn": "index.js::module.exports",
+         "args": [
+          {
+           "v": [
+            "--_.concat.constructor.prototype.y",
+            "123"
+           ]
+          }
+         ]
+        }
+       ],
+       "lit": {
+        "fn": "index.js::module.exports",
+        "args": [
+         {
+          "v": [
+           "--_.concat.constructor.prototype.y",
+           "123"
+          ]
+         }
+        ]
+       },
+       "rust": {
+        "status": "diff",
+        "step": 0,
+        "fn": "index.js::module.exports",
+        "kind": "out",
+        "want": "{\"_\":[]}",
+        "got": "throw err(TypeError:Cannot read properties of undefined (reading 'prototype'))",
+        "wantAfter": "[[s\"--_.concat.constructor.prototype.y\",s\"123\"]]",
+        "gotAfter": "[[s\"--_.concat.constructor.prototype.y\",s\"123\"]]"
+       },
+       "js": [
+        {
+         "out": {
+          "ok": {
+           "$o": [
+            [
+             "_",
+             []
+            ]
+           ]
+          }
+         },
+         "after": [
+          [
+           "--_.concat.constructor.prototype.y",
+           "123"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "origLen": 16,
+       "diffAt": 1,
+       "len": 1,
+       "oneCall": true,
+       "checks": 2,
+       "steps": [
+        {
+         "fn": "index.js::module.exports",
+         "args": [
+          {
+           "v": [
+            "--_.concat.constructor.prototype.y",
+            "123"
+           ]
+          }
+         ]
+        }
+       ],
+       "lit": {
+        "fn": "index.js::module.exports",
+        "args": [
+         {
+          "v": [
+           "--_.concat.constructor.prototype.y",
+           "123"
+          ]
+         }
+        ]
+       },
+       "rust": {
+        "status": "diff",
+        "step": 0,
+        "fn": "index.js::module.exports",
+        "kind": "out",
+        "want": "{\"_\":[]}",
+        "got": "throw err(TypeError:Cannot read properties of undefined (reading 'prototype'))",
+        "wantAfter": "[[s\"--_.concat.constructor.prototype.y\",s\"123\"]]",
+        "gotAfter": "[[s\"--_.concat.constructor.prototype.y\",s\"123\"]]"
+       },
+       "js": [
+        {
+         "out": {
+          "ok": {
+           "$o": [
+            [
+             "_",
+             []
+            ]
+           ]
+          }
+         },
+         "after": [
+          [
+           "--_.concat.constructor.prototype.y",
+           "123"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "sec": 12
+  },
+  "ngeohash": {
+   "keys": [
+    "main.js::encode",
+    "main.js::encode_int",
+    "main.js::decode_bbox",
+    "main.js::decode_bbox_int",
+    "main.js::decode",
+    "main.js::decode_int",
+    "main.js::neighbor",
+    "main.js::neighbor_int",
+    "main.js::neighbors",
+    "main.js::neighbors_int",
+    "main.js::bboxes",
+    "main.js::bboxes_int"
+   ],
+   "seqs": 290,
+   "compared": 289,
+   "stepsCompared": 2897,
+   "refArgs": 3551,
+   "litArgs": 3570,
+   "why": {
+    "short": 10,
+    "unrepresentable-cut": 2,
+    "nondeterministic": 1,
+    "too-short-after-cut": 1
+   },
+   "rust": {
+    "same": 289
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 73
+  },
+  "parse-link-header": {
+   "keys": [],
+   "seqs": 0,
+   "compared": 0,
+   "stepsCompared": 0,
+   "refArgs": 0,
+   "litArgs": 0,
+   "why": {},
+   "rust": {},
+   "diffs": [],
+   "sigs": {}
+  },
+  "percentile": {
+   "keys": [
+    "lib/index.js::percentile"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3334,
+   "refArgs": 4934,
+   "litArgs": 5068,
+   "why": {},
+   "rust": {
+    "same": 300
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 7
+  },
+  "querystringify": {
+   "keys": [
+    "index.js::querystring",
+    "index.js::querystringify"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3354,
+   "refArgs": 2579,
+   "litArgs": 2513,
+   "why": {},
+   "rust": {
+    "same": 296,
+    "diff": 4
+   },
+   "diffs": [],
+   "sigs": {
+    "dyn|index.js::querystring|out": {
+     "n": 4,
+     "known": true,
+     "shrunk": [
+      {
+       "origLen": 14,
+       "diffAt": 0,
+       "len": 1,
+       "oneCall": true,
+       "checks": 1,
+       "steps": [
+        {
+         "fn": "index.js::querystring",
+         "args": [
+          {
+           "v": "constructor"
+          }
+         ]
+        }
+       ],
+       "lit": {
+        "fn": "index.js::querystring",
+        "args": [
+         {
+          "v": "constructor"
+         }
+        ]
+       },
+       "rust": {
+        "status": "diff",
+        "step": 0,
+        "fn": "index.js::querystring",
+        "kind": "out",
+        "want": "{}",
+        "got": "{\"constructor\":s\"\"}",
+        "wantAfter": "[s\"constructor\"]",
+        "gotAfter": "[s\"constructor\"]"
+       },
+       "js": [
+        {
+         "out": {
+          "ok": {
+           "$o": []
+          }
+         },
+         "after": [
+          "constructor"
+         ]
+        }
+       ]
+      },
+      {
+       "origLen": 14,
+       "diffAt": 12,
+       "len": 1,
+       "oneCall": true,
+       "checks": 13,
+       "steps": [
+        {
+         "fn": "index.js::querystring",
+         "args": [
+          {
+           "v": "constructor"
+          }
+         ]
+        }
+       ],
+       "lit": {
+        "fn": "index.js::querystring",
+        "args": [
+         {
+          "v": "constructor"
+         }
+        ]
+       },
+       "rust": {
+        "status": "diff",
+        "step": 0,
+        "fn": "index.js::querystring",
+        "kind": "out",
+        "want": "{}",
+        "got": "{\"constructor\":s\"\"}",
+        "wantAfter": "[s\"constructor\"]",
+        "gotAfter": "[s\"constructor\"]"
+       },
+       "js": [
+        {
+         "out": {
+          "ok": {
+           "$o": []
+          }
+         },
+         "after": [
+          "constructor"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "sec": 7
+  },
+  "range-parser": {
+   "keys": [
+    "dist/index.js::format",
+    "dist/index.js::parse",
+    "dist/index.js::combineRanges"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3258,
+   "refArgs": 2153,
+   "litArgs": 2198,
+   "why": {},
+   "rust": {
+    "same": 300
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 13
+  },
+  "shell-quote": {
+   "keys": [
+    "parse.js::module.exports",
+    "quote.js::module.exports"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3371,
+   "refArgs": 3412,
+   "litArgs": 3368,
+   "why": {},
+   "rust": {
+    "same": 300
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 9
+  },
+  "strip-json-comments": {
+   "keys": [
+    "index.js::stripJsonComments"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3362,
+   "refArgs": 3321,
+   "litArgs": 3403,
+   "why": {},
+   "rust": {
+    "same": 300
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 11
+  },
+  "suncalc": {
+   "keys": [
+    "index.js::getPosition",
+    "index.js::addTime",
+    "index.js::getTimes",
+    "index.js::getMoonPosition",
+    "index.js::getMoonIllumination",
+    "index.js::getMoonTimes"
+   ],
+   "seqs": 300,
+   "compared": 299,
+   "stepsCompared": 3269,
+   "refArgs": 5219,
+   "litArgs": 5356,
+   "why": {
+    "unrepresentable-cut": 4,
+    "too-short-after-cut": 1
+   },
+   "rust": {
+    "same": 290,
+    "diff": 9
+   },
+   "diffs": [],
+   "sigs": {
+    "dyn|index.js::getTimes|out": {
+     "n": 9,
+     "known": true,
+     "shrunk": [
+      {
+       "origLen": 18,
+       "diffAt": 6,
+       "len": 2,
+       "oneCall": false,
+       "checks": 11,
+       "steps": [
+        {
+         "fn": "index.js::addTime",
+         "args": [
+          {
+           "v": true
+          },
+          {
+           "v": {
+            "$d": -9378014
+           }
+          },
+          {
+           "v": {
+            "$u": 1
+           }
+          }
+         ]
+        },
+        {
+         "fn": "index.js::getTimes",
+         "args": [
+          {
+           "v": true
+          },
+          {
+           "v": {
+            "$d": -9517097
+           }
+          },
+          {
+           "v": {
+            "$o": [
+             [
+              "alwaysUp",
+              false
+             ],
+             [
+              "alwaysDown",
+              false
+             ]
+            ]
+           }
+          },
+          {
+           "v": {
+            "$n": "NaN"
+           }
+          },
+          {
+           "v": "👨‍👩‍👧 family"
+          }
+         ]
+        }
+       ],
+       "rust": {
+        "status": "diff",
+        "step": 1,
+        "fn": "index.js::getTimes",
+        "kind": "out",
+        "want": "{\"solarNoon\":dateNaN,\"nadir\":dateNaN,\"sunrise\":N,\"sunset\":N,\"sunriseEnd\":N,\"sunsetStart\":N,\"dawn\":N,\"dusk\":N,\"nauticalDawn\":N,\"nauticalDusk\":N,\"nightEnd\":N,\"night\":N,\"goldenHourEnd\":N,\"goldenHour\":N,\"Wed Dec 31 1969 22:23:41 GMT+0100 (Central European Standard Time)\":N,\"undefined\":N,\"alwaysUp\":F,\"al",
+        "got": "{\"solarNoon\":dateNaN,\"nadir\":dateNaN,\"sunrise\":N,\"sunset\":N,\"sunriseEnd\":N,\"sunsetStart\":N,\"dawn\":N,\"dusk\":N,\"nauticalDawn\":N,\"nauticalDusk\":N,\"nightEnd\":N,\"night\":N,\"goldenHourEnd\":N,\"goldenHour\":N,\"Wed Dec 31 1969 21:23:41 GMT+0000 (Coordinated Universal Time)\":N,\"undefined\":N,\"alwaysUp\":F,\"always",
+        "wantAfter": "[T,date-9517097,{\"alwaysUp\":F,\"alwaysDown\":F},nNaN,s\"\\ud83d\\udc68\\u200d\\ud83d\\udc69\\u200d\\ud83d\\udc67 family\"]",
+        "gotAfter": "[T,date-9517097,{\"alwaysUp\":F,\"alwaysDown\":F},nNaN,s\"\\ud83d\\udc68\\u200d\\ud83d\\udc69\\u200d\\ud83d\\udc67 family\"]"
+       },
+       "js": [
+        {
+         "out": {
+          "ok": {
+           "$u": 1
+          }
+         },
+         "after": [
+          true,
+          {
+           "$d": -9378014
+          },
+          {
+           "$u": 1
+          }
+         ]
+        },
+        {
+         "out": {
+          "ok": {
+           "$o": [
+            [
+             "solarNoon",
+             {
+              "$d": "NaN"
+             }
+            ],
+            [
+             "nadir",
+             {
+              "$d": "NaN"
+             }
+            ],
+            [
+             "sunrise",
+             null
+            ],
+            [
+             "sunset",
+             null
+            ],
+            [
+             "sunriseEnd",
+             null
+            ],
+            [
+             "sunsetStart",
+             null
+            ],
+            [
+             "dawn",
+             null
+            ],
+            [
+             "dusk",
+             null
+            ],
+            [
+             "nauticalDawn",
+             null
+            ],
+            [
+             "nauticalDusk",
+             null
+            ],
+            [
+             "nightEnd",
+             null
+            ],
+            [
+             "night",
+             null
+            ],
+            [
+             "goldenHourEnd",
+             null
+            ],
+            [
+             "goldenHour",
+             null
+            ],
+            [
+             "Wed Dec 31 1969 22:23:41 GMT+0100 (Central European Standard Time)",
+             null
+            ],
+            [
+             "undefined",
+             null
+            ],
+            [
+             "alwaysUp",
+             false
+            ],
+            [
+             "alwaysDown",
+             false
+            ]
+           ]
+          }
+         },
+         "after": [
+          true,
+          {
+           "$d": -9517097
+          },
+          {
+           "$o": [
+            [
+             "alwaysUp",
+             false
+            ],
+            [
+             "alwaysDown",
+             false
+            ]
+           ]
+          },
+          {
+           "$n": "NaN"
+          },
+          "👨‍👩‍👧 family"
+         ]
+        }
+       ]
+      },
+      {
+       "origLen": 10,
+       "diffAt": 8,
+       "len": 2,
+       "oneCall": false,
+       "checks": 13,
+       "steps": [
+        {
+         "fn": "index.js::addTime",
+         "args": [
+          {
+           "v": {
+            "$o": [
+             [
+              "solarNoon",
+              {
+               "$d": 42690799
+              }
+             ],
+             [
+              "nadir",
+              {
+               "$d": -509200
+              }
+             ],
+             [
+              "sunrise",
+              null
+             ],
+             [
+              "sunset",
+              null
+             ],
+             [
+              "sunriseEnd",
+              null
+             ],
+             [
+              "sunsetStart",
+              null
+             ],
+             [
+              "dawn",
+              null
+             ],
+             [
+              "dusk",
+              null
+             ],
+             [
+              "nauticalDawn",
+              null
+             ],
+             [
+              "nauticalDusk",
+              null
+             ],
+             [
+              "nightEnd",
+              null
+             ],
+             [
+              "night",
+              null
+             ],
+             [
+              "goldenHourEnd",
+              null
+             ],
+             [
+              "goldenHour",
+              null
+             ],
+             [
+              "alwaysUp",
+              false
+             ],
+             [
+              "alwaysDown",
+              false
+             ]
+            ]
+           }
+          },
+          {
+           "v": {
+            "$d": 42690799
+           }
+          },
+          {
+           "v": false
+          }
+         ]
+        },
+        {
+         "fn": "index.js::getTimes",
+         "args": [
+          {
+           "v": {
+            "$n": "NaN"
+           }
+          },
+          {
+           "v": {
+            "$o": [
+             [
+              "solarNoon",
+              {
+               "$d": 42690799
+              }
+             ],
+             [
+              "nadir",
+              {
+               "$d": -509200
+              }
+             ],
+             [
+              "sunrise",
+              null
+             ],
+             [
+              "sunset",
+              null
+             ],
+             [
+              "sunriseEnd",
+              null
+             ],
+             [
+              "sunsetStart",
+              null
+             ],
+             [
+              "dawn",
+              null
+             ],
+             [
+              "dusk",
+              null
+             ],
+             [
+              "nauticalDawn",
+              null
+             ],
+             [
+              "nauticalDusk",
+              null
+             ],
+             [
+              "nightEnd",
+              null
+             ],
+             [
+              "night",
+              null
+             ],
+             [
+              "goldenHourEnd",
+              null
+             ],
+             [
+              "goldenHour",
+              null
+             ],
+             [
+              "alwaysUp",
+              false
+             ],
+             [
+              "alwaysDown",
+              false
+             ]
+            ]
+           }
+          },
+          {
+           "v": 108
+          },
+          {
+           "v": "goldenHourEndsunriseEnd"
+          },
+          {
+           "v": "sunsetStart"
+          }
+         ]
+        }
+       ],
+       "rust": {
+        "status": "diff",
+        "step": 1,
+        "fn": "index.js::getTimes",
+        "kind": "out",
+        "want": "{\"solarNoon\":dateNaN,\"nadir\":dateNaN,\"sunrise\":N,\"sunset\":N,\"sunriseEnd\":N,\"sunsetStart\":N,\"dawn\":N,\"dusk\":N,\"nauticalDawn\":N,\"nauticalDusk\":N,\"nightEnd\":N,\"night\":N,\"goldenHourEnd\":N,\"goldenHour\":N,\"Thu Jan 01 1970 12:51:30 GMT+0100 (Central European Standard Time)\":N,\"false\":N,\"alwaysUp\":F,\"always",
+        "got": "{\"solarNoon\":dateNaN,\"nadir\":dateNaN,\"sunrise\":N,\"sunset\":N,\"sunriseEnd\":N,\"sunsetStart\":N,\"dawn\":N,\"dusk\":N,\"nauticalDawn\":N,\"nauticalDusk\":N,\"nightEnd\":N,\"night\":N,\"goldenHourEnd\":N,\"goldenHour\":N,\"Thu Jan 01 1970 11:51:30 GMT+0000 (Coordinated Universal Time)\":N,\"false\":N,\"alwaysUp\":F,\"alwaysDown",
+        "wantAfter": "[nNaN,{\"solarNoon\":date42690799,\"nadir\":date-509200,\"sunrise\":N,\"sunset\":N,\"sunriseEnd\":N,\"sunsetStart\":N,\"dawn\":N,\"dusk\":N,\"nauticalDawn\":N,\"nauticalDusk\":N,\"nightEnd\":N,\"night\":N,\"goldenHourEnd\":N,\"goldenHour\":N,\"alwaysUp\":F,\"alwaysDown\":F},n108,s\"goldenHourEndsunriseEnd\",s\"sunsetStart\"]",
+        "gotAfter": "[nNaN,{\"solarNoon\":date42690799,\"nadir\":date-509200,\"sunrise\":N,\"sunset\":N,\"sunriseEnd\":N,\"sunsetStart\":N,\"dawn\":N,\"dusk\":N,\"nauticalDawn\":N,\"nauticalDusk\":N,\"nightEnd\":N,\"night\":N,\"goldenHourEnd\":N,\"goldenHour\":N,\"alwaysUp\":F,\"alwaysDown\":F},n108,s\"goldenHourEndsunriseEnd\",s\"sunsetStart\"]"
+       },
+       "js": [
+        {
+         "out": {
+          "ok": {
+           "$u": 1
+          }
+         },
+         "after": [
+          {
+           "$o": [
+            [
+             "solarNoon",
+             {
+              "$d": 42690799
+             }
+            ],
+            [
+             "nadir",
+             {
+              "$d": -509200
+             }
+            ],
+            [
+             "sunrise",
+             null
+            ],
+            [
+             "sunset",
+             null
+            ],
+            [
+             "sunriseEnd",
+             null
+            ],
+            [
+             "sunsetStart",
+             null
+            ],
+            [
+             "dawn",
+             null
+            ],
+            [
+             "dusk",
+             null
+            ],
+            [
+             "nauticalDawn",
+             null
+            ],
+            [
+             "nauticalDusk",
+             null
+            ],
+            [
+             "nightEnd",
+             null
+            ],
+            [
+             "night",
+             null
+            ],
+            [
+             "goldenHourEnd",
+             null
+            ],
+            [
+             "goldenHour",
+             null
+            ],
+            [
+             "alwaysUp",
+             false
+            ],
+            [
+             "alwaysDown",
+             false
+            ]
+           ]
+          },
+          {
+           "$d": 42690799
+          },
+          false
+         ]
+        },
+        {
+         "out": {
+          "ok": {
+           "$o": [
+            [
+             "solarNoon",
+             {
+              "$d": "NaN"
+             }
+            ],
+            [
+             "nadir",
+             {
+              "$d": "NaN"
+             }
+            ],
+            [
+             "sunrise",
+             null
+            ],
+            [
+             "sunset",
+             null
+            ],
+            [
+             "sunriseEnd",
+             null
+            ],
+            [
+             "sunsetStart",
+             null
+            ],
+            [
+             "dawn",
+             null
+            ],
+            [
+             "dusk",
+             null
+            ],
+            [
+             "nauticalDawn",
+             null
+            ],
+            [
+             "nauticalDusk",
+             null
+            ],
+            [
+             "nightEnd",
+             null
+            ],
+            [
+             "night",
+             null
+            ],
+            [
+             "goldenHourEnd",
+             null
+            ],
+            [
+             "goldenHour",
+             null
+            ],
+            [
+             "Thu Jan 01 1970 12:51:30 GMT+0100 (Central European Standard Time)",
+             null
+            ],
+            [
+             "false",
+             null
+            ],
+            [
+             "alwaysUp",
+             false
+            ],
+            [
+             "alwaysDown",
+             false
+            ]
+           ]
+          }
+         },
+         "after": [
+          {
+           "$n": "NaN"
+          },
+          {
+           "$o": [
+            [
+             "solarNoon",
+             {
+              "$d": 42690799
+             }
+            ],
+            [
+             "nadir",
+             {
+              "$d": -509200
+             }
+            ],
+            [
+             "sunrise",
+             null
+            ],
+            [
+             "sunset",
+             null
+            ],
+            [
+             "sunriseEnd",
+             null
+            ],
+            [
+             "sunsetStart",
+             null
+            ],
+            [
+             "dawn",
+             null
+            ],
+            [
+             "dusk",
+             null
+            ],
+            [
+             "nauticalDawn",
+             null
+            ],
+            [
+             "nauticalDusk",
+             null
+            ],
+            [
+             "nightEnd",
+             null
+            ],
+            [
+             "night",
+             null
+            ],
+            [
+             "goldenHourEnd",
+             null
+            ],
+            [
+             "goldenHour",
+             null
+            ],
+            [
+             "alwaysUp",
+             false
+            ],
+            [
+             "alwaysDown",
+             false
+            ]
+           ]
+          },
+          108,
+          "goldenHourEndsunriseEnd",
+          "sunsetStart"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "sec": 48
+  },
+  "tinyduration": {
+   "keys": [
+    "dist/index.js::parse",
+    "dist/index.js::serialize"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3290,
+   "refArgs": 2100,
+   "litArgs": 2262,
+   "why": {},
+   "rust": {
+    "same": 300
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 6
+  },
+  "word-wrap": {
+   "keys": [
+    "index.js::module.exports"
+   ],
+   "seqs": 300,
+   "compared": 300,
+   "stepsCompared": 3315,
+   "refArgs": 3335,
+   "litArgs": 3292,
+   "why": {},
+   "rust": {
+    "same": 300
+   },
+   "diffs": [],
+   "sigs": {},
+   "sec": 7
+  }
+ }
+}

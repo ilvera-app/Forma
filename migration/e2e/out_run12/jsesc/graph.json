@@ -1,0 +1,1525 @@
+{
+ "jsesc/jsesc.js::forOwn": {
+  "id": "jsesc/jsesc.js::forOwn",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::forOwn",
+  "file": "jsesc.js",
+  "name": "forOwn",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 652,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "statement forin"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "for_own",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 645,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 27,
+     "cap": 71
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::extend": {
+  "id": "jsesc/jsesc.js::extend",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::extend",
+  "file": "jsesc.js",
+  "name": "extend",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 952,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "statement forin"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "extend",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 923,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 29,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "2 mismatches of 923 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 27,
+     "cap": 77
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::forEach": {
+  "id": "jsesc/jsesc.js::forEach",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::forEach",
+  "file": "jsesc.js",
+  "name": "forEach",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 693,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "call of a local value"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "for_each",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 679,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 14,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 28,
+     "cap": 71
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::fourHexEscape": {
+  "id": "jsesc/jsesc.js::fourHexEscape",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::fourHexEscape",
+  "file": "jsesc.js",
+  "name": "fourHexEscape",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 509,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/jsesc__fourHexEscape.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/jsesc__fourHexEscape.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "str",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "four_hex_escape",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 485,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 24,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 509,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 6,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::hexadecimal": {
+  "id": "jsesc/jsesc.js::hexadecimal",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::hexadecimal",
+  "file": "jsesc.js",
+  "name": "hexadecimal",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 820,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "method toString"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "hexadecimal",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 792,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "2 mismatches of 792 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 11,
+     "cap": 65
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::isBuffer": {
+  "id": "jsesc/jsesc.js::isBuffer",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::isBuffer",
+  "file": "jsesc.js",
+  "name": "isBuffer",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 536,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "module value Buffer not a printable constant"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_buffer",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 529,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 12,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::isObject": {
+  "id": "jsesc/jsesc.js::isObject",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::isObject",
+  "file": "jsesc.js",
+  "name": "isObject",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 537,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "function used as a value"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_object",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 530,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 12,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::isString": {
+  "id": "jsesc/jsesc.js::isString",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::isString",
+  "file": "jsesc.js",
+  "name": "isString",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 541,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/jsesc__isString.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/jsesc__isString.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "bool",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_string",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 354,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 187,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 541,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 62
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(9, 'unused import: `rtlib::*`')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(9, 'unused import: `rtlib::*`')]"
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::isNumber": {
+  "id": "jsesc/jsesc.js::isNumber",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::isNumber",
+  "file": "jsesc.js",
+  "name": "isNumber",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 457,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/jsesc__isNumber.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/jsesc__isNumber.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "bool",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_number",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 290,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 167,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 457,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 62
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(9, 'unused import: `rtlib::*`')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(9, 'unused import: `rtlib::*`')]"
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::isBigInt": {
+  "id": "jsesc/jsesc.js::isBigInt",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::isBigInt",
+  "file": "jsesc.js",
+  "name": "isBigInt",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 563,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type not determined"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_big_int",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 556,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 5,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::isFunction": {
+  "id": "jsesc/jsesc.js::isFunction",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::isFunction",
+  "file": "jsesc.js",
+  "name": "isFunction",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 351,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type not determined"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_function",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 351,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 5,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::isMap": {
+  "id": "jsesc/jsesc.js::isMap",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::isMap",
+  "file": "jsesc.js",
+  "name": "isMap",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 540,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "function used as a value"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_map",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 533,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 12,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::isSet": {
+  "id": "jsesc/jsesc.js::isSet",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::isSet",
+  "file": "jsesc.js",
+  "name": "isSet",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 540,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "function used as a value"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_set",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 533,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 12,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsesc/jsesc.js::jsesc": {
+  "id": "jsesc/jsesc.js::jsesc",
+  "lib": "jsesc",
+  "kind": "fn",
+  "fn": "jsesc.js::jsesc",
+  "file": "jsesc.js",
+  "name": "jsesc",
+  "module": "jsesc",
+  "lifted": "ok",
+  "rec_n": 827,
+  "intent": {
+   "facts": 10,
+   "violated": 1,
+   "bugs": 1
+  },
+  "bug_flags": [
+   {
+    "fact": "js.opts_combo",
+    "verdict": "REAL-INSIDE",
+    "input": "{\"v\":289165.4116101563,\"o\":{\"es6\":false,\"lowercaseHex\":true,\"escapeEverything\":true,\"compact\":true,\"quotes\":\"double\",\"numbers\":\"binary\"}}"
+   }
+  ],
+  "typed": {
+   "status": "none",
+   "why": "assignment to outer variable oldIndent"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "jsesc",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsesc",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 799,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "2 mismatches of 799 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 1
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "884 Rust lines > cap 692 (3 x 214 + 50)",
+     "rust_lines": 884,
+     "cap": 692
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "LIB:jsesc": {
+  "id": "LIB:jsesc",
+  "lib": "jsesc",
+  "kind": "lib",
+  "assembled": 1,
+  "built": 1,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/jsesc/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "jsesc/jsesc.js::forOwn": "dynamic",
+   "jsesc/jsesc.js::extend": "dynamic",
+   "jsesc/jsesc.js::forEach": "dynamic",
+   "jsesc/jsesc.js::fourHexEscape": "typed",
+   "jsesc/jsesc.js::hexadecimal": "dynamic",
+   "jsesc/jsesc.js::isBuffer": "dynamic",
+   "jsesc/jsesc.js::isObject": "dynamic",
+   "jsesc/jsesc.js::isString": "typed",
+   "jsesc/jsesc.js::isNumber": "typed",
+   "jsesc/jsesc.js::isBigInt": "dynamic",
+   "jsesc/jsesc.js::isFunction": "dynamic",
+   "jsesc/jsesc.js::isMap": "dynamic",
+   "jsesc/jsesc.js::isSet": "dynamic",
+   "jsesc/jsesc.js::jsesc": "dynamic"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 3,
+   "failed": 0,
+   "tail": "41e6d66e79.exe)\n     Running tests\\t_jsesc_is_number.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_jsesc_is_number-76142bb441b33d1d.exe)\n     Running tests\\t_jsesc_is_string.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_jsesc_is_string-e7021522bae0e972.exe)\n   Doc-tests jsesc_rs\n"
+  },
+  "tests_written": "tests written 3, skipped 0",
+  "crate_name": "jsesc_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/jsesc/crate/",
+  "mods": {
+   "jsesc": [
+    "jsesc/jsesc.js::forOwn",
+    "jsesc/jsesc.js::extend",
+    "jsesc/jsesc.js::forEach",
+    "jsesc/jsesc.js::fourHexEscape",
+    "jsesc/jsesc.js::hexadecimal",
+    "jsesc/jsesc.js::isBuffer",
+    "jsesc/jsesc.js::isObject",
+    "jsesc/jsesc.js::isString",
+    "jsesc/jsesc.js::isNumber",
+    "jsesc/jsesc.js::isBigInt",
+    "jsesc/jsesc.js::isFunction",
+    "jsesc/jsesc.js::isMap",
+    "jsesc/jsesc.js::isSet",
+    "jsesc/jsesc.js::jsesc"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/jsesc_rs_check.exe",
+  "clippy_dirty": {
+   "src/jsesc/is_string.rs": [
+    [
+     9,
+     "unused import: `rtlib::*`"
+    ]
+   ],
+   "src/jsesc/is_number.rs": [
+    [
+     9,
+     "unused import: `rtlib::*`"
+    ]
+   ]
+  },
+  "clippy_counts": {
+   "src/jsesc/is_string.rs": 1,
+   "src/jsesc/is_number.rs": 1
+  },
+  "clippy_lines": {
+   "src/jsesc/is_string.rs": [
+    9
+   ],
+   "src/jsesc/is_number.rs": [
+    9
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Forma | Shared reasoning</title><style>
+    *{box-sizing:border-box}body{background:#f4f3ef;color:#162738;font:16px/1.5 system-ui,sans-serif;margin:0}
+    main{max-width:930px;margin:auto;padding:36px 22px}header{font-weight:bold;letter-spacing:.13em;font-size:12px;color:#32635f}
+    h1{font-size:clamp(34px,6vw,52px);letter-spacing:-.05em;line-height:1.04;margin:16px 0}
+    h2{letter-spacing:-.025em;font-size:23px;margin:22px 0 12px}h3{margin:25px 0 7px;font-size:17px}
+    p{max-width:77ch}button{background:white;border:1px solid #d5dad9;border-radius:20px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer}
+    button[aria-pressed=true]{color:white;background:#19394c}nav,.metrics,.legend{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+    nav{margin-top:24px}.metrics article{background:#fff;flex:1;padding:16px;border:1px solid #e0e1dd;border-radius:12px;color:#40556a;font-size:14px;min-width:170px}
+    strong{font-size:clamp(20px,4vw,32px);display:block;font-variant-numeric:tabular-nums;color:#123748;letter-spacing:-.04em}
+    .legend{font-size:13px;margin:8px 0 15px}.row{display:grid;grid-template-columns:125px 1fr 146px;gap:15px;align-items:center;border-top:1px solid #d5dad9;padding:10px 0;font-size:15px}
+    .bar,i{background:#8da0b3;border-radius:3px;height:9px;margin:4px 0}i{width:12px}.teal{background:#087d70}
+    .row div:last-child{text-align:right;font-variant-numeric:tabular-nums}footer{margin-top:22px;padding-top:14px;border-top:1px solid #bac9c4;font-size:14px}
+    @media(max-width:550px){.row{grid-template-columns:85px 1fr 100px;font-size:12px;gap:7px}button{font-size:13px;padding:8px 10px}}
+    @media print{section[hidden]{display:block}nav{display:none}section{break-inside:avoid}}
+    </style><main><header>FORMA &nbsp; / &nbsp; RESEARCH &nbsp; · &nbsp; 16 DEC 2026</header>
+    <h1>One model, five domains</h1><p>Each case gives 32 demonstrations. Choose the only action among eight that meets both requirements. Chance is 12.5%. These are synthetic decisions. The full release check remains open.</p>
+    <nav><button data-id="original">Original test</button><button data-id="shared">Fresh cases</button>
+    <button data-id="alternate">New mechanisms</button></nav><section id="original"><h2>Original 1,280 cases</h2><div class="metrics">
+        <article>Correct actions<strong>42.50%</strong>from 24.45%</article>
+        <article>Choice + exact effect<strong>21.72%</strong>from 4.30%</article>
+        <article>Constraint failures<strong>458 / 1,280</strong>from 610 failures</article></div>
+        <h3>Correct choices by domain</h3><div class="legend"><i></i> Original Forma <i class="teal"></i> Relational candidate</div><div class="row"><b>Python lists</b><div><div class="bar" style="width:22.65625%"></div>
+            <div class="bar teal" style="width:46.484375%"></div></div><div>58 → 119 / 256</div></div><div class="row"><b>Arithmetic</b><div><div class="bar" style="width:18.75%"></div>
+            <div class="bar teal" style="width:61.328125%"></div></div><div>48 → 157 / 256</div></div><div class="row"><b>Spatial</b><div><div class="bar" style="width:16.015625%"></div>
+            <div class="bar teal" style="width:37.109375%"></div></div><div>41 → 95 / 256</div></div><div class="row"><b>Sequence</b><div><div class="bar" style="width:17.1875%"></div>
+            <div class="bar teal" style="width:20.703125%"></div></div><div>44 → 53 / 256</div></div><div class="row"><b>Intervention</b><div><div class="bar" style="width:47.65625%"></div>
+            <div class="bar teal" style="width:46.875%"></div></div><div>122 → 120 / 256</div></div><h3>Same cases, text interface</h3><p>GPT-6-Luna scored 170/1,280 (13.28%) in two 640-case requests. The replies repeated the example, and five invalid digits disqualified five blocks. Counting individual digits yields 179/1,280. No tools. No claim about general GPT or coding ability.</p></section><section id="shared"><h2>Fresh cases · same mechanisms</h2><div class="metrics">
+        <article>Correct actions<strong>40.08%</strong>from 25.08%</article>
+        <article>Choice + exact effect<strong>19.92%</strong>from 4.06%</article>
+        <article>Constraint failures<strong>459 / 1,280</strong>from 572 failures</article></div>
+        <h3>Correct choices by domain</h3><div class="legend"><i></i> Original Forma <i class="teal"></i> Relational candidate</div><div class="row"><b>Python lists</b><div><div class="bar" style="width:26.171875%"></div>
+            <div class="bar teal" style="width:35.546875%"></div></div><div>67 → 91 / 256</div></div><div class="row"><b>Arithmetic</b><div><div class="bar" style="width:23.4375%"></div>
+            <div class="bar teal" style="width:57.8125%"></div></div><div>60 → 148 / 256</div></div><div class="row"><b>Spatial</b><div><div class="bar" style="width:16.796875%"></div>
+            <div class="bar teal" style="width:38.671875%"></div></div><div>43 → 99 / 256</div></div><div class="row"><b>Sequence</b><div><div class="bar" style="width:14.84375%"></div>
+            <div class="bar teal" style="width:18.75%"></div></div><div>38 → 48 / 256</div></div><div class="row"><b>Intervention</b><div><div class="bar" style="width:44.140625%"></div>
+            <div class="bar teal" style="width:49.609375%"></div></div><div>113 → 127 / 256</div></div><h3>Release check · Passed this suite</h3>
+            <p>Gain over original, paired 95% interval from 12.3 to 17.7 points. Both suites must pass. Sequence accuracy fell on alternate mechanisms.</p></section><section id="alternate"><h2>Fresh cases · alternate mechanisms</h2><div class="metrics">
+        <article>Correct actions<strong>35.47%</strong>from 22.89%</article>
+        <article>Choice + exact effect<strong>14.30%</strong>from 3.52%</article>
+        <article>Constraint failures<strong>374 / 1,280</strong>from 441 failures</article></div>
+        <h3>Correct choices by domain</h3><div class="legend"><i></i> Original Forma <i class="teal"></i> Relational candidate</div><div class="row"><b>Python lists</b><div><div class="bar" style="width:33.203125%"></div>
+            <div class="bar teal" style="width:62.5%"></div></div><div>85 → 160 / 256</div></div><div class="row"><b>Arithmetic</b><div><div class="bar" style="width:17.578125%"></div>
+            <div class="bar teal" style="width:26.171875%"></div></div><div>45 → 67 / 256</div></div><div class="row"><b>Spatial</b><div><div class="bar" style="width:19.140625%"></div>
+            <div class="bar teal" style="width:42.96875%"></div></div><div>49 → 110 / 256</div></div><div class="row"><b>Sequence</b><div><div class="bar" style="width:19.921875%"></div>
+            <div class="bar teal" style="width:17.578125%"></div></div><div>51 → 45 / 256</div></div><div class="row"><b>Intervention</b><div><div class="bar" style="width:24.609375%"></div>
+            <div class="bar teal" style="width:28.125%"></div></div><div>63 → 72 / 256</div></div><h3>Release check · Failed this suite</h3>
+            <p>Gain over original, paired 95% interval from 10.1 to 15.0 points. Both suites must pass. Sequence accuracy fell on alternate mechanisms.</p></section>
+    <footer>Internal research measurement · no repository repairs, language or video tests. The candidate runs separately from the editor. See SHARED.md for methods and limitations.</footer></main>
+    <script>function show(id){document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==id);document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)))}document.querySelectorAll('button').forEach(b=>b.onclick=()=>show(b.dataset.id));show('original')</script></html>

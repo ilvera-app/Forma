@@ -1,0 +1,181 @@
+[
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 4,
+  "kind": "strlit",
+  "desc": "'anonymous' -> \"anonymou\"",
+  "caught": true,
+  "by": [
+   "displayName=23"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 6,
+  "kind": "strmethod",
+  "desc": "replace -> replaceAll",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 6,
+  "kind": "strmethod",
+  "desc": "trim -> trimStart",
+  "caught": true,
+  "by": [
+   "displayName=33",
+   "normalizeUser=42"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 6,
+  "kind": "strmethod",
+  "desc": "trim -> trimEnd",
+  "caught": true,
+  "by": [
+   "displayName=67",
+   "normalizeUser=39"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 6,
+  "kind": "strlit",
+  "desc": "' ' -> \"\"",
+  "caught": true,
+  "by": [
+   "displayName=112",
+   "normalizeUser=121"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 10,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "displayName=391"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 10,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "displayName=45"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 11,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "displayName=180"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 11,
+  "kind": "strlit",
+  "desc": "' (inactive)' -> \" (inactive\"",
+  "caught": true,
+  "by": [
+   "displayName=180"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 16,
+  "kind": "compare",
+  "desc": "!== -> ===",
+  "caught": true,
+  "by": [
+   "normalizeUser=393"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 16,
+  "kind": "strmethod",
+  "desc": "toLowerCase -> toUpperCase",
+  "caught": true,
+  "by": [
+   "normalizeUser=105"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 21,
+  "kind": "bool",
+  "desc": "false -> true",
+  "caught": true,
+  "by": [
+   "deactivate=393"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 25,
+  "kind": "method",
+  "desc": "find -> findLast",
+  "caught": true,
+  "by": [
+   "findById=3"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 25,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "findById=573"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t03_record.ts",
+  "file": "t03_record.ts",
+  "line": 29,
+  "kind": "neg0",
+  "desc": "users.filter(u => u.active).length -> (users.filter(u => u.active).length) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ }
+]

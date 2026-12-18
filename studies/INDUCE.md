@@ -1,0 +1,9 @@
+# One mixed induction experiment
+
+Use the previous 414 fit tasks and opened 523-task and 133-task mixed studies, at most eight calls per task in input digest order. No target names, descriptions, categories or reference implementations. One typed program space, shared search, one global predictor. No per-domain routing or subject-specific cases. Connect existing typed terms, the effect mathematics, state updates and independent guest checks. Distinguish hand-engineered algorithms from learned programs and ranking.
+
+Test on all eligible literal examples in bliiir CodingBat Python and neenza LeetCode archives. Only the format and a few example lines inspected beforehand. Limit to 1–4 positional arguments and strict scalar or flat collection values. Exclude malformed, contradictory and duplicate tables, repeated calls and training pairs. Use two observations of each eligible table with three or more, ranked by input digest. Report any two-call diagnostic separately. Count every missing answer as unsolved. Report disjoint-input subset. These are local example checks only. Freeze decisions before scoring.
+
+Compare previous learned engine, new search with learning removed, learned search with simple ordering and learned ranking. Cap both new searches at 4,000 proposed expressions. Count complete passes, wrong offers, composition, control, nontrivial loops, actual reuse and time. No automatic release.
+
+Attempt stronger CodingBat verification in the restricted guest. Require two independently sourced implementations that pass published calls and agree on extra input perturbations. No reference source or outputs to initial model. Preserve unavailable evidence. Separate assistance using up to six additional calls on identical final calls from unassisted outcomes. Extra probes may miss unstated preconditions. No training on test evidence.

@@ -1,0 +1,36 @@
+# GRAPH_FORMAT2: what model/real2 adds to conceptgraph/1 (read model/spec/GRAPH_FORMAT.md first; everything there stays as it is)
+Files (model/real2/out/): `real2_train.json`, `real2_heldout.json` (only the R2 graphs, `set:"real2"`) and `merged_train.json`, `merged_heldout.json` (R1 graphs + R2 graphs, `set:"real+real2"`).
+All have `"format":"conceptgraph/1"` and `"extension":"GRAPH_FORMAT2"`. Train / held-out is the R1 rule: hash(repo/file) mod 5 = 0 is held-out. The R1 graphs are copied unchanged; a function R1 kept is NOT redone in R2.
+
+## 1. Types (extend section 2 of GRAPH_FORMAT.md)
+`"any"` (nothing known), `"fn"` (a function value: in inputs always a recording stub), `"map"`, `"set"`, `"big"` (big integer), `{"union":[Type,...]}` (the shapes the function accepts, found by PROBING: which argument shapes do not throw), `{"inst":"ClassName"}` (an instance of a class concept).
+
+## 2. Values (extend section 4)
+Tagged values. Their inner values are already in wire form:
+`{"$stub":Policy}` a callback given as INPUT (see 3), `{"$map":[[key,value],...]}`, `{"$set":[value,...]}`, `{"$big":"123"}`, `{"$this":1}` (the method returned the object itself), `{"$inst":"Name","f":{field:wire}}` (an instance of a library class, public fields only), `{"$err":"TypeError","message":"..."}`, `{"$re":"src","flags":"g"}`, `{"$fn":"name"}` (a function as RESULT, opaque), `{"$opaque":"why"}` (could not be read).
+Dates stay numbers (ms, UTC) as in R1.
+
+## 3. Callbacks (functions that take functions) and effect events
+A function-valued input is a PROBE: the reader hands in a recording stub with a chosen answer. Policy = JSON:
+`{"k":"const","v":wire}` (always this answer), `{"k":"id"}` (answers its first argument), `{"k":"not"}`, `{"k":"seq","v":[wire,...]}` (answers in turn, then again from the start), `{"k":"argn","i":1}` (answers its i-th argument), `{"k":"sum"}`, `{"k":"cmp"}` (a-b), `{"k":"str"}`, `{"k":"throw"}`.
+The behaviour of the function = result + ORDERED CALLS. Table cases get `"trace":[{"k":"cb1","a":[args],"r":answer},...]` (k = "cb" + position of the callback input; "r" is `{"$fail":"throws"}` when the stub threw). A stub that is called more than 300 times aborts the call (a Failure).
+Spec terms added (section 3): `["targs","cb1",k]` list of the k-th argument of every event of that name, `["tans","cb1"]` list of the answers, `["tkinds"]` the event names in order. With the old `count`, `tmember`, `tbefore`.
+Statements about callbacks are the old `effect` kind: `{"kind":"effect","when":Term,"holds":Term}`, `when` names the chosen answer ("the callback always answers true") and guards the input type.
+
+## 4. State concepts (classes, objects made by a function, stateful closures)
+Idea: an instance is a CONCEPT WITH BEHAVIOUR: a table over call sequences plus statements. Concept kinds (field `kind` of a Concept):
+- `"state"` (the class / object concept, id `c0`): `scope` = constructor inputs, `out` = `{"inst":Name}`, `methods` = ids of the method concepts, `observers` = the views used to look at the state `[{"name","kind":"method|get|field"}]` (zero-argument pure methods, getters, data fields written `.field`), `ctor_examples` = constructor argument tuples that work, `table` = a `seqtable`, `spec` = statements about the object as a whole.
+- `"method"` (id `c0.m<k>`, `parent:"c0"`): `scope` = `[["self",{"inst":Name}], arguments...]` (the instance state is an INPUT), `spec` = the statements whose `m` is this method; `shapes` = accepted shape classes per argument when probed; `cbview` (only methods that take callbacks) = `{"setup":[steps],"ctor":[args],"sig":[...],"spec":[...],"table":...}`: the method called on a fresh object after the setup steps, read like a callback function.
+- `"callback"`, `"closure"`, `"shape"` (function concepts, id `f0`, same layout as R1). A closure concept is CURRIED: `curried:{"factory":n,"inner":m}`: the first n inputs build the function, the last m are given to the returned function; the table has the n+m inputs in one row. `shapes` lists the accepted shape classes of the any/union inputs.
+`cut` of all these is `null` (open): the core set has no state, callback or function value idea. `open.missing` says so.
+RUN (the data a state statement talks about): construct with a constructor tuple, then steps. A step = method + arguments + answer + callback events + the observations after the call. Observations before the first step are `init`. Arguments are drawn from small pools and REUSED (from the previous call, from any earlier argument), so keys collide and "get after set" really happens.
+Statement kind `seqtable` (the sharpest): `{"kind":"seqtable","cases":[{"ctor":[wire],"init":{observer:wire},"steps":[{"m","a":[wire],"out":wire,"trace"?}...]}]}`; replaying the sequence on a fresh object must give every `out` (and trace) again.
+Statement kind `state`: `{"kind":"state","rel":R,...,"text","label":"tested","evidence":{"applicable","runs"}}`. `m` = method, `o` = observer, `j` = argument position, `c` = a wire constant. Relations (every one is checked only on steps where it is applicable; "step" = a call that did not fail unless said):
+`pure` m: no observer changes. `delta` m,o,c (+ optional `when:"pos"`: only if o was above 0): o changes by exactly c. `deltalen` m,o,j: o grows by the length of argument j. `sets` m,o,j: o equals argument j after the call. `this` m: returns the object itself. `outconst` m,c: always returns c. `outarg` m,j: returns argument j. `outpre` / `outpost` m,o: returns what o was before / is after. `failsfresh` m: fails on a fresh object. `neverfails` m. `failsiff` m,o,c: fails exactly when o is c (needs at least 3 real failures). `echo` m,o,map,what: right after m(a), the observer-with-arguments o called with the mapped arguments (map = [[o-arg position, m-arg position],...]) returns (what = "out": m's answer, "arg": argument j of m, "const": c). `undo` m,m2: m2 called with the same arguments right after m brings every observer back to what it was before m. `idem` m: the same call twice leaves the observers as after the first. `repeat` m: the same call again gives the same answer. `init` o,c: a new object reports o = c. `nonneg` o. `cbcount` m,cb,j: m calls the callback once per item of argument j. `cbtotal` cb,c: the callback given to the constructor is called at most c times in total.
+
+## 5. Other statement kinds
+`rejects`: `{"kind":"rejects","param":k,"shapes":[sort names],"text"}`: whenever input k has a shape whose sort (`sortOf`: num bool str seq rec null absent fn map set big) is not in `shapes`, the call fails. This is the TYPE of an any/union input, found by probing (a shape set that does not throw), then tested on wide inputs.
+Function statements also use the old kinds `forall`, `fails`, `effect`, `table` unchanged (e.g. "result = input0" for any-typed identity-like functions, written with `when` = input is not a function).
+
+## 6. What is tested and how (honest)
+Every statement is TESTED, not proven. A statement is kept if it holds on two independent mining sets, then on a first fresh set (new seed), then on a second fresh set (build2.ts, another seed, re-loaded black box); refuted ones are dropped and counted. Tables replay exactly (checked again in build2.ts). The evaluator of state statements (state.ts `evalState`) works on recorded data only.

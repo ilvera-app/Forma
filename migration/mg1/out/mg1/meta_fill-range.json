@@ -1,0 +1,971 @@
+{
+ "lib": "fill-range",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "isObject",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "val:any[typeof==object isArray]",
+   "nProbe": 82,
+   "nGood": 82,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 28,
+   "goodRows": 28,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": true,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "transform@c1",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "curried": 1,
+   "params": [
+    "toNumber",
+    "value"
+   ],
+   "types": [
+    "bool",
+    "any"
+   ],
+   "why": "CURRIED 1+1: toNumber:\"bool\"; value:\"any\"",
+   "nProbe": 136,
+   "nGood": 136,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 78,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "isValidValue",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "value:any[typeof==number typeof==string ===str]",
+   "nProbe": 111,
+   "nGood": 111,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "isNumber",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "num"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "num:any[]",
+   "nProbe": 77,
+   "nGood": 76,
+   "nThrow": 1,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 31,
+   "goodRows": 30,
+   "badRows": 1,
+   "goodShare": 0.97,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "zeros",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "input"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "input:any[]",
+   "nProbe": 79,
+   "nGood": 79,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "stringify",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "start",
+    "end",
+    "options"
+   ],
+   "types": [
+    "any",
+    "any",
+    {
+     "rec": []
+    }
+   ],
+   "why": "start:any[typeof==string]; end:any[typeof==string]; options:{\"rec\":[]}[.stringify]",
+   "nProbe": 484,
+   "nGood": 484,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "pad",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "input",
+    "maxLength",
+    "toNumber"
+   ],
+   "types": [
+    "str",
+    "num",
+    "bool"
+   ],
+   "why": "input:str[[i] .slice() .padStart()]; maxLength:num[arith arith]; toNumber:bool[===bool]",
+   "nProbe": 314,
+   "nGood": 302,
+   "nThrow": 12,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 165,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "toMaxLen",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "input",
+    "maxLength"
+   ],
+   "types": [
+    "str",
+    "num"
+   ],
+   "why": "input:str[[i] .slice() .length +str +str]; maxLength:num[++ arith?]",
+   "nProbe": 283,
+   "nGood": 276,
+   "nThrow": 0,
+   "nHang": 7,
+   "hangEx": [
+    [
+     "z",
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     "-3",
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     "foo",
+     {
+      "$num": "Infinity"
+     }
+    ]
+   ],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 177,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "toSequence",
+   "public": false,
+   "calls": [
+    "toMaxLen"
+   ],
+   "deps": [],
+   "params": [
+    "parts",
+    "options",
+    "maxLen"
+   ],
+   "types": [
+    {
+     "rec": []
+    },
+    {
+     "rec": []
+    },
+    "num"
+   ],
+   "why": "parts:{\"rec\":[]}[.negatives .positives .positives .positives .negatives .negatives]; options:{\"rec\":[]}[.capture .wrap]; maxLen:num[callee toMaxLen callee toMaxLen]",
+   "nProbe": 439,
+   "nGood": 180,
+   "nThrow": 255,
+   "nHang": 4,
+   "hangEx": [
+    [
+     {
+      "$rec": {
+       "negatives": [
+        "1",
+        "2"
+       ],
+       "positives": [
+        true,
+        false
+       ]
+      }
+     },
+     {
+      "$rec": {
+       "capture": -1
+      }
+     },
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     {
+      "$rec": {
+       "negatives": [
+        5,
+        5,
+        5,
+        2
+       ],
+       "positives": [
+        "",
+        "a"
+       ]
+      }
+     },
+     {
+      "$rec": {
+       "capture": ":",
+       "wrap": "a"
+      }
+     },
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     {
+      "$rec": {
+       "negatives": [
+        "b",
+        "a"
+       ],
+       "positives": [
+        2,
+        4
+       ]
+      }
+     },
+     {
+      "$rec": {
+       "wrap": {
+        "$absent": 1
+       }
+      }
+     },
+     {
+      "$num": "Infinity"
+     }
+    ]
+   ],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 134,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "toRange",
+   "public": false,
+   "calls": [],
+   "deps": [
+    {
+     "local": "toRegexRange",
+     "module": "to-regex-range",
+     "kind": "pkg"
+    }
+   ],
+   "params": [
+    "a",
+    "b",
+    "isNumbers",
+    "options"
+   ],
+   "types": [
+    "num",
+    "num",
+    "any",
+    "any"
+   ],
+   "why": "a:num[String.fromCharCode]; b:num[String.fromCharCode]; isNumbers:any[]; options:any[]",
+   "nProbe": 500,
+   "nGood": 446,
+   "nThrow": 54,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 209,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "toRegex",
+   "public": false,
+   "calls": [],
+   "deps": [
+    {
+     "local": "toRegexRange",
+     "module": "to-regex-range",
+     "kind": "pkg"
+    }
+   ],
+   "params": [
+    "start",
+    "end",
+    "options"
+   ],
+   "types": [
+    "any",
+    "any",
+    {
+     "rec": []
+    }
+   ],
+   "why": "start:any[isArray .join() .join()]; end:any[]; options:{\"rec\":[]}[.wrap .capture]",
+   "nProbe": 423,
+   "nGood": 226,
+   "nThrow": 197,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 62,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "rangeError",
+   "public": false,
+   "calls": [],
+   "deps": [
+    {
+     "local": "util",
+     "module": "util",
+     "kind": "builtin",
+     "member": "inspect"
+    }
+   ],
+   "params": [
+    "args"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 74 typed probes (throws 0, hangs 0)",
+   "nProbe": 74,
+   "nGood": 74,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 0,
+   "goodRows": 0,
+   "badRows": 0,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "invalidRange",
+   "public": false,
+   "calls": [
+    "rangeError"
+   ],
+   "deps": [],
+   "params": [
+    "start",
+    "end",
+    "options"
+   ],
+   "types": [
+    "any",
+    "any",
+    {
+     "rec": []
+    }
+   ],
+   "why": "start:any[]; end:any[]; options:{\"rec\":[]}[.strictRanges]",
+   "nProbe": 449,
+   "nGood": 437,
+   "nThrow": 12,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "invalidStep",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "step",
+    "options"
+   ],
+   "types": [
+    "any",
+    {
+     "rec": []
+    }
+   ],
+   "why": "step:any[]; options:{\"rec\":[]}[.strictRanges]",
+   "nProbe": 327,
+   "nGood": 307,
+   "nThrow": 20,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": true,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "fillNumbers",
+   "public": false,
+   "calls": [
+    "rangeError",
+    "zeros",
+    "stringify",
+    "transform",
+    "toRange",
+    "toMaxLen",
+    "pad",
+    "toSequence",
+    "toRegex"
+   ],
+   "deps": [],
+   "params": [
+    "start",
+    "end",
+    "step",
+    "options"
+   ],
+   "types": [
+    "any",
+    "any",
+    "num",
+    {
+     "rec": []
+    }
+   ],
+   "why": "start:any[callee stringify callee toMaxLen]; end:any[callee stringify callee toMaxLen]; step:num[Math.abs ===num arith arith? arith]; options:{\"rec\":[]}[.strictRanges callee stringify .transform .toRegex .toRegex .toRegex]",
+   "nProbe": 407,
+   "nGood": 381,
+   "nThrow": 26,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 13,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "fillLetters",
+   "public": false,
+   "calls": [
+    "isNumber",
+    "invalidRange",
+    "toRange",
+    "toRegex"
+   ],
+   "deps": [],
+   "params": [
+    "start",
+    "end",
+    "step",
+    "options"
+   ],
+   "types": [
+    "str",
+    "str",
+    "num",
+    {
+     "rec": []
+    }
+   ],
+   "why": "start:str[.length]; end:str[.length]; step:num[===num arith?]; options:{\"rec\":[]}[callee invalidRange .transform .toRegex .toRegex]",
+   "nProbe": 362,
+   "nGood": 338,
+   "nThrow": 17,
+   "nHang": 7,
+   "hangEx": [
+    [
+     "\n",
+     "12",
+     -1,
+     {
+      "$rec": {
+       "toRegex": "a"
+      }
+     }
+    ],
+    [
+     "A",
+     "007",
+     -2.5,
+     {
+      "$rec": {
+       "transform": {
+        "$null": 1
+       },
+       "toRegex": "a"
+      }
+     }
+    ],
+    [
+     "-5",
+     "10",
+     -2.5,
+     {
+      "$rec": {
+       "toRegex": ""
+      }
+     }
+    ]
+   ],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 18,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "fill",
+   "public": true,
+   "calls": [
+    "isValidValue",
+    "invalidRange",
+    "isObject",
+    "isNumber",
+    "invalidStep",
+    "fillNumbers",
+    "fillLetters"
+   ],
+   "deps": [],
+   "params": [
+    "start",
+    "end",
+    "step",
+    "options"
+   ],
+   "types": [
+    "any",
+    "any",
+    "any",
+    {
+     "rec": []
+    }
+   ],
+   "why": "start:any[callee isValidValue callee isValidValue callee isValidValue callee isValidValue callee fillLetters]; end:any[callee isValidValue callee isValidValue callee fillLetters]; step:any[typeof==function callee isObject callee isObject callee isObject callee isObject callee fillNumbers]; options:{\"rec\":[]}[callee invalidRange]",
+   "nProbe": 317,
+   "nGood": 312,
+   "nThrow": 5,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 35,
+   "goodRows": 30,
+   "badRows": 5,
+   "goodShare": 0.86,
+   "distinctOut": 77,
+   "status": "read"
+  }
+ ],
+ "deps": [
+  {
+   "module": "to-regex-range",
+   "kind": "pkg",
+   "repo": "to-regex-range",
+   "file": "index.js",
+   "name": "module.exports",
+   "types": [
+    "num",
+    "num",
+    "any"
+   ],
+   "lib": "to-regex-range",
+   "public": true,
+   "params": [
+    "p0",
+    "p1",
+    "p2"
+   ],
+   "why": "dep",
+   "nProbe": 500,
+   "nGood": 445,
+   "nThrow": 55,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 166,
+   "status": "read"
+  },
+  {
+   "module": "util",
+   "member": "inspect",
+   "kind": "builtin",
+   "repo": "node:util",
+   "file": "",
+   "name": "inspect",
+   "types": [
+    "any"
+   ],
+   "lib": "node:util",
+   "public": true,
+   "params": [
+    "p0"
+   ],
+   "why": "dep",
+   "nProbe": 76,
+   "nGood": 76,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 62,
+   "status": "read"
+  }
+ ],
+ "missing": []
+}

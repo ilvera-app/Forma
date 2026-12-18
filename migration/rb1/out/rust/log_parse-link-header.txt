@@ -1,0 +1,20 @@
+{
+ "skipped": [
+  {
+   "name": "hasRel",
+   "why": "type outside the Rust printer (obj -> U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>)"
+  }
+ ],
+ "lib": "parse-link-header",
+ "nProgs": 1,
+ "printed": [],
+ "cant": [
+  {
+   "name": "checkHeader",
+   "why": "idea prim has no printer"
+  }
+ ],
+ "compileOk": false,
+ "compileErrors": 2,
+ "log": "   Compiling parse_link_header v0.1.0 (C:\\Users\\ilver\\Desktop\\AI\\rb1\\crates\\parse_link_header)\nerror: unused import: `jsrt::*`\n --> src\\main.rs:1:5\n  |\n1 | use jsrt::*;\n  |     ^^^^^^^\n  |\n  = note: `-D unused-imports` implied by `-D warnings`\n  = help: to override `-D warnings` add `#[allow(unused_imports)]`\n\nerror: could not compile `parse_link_header` (bin \"harness\") due to 1 previous error\n"
+}

@@ -1,0 +1,5 @@
+const fs=require("fs");let s=fs.readFileSync("cutbox.ts","utf8");
+s=s.replace("    const mk = (es","    if (process.env.ALLV === '1') { const anc = new Set<number>(); const mark = (x: Box): boolean => { if (x === b) return true; let r = false; for (const h of x.holes) if (mark(h)) r = true; if (r) anc.add(x.id); return r; }; mark(tree); const own = new Set(b.holes.map(h => h.id)); for (const o of all) if (o.id !== b.id && !anc.has(o.id) && !own.has(o.id) && o.id !== tree.id) { ctx.push(['__x' + o.id, o.t]); } for (const o of all) if (o.id !== b.id && !anc.has(o.id) && !own.has(o.id) && o.id !== tree.id) extra.set('__x' + o.id, o.id); }\n    const mk = (es");
+s=s.replace("const all = allBoxes(tree);","const all = allBoxes(tree); const extra = new Map<string, number>();");
+s=s.replace("b.holes.forEach((h, i) => { o[b.hv[i]] = vl.get(h.id)![q]; }); return o; });","b.holes.forEach((h, i) => { o[b.hv[i]] = vl.get(h.id)![q]; }); for (const [n, id] of extra) o[n] = vl.get(id)![q]; return o; });");
+fs.writeFileSync("cutbox.ts",s);

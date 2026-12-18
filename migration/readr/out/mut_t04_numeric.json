@@ -1,0 +1,878 @@
+[
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 3,
+  "kind": "neg0",
+  "desc": "Math.min(Math.max(x, lo), hi) -> (Math.min(Math.max(x, lo), hi)) + 0",
+  "caught": true,
+  "by": [
+   "clamp=40"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 3,
+  "kind": "method",
+  "desc": "min -> max",
+  "caught": true,
+  "by": [
+   "clamp=827"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 3,
+  "kind": "method",
+  "desc": "max -> min",
+  "caught": true,
+  "by": [
+   "clamp=532"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 7,
+  "kind": "neg0",
+  "desc": "a + (b - a) * t -> (a + (b - a) * t) + 0",
+  "caught": true,
+  "by": [
+   "lerp=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 7,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "lerp=782"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 7,
+  "kind": "arith",
+  "desc": "* -> /",
+  "caught": true,
+  "by": [
+   "lerp=708"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 7,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "lerp=727"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 11,
+  "kind": "offby1",
+  "desc": "10 -> 11",
+  "caught": true,
+  "by": [
+   "roundTo=115"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 11,
+  "kind": "offby1",
+  "desc": "10 -> 9",
+  "caught": true,
+  "by": [
+   "roundTo=121"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 12,
+  "kind": "neg0",
+  "desc": "Math.round(x * f) / f -> (Math.round(x * f) / f) + 0",
+  "caught": true,
+  "by": [
+   "roundTo=49"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 12,
+  "kind": "arith",
+  "desc": "/ -> *",
+  "caught": true,
+  "by": [
+   "roundTo=385"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 12,
+  "kind": "method",
+  "desc": "round -> trunc",
+  "caught": true,
+  "by": [
+   "roundTo=49"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 12,
+  "kind": "method",
+  "desc": "round -> floor",
+  "caught": true,
+  "by": [
+   "roundTo=89"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 12,
+  "kind": "arith",
+  "desc": "* -> /",
+  "caught": true,
+  "by": [
+   "roundTo=436"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 16,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "isPrime=67"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 16,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "isPrime=41"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 16,
+  "kind": "logic",
+  "desc": "!Number.isInteger(n) -> Number.isInteger(n)",
+  "caught": true,
+  "by": [
+   "isPrime=35"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 16,
+  "kind": "method",
+  "desc": "isInteger -> isFinite",
+  "caught": true,
+  "by": [
+   "isPrime=25"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "isPrime=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 16,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "isPrime=49"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "2 -> 3",
+  "caught": true,
+  "by": [
+   "isPrime=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "2 -> 1",
+  "caught": true,
+  "by": [
+   "isPrime=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 16,
+  "kind": "bool",
+  "desc": "false -> true",
+  "caught": true,
+  "by": [
+   "isPrime=154"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 17,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": true,
+  "by": [
+   "isPrime=10"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "1e7 -> 10000001",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "1e7 -> 9999999",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 17,
+  "kind": "bool",
+  "desc": "false -> true",
+  "caught": true,
+  "by": [
+   "isPrime=17"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "2 -> 3",
+  "caught": true,
+  "by": [
+   "isPrime=4"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "2 -> 1",
+  "caught": true,
+  "by": [
+   "isPrime=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "<= -> <",
+  "caught": true,
+  "by": [
+   "isPrime=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 18,
+  "kind": "compare",
+  "desc": "<= -> >=",
+  "caught": true,
+  "by": [
+   "isPrime=31"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 18,
+  "kind": "arith",
+  "desc": "* -> /",
+  "caught": true,
+  "by": [
+   "isPrime=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 18,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "isPrime=10"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 18,
+  "kind": "arith",
+  "desc": "% -> /",
+  "caught": true,
+  "by": [
+   "isPrime=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "isPrime=14"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "isPrime=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 18,
+  "kind": "bool",
+  "desc": "false -> true",
+  "caught": true,
+  "by": [
+   "isPrime=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 19,
+  "kind": "bool",
+  "desc": "true -> false",
+  "caught": true,
+  "by": [
+   "isPrime=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 23,
+  "kind": "method",
+  "desc": "abs -> sign",
+  "caught": true,
+  "by": [
+   "gcd=315"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 23,
+  "kind": "method",
+  "desc": "trunc -> floor",
+  "caught": true,
+  "by": [
+   "gcd=54"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 23,
+  "kind": "method",
+  "desc": "abs -> sign",
+  "caught": true,
+  "by": [
+   "gcd=314"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 23,
+  "kind": "method",
+  "desc": "trunc -> floor",
+  "caught": true,
+  "by": [
+   "gcd=53"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 24,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "gcd=16"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 24,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "gcd=8"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 24,
+  "kind": "logic",
+  "desc": "!Number.isFinite(a) -> Number.isFinite(a)",
+  "caught": true,
+  "by": [
+   "gcd=535"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 24,
+  "kind": "method",
+  "desc": "isFinite -> isInteger",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 24,
+  "kind": "logic",
+  "desc": "!Number.isFinite(b) -> Number.isFinite(b)",
+  "caught": true,
+  "by": [
+   "gcd=535"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 24,
+  "kind": "method",
+  "desc": "isFinite -> isInteger",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 24,
+  "kind": "neg0",
+  "desc": "NaN -> (NaN) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 25,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 25,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 26,
+  "kind": "logic",
+  "desc": "&& -> ||",
+  "caught": true,
+  "by": [
+   "gcd=593"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 26,
+  "kind": "compare",
+  "desc": "!== -> ===",
+  "caught": true,
+  "by": [
+   "gcd=337"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 26,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "gcd=522"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 26,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "gcd=527"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 26,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 26,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "gcd=252"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 26,
+  "kind": "offby1",
+  "desc": "2000 -> 2001",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 26,
+  "kind": "offby1",
+  "desc": "2000 -> 1999",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 26,
+  "kind": "arith",
+  "desc": "% -> /",
+  "caught": true,
+  "by": [
+   "gcd=295"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 27,
+  "kind": "neg0",
+  "desc": "a -> (a) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "neg0",
+  "desc": "x > 0 ? 1 : x < 0 ? -1 : x -> (x > 0 ? 1 : x < 0 ? -1 : x) + 0",
+  "caught": true,
+  "by": [
+   "sign3=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": true,
+  "by": [
+   "sign3=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": true,
+  "by": [
+   "sign3=196"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "sign3=30"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "sign3=12"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "sign3=138"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "sign3=138"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "sign3=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "sign3=58"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "sign3=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "sign3=10"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "sign3=59"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t04_numeric.ts",
+  "file": "t04_numeric.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "sign3=59"
+  ],
+  "err": null
+ }
+]

@@ -1,0 +1,11 @@
+--- a/django/utils/translation/__init__.py
++++ b/django/utils/translation/__init__.py
+@@ -201,7 +201,7 @@
+ 
+ def to_locale(language):
+     """Turn a language name (en-us) into a locale name (en_US)."""
+-    language, _, country = language.lower().partition('-')
++    language, _, country = language.lower().replace('_', '-').partition('-')
+     if not country:
+         return language
+     # A language with > 2 characters after the dash only has its first

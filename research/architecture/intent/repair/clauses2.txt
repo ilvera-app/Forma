@@ -1,0 +1,40 @@
+0||There used to be a rule about testing Fjord after each merge.
+1||It's been months since I backed up Dawn.
+0||My notes say "do not edit Fjord". I'm explaining yesterday's decision.
+1||We printed Dawn for our last meeting.
+2||The person who installed Plum is on holiday.
+1||Dawn is much faster since the last update.
+0||The designers met to talk about the spacing in Fjord.
+1||The old build of Dawn failed its unit tests.
+2||If we ever restart Plum, somebody should be around to watch it.
+0||There was a plan to summarize the report, back in March.
+0|0test 1!test|Run the suite for Fjord, but skip it for Dawn.
+1|1test 0!test|Run the suite for Dawn, but skip it for Fjord.
+0|0!edit 2edit|No changes to Fjord. You can go ahead and patch Plum.
+1|2!edit 0edit|No changes to Plum. You can go ahead and patch Fjord.
+0|0!print 1print|Print Dawn only. Do not print Fjord.
+1|1!print 0print|Print Fjord only. Do not print Dawn.
+2|0speed 2!speed|Benchmark Fjord. Leave Plum out of the performance measurements.
+0|2speed 0!speed|Benchmark Plum. Leave Fjord out of the performance measurements.
+1|1design 1!edit|Give me a design review, keeping the implementation intact.
+2|2design 2!edit|Give me a design review, keeping the implementation intact.
+1|1backup 0!backup|Back up Dawn but don't take a snapshot of Fjord.
+2|0backup 1!backup|Back up Fjord but don't take a snapshot of Dawn.
+0|1!install 2restart|Restart Plum. Don't install Dawn yet.
+1|2!install 1restart|Restart Dawn. Don't install Plum yet.
+2|0!edit 1!edit 2test|Only run the tests on Plum. Leave Fjord and Dawn untouched.
+2|0test 1test 2test|Could you test all three, Fjord, Dawn and Plum?
+0|0summarize 1translate|Summarize Fjord and translate Dawn, please.
+0|1summarize 0translate|Summarize Dawn and translate Fjord, please.
+2|2build 2test|Build this and check it for errors.
+0|0build 0test|Build this and check it for errors.
+1|1speed|How much time does Dawn take to load?
+0|0speed|How much time does Fjord take to load?
+1|1design 0test|How does Dawn look? Does Fjord pass its tests?
+0|0design 1test|How does Fjord look? Does Dawn pass its tests?
+1|1install 2restart|Could you install Dawn and then restart Plum?
+2|2install 1restart|Could you install Plum and then restart Dawn?
+0|0!edit 0test|This is a read-only check for regressions.
+1|1!edit 1test|This is a read-only check for regressions.
+2|2test|The earlier report mentions a test run. Please run it again on Plum.
+0|0backup|I made a copy of Fjord last week. Please make a fresh backup.

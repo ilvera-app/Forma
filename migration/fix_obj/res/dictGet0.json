@@ -1,0 +1,19 @@
+[
+ {
+  "name": "dictGet0",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 1459,
+  "cands": 32702,
+  "js": "((Object.hasOwn(v_o, v_k) ? v_o[v_k] : undefined) ?? 0)",
+  "size": 5,
+  "src": "(o,k)=>Object.hasOwn(o,k)?o[k]:0",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ }
+]

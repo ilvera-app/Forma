@@ -1,0 +1,3 @@
+# Additional risk transfer analysis
+
+The string scores have been opened. Table forecasts and the table grader are already running or complete. No table grade has been inspected to design this check. Treat it as exploratory. Fit a small predictor of first-choice survival from observed correctness on the 336 string tasks only. No inputs from table answers. Transfer unchanged to the two-row expanded predictions, one decision per proposed column. No offers on missing candidates. Report accepted precision at 0.75, error detection and discrimination at common coverage against the shortest-program control. A positive result is insufficient to calibrate a release threshold. Inspect neither reference outputs nor table grades during fitting.

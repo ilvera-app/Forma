@@ -1,0 +1,12 @@
+scalar checks 1035264 repositories 983
+screen probe and score rows disjoint per dimension
+dimension 2 owners 372 task avg [0.08522 0.06301 0.0655  0.05794 0.05694 0.09773]
+dimension 3 owners 440 task avg [0.11741 0.09894 0.10216 0.0961  0.09778 0.14327]
+dimension 4 owners 327 task avg [0.13414 0.12433 0.12179 0.12044 0.11976 0.16553]
+dimension 5 owners 169 task avg [0.14772 0.14517 0.13829 0.13582 0.13539 0.17776]
+dimension 6 owners 57 task avg [0.16424 0.15114 0.15665 0.14764 0.14658 0.18269]
+example -0.37817 2734 ['Kortemme-Lab/klab', 'https://github.com/Kortemme-Lab/klab/blob/6d410ad08f1bd9f7cbbb28d7d946e94fbaaa2b6b/klab/bio/pdb.py#L2115-L2234', 48, 5, ['And', 'v0', ['NotEq', 'v1', 'v2'], ['NotEq', 'v3', 'v4']]]
+example -0.34164 1246 ['Julius2342/pyvlx', 'https://github.com/Julius2342/pyvlx/blob/ee78e1324bcb1be5b8d1a9d05ab5496b72eae848/pyvlx/node_helper.py#L8-L30', 11, 5, ['Or', ['Eq', 'v0', 'v1'], ['Eq', 'v0', 'v2'], ['Eq', 'v0', 'v3'], ['Eq', 'v0', 'v4']]]
+example 0.28163 7565 ['senaite/senaite.core', 'https://github.com/senaite/senaite.core/blob/7602ce2ea2f9e81eb34e20ce17b98a3e70713f85/bika/lims/content/worksheet.py#L956-L1002', 40, 5, ['Or', ['Not', 'v0'], ['Gt', 'v1', 'v2'], ['And', ['Eq', 'v1', 'v2'], ['Lt', 'v3', 'v4']]]]
+example 0.33493 7546 ['WZBSocialScienceCenter/tmtoolkit', 'https://github.com/WZBSocialScienceCenter/tmtoolkit/blob/ca8b9d072e37ccc82b533f47d48bd9755722305b/tmtoolkit/corpus.py#L273-L312', 35, 5, ['And', ['Or', ['GtE', 'v0', ['Sub', 'v1', 1]], ['Eq', 'v2', ['Sub', 'v3', 1]]], 'v4']]
+policy replays 148

@@ -1,0 +1,746 @@
+[
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 3,
+  "kind": "strmethod",
+  "desc": "trim -> trimStart",
+  "caught": true,
+  "by": [
+   "parseIntSafe=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 3,
+  "kind": "strmethod",
+  "desc": "trim -> trimEnd",
+  "caught": true,
+  "by": [
+   "parseIntSafe=3"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 4,
+  "kind": "logic",
+  "desc": "!/^[+-]?\\d+$/.test(t) -> /^[+-]?\\d+$/.test(t)",
+  "caught": true,
+  "by": [
+   "parseIntSafe=30"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 5,
+  "kind": "offby1",
+  "desc": "10 -> 11",
+  "caught": true,
+  "by": [
+   "parseIntSafe=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 5,
+  "kind": "offby1",
+  "desc": "10 -> 9",
+  "caught": true,
+  "by": [
+   "parseIntSafe=4"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 6,
+  "kind": "method",
+  "desc": "isSafeInteger -> isInteger",
+  "caught": true,
+  "by": [
+   "parseIntSafe=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 10,
+  "kind": "strmethod",
+  "desc": "toLowerCase -> toUpperCase",
+  "caught": true,
+  "by": [
+   "parseBool=21"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 10,
+  "kind": "strmethod",
+  "desc": "trim -> trimStart",
+  "caught": true,
+  "by": [
+   "parseBool=13"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 10,
+  "kind": "strmethod",
+  "desc": "trim -> trimEnd",
+  "caught": true,
+  "by": [
+   "parseBool=13"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 11,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "parseBool=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 11,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "parseIntSafe=missing",
+   "parseBool=missing",
+   "splitCsvLine=missing",
+   "toNumber=missing"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 11,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "parseBool=11"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 11,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "parseIntSafe=missing",
+   "parseBool=missing",
+   "splitCsvLine=missing",
+   "toNumber=missing"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 11,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "parseBool=297"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 11,
+  "kind": "strlit",
+  "desc": "'true' -> \"tru\"",
+  "caught": true,
+  "by": [
+   "parseBool=6"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 11,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "parseBool=296"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 11,
+  "kind": "strlit",
+  "desc": "'yes' -> \"ye\"",
+  "caught": true,
+  "by": [
+   "parseBool=5"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 11,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "parseBool=295"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 11,
+  "kind": "strlit",
+  "desc": "'1' -> \"\"",
+  "caught": true,
+  "by": [
+   "parseBool=10"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 11,
+  "kind": "bool",
+  "desc": "true -> false",
+  "caught": true,
+  "by": [
+   "parseBool=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 12,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "parseBool=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 12,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "parseIntSafe=missing",
+   "parseBool=missing",
+   "splitCsvLine=missing",
+   "toNumber=missing"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 12,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "parseBool=10"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 12,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "parseIntSafe=missing",
+   "parseBool=missing",
+   "splitCsvLine=missing",
+   "toNumber=missing"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 12,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "parseBool=282"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 12,
+  "kind": "strlit",
+  "desc": "'false' -> \"fals\"",
+  "caught": true,
+  "by": [
+   "parseBool=5"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 12,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "parseBool=282"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 12,
+  "kind": "strlit",
+  "desc": "'no' -> \"n\"",
+  "caught": true,
+  "by": [
+   "parseBool=5"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 12,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "parseBool=281"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 12,
+  "kind": "strlit",
+  "desc": "'0' -> \"\"",
+  "caught": true,
+  "by": [
+   "parseBool=10"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 12,
+  "kind": "bool",
+  "desc": "false -> true",
+  "caught": true,
+  "by": [
+   "parseBool=14"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 18,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "splitCsvLine=251"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 19,
+  "kind": "bool",
+  "desc": "false -> true",
+  "caught": true,
+  "by": [
+   "splitCsvLine=82"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "splitCsvLine=240"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "splitCsvLine=251"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "splitCsvLine=251"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 20,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "splitCsvLine=248"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 23,
+  "kind": "logic",
+  "desc": "&& -> ||",
+  "caught": true,
+  "by": [
+   "splitCsvLine=28"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 23,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "splitCsvLine=21"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 23,
+  "kind": "strlit",
+  "desc": "'\"' -> \"\"",
+  "caught": true,
+  "by": [
+   "splitCsvLine=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 23,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "splitCsvLine=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 23,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "splitCsvLine=11"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 23,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "splitCsvLine=6"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 23,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "splitCsvLine=28"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 23,
+  "kind": "strlit",
+  "desc": "'\"' -> \"\"",
+  "caught": true,
+  "by": [
+   "splitCsvLine=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 23,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "splitCsvLine=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 23,
+  "kind": "strlit",
+  "desc": "'\"' -> \"\"",
+  "caught": true,
+  "by": [
+   "splitCsvLine=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 24,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "splitCsvLine=60"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 24,
+  "kind": "strlit",
+  "desc": "'\"' -> \"\"",
+  "caught": true,
+  "by": [
+   "splitCsvLine=28"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 24,
+  "kind": "bool",
+  "desc": "false -> true",
+  "caught": true,
+  "by": [
+   "splitCsvLine=6"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 25,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "splitCsvLine=53"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 26,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "splitCsvLine=250"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 26,
+  "kind": "strlit",
+  "desc": "'\"' -> \"\"",
+  "caught": true,
+  "by": [
+   "splitCsvLine=67"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 26,
+  "kind": "bool",
+  "desc": "true -> false",
+  "caught": true,
+  "by": [
+   "splitCsvLine=18"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 27,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "splitCsvLine=240"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 27,
+  "kind": "strlit",
+  "desc": "',' -> \"\"",
+  "caught": true,
+  "by": [
+   "splitCsvLine=62"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 27,
+  "kind": "method",
+  "desc": "push -> unshift",
+  "caught": true,
+  "by": [
+   "splitCsvLine=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 27,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "splitCsvLine=62"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 28,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "splitCsvLine=237"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 30,
+  "kind": "method",
+  "desc": "push -> unshift",
+  "caught": true,
+  "by": [
+   "splitCsvLine=59"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t06_parse.ts",
+  "file": "t06_parse.ts",
+  "line": 35,
+  "kind": "neg0",
+  "desc": "Number(s) -> (Number(s)) + 0",
+  "caught": true,
+  "by": [
+   "toNumber=1"
+  ],
+  "err": null
+ }
+]

@@ -1,0 +1,21 @@
+# JUDGE1 progress log
+
+- 20:39 benchmark frozen (sha e6adfc72), PASS_LINES.md written.
+- 20:42 first DEV run (v1). Bug found before any verdict counted: the patch key name (`frm`) did not match the worker, so all patched items were UNBUILDABLE; fixed in w.js. Smoke-run results discarded.
+- [POST-HOC, speed only] after about 100 DEV items: phase-B mutation let strings double without limit, so some calls took 300 ms timeouts; added size caps on mutated inputs and "stop a batch after 5 timeouts" in the worker. v1 run stopped at 216 items (out/judge_dev2.jsonl).
+- [POST-HOC v2, new input idea, decided before any oracle result] coverage: the old function text is copied with counters (cov.js) and run as a third process. The judge finds the smallest code region that holds the change and checks if any input reached it; if not, a coverage-guided search (300 calls) looks for one. Inputs that reach the change are used as parents for difference search. If nothing reaches the change: CAN'T JUDGE ("change not reached"). Budget becomes: up to 600 calls per version + up to 600 calls of the counted copy.
+- DEV v2 run on a seeded sample of 120 DEV functions (out/judge_dev3.jsonl, includes about 110 items of other DEV functions from a stopped full run).
+- Oracle steps raised from 3,000 to 5,000 before the oracle produced counted results, so it is >= 10x the judge's 600 calls per version.
+- Tunings after looking at DEV results, all [POST-HOC]:
+  - T1: parameters with a default value are left out (undefined) in the base input (seen: d3 quickselect never reached its loop because `left` was set to 3).
+  - T2: ArrayBuffer added to the object pool (seen: js-md5 branch for ArrayBuffer never reached).
+  - T3: console output counts as behaviour (seen: a mutant that only changed a logged message was judged SAME; a logged message is visible behaviour). Worker w2.js.
+  - T4: phase A is filled to 300 inputs with mutated copies when de-duplication leaves it short (seen: one-string-parameter functions got only 86 phase-A inputs).
+  - T5: parameter names like `array`/`list` decide "array" before numeric usage (seen: `Math.min(array.length - 1, ...)` made `array` a number).
+  - T6: a parameter used as `p[...]` and `p.length` (and no string methods) is guessed as an array (seen: ml-distance kdivergence, second array guessed as text).
+  - T7: strings and arrays whose LENGTH is a mined number (n-1, n, n+1) (seen: isOpus vs isOggFlac twins differ only for length 33..35).
+  - T8: all pairs of 6 edge values (null, undefined, '', 0, [], {}) across the first 3 parameters (seen: simsimd hamming(null, undefined) vs hamming(undefined, null)).
+  - T9: error messages from user code (new TypeError(...)) are compared exactly; only engine messages get the 'x is not a function' normalisation (seen: d3 some: 'test is not a function' vs 'est is not a function' hidden by the normalisation). Worker w2.js.
+- T9 checked on 25 DEV functions: no verdict changed, no new false alarm.
+- [POST-HOC, asked by main at 21:40] v3 = judge3.py: deterministic (seed fixed per function and per change) and a SUPERSET of the v2 probes: parts 1-2 replay the v2 procedure (inputs_v2.py = the generator exactly as v2 used it, same seeds and order; archive keys map w2 outputs back to the v2 format), part 3 adds up to 300 extra calls from the tuned generator (T1-T8). Budget: up to 900 calls per version + up to 300 calls of the counted copy. Oracle raised to 8,000 search steps (about 9,500 calls, >= 10x) and 180 s cap.
+- [POST-HOC, asked by main] HELD: oracle on ALL SAME and CAN'T items (mutants, twins and goods), not a sample.

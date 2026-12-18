@@ -1,0 +1,209 @@
+{
+ "tinyduration/dist/index.js::r": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::r",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 462,
+  "lock": true,
+  "n": 462,
+  "bad": 4,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "854adc72e2",
+    "sig": "af7e5b87",
+    "id": "b099a5997a45",
+    "fn": "dist/index.js::r",
+    "path": "out",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": {
+     "ok": "((?<() => 1>-?\\d*[\\.,]?\\d+)undefined)?"
+    },
+    "got": {
+     "ok": "((?<function () { return undefined; }>-?\\d*[\\.,]?\\d+)undefined)?"
+    }
+   },
+   {
+    "mid": "773bcf51eb",
+    "sig": "af7e5b87",
+    "id": "c4720f0ec5d2",
+    "fn": "dist/index.js::r",
+    "path": "out",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$sym": "s"
+     },
+     180
+    ],
+    "want": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "Cannot convert a Symbol value to a string",
+      "engine": true
+     }
+    },
+    "got": {
+     "ok": "((?<Symbol(s)>-?\\d*[\\.,]?\\d+)180)?"
+    }
+   },
+   {
+    "mid": "55ba3863a3",
+    "sig": "af7e5b87",
+    "id": "26c29c553f43",
+    "fn": "dist/index.js::r",
+    "path": "out",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     true,
+     {
+      "$f": ""
+     }
+    ],
+    "want": {
+     "ok": "((?<true>-?\\d*[\\.,]?\\d+)() => 1)?"
+    },
+    "got": {
+     "ok": "((?<true>-?\\d*[\\.,]?\\d+)function () { return undefined; })?"
+    }
+   },
+   {
+    "mid": "067e4c19f0",
+    "sig": "af7e5b87",
+    "id": "51a1d23840eb",
+    "fn": "dist/index.js::r",
+    "path": "out",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     0,
+     {
+      "$f": ""
+     }
+    ],
+    "want": {
+     "ok": "((?<0>-?\\d*[\\.,]?\\d+)() => 1)?"
+    },
+    "got": {
+     "ok": "((?<0>-?\\d*[\\.,]?\\d+)function () { return undefined; })?"
+    }
+   }
+  ],
+  "candidate": "ok"
+ },
+ "tinyduration/dist/index.js::parseNum": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::parseNum",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 455,
+  "lock": true,
+  "n": 455,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "tinyduration/dist/index.js::parse": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::parse",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 573,
+  "lock": true,
+  "n": 573,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "tinyduration/dist/index.js::s": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::s",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 428,
+  "lock": true,
+  "n": 428,
+  "bad": 2,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "045e8cd276",
+    "sig": "7554a9b6",
+    "id": "7d7982242c24",
+    "fn": "dist/index.js::s",
+    "path": "out",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     0
+    ],
+    "want": {
+     "ok": "() => 10"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "number.toFixed is not a function",
+      "engine": true
+     }
+    }
+   },
+   {
+    "mid": "27f188b3d9",
+    "sig": "7554a9b6",
+    "id": "f6e807a7db7f",
+    "fn": "dist/index.js::s",
+    "path": "out",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     true
+    ],
+    "want": {
+     "ok": "() => 1true"
+    },
+    "got": {
+     "$throw": {
+      "name": "TypeError",
+      "msg": "number.toFixed is not a function",
+      "engine": true
+     }
+    }
+   }
+  ],
+  "candidate": "ok"
+ },
+ "tinyduration/dist/index.js::serialize": {
+  "lib": "tinyduration",
+  "fn": "dist/index.js::serialize",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 549,
+  "lock": true,
+  "n": 549,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ }
+}

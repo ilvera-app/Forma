@@ -1,0 +1,171 @@
+{
+  "registered": "747c0cec7c2242e980b2f39a38a3c1c81aa8f5d144926fc0c3e9b16b42e4f605",
+  "seconds": 28.828,
+  "sources": {
+    "forma/deliberate.py": "a3b6dc38db883ea4a6618df40b9e15724b819560e832b5526228c1b8a067ed5f",
+    "forma/proof.py": "21a0d02efc6cb192d3c1f75e1eee42f3311cbb36602c7f26918c1dcb7c694fce",
+    "forma/python_edge.py": "8de3933ac0b9a1a9843ebcb5985b9916512bcb25ba222dd357d90ea8f7796c91",
+    "forma/targets.py": "ae528283fdc5a45e21803b15df9bdfea618cca884f8b1fdaed75c1de904f1664",
+    "studies/translation.py": "8087e4ee24afdf823686d938b6947267539b57269a542e15b94db4d7dcd13d86"
+  },
+  "sweep": {
+    "certified": {
+      "16": 16,
+      "32": 140,
+      "64": 84
+    },
+    "concrete": 23520,
+    "counterexamples": {
+      "repeated_in_cpython": 160
+    },
+    "covered": 240,
+    "full": {
+      "different": 155,
+      "proved": 84,
+      "unknown": 1
+    },
+    "methods": {
+      "execution": 160,
+      "inconclusive": 4,
+      "simplification": 225,
+      "solver and execution": 8,
+      "unsatisfiable difference": 15
+    },
+    "programs": 240
+  },
+  "wrong": {
+    "charge": {
+      "argument_types": [
+        "integer",
+        "integer"
+      ],
+      "assumptions": [
+        "ordinary Python builtins",
+        "i64 signed",
+        "Boolean arguments are 0 or 1"
+      ],
+      "attempts": [
+        {
+          "bits": 64,
+          "cases": "340282366920938463463374607431768211456",
+          "inclusive": [
+            -9223372036854775808,
+            9223372036854775807
+          ],
+          "method": "execution",
+          "outcome": "different",
+          "witness": {
+            "arguments": [
+              -9223372036854775808,
+              -9223372036854775808
+            ],
+            "measured_wasm": 0,
+            "python_math": 85070591730234615865843651857942052864
+          }
+        },
+        {
+          "bits": 32,
+          "cases": "18446744073709551616",
+          "inclusive": [
+            -2147483648,
+            2147483647
+          ],
+          "method": "simplification",
+          "outcome": "proved"
+        }
+      ],
+      "claim": "equal return values in the recorded box, exact integers and Booleans",
+      "covered": true,
+      "output": "integer",
+      "permission": null,
+      "proved": 32,
+      "python": "50a0bef38c1b0fde98d73f677ccfebe27d8208ad118a6e572dc707f9f689bc9e",
+      "solver": "5.4.1",
+      "wasm": "a7e885256d8edae8f09825f4040c8272fd13210f2862a28146d6391204ae87a8"
+    },
+    "examples_outside_release_box": {
+      "argument_types": [
+        "integer",
+        "integer"
+      ],
+      "assumptions": [
+        "ordinary Python builtins",
+        "i64 signed",
+        "Boolean arguments are 0 or 1"
+      ],
+      "attempts": [
+        {
+          "bits": 64,
+          "cases": "340282366920938463463374607431768211456",
+          "inclusive": [
+            -9223372036854775808,
+            9223372036854775807
+          ],
+          "method": "execution",
+          "outcome": "different",
+          "witness": {
+            "arguments": [
+              -9223372036854775808,
+              -9223372036854775808
+            ],
+            "measured_wasm": 0,
+            "python_math": 85070591730234615865843651857942052864
+          }
+        },
+        {
+          "bits": 32,
+          "cases": "18446744073709551616",
+          "inclusive": [
+            -2147483648,
+            2147483647
+          ],
+          "method": "simplification",
+          "outcome": "proved"
+        }
+      ],
+      "claim": "equal return values in the recorded box, exact integers and Booleans",
+      "covered": false,
+      "output": "integer",
+      "permission": null,
+      "proved": 32,
+      "python": "50a0bef38c1b0fde98d73f677ccfebe27d8208ad118a6e572dc707f9f689bc9e",
+      "solver": "5.4.1",
+      "wasm": "a7e885256d8edae8f09825f4040c8272fd13210f2862a28146d6391204ae87a8"
+    },
+    "found": 143,
+    "hidden_mutations": 143,
+    "identity": {
+      "argument_types": [
+        "integer",
+        "integer"
+      ],
+      "assumptions": [
+        "ordinary Python builtins",
+        "i64 signed",
+        "Boolean arguments are 0 or 1"
+      ],
+      "attempts": [
+        {
+          "bits": 64,
+          "cases": "340282366920938463463374607431768211456",
+          "inclusive": [
+            -9223372036854775808,
+            9223372036854775807
+          ],
+          "method": "unsatisfiable difference",
+          "outcome": "proved"
+        }
+      ],
+      "claim": "equal return values in the recorded box, exact integers and Booleans",
+      "covered": true,
+      "output": "integer",
+      "permission": null,
+      "proved": 64,
+      "python": "3eab95f8836b5babe012b3bcf225950df6901fd9caf4503f5897f6e3447621a1",
+      "solver": "5.4.1",
+      "wasm": "e9a4df5cf02e2b7fc5522621e7c27324a53b4a258c117d7faeafb85d3eda4d2d"
+    },
+    "small_grid_agreements": 7007,
+    "wrong_interfaces_held": 5
+  }
+}

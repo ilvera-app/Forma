@@ -1,0 +1,18 @@
+[
+ {
+  "name": "toNum",
+  "status": "BUILT",
+  "rounds": 1,
+  "probes": 9,
+  "ms": 56,
+  "trainRows": 79,
+  "held": 1550,
+  "wrongA": 0,
+  "wrongB": 0,
+  "throwCases": 0,
+  "throwMatch": 0,
+  "ex": null,
+  "js": "function rb(v_p0) {\n  if ((v_p0 === null)) return (0);\n  if ((v_p0 === undefined)) return (0);\n  if ((typeof v_p0 === 'boolean')) return (0);\n  if (Array.isArray(v_p0)) return (0);\n  if (((x) => typeof x === 'object' && x !== null && !Array.isArray(x))(v_p0)) return (0);\n  if ((typeof v_p0 === 'number')) return v_p0;\n  return v_p0.length;\n  }",
+  "subs": 7
+ }
+]

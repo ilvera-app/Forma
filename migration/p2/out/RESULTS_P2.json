@@ -1,0 +1,413 @@
+{
+ "support": {
+  "ok": 61,
+  "unsupported": 120
+ },
+ "unsupported_reasons": [
+  [
+   "time limit",
+   12
+  ],
+  [
+   "regex value",
+   9
+  ],
+  [
+   "string method split",
+   7
+  ],
+  [
+   "closure value",
+   7
+  ],
+  [
+   "new Bn",
+   6
+  ],
+  [
+   "inherited member toString",
+   5
+  ],
+  [
+   "new Date",
+   5
+  ],
+  [
+   "new Int32Array",
+   5
+  ],
+  [
+   "destructuring",
+   4
+  ],
+  [
+   "local function declaration",
+   4
+  ],
+  [
+   "new RegExp",
+   4
+  ],
+  [
+   "object with dynamic",
+   4
+  ],
+  [
+   "new Pipe",
+   4
+  ],
+  [
+   "new Uint8Array",
+   3
+  ],
+  [
+   "call of free",
+   3
+  ],
+  [
+   "bin in",
+   3
+  ],
+  [
+   "string member constructor",
+   3
+  ],
+  [
+   "bin instanceof",
+   3
+  ],
+  [
+   "Object.keys",
+   2
+  ],
+  [
+   "param default throws",
+   2
+  ],
+  [
+   "module const is",
+   2
+  ],
+  [
+   "for-in",
+   2
+  ],
+  [
+   "string method toFixed",
+   2
+  ],
+  [
+   "call of local",
+   2
+  ],
+  [
+   "free variable Array",
+   2
+  ],
+  [
+   "function value identity",
+   1
+  ],
+  [
+   "free variable semver",
+   1
+  ],
+  [
+   "new NullObject",
+   1
+  ],
+  [
+   "new Array",
+   1
+  ],
+  [
+   "string method push",
+   1
+  ],
+  [
+   "string with dynamic",
+   1
+  ],
+  [
+   "free variable Boolean",
+   1
+  ],
+  [
+   "param pattern",
+   1
+  ],
+  [
+   "string method exec",
+   1
+  ],
+  [
+   "free variable String",
+   1
+  ],
+  [
+   "string method toString",
+   1
+  ],
+  [
+   "typeof free var",
+   1
+  ],
+  [
+   "function value defaultStringLength",
+   1
+  ],
+  [
+   "string method codePointAt",
+   1
+  ],
+  [
+   "error member message",
+   1
+  ]
+ ],
+ "table_rs": {
+  "word-wrap": {
+   "UNKNOWN": 1,
+   "unsupported": 2,
+   "no change made": 1
+  },
+  "ALL": {
+   "UNKNOWN": 3,
+   "unsupported": 120,
+   "no change made": 30,
+   "PROVEN": 4,
+   "not run (time)": 24
+  },
+  "compare-versions": {
+   "unsupported": 7,
+   "PROVEN": 1,
+   "no change made": 3
+  },
+  "content-type": {
+   "unsupported": 7,
+   "UNKNOWN": 1
+  },
+  "range-parser": {
+   "unsupported": 3,
+   "not run (time)": 1
+  },
+  "parse-link-header": {
+   "no change made": 1,
+   "unsupported": 5
+  },
+  "querystringify": {
+   "unsupported": 4
+  },
+  "tinyduration": {
+   "no change made": 1,
+   "UNKNOWN": 1,
+   "unsupported": 3
+  },
+  "fast-diff": {
+   "unsupported": 12,
+   "not run (time)": 5,
+   "no change made": 2
+  },
+  "minimist": {
+   "unsupported": 3,
+   "PROVEN": 1
+  },
+  "strip-json-comments": {
+   "no change made": 1,
+   "unsupported": 2,
+   "not run (time)": 1
+  },
+  "shell-quote": {
+   "unsupported": 8
+  },
+  "jsesc": {
+   "unsupported": 11,
+   "no change made": 3
+  },
+  "color-diff": {
+   "unsupported": 3,
+   "no change made": 2,
+   "not run (time)": 5
+  },
+  "markdown-table": {
+   "no change made": 1,
+   "unsupported": 2,
+   "PROVEN": 1
+  },
+  "jsonpointer": {
+   "no change made": 1,
+   "unsupported": 6
+  },
+  "ngeohash": {
+   "unsupported": 8,
+   "not run (time)": 5,
+   "no change made": 1,
+   "PROVEN": 1
+  },
+  "suncalc": {
+   "unsupported": 13,
+   "no change made": 10,
+   "not run (time)": 5
+  },
+  "leb128": {
+   "unsupported": 10
+  },
+  "kind-of": {
+   "unsupported": 9,
+   "not run (time)": 1
+  },
+  "percentile": {
+   "no change made": 3,
+   "unsupported": 2,
+   "not run (time)": 1
+  }
+ },
+ "control_js": {
+  "total": 165,
+  "not tested (not run)": 57,
+  "truth-different": 93,
+  "refuted with real counterexample": 93,
+  "no difference found by tests": 15,
+  "  of these: BOUNDED": 1,
+  "  of these: PROVEN": 10,
+  "  of these: UNKNOWN": 4
+ },
+ "false_proofs_js": [],
+ "escapes": 0,
+ "model_check": {
+  "n": 2202,
+  "match": 1692,
+  "mismatch": 0,
+  "undet": 589,
+  "cut": 55,
+  "funcs": 39
+ },
+ "table_rust": {
+  "word-wrap": {
+   "UNKNOWN": 1,
+   "PROVEN": 1
+  },
+  "ALL": {
+   "UNKNOWN": 23,
+   "PROVEN": 15
+  },
+  "compare-versions": {
+   "PROVEN": 1,
+   "UNKNOWN": 1
+  },
+  "content-type": {
+   "UNKNOWN": 5
+  },
+  "range-parser": {
+   "UNKNOWN": 1
+  },
+  "parse-link-header": {
+   "UNKNOWN": 1
+  },
+  "tinyduration": {
+   "PROVEN": 1
+  },
+  "fast-diff": {
+   "UNKNOWN": 4,
+   "PROVEN": 2
+  },
+  "strip-json-comments": {
+   "PROVEN": 1
+  },
+  "jsesc": {
+   "UNKNOWN": 1,
+   "PROVEN": 2
+  },
+  "color-diff": {
+   "PROVEN": 2,
+   "UNKNOWN": 2
+  },
+  "markdown-table": {
+   "PROVEN": 1
+  },
+  "ngeohash": {
+   "UNKNOWN": 1,
+   "PROVEN": 1
+  },
+  "suncalc": {
+   "PROVEN": 3,
+   "UNKNOWN": 2
+  },
+  "percentile": {
+   "UNKNOWN": 4
+  }
+ },
+ "rust_unknown_reasons": [
+  [
+   "unsupported: new Uint8Array",
+   4
+  ],
+  [
+   "",
+   3
+  ],
+  [
+   "solver: timeout on 2 of 2 goals",
+   2
+  ],
+  [
+   "solver: timeout on 1 of 1 goals",
+   2
+  ],
+  [
+   "unsupported: abrupt exit inside block expression",
+   2
+  ],
+  [
+   "unsupported: type ['str', 'str'] -> Vec<str>",
+   1
+  ],
+  [
+   "solver: timeout on 17 of 17 goals",
+   1
+  ],
+  [
+   "unsupported: module const is not simple: PARSE_LIN",
+   1
+  ],
+  [
+   "solver: timeout on 4 of 11 goals",
+   1
+  ],
+  [
+   "solver: timeout on 5 of 11 goals",
+   1
+  ],
+  [
+   "solver: timeout on 2 of 3 goals",
+   1
+  ],
+  [
+   "solver: timeout on 4 of 4 goals",
+   1
+  ],
+  [
+   "solver: timeout on 1 of 3 goals",
+   1
+  ],
+  [
+   "solver: timeout on 5 of 7 goals",
+   1
+  ],
+  [
+   "error: IndexError: list index out of range",
+   1
+  ]
+ ],
+ "control_rust": {
+  "total": 26,
+  "truth-different": 20,
+  "refuted with real counterexample": 13,
+  "missed (unknown)": 7,
+  "no difference found by tests": 3,
+  "  of these: UNKNOWN": 1,
+  "  of these: PROVEN": 2,
+  "not tested (unsupported)": 3
+ },
+ "false_proofs_rust": []
+}

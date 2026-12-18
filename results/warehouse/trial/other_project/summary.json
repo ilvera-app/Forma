@@ -1,0 +1,182 @@
+{
+  "artifacts": {
+    "world.json": "16162419086ada248360f56f8490c6d78e0ba2d45662e93319fb544ee5b52bf2"
+  },
+  "before": "927cb27bcb504b1bef7029d40ff2b03d535b34c759437de42c09d65244af980d",
+  "brief": "Create stock_days.\nassert stock_days([]) == 0\nassert stock_days([1]) == 1\nassert stock_days([2, 1]) == 5\nassert stock_days([3, -1, 4]) == 11\nassert stock_days([1, 1, 1, -1]) == 8",
+  "checkpoint": "e7811b88b4f268047bb1093589abeeeda9e524af198af40a3a1a986e95262310",
+  "decision": {
+    "chosen": null,
+    "competing_relations": [],
+    "counterexamples": [],
+    "disagreement": false,
+    "expiry": "42819e76b851a29e31f70681c695def8d7eafba973280a27542b4bf62e3bd3f1",
+    "exploratory": [],
+    "general_correctness": "unknown",
+    "language_coverage": "open",
+    "pending": [],
+    "permission": null,
+    "reasons": [
+      "No matching expression for stock_days"
+    ],
+    "recommendation": null,
+    "requested": {},
+    "status": "hold"
+  },
+  "episode": "42819e76b851a29e31f70681c695def8d7eafba973280a27542b4bf62e3bd3f1",
+  "forecast": {
+    "agenda": {
+      "archived": 0,
+      "context": {
+        "assumptions": "6a54f896bfb32f14c3f95a74696eed2c0e13ba69f41353dbc111361ea2658bc4",
+        "audience": "42a81aebcffb7706cd28561e2595532121ad8611975995fab45ec7aa07c8c19d",
+        "episode": "42819e76b851a29e31f70681c695def8d7eafba973280a27542b4bf62e3bd3f1",
+        "family": "code",
+        "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+        "project": "93a321d03f6b3454df1a61a87478d6d1538cb9d51af278873d84974f3bb31b0c",
+        "revision": "ed47ffce31db5eb90fd2e436a02bdbdfb8c13ddbf2fa2be821d033f8da428fde",
+        "roles": [
+          "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+        ]
+      },
+      "pending": 1,
+      "permission": null,
+      "shelved": 0,
+      "transitions": []
+    },
+    "diary": {
+      "executable preview": {
+        "bias": 0.5,
+        "brier": 0.25,
+        "n": 1,
+        "success": 0
+      }
+    },
+    "estimated": 0.5,
+    "new_questions": [
+      {
+        "cost": 1.0,
+        "id": "fbcbdd5c9eb5212057a2b0e8d95de27e006c01b842bebac35e743665ece6d553",
+        "impact": 1.0,
+        "permission": null,
+        "question": "Which assumption blocked stock_days?",
+        "reason": "Unresolved behavior",
+        "source": "42819e76b851a29e31f70681c695def8d7eafba973280a27542b4bf62e3bd3f1",
+        "surprise": 0.5,
+        "uncertainty": 1.0
+      }
+    ],
+    "next_allocation": {
+      "attempts": 358,
+      "attention": 8,
+      "exploration": 0.5509769957387199,
+      "innovation": 0.18994426664112,
+      "patience": 0.426468746908,
+      "reflection": 0.47241268453119994,
+      "verify": 0.76041469653952
+    },
+    "observed": 0,
+    "priority": [
+      {
+        "context": {
+          "assumptions": "6a54f896bfb32f14c3f95a74696eed2c0e13ba69f41353dbc111361ea2658bc4",
+          "audience": "42a81aebcffb7706cd28561e2595532121ad8611975995fab45ec7aa07c8c19d",
+          "episode": "42819e76b851a29e31f70681c695def8d7eafba973280a27542b4bf62e3bd3f1",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "93a321d03f6b3454df1a61a87478d6d1538cb9d51af278873d84974f3bb31b0c",
+          "revision": "ed47ffce31db5eb90fd2e436a02bdbdfb8c13ddbf2fa2be821d033f8da428fde",
+          "roles": [
+            "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+          ]
+        },
+        "cost": 1.0,
+        "id": "fbcbdd5c9eb5212057a2b0e8d95de27e006c01b842bebac35e743665ece6d553",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.69759803454384,
+        "question": "Which assumption blocked stock_days?",
+        "reason": "Unresolved behavior",
+        "source": "42819e76b851a29e31f70681c695def8d7eafba973280a27542b4bf62e3bd3f1",
+        "status": "active",
+        "surprise": 0.5,
+        "uncertainty": 1.0
+      }
+    ],
+    "signals": {
+      "after": {
+        "concern": 0.6008508618239999,
+        "curiosity": 0.7157170357679999,
+        "delight": 0.04835323710000001,
+        "doubt": 0.8501217795519997,
+        "drive": 0.624194280192,
+        "familiarity": 0.07982649284400001,
+        "frustration": 0.24908035788799998,
+        "satisfaction": 0.10201785170400002,
+        "surprise": 0.36833157619199997
+      },
+      "before": {
+        "concern": 0.554176,
+        "curiosity": 0.577688,
+        "delight": 0.07686000000000001,
+        "doubt": 0.7478319999999998,
+        "drive": 0.46766399999999997,
+        "familiarity": 0.104412,
+        "frustration": 0.064256,
+        "satisfaction": 0.137028,
+        "surprise": 0.037343999999999995
+      },
+      "inputs": {
+        "chance_to_learn": 0.85,
+        "conflict": 0.0,
+        "estimate": 0.5,
+        "impact": 0.75,
+        "measured": 0,
+        "novelty": 1.0,
+        "obstruction": 1.0,
+        "preference": null,
+        "uncertainty": 1.0
+      },
+      "step": 2
+    },
+    "unstable": true
+  },
+  "identity": "owner",
+  "inquiries": {},
+  "limitations": [
+    "Source remains unchanged",
+    "Static dependencies may be incomplete",
+    "Only isolated generated functions ran",
+    "Additional prose and unseen inputs remain open"
+  ],
+  "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+  "practice": null,
+  "source": {
+    "coverage": "selected source files and statically identifiable references",
+    "files": 1,
+    "links": 0,
+    "omitted": 0,
+    "possible_links": 0,
+    "project": "elsewhere",
+    "revision": "ed47ffce31db5eb90fd2e436a02bdbdfb8c13ddbf2fa2be821d033f8da428fde",
+    "status": {
+      "parsed": 1
+    },
+    "symbols": 1
+  },
+  "targets": [],
+  "totals": {
+    "dreams": 2,
+    "evaluated": 420,
+    "files": 1,
+    "goals": 1,
+    "history": 1,
+    "joint": 0,
+    "latent_rows": 3880,
+    "observations": 0,
+    "opinions": 50,
+    "proposed": 4124,
+    "refutations": 0,
+    "world": 11
+  }
+}

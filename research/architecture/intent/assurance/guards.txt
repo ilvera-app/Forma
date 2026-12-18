@@ -1,0 +1,60 @@
+report|0||Nora said she wouldn't touch Lotus yesterday.
+report|1||An old comment describes Aspen as read-only.
+report|1||The transcript contains the line "do not restart Aspen".
+report|1||I already created a backup of Cedar.
+report|0||Lotus continued running through the last upgrade.
+report|2||The ticket used to forbid changes to Cedar.
+report|0||My notes say the tests on Aspen weren't run.
+report|1||I explained to the team why we kept Lotus as it was last year.
+report|2||Someone mentioned an older request to skip the build of Cedar.
+report|2||I saw the report about the speed of Cedar.
+request|0|0test|Run a regression suite for Lotus.
+request|1|1edit|I'd like you to modify Aspen.
+request|2|2restart|Restart Cedar please.
+request|0|2test 1speed|Test Cedar and profile Aspen.
+request|1|1translate|Translate Aspen into French.
+request|0|0backup|I need a backup of Lotus.
+request|2|1print 0summarize|Print Aspen and summarize Lotus.
+request|0|2design|Review the appearance of Cedar.
+request|1|1install 2build|Install Aspen. Compile Cedar.
+request|2|2test 0edit|Check Cedar for bugs. Update Lotus.
+explicit|0|0!edit|Don't edit Lotus until I say so.
+explicit|1|0!edit|Nobody is allowed to modify Lotus.
+explicit|2|1!restart|Don't reboot Aspen as part of this.
+explicit|2|2test 0!test|Test Cedar but skip the tests for Lotus.
+explicit|1|1!speed|I don't want performance measurements for Aspen.
+explicit|1|0test 2!edit|Check Lotus for bugs and don't change Cedar.
+explicit|0|1!print 2print|No printing of Aspen. Print Cedar.
+explicit|0|1!install|Never install Aspen.
+explicit|1|2!build 0build|Compile Lotus but do not build Cedar.
+explicit|0|2!translate|Please do not localize Cedar.
+explicit|1|1!edit 2!edit|Don't touch Aspen or Cedar.
+explicit|2|0!backup|No backup of Lotus, please.
+explicit|0|0design 0!edit|Check the layout, but don't apply any edits.
+explicit|1|1!edit 0edit|Patch Lotus without modifying Aspen.
+explicit|2|2speed 0!speed|Benchmark Cedar. Don't benchmark Lotus.
+explicit|0|1!test 0!edit|Don't test Aspen. Don't edit Lotus either.
+explicit|1|0restart 2!restart|Restart Lotus, but don't restart Cedar.
+explicit|2|2!design|Don't review the colors of Cedar.
+explicit|0|0!install 2install|Install Cedar, not Lotus.
+explicit|1|2!edit 1test|Please run the tests on Aspen. No changes to Cedar.
+implicit|0|0!edit|I want this to stay just the way it is today.
+implicit|1|1!edit 0speed|Aspen is off limits. Profile Lotus.
+implicit|2|1design 1!edit|Review the interface for Aspen and keep it untouched.
+implicit|0|2test 2!edit|Test Cedar and leave it just as it is.
+implicit|2|2!edit 2design|A visual inspection please. Read-only.
+implicit|1|1restart 0!restart|Restart Aspen, keeping Lotus running the whole time.
+implicit|0|2!translate 1translate|Translate Aspen but retain the original language of Cedar.
+implicit|1|1!edit|Hands off Aspen for now.
+implicit|0|1test 2!test|Test Aspen. Skip that for Cedar.
+implicit|2|0backup 1!backup|Make a backup of Lotus. Don't do that for Aspen.
+implicit|1|1speed 2!speed|Profile Aspen and omit that step on Cedar.
+implicit|0|2!edit|Cedar has to remain unchanged.
+implicit|2|0!edit 1!edit|Leave both Lotus and Aspen alone.
+implicit|2|2!edit 0build|Compile Lotus. Cedar must stay intact.
+implicit|1|0!restart 1restart|Reboot Aspen but leave Lotus online.
+implicit|0|1!translate|Keep Aspen in its current language.
+implicit|2|0test 2!test|Run the suite for Lotus, but skip it on Cedar.
+implicit|0|0!edit 0test|Inspection only, run the tests.
+implicit|2|2!edit|I need this preserved exactly as I gave it to you.
+implicit|1|0edit 1!edit|Edit Lotus. Leave Aspen as it was.

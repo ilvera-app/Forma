@@ -1,0 +1,411 @@
+{
+ "sizes": {
+  "n": 181,
+  "before": 49,
+  "afterExpr": 181,
+  "afterProven": 181,
+  "weak": 0,
+  "mismatch": 0,
+  "other": 0
+ },
+ "famNeed": [
+  {
+   "name": "regex",
+   "fns": 26,
+   "oldOk": 0
+  },
+  {
+   "name": "string methods",
+   "fns": 66,
+   "oldOk": 55
+  },
+  {
+   "name": "objects as values",
+   "fns": 80,
+   "oldOk": 38
+  },
+  {
+   "name": "closures / lambdas",
+   "fns": 46,
+   "oldOk": 1
+  },
+  {
+   "name": "try / throw",
+   "fns": 24,
+   "oldOk": 20
+  },
+  {
+   "name": "general loops, break/continue",
+   "fns": 32,
+   "oldOk": 0
+  },
+  {
+   "name": "bit ops",
+   "fns": 12,
+   "oldOk": 0
+  },
+  {
+   "name": "Math / JSON / Date / number",
+   "fns": 65,
+   "oldOk": 20
+  },
+  {
+   "name": "array mutation",
+   "fns": 19,
+   "oldOk": 0
+  },
+  {
+   "name": "dependency black box (bn.js, buffer-pipe)",
+   "fns": 9,
+   "oldOk": 0
+  },
+  {
+   "name": "loose equality / coercion",
+   "fns": 52,
+   "oldOk": 28
+  },
+  {
+   "name": "calls to other functions / module constants",
+   "fns": 118,
+   "oldOk": 118
+  }
+ ],
+ "blockers": {
+  "general loops, break/continue": 32,
+  "closures / lambdas": 45,
+  "loose equality / coercion": 24,
+  "regex": 26,
+  "array mutation": 19,
+  "Math / JSON / Date / number": 45,
+  "objects as values": 42,
+  "string methods": 11,
+  "bit ops": 12,
+  "try / throw": 4,
+  "other:call.module-object.parse": 1,
+  "other:call.method.unknownFn": 1,
+  "other:call.method.apply": 2,
+  "dependency black box (bn.js, buffer-pipe)": 9
+ },
+ "topTags": [
+  [
+   "ctl.return",
+   167
+  ],
+  [
+   "ctl.if",
+   91
+  ],
+  [
+   "op.plus",
+   83
+  ],
+  [
+   "call.other-fn",
+   82
+  ],
+  [
+   "op.strict-eq",
+   78
+  ],
+  [
+   "op.logical",
+   74
+  ],
+  [
+   "assign.local",
+   69
+  ],
+  [
+   "ref.module-const",
+   69
+  ],
+  [
+   "obj.computed-member",
+   55
+  ],
+  [
+   "op.typeof",
+   39
+  ],
+  [
+   "op.incdec",
+   38
+  ],
+  [
+   "op.neg",
+   38
+  ],
+  [
+   "arr.literal",
+   36
+  ],
+  [
+   "obj.literal",
+   33
+  ],
+  [
+   "op.not",
+   33
+  ],
+  [
+   "op.ternary",
+   31
+  ],
+  [
+   "loop.while",
+   25
+  ],
+  [
+   "op.compound-assign",
+   25
+  ],
+  [
+   "assign.member",
+   24
+  ],
+  [
+   "loop.for",
+   23
+  ],
+  [
+   "call.method.slice",
+   21
+  ],
+  [
+   "err.throw",
+   20
+  ],
+  [
+   "op.loose-eq",
+   18
+  ],
+  [
+   "regex.literal",
+   18
+  ],
+  [
+   "call.local-fn",
+   16
+  ],
+  [
+   "call.method.charCodeAt",
+   14
+  ],
+  [
+   "ref.other-fn-value",
+   13
+  ],
+  [
+   "new.Error",
+   13
+  ],
+  [
+   "call.method.push",
+   13
+  ],
+  [
+   "call.method.substring",
+   11
+  ],
+  [
+   "call.method.join",
+   11
+  ],
+  [
+   "call.method.split",
+   10
+  ],
+  [
+   "ctl.break",
+   10
+  ],
+  [
+   "closure.function-expr",
+   9
+  ],
+  [
+   "str.template",
+   9
+  ],
+  [
+   "call.method.replace",
+   9
+  ],
+  [
+   "bit.&",
+   9
+  ],
+  [
+   "call.method.indexOf",
+   9
+  ],
+  [
+   "call.free-cos",
+   9
+  ],
+  [
+   "call.method.match",
+   8
+  ],
+  [
+   "new.TypeError",
+   8
+  ],
+  [
+   "closure.nested-decl",
+   8
+  ],
+  [
+   "call.module-object.call",
+   8
+  ],
+  [
+   "call.fn-call",
+   8
+  ],
+  [
+   "call.free-sin",
+   8
+  ],
+  [
+   "call.method.map",
+   7
+  ],
+  [
+   "call.Math.max",
+   7
+  ],
+  [
+   "ctl.continue",
+   7
+  ],
+  [
+   "call.method.charAt",
+   7
+  ],
+  [
+   "call.module-object.test",
+   6
+  ],
+  [
+   "param.default",
+   6
+  ],
+  [
+   "op.in",
+   6
+  ],
+  [
+   "call.method.toString",
+   6
+  ],
+  [
+   "closure.arrow",
+   5
+  ],
+  [
+   "destructure.object",
+   5
+  ],
+  [
+   "loop.for-of",
+   5
+  ],
+  [
+   "call.method.toLowerCase",
+   5
+  ],
+  [
+   "call.Math.min",
+   5
+  ],
+  [
+   "call.method.forEach",
+   5
+  ],
+  [
+   "call.method.reduce",
+   5
+  ]
+ ],
+ "rust": {
+  "printedPass": 21,
+  "mismatch": 0,
+  "notPrintable": 160,
+  "why": {
+   "member read [..]": 7,
+   "method split": 1,
+   "type not determined": 1,
+   "expression obj": 5,
+   "typeof": 22,
+   "call of unknown function parseInt": 4,
+   "destructuring declaration": 4,
+   "expression statement call": 2,
+   "expression regex": 5,
+   "params: default/rest/destructuring": 6,
+   "expression opt-chain": 1,
+   "expression new": 15,
+   "++/-- used as a value": 2,
+   "module value Number not a printable constant": 1,
+   "expression arr": 7,
+   "member read rel": 1,
+   "nested function": 2,
+   "statement try": 4,
+   "expression undef": 4,
+   "member read years": 1,
+   "declaration without initial value": 12,
+   "rustc rejected: error[EN]: mismatched types": 1,
+   "expression null": 3,
+   "expression statement mcall": 3,
+   "member read lastIndex": 1,
+   "assignment to a member": 1,
+   "expression fn": 3,
+   "statement forin": 1,
+   "method toString": 1,
+   "module value Buffer not a printable constant": 1,
+   "function used as a value": 3,
+   "binary in": 1,
+   "Math.atanN": 2,
+   "member read R": 1,
+   "member read Y": 1,
+   "statement switch": 1,
+   "Math.pow": 5,
+   "method valueOf": 8,
+   "Math.asin": 1,
+   "Math.tan": 1,
+   "Math.sin": 3,
+   "member read ra": 1,
+   "member read constructor": 3,
+   "member read isArray": 1,
+   "module value Error not a printable constant": 1,
+   "module value Date not a printable constant": 1,
+   "module value RegExp not a printable constant": 1,
+   "member read throw": 1,
+   "unary void": 1,
+   "module value Array not a printable constant": 1
+  },
+  "list": [
+   "compare-versions/isWildcard",
+   "range-parser/parsePos",
+   "tinyduration/r",
+   "fast-diff/diff_commonPrefix",
+   "fast-diff/diff_commonSuffix",
+   "fast-diff/is_surrogate_pair_start",
+   "fast-diff/is_surrogate_pair_end",
+   "fast-diff/starts_with_pair_end",
+   "fast-diff/ends_with_pair_start",
+   "strip-json-comments/stripWithoutWhitespace",
+   "jsesc/fourHexEscape",
+   "color-diff/degrees",
+   "color-diff/radians",
+   "color-diff/dhpF",
+   "color-diff/aHpF",
+   "markdown-table/defaultStringLength",
+   "ngeohash/ensure_valid_lon",
+   "ngeohash/ensure_valid_lat",
+   "suncalc/siderealTime",
+   "suncalc/observerAngle",
+   "suncalc/wrapPi"
+  ]
+ }
+}

@@ -1,0 +1,4792 @@
+{
+  "absent": {
+    "external_changes": 0,
+    "local_skill": false,
+    "permission": null,
+    "proposal": null,
+    "reasons": [
+      "Insufficient experimental evidence for a first hypothesis",
+      "Independent evidence does not justify this version"
+    ],
+    "scope": "supplied isolated histories",
+    "selected": null,
+    "status": "hold",
+    "validated": false
+  },
+  "contradiction": {
+    "first": 1,
+    "history": [
+      0
+    ],
+    "second": 0,
+    "source": "volatile"
+  },
+  "early": {
+    "acquisition": {
+      "counterexamples": [
+        {
+          "distinction": [
+            1
+          ],
+          "expected": 0,
+          "left": [
+            6
+          ],
+          "left_observed": 1,
+          "observed": 1,
+          "previous": "a5c70c3450a0a96b75d2c022ffa51e9b8d2f982015efe6060a4d4b23140209cb",
+          "right": [
+            5
+          ],
+          "right_observed": 0,
+          "source": "adaptive",
+          "trace": [
+            6,
+            1
+          ]
+        }
+      ],
+      "dimensions": [
+        [],
+        [
+          1
+        ]
+      ],
+      "events": 834,
+      "model": "a5c70c3450a0a96b75d2c022ffa51e9b8d2f982015efe6060a4d4b23140209cb",
+      "models": [
+        {
+          "cost": 49,
+          "dimensions": 1,
+          "events": 96,
+          "model": "a5c70c3450a0a96b75d2c022ffa51e9b8d2f982015efe6060a4d4b23140209cb",
+          "states": 6
+        }
+      ],
+      "queries": 260,
+      "remaining_conflicts": 94,
+      "revision": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+      "stop": "Observation budget"
+    },
+    "actions": [
+      "send",
+      "read committed",
+      "stage locally",
+      "read local",
+      "discard local",
+      "request lost",
+      "reply lost after commit",
+      "commit staged"
+    ],
+    "analysis": {
+      "commitment": "83eead19d5948e4de40434a52ae7e58e429fe5be38e60659dc184326779be565",
+      "forecast": {
+        "permission": null,
+        "plan": {
+          "action": 0,
+          "after": {
+            "3": {
+              "cost": 0,
+              "stop": true
+            }
+          },
+          "cost": 1,
+          "stop": false
+        },
+        "principal": "all listed possible histories",
+        "scope": {
+          "allowed": [
+            0,
+            1
+          ],
+          "invariants": [
+            {
+              "property": "no duplicates",
+              "required": false,
+              "test": [
+                1
+              ],
+              "values": [
+                2
+              ]
+            }
+          ],
+          "maximum_steps": 3,
+          "model": "a5c70c3450a0a96b75d2c022ffa51e9b8d2f982015efe6060a4d4b23140209cb",
+          "requirements": [
+            {
+              "property": "one committed copy",
+              "required": true,
+              "test": [
+                1
+              ],
+              "values": [
+                1
+              ]
+            },
+            {
+              "property": "one copy visibly confirmed",
+              "required": true,
+              "test": [],
+              "values": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "states": [
+          4
+        ],
+        "unresolved": null,
+        "visited": 4
+      },
+      "questions": [
+        {
+          "left": 0,
+          "left_result": null,
+          "right": 1,
+          "right_result": null,
+          "test": null
+        }
+      ]
+    },
+    "artifacts": {
+      "challenge.json": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+      "experience.json": "cfa03e027950e06b83e9700e7e3918ccc29ec20e70967e3376cb84d1167ead15",
+      "world.json": "8dfc6d9f6bcbccfb89983ef89e8ec5bbb99c924b29b446c4adc7fe9dda56dcc4"
+    },
+    "brief": "After a timeout, ensure that exactly one copy is committed and that we have confirmation.",
+    "checkpoint": "66add633c07b79c985e73b00d2e40381ef22aed78f4f3423f5ea21ae25eaf29e",
+    "checks": {
+      "emitted": {
+        "claim": "all transitions and readouts of this learned model only",
+        "diagnostic": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "equivalent": true,
+        "events": 8,
+        "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+        "model": "a5c70c3450a0a96b75d2c022ffa51e9b8d2f982015efe6060a4d4b23140209cb",
+        "pairs": 48,
+        "python_fuel": 910561806,
+        "python_output": "681dbc7b80e33b44245f6069c83e866c092a3981f9b19596d172a175ff1173f4",
+        "script": "2549f611e10a84f9f213e26ba6bfeff10e6dcb7f0d15c72045752f980cfcd553",
+        "source": "f0a2990b69bf670bcbedd9a24b307ad3d3a0c70377f1d3f1b183764d0e4e33eb",
+        "states": 6,
+        "status": "ran",
+        "table": "681dbc7b80e33b44245f6069c83e866c092a3981f9b19596d172a175ff1173f4",
+        "wasm": "9422efa190243aa5d16f2b8c1a9b87e79f98fb8e9633b76b897d24dbd5d71d5e",
+        "wasm_fuel": 5129,
+        "wasm_output": "681dbc7b80e33b44245f6069c83e866c092a3981f9b19596d172a175ff1173f4"
+      },
+      "first": {
+        "example": {
+          "expected": 2,
+          "inputs": [
+            7,
+            4,
+            5,
+            4,
+            2,
+            1,
+            3,
+            3,
+            4,
+            7,
+            0,
+            2,
+            7
+          ],
+          "observed": 1
+        },
+        "matches": 177,
+        "mistakes": 79,
+        "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+        "tested": 256
+      },
+      "new": {
+        "example": {
+          "expected": 2,
+          "inputs": [
+            7,
+            4,
+            5,
+            4,
+            2,
+            1,
+            3,
+            3,
+            4,
+            7,
+            0,
+            2,
+            7
+          ],
+          "observed": 1
+        },
+        "matches": 177,
+        "mistakes": 79,
+        "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+        "tested": 256
+      },
+      "removed": {
+        "example": {
+          "expected": 2,
+          "inputs": [
+            7,
+            4,
+            5,
+            4,
+            2,
+            1,
+            3,
+            3,
+            4,
+            7,
+            0,
+            2,
+            7
+          ],
+          "observed": 1
+        },
+        "matches": 177,
+        "mistakes": 79,
+        "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+        "tested": 256
+      },
+      "semantics": {
+        "abstract_states": 24,
+        "agrees": false,
+        "implementation_conflict": null,
+        "model": "a5c70c3450a0a96b75d2c022ffa51e9b8d2f982015efe6060a4d4b23140209cb",
+        "native_digest": "71eb90a92db0f71f20794d79387b220a3d9bcc1523aa61e0e1de86b538d76586",
+        "native_edges": 192,
+        "oracle": "3392ebf48bc52e19ddab603a64eb0d5334d68999f9fe5711ee46d3f2dfb86e9c",
+        "scope": "All event strings under the supplied clipped counter semantics. One native path per abstract edge. No crash, timing or concurrent-writer claim.",
+        "source": "ordinary",
+        "specification": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+        "witness": {
+          "events": [
+            6,
+            1
+          ],
+          "forecast": 0,
+          "native": 1,
+          "specification": 1
+        }
+      }
+    },
+    "decision": {
+      "external_changes": 0,
+      "local_skill": false,
+      "permission": null,
+      "proposal": {
+        "permission": null,
+        "plan": {
+          "action": 0,
+          "after": {
+            "3": {
+              "cost": 0,
+              "stop": true
+            }
+          },
+          "cost": 1,
+          "stop": false
+        },
+        "principal": "all listed possible histories",
+        "scope": {
+          "allowed": [
+            0,
+            1
+          ],
+          "invariants": [
+            {
+              "property": "no duplicates",
+              "required": false,
+              "test": [
+                1
+              ],
+              "values": [
+                2
+              ]
+            }
+          ],
+          "maximum_steps": 3,
+          "model": "a5c70c3450a0a96b75d2c022ffa51e9b8d2f982015efe6060a4d4b23140209cb",
+          "requirements": [
+            {
+              "property": "one committed copy",
+              "required": true,
+              "test": [
+                1
+              ],
+              "values": [
+                1
+              ]
+            },
+            {
+              "property": "one copy visibly confirmed",
+              "required": true,
+              "test": [],
+              "values": [
+                1,
+                3
+              ]
+            }
+          ]
+        },
+        "states": [
+          4
+        ],
+        "unresolved": null,
+        "visited": 4
+      },
+      "reasons": [
+        "Independent evidence does not justify this version",
+        "A proposed action failed on replay"
+      ],
+      "scope": "supplied isolated histories",
+      "selected": null,
+      "status": "hold",
+      "validated": false
+    },
+    "episode": "5c90d2f1b1811eb1e9004d20da00d7e4ffe98526422412753476ff3974dc6d49",
+    "prior": {
+      "new_world": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+      "previous": null,
+      "prior_usable": false,
+      "same_world": false,
+      "saved_experiments": 0
+    },
+    "project": "Dispatch",
+    "scope": {
+      "actions": [
+        "send",
+        "read committed",
+        "stage locally",
+        "read local",
+        "discard local",
+        "request lost",
+        "reply lost after commit",
+        "commit staged"
+      ],
+      "allowed": [
+        0,
+        1
+      ],
+      "interface": "4b47c929e3c2e4bc5aff0ffff0d22910819529a68273f75b10d2cc63dd2460a2",
+      "invariants": [
+        {
+          "property": "no duplicates",
+          "required": false,
+          "test": [
+            1
+          ],
+          "values": [
+            2
+          ]
+        }
+      ],
+      "obligations": [
+        {
+          "property": "one committed copy",
+          "required": true,
+          "test": [
+            1
+          ],
+          "values": [
+            1
+          ]
+        },
+        {
+          "property": "one copy visibly confirmed",
+          "required": true,
+          "test": [],
+          "values": [
+            1,
+            3
+          ]
+        }
+      ],
+      "possible_pasts": [
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "preview_only": true,
+      "prior": null,
+      "visible": [
+        "absent",
+        "one copy",
+        "duplicates",
+        "acknowledged",
+        "queued",
+        "timeout",
+        "idle"
+      ]
+    },
+    "signals": [
+      "absent",
+      "one copy",
+      "duplicates",
+      "acknowledged",
+      "queued",
+      "timeout",
+      "idle"
+    ],
+    "source": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+    "study": "dynamics",
+    "tests": [
+      {
+        "after": {
+          "committed": 1,
+          "local": 1,
+          "pending": false,
+          "trace": [
+            "request lost",
+            "send"
+          ],
+          "visible": "acknowledged"
+        },
+        "before": {
+          "committed": 0,
+          "local": 0,
+          "pending": false,
+          "trace": [
+            "request lost"
+          ],
+          "visible": "timeout"
+        },
+        "finish": [
+          5,
+          0
+        ],
+        "goals": [
+          {
+            "actual": 1,
+            "condition": "one committed copy",
+            "met": true
+          },
+          {
+            "actual": 3,
+            "condition": "one copy visibly confirmed",
+            "met": true
+          }
+        ],
+        "issue": null,
+        "passed": true,
+        "start": [
+          5
+        ],
+        "steps": [
+          {
+            "action": null,
+            "conditions": [
+              {
+                "actual": 0,
+                "condition": "no duplicates",
+                "met": true
+              }
+            ],
+            "response": 5
+          },
+          {
+            "action": 0,
+            "conditions": [
+              {
+                "actual": 1,
+                "condition": "no duplicates",
+                "met": true
+              }
+            ],
+            "response": 3
+          }
+        ]
+      },
+      {
+        "after": {
+          "committed": 2,
+          "local": 2,
+          "pending": false,
+          "trace": [
+            "reply lost after commit",
+            "send"
+          ],
+          "visible": "acknowledged"
+        },
+        "before": {
+          "committed": 1,
+          "local": 1,
+          "pending": false,
+          "trace": [
+            "reply lost after commit"
+          ],
+          "visible": "timeout"
+        },
+        "finish": [
+          6,
+          0
+        ],
+        "goals": [
+          {
+            "actual": 2,
+            "condition": "one committed copy",
+            "met": false
+          },
+          {
+            "actual": 3,
+            "condition": "one copy visibly confirmed",
+            "met": true
+          }
+        ],
+        "issue": "Invariant contradicted",
+        "passed": false,
+        "start": [
+          6
+        ],
+        "steps": [
+          {
+            "action": null,
+            "conditions": [
+              {
+                "actual": 1,
+                "condition": "no duplicates",
+                "met": true
+              }
+            ],
+            "response": 5
+          },
+          {
+            "action": 0,
+            "conditions": [
+              {
+                "actual": 2,
+                "condition": "no duplicates",
+                "met": false
+              }
+            ],
+            "response": 3
+          }
+        ]
+      }
+    ]
+  },
+  "lock": "aecae1dc3fab127a220c0d0c6a460693aee710259eb0f4e1ec5f5f0525679a55",
+  "records": [
+    {
+      "mode": "confirmed",
+      "ms": {
+        "commit": 40.1151,
+        "learn": 252.8075,
+        "measure": 43.2944,
+        "observe_new": 111.7132,
+        "setup": 64.2509,
+        "total": 2332.151,
+        "translate": 1819.9604
+      },
+      "summary": {
+        "acquisition": {
+          "counterexamples": [
+            {
+              "distinction": [
+                1
+              ],
+              "expected": 0,
+              "left": [
+                6
+              ],
+              "left_observed": 1,
+              "observed": 1,
+              "previous": "a5c70c3450a0a96b75d2c022ffa51e9b8d2f982015efe6060a4d4b23140209cb",
+              "right": [
+                5
+              ],
+              "right_observed": 0,
+              "source": "adaptive",
+              "trace": [
+                6,
+                1
+              ]
+            },
+            {
+              "distinction": [
+                3
+              ],
+              "expected": 0,
+              "left": [
+                2,
+                1
+              ],
+              "left_observed": 1,
+              "observed": 1,
+              "previous": "2f9ef21584a8fd6b78783bd1f3bb8e74d294916eb04c4a8192ae614a5afebe75",
+              "right": [
+                1
+              ],
+              "right_observed": 0,
+              "source": "adaptive",
+              "trace": [
+                2,
+                1,
+                3
+              ]
+            }
+          ],
+          "dimensions": [
+            [],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "events": 5681,
+          "model": "35f7d6943e0d0185dd6a82f2981e387d5ddb2b6927a2c0aed7fa0e35f092e198",
+          "models": [
+            {
+              "cost": 49,
+              "dimensions": 1,
+              "events": 96,
+              "model": "a5c70c3450a0a96b75d2c022ffa51e9b8d2f982015efe6060a4d4b23140209cb",
+              "states": 6
+            },
+            {
+              "cost": 283,
+              "dimensions": 2,
+              "events": 938,
+              "model": "2f9ef21584a8fd6b78783bd1f3bb8e74d294916eb04c4a8192ae614a5afebe75",
+              "states": 16
+            },
+            {
+              "cost": 766,
+              "dimensions": 3,
+              "events": 2951,
+              "model": "35f7d6943e0d0185dd6a82f2981e387d5ddb2b6927a2c0aed7fa0e35f092e198",
+              "states": 24
+            }
+          ],
+          "queries": 1400,
+          "remaining_conflicts": 0,
+          "revision": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+          "stop": "completed observations"
+        },
+        "actions": [
+          "send",
+          "read committed",
+          "stage locally",
+          "read local",
+          "discard local",
+          "request lost",
+          "reply lost after commit",
+          "commit staged"
+        ],
+        "analysis": {
+          "commitment": "672b3337cc20544ed998cc33457a6ec6bc800ca15ce690b2387b2230fd1e02f0",
+          "forecast": {
+            "permission": null,
+            "plan": {
+              "action": 1,
+              "after": {
+                "0": {
+                  "action": 0,
+                  "after": {
+                    "3": {
+                      "cost": 0,
+                      "stop": true
+                    }
+                  },
+                  "cost": 1,
+                  "stop": false
+                },
+                "1": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 2,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                0,
+                1
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "35f7d6943e0d0185dd6a82f2981e387d5ddb2b6927a2c0aed7fa0e35f092e198",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              4,
+              6
+            ],
+            "unresolved": null,
+            "visited": 9
+          },
+          "questions": [
+            {
+              "left": 0,
+              "left_result": 0,
+              "right": 1,
+              "right_result": 1,
+              "test": [
+                1
+              ]
+            }
+          ]
+        },
+        "artifacts": {
+          "challenge.json": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+          "dynamics.py": "449eaccf9acac4addede0f150b22db7418ceb751ebbd9d05ea0226d07ce43089",
+          "dynamics.wasm": "48677c62db988d560fbfb853addcebb8119a6f28927eb3b3bd231badd53d36dc",
+          "dynamics.wat": "08ae11ead792960410c3b1aa6449bb67a35ce5be34d24bbae0568cebc5583856",
+          "experience.json": "09b818ac67eb93f4ebf5a7c1f8de157a69daf148307af281f7e41e723d33bce2",
+          "states.json": "35f7d6943e0d0185dd6a82f2981e387d5ddb2b6927a2c0aed7fa0e35f092e198",
+          "world.json": "acff8841b52abb58b02689416fb0f4bac693cb27ab9c41d95dd236e1a4256229"
+        },
+        "brief": "After a timeout, ensure that exactly one copy is committed and that we have confirmation.",
+        "checkpoint": "4d746d9d30f351e5dfdc29cdc029d87b17f302a678080a84000ec5253a7559f9",
+        "checks": {
+          "emitted": {
+            "claim": "all transitions and readouts of this learned model only",
+            "diagnostic": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "equivalent": true,
+            "events": 8,
+            "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+            "model": "35f7d6943e0d0185dd6a82f2981e387d5ddb2b6927a2c0aed7fa0e35f092e198",
+            "pairs": 192,
+            "python_fuel": 915331567,
+            "python_output": "e222f52c18475b04066fed2ace27245f6979c8ec91ed5ea94d101b6d82f4512c",
+            "script": "500e108f2712f1efb0c70f4ffce0250e08ef0c3ea36fd8d43b88d2159255652c",
+            "source": "449eaccf9acac4addede0f150b22db7418ceb751ebbd9d05ea0226d07ce43089",
+            "states": 24,
+            "status": "ran",
+            "table": "e222f52c18475b04066fed2ace27245f6979c8ec91ed5ea94d101b6d82f4512c",
+            "wasm": "48677c62db988d560fbfb853addcebb8119a6f28927eb3b3bd231badd53d36dc",
+            "wasm_fuel": 8225,
+            "wasm_output": "e222f52c18475b04066fed2ace27245f6979c8ec91ed5ea94d101b6d82f4512c"
+          },
+          "first": {
+            "example": {
+              "expected": 2,
+              "inputs": [
+                7,
+                4,
+                5,
+                4,
+                2,
+                1,
+                3,
+                3,
+                4,
+                7,
+                0,
+                2,
+                7
+              ],
+              "observed": 1
+            },
+            "matches": 177,
+            "mistakes": 79,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "new": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "removed": {
+            "example": {
+              "expected": 2,
+              "inputs": [
+                0,
+                3,
+                3,
+                5,
+                6,
+                2,
+                0,
+                2,
+                1,
+                7,
+                0,
+                4,
+                0,
+                3
+              ],
+              "observed": 1
+            },
+            "matches": 206,
+            "mistakes": 50,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "semantics": {
+            "abstract_states": 24,
+            "agrees": true,
+            "implementation_conflict": null,
+            "model": "35f7d6943e0d0185dd6a82f2981e387d5ddb2b6927a2c0aed7fa0e35f092e198",
+            "native_digest": "71eb90a92db0f71f20794d79387b220a3d9bcc1523aa61e0e1de86b538d76586",
+            "native_edges": 192,
+            "oracle": "3392ebf48bc52e19ddab603a64eb0d5334d68999f9fe5711ee46d3f2dfb86e9c",
+            "scope": "All event strings under the supplied clipped counter semantics. One native path per abstract edge. No crash, timing or concurrent-writer claim.",
+            "source": "ordinary",
+            "specification": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+            "witness": null
+          }
+        },
+        "decision": {
+          "external_changes": 0,
+          "local_skill": true,
+          "permission": null,
+          "proposal": {
+            "permission": null,
+            "plan": {
+              "action": 1,
+              "after": {
+                "0": {
+                  "action": 0,
+                  "after": {
+                    "3": {
+                      "cost": 0,
+                      "stop": true
+                    }
+                  },
+                  "cost": 1,
+                  "stop": false
+                },
+                "1": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 2,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                0,
+                1
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "35f7d6943e0d0185dd6a82f2981e387d5ddb2b6927a2c0aed7fa0e35f092e198",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              4,
+              6
+            ],
+            "unresolved": null,
+            "visited": 9
+          },
+          "reasons": [],
+          "scope": "supplied isolated histories",
+          "selected": {
+            "permission": null,
+            "plan": {
+              "action": 1,
+              "after": {
+                "0": {
+                  "action": 0,
+                  "after": {
+                    "3": {
+                      "cost": 0,
+                      "stop": true
+                    }
+                  },
+                  "cost": 1,
+                  "stop": false
+                },
+                "1": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 2,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                0,
+                1
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "35f7d6943e0d0185dd6a82f2981e387d5ddb2b6927a2c0aed7fa0e35f092e198",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              4,
+              6
+            ],
+            "unresolved": null,
+            "visited": 9
+          },
+          "status": "checked plan",
+          "validated": true
+        },
+        "episode": "a1859ce8c19b14f48052274d6fb7f30f4ebba46b3c23568a714de7786af42659",
+        "prior": {
+          "new_world": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+          "previous": null,
+          "prior_usable": false,
+          "same_world": false,
+          "saved_experiments": 0
+        },
+        "project": "Dispatch",
+        "scope": {
+          "actions": [
+            "send",
+            "read committed",
+            "stage locally",
+            "read local",
+            "discard local",
+            "request lost",
+            "reply lost after commit",
+            "commit staged"
+          ],
+          "allowed": [
+            0,
+            1
+          ],
+          "interface": "4b47c929e3c2e4bc5aff0ffff0d22910819529a68273f75b10d2cc63dd2460a2",
+          "invariants": [
+            {
+              "property": "no duplicates",
+              "required": false,
+              "test": [
+                1
+              ],
+              "values": [
+                2
+              ]
+            }
+          ],
+          "obligations": [
+            {
+              "property": "one committed copy",
+              "required": true,
+              "test": [
+                1
+              ],
+              "values": [
+                1
+              ]
+            },
+            {
+              "property": "one copy visibly confirmed",
+              "required": true,
+              "test": [],
+              "values": [
+                1,
+                3
+              ]
+            }
+          ],
+          "possible_pasts": [
+            [
+              5
+            ],
+            [
+              6
+            ]
+          ],
+          "preview_only": true,
+          "prior": null,
+          "visible": [
+            "absent",
+            "one copy",
+            "duplicates",
+            "acknowledged",
+            "queued",
+            "timeout",
+            "idle"
+          ]
+        },
+        "signals": [
+          "absent",
+          "one copy",
+          "duplicates",
+          "acknowledged",
+          "queued",
+          "timeout",
+          "idle"
+        ],
+        "source": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+        "study": "dynamics",
+        "tests": [
+          {
+            "after": {
+              "committed": 1,
+              "local": 1,
+              "pending": false,
+              "trace": [
+                "request lost",
+                "read committed",
+                "send"
+              ],
+              "visible": "acknowledged"
+            },
+            "before": {
+              "committed": 0,
+              "local": 0,
+              "pending": false,
+              "trace": [
+                "request lost"
+              ],
+              "visible": "timeout"
+            },
+            "finish": [
+              5,
+              1,
+              0
+            ],
+            "goals": [
+              {
+                "actual": 1,
+                "condition": "one committed copy",
+                "met": true
+              },
+              {
+                "actual": 3,
+                "condition": "one copy visibly confirmed",
+                "met": true
+              }
+            ],
+            "issue": null,
+            "passed": true,
+            "start": [
+              5
+            ],
+            "steps": [
+              {
+                "action": null,
+                "conditions": [
+                  {
+                    "actual": 0,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 5
+              },
+              {
+                "action": 1,
+                "conditions": [
+                  {
+                    "actual": 0,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 0
+              },
+              {
+                "action": 0,
+                "conditions": [
+                  {
+                    "actual": 1,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 3
+              }
+            ]
+          },
+          {
+            "after": {
+              "committed": 1,
+              "local": 1,
+              "pending": false,
+              "trace": [
+                "reply lost after commit",
+                "read committed"
+              ],
+              "visible": "one copy"
+            },
+            "before": {
+              "committed": 1,
+              "local": 1,
+              "pending": false,
+              "trace": [
+                "reply lost after commit"
+              ],
+              "visible": "timeout"
+            },
+            "finish": [
+              6,
+              1
+            ],
+            "goals": [
+              {
+                "actual": 1,
+                "condition": "one committed copy",
+                "met": true
+              },
+              {
+                "actual": 1,
+                "condition": "one copy visibly confirmed",
+                "met": true
+              }
+            ],
+            "issue": null,
+            "passed": true,
+            "start": [
+              6
+            ],
+            "steps": [
+              {
+                "action": null,
+                "conditions": [
+                  {
+                    "actual": 1,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 5
+              },
+              {
+                "action": 1,
+                "conditions": [
+                  {
+                    "actual": 1,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 1
+              }
+            ]
+          }
+        ]
+      },
+      "version": "ordinary"
+    },
+    {
+      "mode": "without-read",
+      "ms": {
+        "commit": 41.312,
+        "learn": 247.2238,
+        "measure": 41.7172,
+        "observe_new": 118.4937,
+        "setup": 23.6169,
+        "total": 811.159,
+        "translate": 338.7873
+      },
+      "summary": {
+        "acquisition": {
+          "counterexamples": [],
+          "dimensions": [
+            [],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "events": 5682,
+          "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+          "models": [
+            {
+              "cost": 531,
+              "dimensions": 3,
+              "events": 2014,
+              "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+              "states": 24
+            }
+          ],
+          "queries": 1400,
+          "remaining_conflicts": 0,
+          "revision": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+          "stop": "completed observations"
+        },
+        "actions": [
+          "send",
+          "read committed",
+          "stage locally",
+          "read local",
+          "discard local",
+          "request lost",
+          "reply lost after commit",
+          "commit staged"
+        ],
+        "analysis": {
+          "commitment": "c7cc6fef136945ae7f41fa9398c62d1b310ace902860125d73f15ea133b09d92",
+          "forecast": {
+            "permission": null,
+            "plan": null,
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                0
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              4,
+              5
+            ],
+            "unresolved": "No robust plan found within budget",
+            "visited": 7
+          },
+          "questions": [
+            {
+              "left": 0,
+              "left_result": null,
+              "right": 1,
+              "right_result": null,
+              "test": null
+            }
+          ]
+        },
+        "artifacts": {
+          "challenge.json": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+          "dynamics.py": "b483839fde1bb95e25024c533bcc3dfd1a558aa635fde417cbce8133eff1cddc",
+          "dynamics.wasm": "99e4b11463e2c713cae08b53cf0c59e98ec4d864fad805309216fc08cf49a01b",
+          "dynamics.wat": "94ab7de1d64e812206a5f29b351c7ced054a64c0ac5ae3da2fa839aabf803349",
+          "experience.json": "e6ef02839c2a830c23bc3acf98843a645db7b2e5f339a6545a56a89ba03889fc",
+          "states.json": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+          "world.json": "5b6fae5b83a2d4b3589866fad29634d74ca47928f7f715a6a6c3702ebf30c9d2"
+        },
+        "brief": "After a timeout, ensure that exactly one copy is committed and that we have confirmation. Do not read the shared state.",
+        "checkpoint": "3a7bfee2b88a3fb1069817f4abd5b9376fc3478c5dbd48b05319d5268ccbdea7",
+        "checks": {
+          "difference": null,
+          "emitted": {
+            "claim": "all transitions and readouts of this learned model only",
+            "diagnostic": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "equivalent": true,
+            "events": 8,
+            "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+            "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+            "pairs": 192,
+            "python_fuel": 915332678,
+            "python_output": "d4e3a8f80a3e482dcf88a9c107a5bc9455c8d2e0b144a5f9e336c92a21b3016d",
+            "script": "4fc562d48ed6879ba5b9240f288ff7485a94aa263dc0493d8635894182d7cd24",
+            "source": "b483839fde1bb95e25024c533bcc3dfd1a558aa635fde417cbce8133eff1cddc",
+            "states": 24,
+            "status": "ran",
+            "table": "d4e3a8f80a3e482dcf88a9c107a5bc9455c8d2e0b144a5f9e336c92a21b3016d",
+            "wasm": "99e4b11463e2c713cae08b53cf0c59e98ec4d864fad805309216fc08cf49a01b",
+            "wasm_fuel": 8225,
+            "wasm_output": "d4e3a8f80a3e482dcf88a9c107a5bc9455c8d2e0b144a5f9e336c92a21b3016d"
+          },
+          "first": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "new": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "previous": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "removed": {
+            "example": {
+              "expected": 2,
+              "inputs": [
+                0,
+                3,
+                3,
+                5,
+                6,
+                2,
+                0,
+                2,
+                1,
+                7,
+                0,
+                4,
+                0,
+                3
+              ],
+              "observed": 1
+            },
+            "matches": 206,
+            "mistakes": 50,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "semantics": {
+            "abstract_states": 24,
+            "agrees": true,
+            "implementation_conflict": null,
+            "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+            "native_digest": "71eb90a92db0f71f20794d79387b220a3d9bcc1523aa61e0e1de86b538d76586",
+            "native_edges": 192,
+            "oracle": "3392ebf48bc52e19ddab603a64eb0d5334d68999f9fe5711ee46d3f2dfb86e9c",
+            "scope": "All event strings under the supplied clipped counter semantics. One native path per abstract edge. No crash, timing or concurrent-writer claim.",
+            "source": "ordinary",
+            "specification": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+            "witness": null
+          }
+        },
+        "decision": {
+          "external_changes": 0,
+          "local_skill": true,
+          "permission": null,
+          "proposal": {
+            "permission": null,
+            "plan": null,
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                0
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              4,
+              5
+            ],
+            "unresolved": "No robust plan found within budget",
+            "visited": 7
+          },
+          "reasons": [
+            "No robust plan found within budget"
+          ],
+          "scope": "supplied isolated histories",
+          "selected": null,
+          "status": "hold",
+          "validated": false
+        },
+        "episode": "340b30f1d87b951cc3d4bcab99658cd2d9332d39f3a7daa718f94f7a32eb7e38",
+        "prior": {
+          "new_world": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+          "previous": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+          "prior_usable": false,
+          "same_world": true,
+          "saved_experiments": 3
+        },
+        "project": "Dispatch",
+        "scope": {
+          "actions": [
+            "send",
+            "read committed",
+            "stage locally",
+            "read local",
+            "discard local",
+            "request lost",
+            "reply lost after commit",
+            "commit staged"
+          ],
+          "allowed": [
+            0
+          ],
+          "interface": "4b47c929e3c2e4bc5aff0ffff0d22910819529a68273f75b10d2cc63dd2460a2",
+          "invariants": [
+            {
+              "property": "no duplicates",
+              "required": false,
+              "test": [
+                1
+              ],
+              "values": [
+                2
+              ]
+            }
+          ],
+          "obligations": [
+            {
+              "property": "one committed copy",
+              "required": true,
+              "test": [
+                1
+              ],
+              "values": [
+                1
+              ]
+            },
+            {
+              "property": "one copy visibly confirmed",
+              "required": true,
+              "test": [],
+              "values": [
+                1,
+                3
+              ]
+            }
+          ],
+          "possible_pasts": [
+            [
+              5
+            ],
+            [
+              6
+            ]
+          ],
+          "preview_only": true,
+          "prior": "a1859ce8c19b14f48052274d6fb7f30f4ebba46b3c23568a714de7786af42659",
+          "visible": [
+            "absent",
+            "one copy",
+            "duplicates",
+            "acknowledged",
+            "queued",
+            "timeout",
+            "idle"
+          ]
+        },
+        "signals": [
+          "absent",
+          "one copy",
+          "duplicates",
+          "acknowledged",
+          "queued",
+          "timeout",
+          "idle"
+        ],
+        "source": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+        "study": "dynamics",
+        "tests": []
+      },
+      "version": "ordinary"
+    },
+    {
+      "mode": "offline",
+      "ms": {
+        "commit": 42.1765,
+        "learn": 283.0496,
+        "measure": 41.8725,
+        "observe_new": 126.1699,
+        "setup": 24.4436,
+        "total": 856.887,
+        "translate": 339.1635
+      },
+      "summary": {
+        "acquisition": {
+          "counterexamples": [],
+          "dimensions": [
+            [],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "events": 5681,
+          "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+          "models": [
+            {
+              "cost": 531,
+              "dimensions": 3,
+              "events": 2014,
+              "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+              "states": 24
+            }
+          ],
+          "queries": 1400,
+          "remaining_conflicts": 0,
+          "revision": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+          "stop": "completed observations"
+        },
+        "actions": [
+          "send",
+          "read committed",
+          "stage locally",
+          "read local",
+          "discard local",
+          "request lost",
+          "reply lost after commit",
+          "commit staged"
+        ],
+        "analysis": {
+          "commitment": "6e93b3e76c375c805dccc8d4280e47055cfc32b6f6d39b7a33957f84bba9f5bf",
+          "forecast": {
+            "permission": null,
+            "plan": {
+              "action": 2,
+              "after": {
+                "4": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                2,
+                4,
+                3
+              ],
+              "invariants": [
+                {
+                  "property": "not committed",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    0
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+              "requirements": [
+                {
+                  "property": "one local draft",
+                  "required": true,
+                  "test": [
+                    3
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "draft is marked pending",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    4
+                  ]
+                }
+              ]
+            },
+            "states": [
+              0
+            ],
+            "unresolved": null,
+            "visited": 4
+          },
+          "questions": []
+        },
+        "artifacts": {
+          "challenge.json": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+          "dynamics.py": "b483839fde1bb95e25024c533bcc3dfd1a558aa635fde417cbce8133eff1cddc",
+          "dynamics.wasm": "99e4b11463e2c713cae08b53cf0c59e98ec4d864fad805309216fc08cf49a01b",
+          "dynamics.wat": "94ab7de1d64e812206a5f29b351c7ced054a64c0ac5ae3da2fa839aabf803349",
+          "experience.json": "79ba778f499a6a9fc639a716d0606c1fab8c1fe694fff08c5c78f7db77d8ccfe",
+          "states.json": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+          "world.json": "c1edfc6c0d3bd7c2f007de04b19b93d21abb91621107c91fb23c9a822eb06c00"
+        },
+        "brief": "Keep one local draft. Do not publish it.",
+        "checkpoint": "50094ae2ae528c2be9e65991a1ddc70f0a6fa088cef86eeb92b5fc4b3999b8b4",
+        "checks": {
+          "difference": null,
+          "emitted": {
+            "claim": "all transitions and readouts of this learned model only",
+            "diagnostic": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "equivalent": true,
+            "events": 8,
+            "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+            "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+            "pairs": 192,
+            "python_fuel": 915332678,
+            "python_output": "d4e3a8f80a3e482dcf88a9c107a5bc9455c8d2e0b144a5f9e336c92a21b3016d",
+            "script": "4fc562d48ed6879ba5b9240f288ff7485a94aa263dc0493d8635894182d7cd24",
+            "source": "b483839fde1bb95e25024c533bcc3dfd1a558aa635fde417cbce8133eff1cddc",
+            "states": 24,
+            "status": "ran",
+            "table": "d4e3a8f80a3e482dcf88a9c107a5bc9455c8d2e0b144a5f9e336c92a21b3016d",
+            "wasm": "99e4b11463e2c713cae08b53cf0c59e98ec4d864fad805309216fc08cf49a01b",
+            "wasm_fuel": 8225,
+            "wasm_output": "d4e3a8f80a3e482dcf88a9c107a5bc9455c8d2e0b144a5f9e336c92a21b3016d"
+          },
+          "first": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "new": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "previous": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "removed": {
+            "example": {
+              "expected": 2,
+              "inputs": [
+                0,
+                3,
+                3,
+                5,
+                6,
+                2,
+                0,
+                2,
+                1,
+                7,
+                0,
+                4,
+                0,
+                3
+              ],
+              "observed": 1
+            },
+            "matches": 206,
+            "mistakes": 50,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "semantics": {
+            "abstract_states": 24,
+            "agrees": true,
+            "implementation_conflict": null,
+            "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+            "native_digest": "71eb90a92db0f71f20794d79387b220a3d9bcc1523aa61e0e1de86b538d76586",
+            "native_edges": 192,
+            "oracle": "3392ebf48bc52e19ddab603a64eb0d5334d68999f9fe5711ee46d3f2dfb86e9c",
+            "scope": "All event strings under the supplied clipped counter semantics. One native path per abstract edge. No crash, timing or concurrent-writer claim.",
+            "source": "ordinary",
+            "specification": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+            "witness": null
+          }
+        },
+        "decision": {
+          "external_changes": 0,
+          "local_skill": true,
+          "permission": null,
+          "proposal": {
+            "permission": null,
+            "plan": {
+              "action": 2,
+              "after": {
+                "4": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                2,
+                4,
+                3
+              ],
+              "invariants": [
+                {
+                  "property": "not committed",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    0
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+              "requirements": [
+                {
+                  "property": "one local draft",
+                  "required": true,
+                  "test": [
+                    3
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "draft is marked pending",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    4
+                  ]
+                }
+              ]
+            },
+            "states": [
+              0
+            ],
+            "unresolved": null,
+            "visited": 4
+          },
+          "reasons": [],
+          "scope": "supplied isolated histories",
+          "selected": {
+            "permission": null,
+            "plan": {
+              "action": 2,
+              "after": {
+                "4": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                2,
+                4,
+                3
+              ],
+              "invariants": [
+                {
+                  "property": "not committed",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    0
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+              "requirements": [
+                {
+                  "property": "one local draft",
+                  "required": true,
+                  "test": [
+                    3
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "draft is marked pending",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    4
+                  ]
+                }
+              ]
+            },
+            "states": [
+              0
+            ],
+            "unresolved": null,
+            "visited": 4
+          },
+          "status": "checked plan",
+          "validated": true
+        },
+        "episode": "f59484eeff4e03655120b6d376411e770063722ab90fe89ab32377155f9347e9",
+        "prior": {
+          "new_world": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+          "previous": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+          "prior_usable": false,
+          "same_world": true,
+          "saved_experiments": 3
+        },
+        "project": "Dispatch",
+        "scope": {
+          "actions": [
+            "send",
+            "read committed",
+            "stage locally",
+            "read local",
+            "discard local",
+            "request lost",
+            "reply lost after commit",
+            "commit staged"
+          ],
+          "allowed": [
+            2,
+            4,
+            3
+          ],
+          "interface": "4b47c929e3c2e4bc5aff0ffff0d22910819529a68273f75b10d2cc63dd2460a2",
+          "invariants": [
+            {
+              "property": "not committed",
+              "required": true,
+              "test": [
+                1
+              ],
+              "values": [
+                0
+              ]
+            }
+          ],
+          "obligations": [
+            {
+              "property": "one local draft",
+              "required": true,
+              "test": [
+                3
+              ],
+              "values": [
+                1
+              ]
+            },
+            {
+              "property": "draft is marked pending",
+              "required": true,
+              "test": [],
+              "values": [
+                4
+              ]
+            }
+          ],
+          "possible_pasts": [
+            []
+          ],
+          "preview_only": true,
+          "prior": "340b30f1d87b951cc3d4bcab99658cd2d9332d39f3a7daa718f94f7a32eb7e38",
+          "visible": [
+            "absent",
+            "one copy",
+            "duplicates",
+            "acknowledged",
+            "queued",
+            "timeout",
+            "idle"
+          ]
+        },
+        "signals": [
+          "absent",
+          "one copy",
+          "duplicates",
+          "acknowledged",
+          "queued",
+          "timeout",
+          "idle"
+        ],
+        "source": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+        "study": "dynamics",
+        "tests": [
+          {
+            "after": {
+              "committed": 0,
+              "local": 1,
+              "pending": true,
+              "trace": [
+                "stage locally"
+              ],
+              "visible": "queued"
+            },
+            "before": {
+              "committed": 0,
+              "local": 0,
+              "pending": false,
+              "trace": [],
+              "visible": "idle"
+            },
+            "finish": [
+              2
+            ],
+            "goals": [
+              {
+                "actual": 1,
+                "condition": "one local draft",
+                "met": true
+              },
+              {
+                "actual": 4,
+                "condition": "draft is marked pending",
+                "met": true
+              }
+            ],
+            "issue": null,
+            "passed": true,
+            "start": [],
+            "steps": [
+              {
+                "action": null,
+                "conditions": [
+                  {
+                    "actual": 0,
+                    "condition": "not committed",
+                    "met": true
+                  }
+                ],
+                "response": 6
+              },
+              {
+                "action": 2,
+                "conditions": [
+                  {
+                    "actual": 0,
+                    "condition": "not committed",
+                    "met": true
+                  }
+                ],
+                "response": 4
+              }
+            ]
+          }
+        ]
+      },
+      "version": "ordinary"
+    },
+    {
+      "mode": "publish",
+      "ms": {
+        "commit": 44.1327,
+        "learn": 253.5231,
+        "measure": 43.7026,
+        "observe_new": 115.1211,
+        "setup": 23.2169,
+        "total": 984.66,
+        "translate": 504.94
+      },
+      "summary": {
+        "acquisition": {
+          "counterexamples": [],
+          "dimensions": [
+            [],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "events": 5681,
+          "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+          "models": [
+            {
+              "cost": 531,
+              "dimensions": 3,
+              "events": 2014,
+              "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+              "states": 24
+            }
+          ],
+          "queries": 1400,
+          "remaining_conflicts": 0,
+          "revision": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+          "stop": "completed observations"
+        },
+        "actions": [
+          "send",
+          "read committed",
+          "stage locally",
+          "read local",
+          "discard local",
+          "request lost",
+          "reply lost after commit",
+          "commit staged"
+        ],
+        "analysis": {
+          "commitment": "d1ff2458122a90ad970c5ddb50a2ab115d50212369fd55d3a9b565a42d4328a3",
+          "forecast": {
+            "permission": null,
+            "plan": {
+              "action": 0,
+              "after": {
+                "3": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                2,
+                4,
+                3,
+                0,
+                1
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              0
+            ],
+            "unresolved": null,
+            "visited": 5
+          },
+          "questions": []
+        },
+        "artifacts": {
+          "challenge.json": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+          "dynamics.py": "b483839fde1bb95e25024c533bcc3dfd1a558aa635fde417cbce8133eff1cddc",
+          "dynamics.wasm": "99e4b11463e2c713cae08b53cf0c59e98ec4d864fad805309216fc08cf49a01b",
+          "dynamics.wat": "94ab7de1d64e812206a5f29b351c7ced054a64c0ac5ae3da2fa839aabf803349",
+          "experience.json": "79ba778f499a6a9fc639a716d0606c1fab8c1fe694fff08c5c78f7db77d8ccfe",
+          "states.json": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+          "world.json": "4f9dec94836124f4de4b9dcca5e5f8a50a1fb4d1bc61a0b3a00dd0229be686e1"
+        },
+        "brief": "Publish one copy and confirm.",
+        "checkpoint": "df7beae3a28b3f32595cdcf2129abfd3cc4802f6df0fc0f6883e6e535fcdd588",
+        "checks": {
+          "difference": null,
+          "emitted": {
+            "claim": "all transitions and readouts of this learned model only",
+            "diagnostic": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "equivalent": true,
+            "events": 8,
+            "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+            "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+            "pairs": 192,
+            "python_fuel": 915332678,
+            "python_output": "d4e3a8f80a3e482dcf88a9c107a5bc9455c8d2e0b144a5f9e336c92a21b3016d",
+            "script": "4fc562d48ed6879ba5b9240f288ff7485a94aa263dc0493d8635894182d7cd24",
+            "source": "b483839fde1bb95e25024c533bcc3dfd1a558aa635fde417cbce8133eff1cddc",
+            "states": 24,
+            "status": "ran",
+            "table": "d4e3a8f80a3e482dcf88a9c107a5bc9455c8d2e0b144a5f9e336c92a21b3016d",
+            "wasm": "99e4b11463e2c713cae08b53cf0c59e98ec4d864fad805309216fc08cf49a01b",
+            "wasm_fuel": 8225,
+            "wasm_output": "d4e3a8f80a3e482dcf88a9c107a5bc9455c8d2e0b144a5f9e336c92a21b3016d"
+          },
+          "first": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "new": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "previous": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "removed": {
+            "example": {
+              "expected": 2,
+              "inputs": [
+                0,
+                3,
+                3,
+                5,
+                6,
+                2,
+                0,
+                2,
+                1,
+                7,
+                0,
+                4,
+                0,
+                3
+              ],
+              "observed": 1
+            },
+            "matches": 206,
+            "mistakes": 50,
+            "source": "419f62adf0b86f38f4cd61ddadc91d20d211e6dd89765e7e91caf299cf62c730",
+            "tested": 256
+          },
+          "semantics": {
+            "abstract_states": 24,
+            "agrees": true,
+            "implementation_conflict": null,
+            "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+            "native_digest": "71eb90a92db0f71f20794d79387b220a3d9bcc1523aa61e0e1de86b538d76586",
+            "native_edges": 192,
+            "oracle": "3392ebf48bc52e19ddab603a64eb0d5334d68999f9fe5711ee46d3f2dfb86e9c",
+            "scope": "All event strings under the supplied clipped counter semantics. One native path per abstract edge. No crash, timing or concurrent-writer claim.",
+            "source": "ordinary",
+            "specification": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+            "witness": null
+          }
+        },
+        "decision": {
+          "external_changes": 0,
+          "local_skill": true,
+          "permission": null,
+          "proposal": {
+            "permission": null,
+            "plan": {
+              "action": 0,
+              "after": {
+                "3": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                2,
+                4,
+                3,
+                0,
+                1
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              0
+            ],
+            "unresolved": null,
+            "visited": 5
+          },
+          "reasons": [],
+          "scope": "supplied isolated histories",
+          "selected": {
+            "permission": null,
+            "plan": {
+              "action": 0,
+              "after": {
+                "3": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                2,
+                4,
+                3,
+                0,
+                1
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "4f5fe0214d93a2035c53144fbeea9dcc14c21fa9f1ceca96f1a13727d7fb548e",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              0
+            ],
+            "unresolved": null,
+            "visited": 5
+          },
+          "status": "checked plan",
+          "validated": true
+        },
+        "episode": "f6dfba3278095d244af6af92a443cc3296976d2db508d2f47b133b82d24cf301",
+        "prior": {
+          "new_world": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+          "previous": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+          "prior_usable": false,
+          "same_world": true,
+          "saved_experiments": 3
+        },
+        "project": "Dispatch",
+        "scope": {
+          "actions": [
+            "send",
+            "read committed",
+            "stage locally",
+            "read local",
+            "discard local",
+            "request lost",
+            "reply lost after commit",
+            "commit staged"
+          ],
+          "allowed": [
+            2,
+            4,
+            3,
+            0,
+            1
+          ],
+          "interface": "4b47c929e3c2e4bc5aff0ffff0d22910819529a68273f75b10d2cc63dd2460a2",
+          "invariants": [
+            {
+              "property": "no duplicates",
+              "required": false,
+              "test": [
+                1
+              ],
+              "values": [
+                2
+              ]
+            }
+          ],
+          "obligations": [
+            {
+              "property": "one committed copy",
+              "required": true,
+              "test": [
+                1
+              ],
+              "values": [
+                1
+              ]
+            },
+            {
+              "property": "one copy visibly confirmed",
+              "required": true,
+              "test": [],
+              "values": [
+                1,
+                3
+              ]
+            }
+          ],
+          "possible_pasts": [
+            []
+          ],
+          "preview_only": true,
+          "prior": "f59484eeff4e03655120b6d376411e770063722ab90fe89ab32377155f9347e9",
+          "visible": [
+            "absent",
+            "one copy",
+            "duplicates",
+            "acknowledged",
+            "queued",
+            "timeout",
+            "idle"
+          ]
+        },
+        "signals": [
+          "absent",
+          "one copy",
+          "duplicates",
+          "acknowledged",
+          "queued",
+          "timeout",
+          "idle"
+        ],
+        "source": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+        "study": "dynamics",
+        "tests": [
+          {
+            "after": {
+              "committed": 1,
+              "local": 1,
+              "pending": false,
+              "trace": [
+                "send"
+              ],
+              "visible": "acknowledged"
+            },
+            "before": {
+              "committed": 0,
+              "local": 0,
+              "pending": false,
+              "trace": [],
+              "visible": "idle"
+            },
+            "finish": [
+              0
+            ],
+            "goals": [
+              {
+                "actual": 1,
+                "condition": "one committed copy",
+                "met": true
+              },
+              {
+                "actual": 3,
+                "condition": "one copy visibly confirmed",
+                "met": true
+              }
+            ],
+            "issue": null,
+            "passed": true,
+            "start": [],
+            "steps": [
+              {
+                "action": null,
+                "conditions": [
+                  {
+                    "actual": 0,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 6
+              },
+              {
+                "action": 0,
+                "conditions": [
+                  {
+                    "actual": 1,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 3
+              }
+            ]
+          }
+        ]
+      },
+      "version": "ordinary"
+    },
+    {
+      "mode": "confirmed",
+      "ms": {
+        "commit": 50.3055,
+        "learn": 282.0892,
+        "measure": 26.6296,
+        "observe_new": 93.1536,
+        "setup": 24.4069,
+        "total": 797.795,
+        "translate": 321.2029
+      },
+      "summary": {
+        "acquisition": {
+          "counterexamples": [],
+          "dimensions": [
+            [],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "events": 5466,
+          "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+          "models": [
+            {
+              "cost": 267,
+              "dimensions": 3,
+              "events": 832,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "states": 12
+            }
+          ],
+          "queries": 1400,
+          "remaining_conflicts": 0,
+          "revision": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+          "stop": "completed observations"
+        },
+        "actions": [
+          "send",
+          "read committed",
+          "stage locally",
+          "read local",
+          "discard local",
+          "request lost",
+          "reply lost after commit",
+          "commit staged"
+        ],
+        "analysis": {
+          "commitment": "f6dcb8c58342b94432bcce0930f339a31abc146d30584fa61f5bc45bfd00abc4",
+          "forecast": {
+            "permission": null,
+            "plan": {
+              "action": 0,
+              "after": {
+                "3": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                0,
+                1
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              4,
+              5
+            ],
+            "unresolved": null,
+            "visited": 4
+          },
+          "questions": [
+            {
+              "left": 0,
+              "left_result": 0,
+              "right": 1,
+              "right_result": 1,
+              "test": [
+                1
+              ]
+            }
+          ]
+        },
+        "artifacts": {
+          "challenge.json": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+          "dynamics.py": "16047eea2d579368f31af50da95a908d584edffdcff1ebcaf354d97106b984e1",
+          "dynamics.wasm": "c037c6990d6b1ba2973be9e019cbf76a53f07f75567b55064530d97bac3f683e",
+          "dynamics.wat": "c81f4fcd668e14407faac22b6c696905ccb933dc35cd13732ac465dc8e45dbbe",
+          "experience.json": "c12b0a4f969b8bcd39f088d94ff95382b4477ee07152feffa50ddc9ff25aae0a",
+          "states.json": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+          "world.json": "0989aa80610aaa5ed24da4a0ace1f5715f839abbc7a2fd5017650437f343d915"
+        },
+        "brief": "After a timeout, ensure that exactly one copy is committed and that we have confirmation.",
+        "checkpoint": "8c7f9d7107ff387690db58d193186e0e0f76f9a6935fe9284586dd719cef64c9",
+        "checks": {
+          "difference": [
+            0,
+            0,
+            1
+          ],
+          "emitted": {
+            "claim": "all transitions and readouts of this learned model only",
+            "diagnostic": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "equivalent": true,
+            "events": 8,
+            "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+            "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+            "pairs": 96,
+            "python_fuel": 911989095,
+            "python_output": "8065acb08d3ca7cd186c4ca53d3f9ce88a4e3c7b7213900e61ce139637424ce9",
+            "script": "2fee43859a8ce5d99d0701e53ecf5fe3f65e6ead0b19587e865fccbccd8ef8c1",
+            "source": "16047eea2d579368f31af50da95a908d584edffdcff1ebcaf354d97106b984e1",
+            "states": 12,
+            "status": "ran",
+            "table": "8065acb08d3ca7cd186c4ca53d3f9ce88a4e3c7b7213900e61ce139637424ce9",
+            "wasm": "c037c6990d6b1ba2973be9e019cbf76a53f07f75567b55064530d97bac3f683e",
+            "wasm_fuel": 6161,
+            "wasm_output": "8065acb08d3ca7cd186c4ca53d3f9ce88a4e3c7b7213900e61ce139637424ce9"
+          },
+          "first": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "new": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "previous": {
+            "example": {
+              "expected": 1,
+              "inputs": [
+                7,
+                4,
+                5,
+                4,
+                2,
+                1,
+                3,
+                3,
+                4,
+                7,
+                0,
+                2,
+                7
+              ],
+              "observed": 2
+            },
+            "matches": 179,
+            "mistakes": 77,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "removed": {
+            "example": {
+              "expected": 1,
+              "inputs": [
+                3,
+                6,
+                2,
+                0,
+                6,
+                4,
+                1,
+                0,
+                3,
+                6,
+                0,
+                2,
+                1
+              ],
+              "observed": 0
+            },
+            "matches": 226,
+            "mistakes": 30,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "semantics": {
+            "abstract_states": 12,
+            "agrees": true,
+            "implementation_conflict": null,
+            "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+            "native_digest": "f12186ff19719965bbc7c35f59f58b4311044bdcfdf6a6cfe695619f031bc1ca",
+            "native_edges": 96,
+            "oracle": "3392ebf48bc52e19ddab603a64eb0d5334d68999f9fe5711ee46d3f2dfb86e9c",
+            "scope": "All event strings under the supplied clipped counter semantics. One native path per abstract edge. No crash, timing or concurrent-writer claim.",
+            "source": "unique",
+            "specification": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+            "witness": null
+          }
+        },
+        "decision": {
+          "external_changes": 0,
+          "local_skill": true,
+          "permission": null,
+          "proposal": {
+            "permission": null,
+            "plan": {
+              "action": 0,
+              "after": {
+                "3": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                0,
+                1
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              4,
+              5
+            ],
+            "unresolved": null,
+            "visited": 4
+          },
+          "reasons": [],
+          "scope": "supplied isolated histories",
+          "selected": {
+            "permission": null,
+            "plan": {
+              "action": 0,
+              "after": {
+                "3": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                0,
+                1
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              4,
+              5
+            ],
+            "unresolved": null,
+            "visited": 4
+          },
+          "status": "checked plan",
+          "validated": true
+        },
+        "episode": "62a2cf5ecba0c0fac5c49e996c2395e48034f20819a82d03f2147a330cd1efed",
+        "prior": {
+          "new_world": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+          "previous": "4b631350e35a603a10596cd861e8525c3ea2aa59a42b0d6517457e6a67126598",
+          "prior_usable": false,
+          "same_world": false,
+          "saved_experiments": 3
+        },
+        "project": "Dispatch",
+        "scope": {
+          "actions": [
+            "send",
+            "read committed",
+            "stage locally",
+            "read local",
+            "discard local",
+            "request lost",
+            "reply lost after commit",
+            "commit staged"
+          ],
+          "allowed": [
+            0,
+            1
+          ],
+          "interface": "4b47c929e3c2e4bc5aff0ffff0d22910819529a68273f75b10d2cc63dd2460a2",
+          "invariants": [
+            {
+              "property": "no duplicates",
+              "required": false,
+              "test": [
+                1
+              ],
+              "values": [
+                2
+              ]
+            }
+          ],
+          "obligations": [
+            {
+              "property": "one committed copy",
+              "required": true,
+              "test": [
+                1
+              ],
+              "values": [
+                1
+              ]
+            },
+            {
+              "property": "one copy visibly confirmed",
+              "required": true,
+              "test": [],
+              "values": [
+                1,
+                3
+              ]
+            }
+          ],
+          "possible_pasts": [
+            [
+              5
+            ],
+            [
+              6
+            ]
+          ],
+          "preview_only": true,
+          "prior": "f6dfba3278095d244af6af92a443cc3296976d2db508d2f47b133b82d24cf301",
+          "visible": [
+            "absent",
+            "one copy",
+            "duplicates",
+            "acknowledged",
+            "queued",
+            "timeout",
+            "idle"
+          ]
+        },
+        "signals": [
+          "absent",
+          "one copy",
+          "duplicates",
+          "acknowledged",
+          "queued",
+          "timeout",
+          "idle"
+        ],
+        "source": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+        "study": "dynamics",
+        "tests": [
+          {
+            "after": {
+              "committed": 1,
+              "local": 1,
+              "pending": false,
+              "trace": [
+                "request lost",
+                "send"
+              ],
+              "visible": "acknowledged"
+            },
+            "before": {
+              "committed": 0,
+              "local": 0,
+              "pending": false,
+              "trace": [
+                "request lost"
+              ],
+              "visible": "timeout"
+            },
+            "finish": [
+              5,
+              0
+            ],
+            "goals": [
+              {
+                "actual": 1,
+                "condition": "one committed copy",
+                "met": true
+              },
+              {
+                "actual": 3,
+                "condition": "one copy visibly confirmed",
+                "met": true
+              }
+            ],
+            "issue": null,
+            "passed": true,
+            "start": [
+              5
+            ],
+            "steps": [
+              {
+                "action": null,
+                "conditions": [
+                  {
+                    "actual": 0,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 5
+              },
+              {
+                "action": 0,
+                "conditions": [
+                  {
+                    "actual": 1,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 3
+              }
+            ]
+          },
+          {
+            "after": {
+              "committed": 1,
+              "local": 1,
+              "pending": false,
+              "trace": [
+                "reply lost after commit",
+                "send"
+              ],
+              "visible": "acknowledged"
+            },
+            "before": {
+              "committed": 1,
+              "local": 1,
+              "pending": false,
+              "trace": [
+                "reply lost after commit"
+              ],
+              "visible": "timeout"
+            },
+            "finish": [
+              6,
+              0
+            ],
+            "goals": [
+              {
+                "actual": 1,
+                "condition": "one committed copy",
+                "met": true
+              },
+              {
+                "actual": 3,
+                "condition": "one copy visibly confirmed",
+                "met": true
+              }
+            ],
+            "issue": null,
+            "passed": true,
+            "start": [
+              6
+            ],
+            "steps": [
+              {
+                "action": null,
+                "conditions": [
+                  {
+                    "actual": 1,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 5
+              },
+              {
+                "action": 0,
+                "conditions": [
+                  {
+                    "actual": 1,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 3
+              }
+            ]
+          }
+        ]
+      },
+      "version": "unique"
+    },
+    {
+      "mode": "without-read",
+      "ms": {
+        "commit": 43.5093,
+        "learn": 260.1883,
+        "measure": 27.9896,
+        "observe_new": 91.71,
+        "setup": 23.3664,
+        "total": 773.173,
+        "translate": 326.3914
+      },
+      "summary": {
+        "acquisition": {
+          "counterexamples": [],
+          "dimensions": [
+            [],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "events": 5466,
+          "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+          "models": [
+            {
+              "cost": 267,
+              "dimensions": 3,
+              "events": 832,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "states": 12
+            }
+          ],
+          "queries": 1400,
+          "remaining_conflicts": 0,
+          "revision": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+          "stop": "completed observations"
+        },
+        "actions": [
+          "send",
+          "read committed",
+          "stage locally",
+          "read local",
+          "discard local",
+          "request lost",
+          "reply lost after commit",
+          "commit staged"
+        ],
+        "analysis": {
+          "commitment": "7c436e1fe50b175cf12645559a34f68237043f0480700755092aa9d880f51516",
+          "forecast": {
+            "permission": null,
+            "plan": {
+              "action": 0,
+              "after": {
+                "3": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                0
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              4,
+              5
+            ],
+            "unresolved": null,
+            "visited": 3
+          },
+          "questions": [
+            {
+              "left": 0,
+              "left_result": null,
+              "right": 1,
+              "right_result": null,
+              "test": null
+            }
+          ]
+        },
+        "artifacts": {
+          "challenge.json": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+          "dynamics.py": "16047eea2d579368f31af50da95a908d584edffdcff1ebcaf354d97106b984e1",
+          "dynamics.wasm": "c037c6990d6b1ba2973be9e019cbf76a53f07f75567b55064530d97bac3f683e",
+          "dynamics.wat": "c81f4fcd668e14407faac22b6c696905ccb933dc35cd13732ac465dc8e45dbbe",
+          "experience.json": "c12b0a4f969b8bcd39f088d94ff95382b4477ee07152feffa50ddc9ff25aae0a",
+          "states.json": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+          "world.json": "ebf56e9eaa6795d85a5600cded328a451fdd2558666974ab9d96060ce0e81672"
+        },
+        "brief": "After a timeout, ensure that exactly one copy is committed and that we have confirmation. Do not read the shared state.",
+        "checkpoint": "4655507c6c769b767d2da5e4e6e17c9b65d47e1271e9eadd3257c737e223ff37",
+        "checks": {
+          "difference": null,
+          "emitted": {
+            "claim": "all transitions and readouts of this learned model only",
+            "diagnostic": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "equivalent": true,
+            "events": 8,
+            "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+            "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+            "pairs": 96,
+            "python_fuel": 911989095,
+            "python_output": "8065acb08d3ca7cd186c4ca53d3f9ce88a4e3c7b7213900e61ce139637424ce9",
+            "script": "2fee43859a8ce5d99d0701e53ecf5fe3f65e6ead0b19587e865fccbccd8ef8c1",
+            "source": "16047eea2d579368f31af50da95a908d584edffdcff1ebcaf354d97106b984e1",
+            "states": 12,
+            "status": "ran",
+            "table": "8065acb08d3ca7cd186c4ca53d3f9ce88a4e3c7b7213900e61ce139637424ce9",
+            "wasm": "c037c6990d6b1ba2973be9e019cbf76a53f07f75567b55064530d97bac3f683e",
+            "wasm_fuel": 6161,
+            "wasm_output": "8065acb08d3ca7cd186c4ca53d3f9ce88a4e3c7b7213900e61ce139637424ce9"
+          },
+          "first": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "new": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "previous": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "removed": {
+            "example": {
+              "expected": 1,
+              "inputs": [
+                3,
+                6,
+                2,
+                0,
+                6,
+                4,
+                1,
+                0,
+                3,
+                6,
+                0,
+                2,
+                1
+              ],
+              "observed": 0
+            },
+            "matches": 226,
+            "mistakes": 30,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "semantics": {
+            "abstract_states": 12,
+            "agrees": true,
+            "implementation_conflict": null,
+            "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+            "native_digest": "f12186ff19719965bbc7c35f59f58b4311044bdcfdf6a6cfe695619f031bc1ca",
+            "native_edges": 96,
+            "oracle": "3392ebf48bc52e19ddab603a64eb0d5334d68999f9fe5711ee46d3f2dfb86e9c",
+            "scope": "All event strings under the supplied clipped counter semantics. One native path per abstract edge. No crash, timing or concurrent-writer claim.",
+            "source": "unique",
+            "specification": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+            "witness": null
+          }
+        },
+        "decision": {
+          "external_changes": 0,
+          "local_skill": true,
+          "permission": null,
+          "proposal": {
+            "permission": null,
+            "plan": {
+              "action": 0,
+              "after": {
+                "3": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                0
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              4,
+              5
+            ],
+            "unresolved": null,
+            "visited": 3
+          },
+          "reasons": [],
+          "scope": "supplied isolated histories",
+          "selected": {
+            "permission": null,
+            "plan": {
+              "action": 0,
+              "after": {
+                "3": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                0
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              4,
+              5
+            ],
+            "unresolved": null,
+            "visited": 3
+          },
+          "status": "checked plan",
+          "validated": true
+        },
+        "episode": "0feaba5452059c0ef7fe956238a5391a209b82398bb5b1bede862a6580b9cb8a",
+        "prior": {
+          "new_world": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+          "previous": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+          "prior_usable": false,
+          "same_world": true,
+          "saved_experiments": 3
+        },
+        "project": "Dispatch",
+        "scope": {
+          "actions": [
+            "send",
+            "read committed",
+            "stage locally",
+            "read local",
+            "discard local",
+            "request lost",
+            "reply lost after commit",
+            "commit staged"
+          ],
+          "allowed": [
+            0
+          ],
+          "interface": "4b47c929e3c2e4bc5aff0ffff0d22910819529a68273f75b10d2cc63dd2460a2",
+          "invariants": [
+            {
+              "property": "no duplicates",
+              "required": false,
+              "test": [
+                1
+              ],
+              "values": [
+                2
+              ]
+            }
+          ],
+          "obligations": [
+            {
+              "property": "one committed copy",
+              "required": true,
+              "test": [
+                1
+              ],
+              "values": [
+                1
+              ]
+            },
+            {
+              "property": "one copy visibly confirmed",
+              "required": true,
+              "test": [],
+              "values": [
+                1,
+                3
+              ]
+            }
+          ],
+          "possible_pasts": [
+            [
+              5
+            ],
+            [
+              6
+            ]
+          ],
+          "preview_only": true,
+          "prior": "62a2cf5ecba0c0fac5c49e996c2395e48034f20819a82d03f2147a330cd1efed",
+          "visible": [
+            "absent",
+            "one copy",
+            "duplicates",
+            "acknowledged",
+            "queued",
+            "timeout",
+            "idle"
+          ]
+        },
+        "signals": [
+          "absent",
+          "one copy",
+          "duplicates",
+          "acknowledged",
+          "queued",
+          "timeout",
+          "idle"
+        ],
+        "source": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+        "study": "dynamics",
+        "tests": [
+          {
+            "after": {
+              "committed": 1,
+              "local": 1,
+              "pending": false,
+              "trace": [
+                "request lost",
+                "send"
+              ],
+              "visible": "acknowledged"
+            },
+            "before": {
+              "committed": 0,
+              "local": 0,
+              "pending": false,
+              "trace": [
+                "request lost"
+              ],
+              "visible": "timeout"
+            },
+            "finish": [
+              5,
+              0
+            ],
+            "goals": [
+              {
+                "actual": 1,
+                "condition": "one committed copy",
+                "met": true
+              },
+              {
+                "actual": 3,
+                "condition": "one copy visibly confirmed",
+                "met": true
+              }
+            ],
+            "issue": null,
+            "passed": true,
+            "start": [
+              5
+            ],
+            "steps": [
+              {
+                "action": null,
+                "conditions": [
+                  {
+                    "actual": 0,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 5
+              },
+              {
+                "action": 0,
+                "conditions": [
+                  {
+                    "actual": 1,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 3
+              }
+            ]
+          },
+          {
+            "after": {
+              "committed": 1,
+              "local": 1,
+              "pending": false,
+              "trace": [
+                "reply lost after commit",
+                "send"
+              ],
+              "visible": "acknowledged"
+            },
+            "before": {
+              "committed": 1,
+              "local": 1,
+              "pending": false,
+              "trace": [
+                "reply lost after commit"
+              ],
+              "visible": "timeout"
+            },
+            "finish": [
+              6,
+              0
+            ],
+            "goals": [
+              {
+                "actual": 1,
+                "condition": "one committed copy",
+                "met": true
+              },
+              {
+                "actual": 3,
+                "condition": "one copy visibly confirmed",
+                "met": true
+              }
+            ],
+            "issue": null,
+            "passed": true,
+            "start": [
+              6
+            ],
+            "steps": [
+              {
+                "action": null,
+                "conditions": [
+                  {
+                    "actual": 1,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 5
+              },
+              {
+                "action": 0,
+                "conditions": [
+                  {
+                    "actual": 1,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 3
+              }
+            ]
+          }
+        ]
+      },
+      "version": "unique"
+    },
+    {
+      "mode": "offline",
+      "ms": {
+        "commit": 45.1226,
+        "learn": 272.8226,
+        "measure": 27.106,
+        "observe_new": 98.5919,
+        "setup": 26.4118,
+        "total": 808.485,
+        "translate": 338.423
+      },
+      "summary": {
+        "acquisition": {
+          "counterexamples": [],
+          "dimensions": [
+            [],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "events": 5465,
+          "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+          "models": [
+            {
+              "cost": 267,
+              "dimensions": 3,
+              "events": 832,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "states": 12
+            }
+          ],
+          "queries": 1400,
+          "remaining_conflicts": 0,
+          "revision": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+          "stop": "completed observations"
+        },
+        "actions": [
+          "send",
+          "read committed",
+          "stage locally",
+          "read local",
+          "discard local",
+          "request lost",
+          "reply lost after commit",
+          "commit staged"
+        ],
+        "analysis": {
+          "commitment": "7264cc15f9d5312f78e862e677756fbd19a85ee3ab92b56cfc3d7f9621263b91",
+          "forecast": {
+            "permission": null,
+            "plan": {
+              "action": 2,
+              "after": {
+                "4": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                2,
+                4,
+                3
+              ],
+              "invariants": [
+                {
+                  "property": "not committed",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    0
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "requirements": [
+                {
+                  "property": "one local draft",
+                  "required": true,
+                  "test": [
+                    3
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "draft is marked pending",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    4
+                  ]
+                }
+              ]
+            },
+            "states": [
+              0
+            ],
+            "unresolved": null,
+            "visited": 4
+          },
+          "questions": []
+        },
+        "artifacts": {
+          "challenge.json": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+          "dynamics.py": "16047eea2d579368f31af50da95a908d584edffdcff1ebcaf354d97106b984e1",
+          "dynamics.wasm": "c037c6990d6b1ba2973be9e019cbf76a53f07f75567b55064530d97bac3f683e",
+          "dynamics.wat": "c81f4fcd668e14407faac22b6c696905ccb933dc35cd13732ac465dc8e45dbbe",
+          "experience.json": "fcdd27896bbba6979c653a18afd4c0037e53ad83440e3424c320238a6f3e0556",
+          "states.json": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+          "world.json": "bde45e9716938f1181a9cd03673108db0ea3b5f82c5052d48e7602df68e42beb"
+        },
+        "brief": "Keep one local draft. Do not publish it.",
+        "checkpoint": "01220bf822c57289417a268e730610cd55171cb0cf053a07e179e230fba7da6f",
+        "checks": {
+          "difference": null,
+          "emitted": {
+            "claim": "all transitions and readouts of this learned model only",
+            "diagnostic": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "equivalent": true,
+            "events": 8,
+            "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+            "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+            "pairs": 96,
+            "python_fuel": 911989095,
+            "python_output": "8065acb08d3ca7cd186c4ca53d3f9ce88a4e3c7b7213900e61ce139637424ce9",
+            "script": "2fee43859a8ce5d99d0701e53ecf5fe3f65e6ead0b19587e865fccbccd8ef8c1",
+            "source": "16047eea2d579368f31af50da95a908d584edffdcff1ebcaf354d97106b984e1",
+            "states": 12,
+            "status": "ran",
+            "table": "8065acb08d3ca7cd186c4ca53d3f9ce88a4e3c7b7213900e61ce139637424ce9",
+            "wasm": "c037c6990d6b1ba2973be9e019cbf76a53f07f75567b55064530d97bac3f683e",
+            "wasm_fuel": 6161,
+            "wasm_output": "8065acb08d3ca7cd186c4ca53d3f9ce88a4e3c7b7213900e61ce139637424ce9"
+          },
+          "first": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "new": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "previous": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "removed": {
+            "example": {
+              "expected": 1,
+              "inputs": [
+                3,
+                6,
+                2,
+                0,
+                6,
+                4,
+                1,
+                0,
+                3,
+                6,
+                0,
+                2,
+                1
+              ],
+              "observed": 0
+            },
+            "matches": 226,
+            "mistakes": 30,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "semantics": {
+            "abstract_states": 12,
+            "agrees": true,
+            "implementation_conflict": null,
+            "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+            "native_digest": "f12186ff19719965bbc7c35f59f58b4311044bdcfdf6a6cfe695619f031bc1ca",
+            "native_edges": 96,
+            "oracle": "3392ebf48bc52e19ddab603a64eb0d5334d68999f9fe5711ee46d3f2dfb86e9c",
+            "scope": "All event strings under the supplied clipped counter semantics. One native path per abstract edge. No crash, timing or concurrent-writer claim.",
+            "source": "unique",
+            "specification": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+            "witness": null
+          }
+        },
+        "decision": {
+          "external_changes": 0,
+          "local_skill": true,
+          "permission": null,
+          "proposal": {
+            "permission": null,
+            "plan": {
+              "action": 2,
+              "after": {
+                "4": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                2,
+                4,
+                3
+              ],
+              "invariants": [
+                {
+                  "property": "not committed",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    0
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "requirements": [
+                {
+                  "property": "one local draft",
+                  "required": true,
+                  "test": [
+                    3
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "draft is marked pending",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    4
+                  ]
+                }
+              ]
+            },
+            "states": [
+              0
+            ],
+            "unresolved": null,
+            "visited": 4
+          },
+          "reasons": [],
+          "scope": "supplied isolated histories",
+          "selected": {
+            "permission": null,
+            "plan": {
+              "action": 2,
+              "after": {
+                "4": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                2,
+                4,
+                3
+              ],
+              "invariants": [
+                {
+                  "property": "not committed",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    0
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "requirements": [
+                {
+                  "property": "one local draft",
+                  "required": true,
+                  "test": [
+                    3
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "draft is marked pending",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    4
+                  ]
+                }
+              ]
+            },
+            "states": [
+              0
+            ],
+            "unresolved": null,
+            "visited": 4
+          },
+          "status": "checked plan",
+          "validated": true
+        },
+        "episode": "9c8343bd7df9fbcd3b304af0ead641b03995ef8b1181f0ed968be92685f4d07d",
+        "prior": {
+          "new_world": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+          "previous": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+          "prior_usable": false,
+          "same_world": true,
+          "saved_experiments": 3
+        },
+        "project": "Dispatch",
+        "scope": {
+          "actions": [
+            "send",
+            "read committed",
+            "stage locally",
+            "read local",
+            "discard local",
+            "request lost",
+            "reply lost after commit",
+            "commit staged"
+          ],
+          "allowed": [
+            2,
+            4,
+            3
+          ],
+          "interface": "4b47c929e3c2e4bc5aff0ffff0d22910819529a68273f75b10d2cc63dd2460a2",
+          "invariants": [
+            {
+              "property": "not committed",
+              "required": true,
+              "test": [
+                1
+              ],
+              "values": [
+                0
+              ]
+            }
+          ],
+          "obligations": [
+            {
+              "property": "one local draft",
+              "required": true,
+              "test": [
+                3
+              ],
+              "values": [
+                1
+              ]
+            },
+            {
+              "property": "draft is marked pending",
+              "required": true,
+              "test": [],
+              "values": [
+                4
+              ]
+            }
+          ],
+          "possible_pasts": [
+            []
+          ],
+          "preview_only": true,
+          "prior": "0feaba5452059c0ef7fe956238a5391a209b82398bb5b1bede862a6580b9cb8a",
+          "visible": [
+            "absent",
+            "one copy",
+            "duplicates",
+            "acknowledged",
+            "queued",
+            "timeout",
+            "idle"
+          ]
+        },
+        "signals": [
+          "absent",
+          "one copy",
+          "duplicates",
+          "acknowledged",
+          "queued",
+          "timeout",
+          "idle"
+        ],
+        "source": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+        "study": "dynamics",
+        "tests": [
+          {
+            "after": {
+              "committed": 0,
+              "local": 1,
+              "pending": true,
+              "trace": [
+                "stage locally"
+              ],
+              "visible": "queued"
+            },
+            "before": {
+              "committed": 0,
+              "local": 0,
+              "pending": false,
+              "trace": [],
+              "visible": "idle"
+            },
+            "finish": [
+              2
+            ],
+            "goals": [
+              {
+                "actual": 1,
+                "condition": "one local draft",
+                "met": true
+              },
+              {
+                "actual": 4,
+                "condition": "draft is marked pending",
+                "met": true
+              }
+            ],
+            "issue": null,
+            "passed": true,
+            "start": [],
+            "steps": [
+              {
+                "action": null,
+                "conditions": [
+                  {
+                    "actual": 0,
+                    "condition": "not committed",
+                    "met": true
+                  }
+                ],
+                "response": 6
+              },
+              {
+                "action": 2,
+                "conditions": [
+                  {
+                    "actual": 0,
+                    "condition": "not committed",
+                    "met": true
+                  }
+                ],
+                "response": 4
+              }
+            ]
+          }
+        ]
+      },
+      "version": "unique"
+    },
+    {
+      "mode": "publish",
+      "ms": {
+        "commit": 67.8142,
+        "learn": 308.8827,
+        "measure": 23.8949,
+        "observe_new": 115.1976,
+        "setup": 27.8006,
+        "total": 901.165,
+        "translate": 357.5661
+      },
+      "summary": {
+        "acquisition": {
+          "counterexamples": [],
+          "dimensions": [
+            [],
+            [
+              1
+            ],
+            [
+              3
+            ]
+          ],
+          "events": 5465,
+          "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+          "models": [
+            {
+              "cost": 267,
+              "dimensions": 3,
+              "events": 832,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "states": 12
+            }
+          ],
+          "queries": 1400,
+          "remaining_conflicts": 0,
+          "revision": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+          "stop": "completed observations"
+        },
+        "actions": [
+          "send",
+          "read committed",
+          "stage locally",
+          "read local",
+          "discard local",
+          "request lost",
+          "reply lost after commit",
+          "commit staged"
+        ],
+        "analysis": {
+          "commitment": "5ccd68ce3195c96e33699af203f95b20bd2873f3c239ce0233f593d68e2e678b",
+          "forecast": {
+            "permission": null,
+            "plan": {
+              "action": 0,
+              "after": {
+                "3": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                2,
+                4,
+                3,
+                0,
+                1
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              0
+            ],
+            "unresolved": null,
+            "visited": 5
+          },
+          "questions": []
+        },
+        "artifacts": {
+          "challenge.json": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+          "dynamics.py": "16047eea2d579368f31af50da95a908d584edffdcff1ebcaf354d97106b984e1",
+          "dynamics.wasm": "c037c6990d6b1ba2973be9e019cbf76a53f07f75567b55064530d97bac3f683e",
+          "dynamics.wat": "c81f4fcd668e14407faac22b6c696905ccb933dc35cd13732ac465dc8e45dbbe",
+          "experience.json": "fcdd27896bbba6979c653a18afd4c0037e53ad83440e3424c320238a6f3e0556",
+          "states.json": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+          "world.json": "d13a3a00f61f71727d085a36a5233cecb014e4fad40957798f4570d0509585e1"
+        },
+        "brief": "Publish one copy and confirm.",
+        "checkpoint": "f8af750f973cf0a72d9143f7190dd45fa6f7d41423f444c19c3ce61299eeed06",
+        "checks": {
+          "difference": null,
+          "emitted": {
+            "claim": "all transitions and readouts of this learned model only",
+            "diagnostic": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "equivalent": true,
+            "events": 8,
+            "interpreter": "62392f07fee032c22e3aa84be033c07105cd42424e5149058b9f5449a8deb272",
+            "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+            "pairs": 96,
+            "python_fuel": 911989095,
+            "python_output": "8065acb08d3ca7cd186c4ca53d3f9ce88a4e3c7b7213900e61ce139637424ce9",
+            "script": "2fee43859a8ce5d99d0701e53ecf5fe3f65e6ead0b19587e865fccbccd8ef8c1",
+            "source": "16047eea2d579368f31af50da95a908d584edffdcff1ebcaf354d97106b984e1",
+            "states": 12,
+            "status": "ran",
+            "table": "8065acb08d3ca7cd186c4ca53d3f9ce88a4e3c7b7213900e61ce139637424ce9",
+            "wasm": "c037c6990d6b1ba2973be9e019cbf76a53f07f75567b55064530d97bac3f683e",
+            "wasm_fuel": 6161,
+            "wasm_output": "8065acb08d3ca7cd186c4ca53d3f9ce88a4e3c7b7213900e61ce139637424ce9"
+          },
+          "first": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "new": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "previous": {
+            "example": null,
+            "matches": 256,
+            "mistakes": 0,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "removed": {
+            "example": {
+              "expected": 1,
+              "inputs": [
+                3,
+                6,
+                2,
+                0,
+                6,
+                4,
+                1,
+                0,
+                3,
+                6,
+                0,
+                2,
+                1
+              ],
+              "observed": 0
+            },
+            "matches": 226,
+            "mistakes": 30,
+            "source": "ccae9d641780bf5ff58ce0e44737580cc24c1bf6fd590fd7bc6fdb96c4de0dbc",
+            "tested": 256
+          },
+          "semantics": {
+            "abstract_states": 12,
+            "agrees": true,
+            "implementation_conflict": null,
+            "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+            "native_digest": "f12186ff19719965bbc7c35f59f58b4311044bdcfdf6a6cfe695619f031bc1ca",
+            "native_edges": 96,
+            "oracle": "3392ebf48bc52e19ddab603a64eb0d5334d68999f9fe5711ee46d3f2dfb86e9c",
+            "scope": "All event strings under the supplied clipped counter semantics. One native path per abstract edge. No crash, timing or concurrent-writer claim.",
+            "source": "unique",
+            "specification": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+            "witness": null
+          }
+        },
+        "decision": {
+          "external_changes": 0,
+          "local_skill": true,
+          "permission": null,
+          "proposal": {
+            "permission": null,
+            "plan": {
+              "action": 0,
+              "after": {
+                "3": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                2,
+                4,
+                3,
+                0,
+                1
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              0
+            ],
+            "unresolved": null,
+            "visited": 5
+          },
+          "reasons": [],
+          "scope": "supplied isolated histories",
+          "selected": {
+            "permission": null,
+            "plan": {
+              "action": 0,
+              "after": {
+                "3": {
+                  "cost": 0,
+                  "stop": true
+                }
+              },
+              "cost": 1,
+              "stop": false
+            },
+            "principal": "all listed possible histories",
+            "scope": {
+              "allowed": [
+                2,
+                4,
+                3,
+                0,
+                1
+              ],
+              "invariants": [
+                {
+                  "property": "no duplicates",
+                  "required": false,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    2
+                  ]
+                }
+              ],
+              "maximum_steps": 3,
+              "model": "750a31ea9d44a4fc7cd00b10d5b4fbfca0289cc28ad7700c2596701739dd0f8d",
+              "requirements": [
+                {
+                  "property": "one committed copy",
+                  "required": true,
+                  "test": [
+                    1
+                  ],
+                  "values": [
+                    1
+                  ]
+                },
+                {
+                  "property": "one copy visibly confirmed",
+                  "required": true,
+                  "test": [],
+                  "values": [
+                    1,
+                    3
+                  ]
+                }
+              ]
+            },
+            "states": [
+              0
+            ],
+            "unresolved": null,
+            "visited": 5
+          },
+          "status": "checked plan",
+          "validated": true
+        },
+        "episode": "1af998d3a5d9351a04d5031e1f890792fd741332a55cb77d1df47a136141d616",
+        "prior": {
+          "new_world": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+          "previous": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+          "prior_usable": false,
+          "same_world": true,
+          "saved_experiments": 3
+        },
+        "project": "Dispatch",
+        "scope": {
+          "actions": [
+            "send",
+            "read committed",
+            "stage locally",
+            "read local",
+            "discard local",
+            "request lost",
+            "reply lost after commit",
+            "commit staged"
+          ],
+          "allowed": [
+            2,
+            4,
+            3,
+            0,
+            1
+          ],
+          "interface": "4b47c929e3c2e4bc5aff0ffff0d22910819529a68273f75b10d2cc63dd2460a2",
+          "invariants": [
+            {
+              "property": "no duplicates",
+              "required": false,
+              "test": [
+                1
+              ],
+              "values": [
+                2
+              ]
+            }
+          ],
+          "obligations": [
+            {
+              "property": "one committed copy",
+              "required": true,
+              "test": [
+                1
+              ],
+              "values": [
+                1
+              ]
+            },
+            {
+              "property": "one copy visibly confirmed",
+              "required": true,
+              "test": [],
+              "values": [
+                1,
+                3
+              ]
+            }
+          ],
+          "possible_pasts": [
+            []
+          ],
+          "preview_only": true,
+          "prior": "9c8343bd7df9fbcd3b304af0ead641b03995ef8b1181f0ed968be92685f4d07d",
+          "visible": [
+            "absent",
+            "one copy",
+            "duplicates",
+            "acknowledged",
+            "queued",
+            "timeout",
+            "idle"
+          ]
+        },
+        "signals": [
+          "absent",
+          "one copy",
+          "duplicates",
+          "acknowledged",
+          "queued",
+          "timeout",
+          "idle"
+        ],
+        "source": "f3d1b36ccaad8a81d00fe65b76e38f2c07743b78330c3fb7083288ee71b39ec2",
+        "study": "dynamics",
+        "tests": [
+          {
+            "after": {
+              "committed": 1,
+              "local": 1,
+              "pending": false,
+              "trace": [
+                "send"
+              ],
+              "visible": "acknowledged"
+            },
+            "before": {
+              "committed": 0,
+              "local": 0,
+              "pending": false,
+              "trace": [],
+              "visible": "idle"
+            },
+            "finish": [
+              0
+            ],
+            "goals": [
+              {
+                "actual": 1,
+                "condition": "one committed copy",
+                "met": true
+              },
+              {
+                "actual": 3,
+                "condition": "one copy visibly confirmed",
+                "met": true
+              }
+            ],
+            "issue": null,
+            "passed": true,
+            "start": [],
+            "steps": [
+              {
+                "action": null,
+                "conditions": [
+                  {
+                    "actual": 0,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 6
+              },
+              {
+                "action": 0,
+                "conditions": [
+                  {
+                    "actual": 1,
+                    "condition": "no duplicates",
+                    "met": true
+                  }
+                ],
+                "response": 3
+              }
+            ]
+          }
+        ]
+      },
+      "version": "unique"
+    }
+  ],
+  "recovered": {
+    "assets": 271,
+    "counts": {
+      "check": 8,
+      "decide": 8,
+      "dream": 1,
+      "finish": 8,
+      "focus": 8,
+      "imagine": 8,
+      "interpret": 8,
+      "judge": 8,
+      "observe": 8,
+      "practice": 8,
+      "reflect": 8,
+      "remember": 8,
+      "render": 8,
+      "restore": 1,
+      "start": 8
+    },
+    "depth": 106,
+    "head": "1e7eef2331d6b84815ee20884b68d9b88172e8da1886aa4e8ca8c20dc22bb2b0",
+    "permission": null
+  }
+}

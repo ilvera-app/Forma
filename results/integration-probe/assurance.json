@@ -1,0 +1,203 @@
+{
+  "checks": {
+    "gates": {
+      "detail": {
+        "decisions": {
+          "conflict": 1562,
+          "no": 422,
+          "unknown": 62,
+          "yes": 2
+        },
+        "false_grants": 0,
+        "total": 2048
+      },
+      "ok": true,
+      "seconds": 0.5410359000088647
+    },
+    "identity": {
+      "detail": {
+        "feedback": "e592318ee50e574cf16e445b87431a6de8f2fe700f5f927f7da719b33c69d0a7",
+        "hard_checks_survive": true,
+        "individual": true,
+        "override_expires": true,
+        "restart": true,
+        "reverted": true
+      },
+      "ok": true,
+      "seconds": 5.8766915000160225
+    },
+    "memory": {
+      "detail": {
+        "depth": 150,
+        "recovered": 15,
+        "writes_after_stale_commit": 0
+      },
+      "ok": true,
+      "seconds": 1.7431040999945253
+    },
+    "replay": {
+      "detail": {
+        "hold_stress": [
+          "stale",
+          "deadline",
+          "conflict",
+          "protected",
+          "unavailable user choice"
+        ],
+        "stable": true,
+        "stale_rejected": true,
+        "thoughts": {
+          "contradictions": 0,
+          "distinct": 2,
+          "documents": 0,
+          "formal": 4,
+          "proven_user_intent": 0
+        },
+        "trials": [
+          {
+            "checks": {
+              "dreams": 2,
+              "evaluated": 592,
+              "files": 5,
+              "goals": 2,
+              "history": 1,
+              "joint": 1,
+              "latent_rows": 9480,
+              "observations": 0,
+              "opinions": 50,
+              "proposed": 9891,
+              "refutations": 0,
+              "world": 112
+            },
+            "head": "34acd01595f1205f94f3f9d7bc34aaa8cc73598e904f627dec8b9abd764e065e",
+            "ms": 2360.0,
+            "parallel": 1
+          },
+          {
+            "checks": {
+              "dreams": 2,
+              "evaluated": 592,
+              "files": 5,
+              "goals": 2,
+              "history": 1,
+              "joint": 1,
+              "latent_rows": 9480,
+              "observations": 0,
+              "opinions": 50,
+              "proposed": 9891,
+              "refutations": 0,
+              "world": 112
+            },
+            "head": "34acd01595f1205f94f3f9d7bc34aaa8cc73598e904f627dec8b9abd764e065e",
+            "ms": 985.0,
+            "parallel": 1
+          },
+          {
+            "checks": {
+              "dreams": 2,
+              "evaluated": 592,
+              "files": 5,
+              "goals": 2,
+              "history": 1,
+              "joint": 1,
+              "latent_rows": 9480,
+              "observations": 0,
+              "opinions": 50,
+              "proposed": 9891,
+              "refutations": 0,
+              "world": 112
+            },
+            "head": "ebf5844755ead436f9591f6110b9a8ae8c3a8116bf648f9fecdbe440aec2c9b2",
+            "ms": 829.0,
+            "parallel": 3
+          }
+        ]
+      },
+      "ok": true,
+      "seconds": 7.615638000017498
+    }
+  },
+  "code": {
+    "forma/__init__.py": "23c1089ecab7aba6f09e8e6ba8a0f789c5ba1bf8818fa2296286b4bd1ab872f6",
+    "forma/__main__.py": "d75fdab274c0f95931c78d068399e39a6b8307d07c3533612f0fbca55141b6ec",
+    "forma/agency.py": "56555e0a051eb95ccb96e74069af1725c268f1599021d9a33e33323151e9955f",
+    "forma/analogy.py": "2a3f4671e00a533f3de3def314ae9afc2a93e0868afbba6485edd0bf84394c4e",
+    "forma/camera.cjs": "b224bb37baf263b77a753575cd1f073b1fadd47e5a221218fe40840abc8d4386",
+    "forma/coach.py": "f24f19797b35d1de66982037baef2e39507785bf95c5dd1c910d4e55cc1eb6ae",
+    "forma/concepts.py": "c51168e52884ad2af5da0979d9df35baf957971def75feb6c5d9f7339feda1cb",
+    "forma/construct.py": "10a7960837ff96c78d605e473edaba29de81db3a10b3d63919f6ca9275d4494f",
+    "forma/deliberate.py": "ab4beda2dc02fbbba80b07a9ecb415ad2e98cedde055c7818dd90c2f71d73d84",
+    "forma/education.py": "b5d0b898a93cdf70bbb941fd83801e8b3da3cb7bae2d5be51419fc198dce841a",
+    "forma/effects.py": "b3a00e0d933d34fbd1b02cd7f8fad2a43732364b469038dbde47bbf8effb8290",
+    "forma/engine.py": "bd6b44092f3e59671fd0512ce66e7d21d6607bd035219138bab5f117db4214e8",
+    "forma/evidence.py": "6e44b06d0e4b0cf139e652e74e586060a0cb9a61d541dc411e620034969edcff",
+    "forma/experience.py": "dd0636a0613fc228fe9a5374cc143fcdc148cdd84f2123699e49836797f5be3e",
+    "forma/history.py": "396c8daae7edf4d0196dc99e9071ea8d8661d4aa6d48a15745bce5a11d72ab23",
+    "forma/imagine.py": "5858905dff1f45163bb9f1db28d66b20088e6a680e7c3b002091c2ed26587d43",
+    "forma/initiate.py": "f8cdf5c9c73a899c419982383a6545545058d0e05389a3a1c549532b2ab9687b",
+    "forma/inquiry.py": "a9f4270b7ad30c0a6d01d69c1ebd0fecad40e29a732070c436f528c709d47f23",
+    "forma/intent.py": "805d90f5836ccbe76ad9469968e5bce1a27ab2c83d6bb9b4ef0b11b21c1dfdfb",
+    "forma/joint.py": "b635b33d7e8608da336e765f101cc0ef7b57698bb14ac53eb3ac66d82158a0ff",
+    "forma/learn.py": "6825161035755d22e35df77aefdd930f1d2feb379662ba8aa366b9f3cfc262c3",
+    "forma/life.py": "43cfbeda3f8cde0bf8f07bbf84060331c63b50b958a6540588e038edd761a27f",
+    "forma/measure.py": "ff8e1d9934b2134d8a5aba2b4cc2912176f2fb9f4b39d2a56e20e83c738b5735",
+    "forma/mind.py": "428ba3fb47718ef6c372222ccc8f5fa2f31d9fc446cb124b32e77e5eade547e6",
+    "forma/paths.py": "dd8d62451c604a5efd9e35edb5d583d3d235952036dd5afcf3102673e689be52",
+    "forma/perception.py": "ca99a80b00d7e4aaabc443b603d9197db6b679324e9bcd8aacc9440320113796",
+    "forma/probe.py": "5e5cebec53b8ec0a526289d3abfeee14ee13a14345afa59280af02fb5f5d140e",
+    "forma/project.py": "e0843709cbabfd906b4d68ce8222f76324b22da95e15c928688630d79bbde73f",
+    "forma/python_edge.py": "8de3933ac0b9a1a9843ebcb5985b9916512bcb25ba222dd357d90ea8f7796c91",
+    "forma/quality.py": "be77ccd210f1713c25520997f3e807386979f1fa155688cb843a0f14d76a3ff3",
+    "forma/reason.py": "1335a9afae08413cff63b2b4ac5c1e51c27b9d21b21d478f4a0d900a8c0bf792",
+    "forma/requirements.py": "11e075eac9a7ca193683acf8a2d5bcb5d7606ca4ebb4ef54de3b5620daa5f8a6",
+    "forma/review.py": "3c7298dbad46d23dc111a9562b2794bb7fbf3578a9e3894faa7d0f18a083fff4",
+    "forma/revise.py": "63cf994d2949707b926fc54cfc35cbe61e2844a047bbd62c041ad469d4207412",
+    "forma/studio.py": "35d9b7db53558a5e06d9f0d1cae6ede29746a88da73896863a15dfb1317acb25",
+    "forma/targets.py": "ae528283fdc5a45e21803b15df9bdfea618cca884f8b1fdaed75c1de904f1664",
+    "forma/taste.py": "252d172917f76dfd5c75a73d7fa276249c28abcdaf862b198871df1bb789d4c0",
+    "forma/taste_data.py": "51a819f80abf373a7e39e6b411859c5e9ec46b8fab9206d24feace17694a2987",
+    "forma/train.py": "fc5e27a0ec7e70231f9b0ce3023b345945eb56b10ff66d9fc54c887e99cac68b",
+    "forma/training.py": "e9ed54ea778175f81d597e3f2ff0635601f01d80b362289612e0f3d8cd747dc0",
+    "forma/transfer.py": "46a52f9d598294660d5b64c9628656a8ea3ca1b810724b594391e77edfa4f0a7",
+    "forma/walkthrough.py": "93c00890824b940cdc921a39e7f1bff58c1eac67220c4c74320467911f01b767",
+    "forma/world.py": "a2c43966eebd5b51cc7eb03544862f90471abaa55b63f07318fe96665ea161d3",
+    "models/binding.npz": "aa57a2e344a9f054935c8cfd32877f5322cc166f8f6ff4a351c8d2b08a2454ca",
+    "models/common.npz": "4f1b057cafb0089516d281c11e47287bf641fd59d8ac0fb8ea44f4e17c5d2256",
+    "models/concepts.npz": "8f3e1260ad510dd18a4dda9d849c97abf9f1f86483b974b1ba85118209649cf7",
+    "models/effect-words.npz": "f9bbd4823b0cd395376c40863b59f61bd488626e015c695a06f9c4e545ab4471",
+    "models/generalize-imagined.npz": "1ddb069c57c1cbec345a793e1dc8de91008070be58bfc7e52b7328f87f401377",
+    "models/generalize.npz": "363265c83d491d34031e106616221d4b7f4b3865493c6abacccea38118a134af",
+    "models/local.npz": "0013015279ddb3849b713aba783b664bd3bd093630e5efd3fefaa259b7667760",
+    "models/observers-code-1.npz": "4224ed7af300e7114fa9a6868141b8011af2415e34903dbbb21d7c69c5de010b",
+    "models/observers-code-12.npz": "fd3846fe2afc56e0dee2e89399e78dc7514227440c62bc9ca91145c725ff88fc",
+    "models/observers-code-50.npz": "974a6579dbaa4e8e7499e71ca72dddb00ec477fa1180de8780c447cb68d8fe96",
+    "models/observers-visual-1.npz": "4091f6408a7b7a399db134fa6d552dbb3e04c48a7f9230c7b8f839c62105c063",
+    "models/observers-visual-12.npz": "4cf8fae4d87f32a88cf6e87a03ac91f22e7d916764d77a12214ef1308cbdb618",
+    "models/observers-visual-50.npz": "93d3fb75bc9d40e546e64eb7668fa1889c1df2f050ddea985272dd96382de60d",
+    "models/observers-writing-1.npz": "e5d2aaaea4df39872a04fc994c1901528bd172aea204a708fd95786482c4b27a",
+    "models/observers-writing-12.npz": "48ec057361e42e360e7ed5c7b6ffc9933469dc0c8a7fe4f21959ad9e171e4fbb",
+    "models/observers-writing-50.npz": "cccabbac268ff87a3ea0c3f370b776531571add354b20de73f35d0047416c9f0",
+    "models/propose.npz": "6079ddc4f47dc6a146a242d4daa680800bc2d10640bc289b04b7ebe24b13d600",
+    "models/revision-local.npz": "d282fda466424dad4c0b455998d698d3d288fa2f6210b5a37f366f30d17059a6",
+    "models/revision.npz": "02f86ddad4b3858ac8a077c2c4773ca568905c1ade7f83c46f49cbfcb10ec76e",
+    "models/single-compose.npz": "b7ddbb5eaf21d15a47cbb88fe28ddfe14a39cc80259a54729a8f3705396c1df9",
+    "models/single-investigate.npz": "1c09584ceccbeb32b2dd5e65d9536516bd7ad5fae0c411405e9e03dc1ae9733b",
+    "models/single-locate.npz": "d982df652534f7d2f6f2a527d6087383b239e3346b3c6b893de4558079e6012d",
+    "models/single-prefer.npz": "ae96297725905e941dd61b0554ed7b481c1bb9d83813ddbf72d3fc31c2887651",
+    "models/single-preserve.npz": "833c7e1fb96648ddb00aca1a869340a4645583b98bd2630a56205da1a614275f",
+    "models/single-repair.npz": "9679a942b087e1faa32996d1214d04d2e72d966a980edbf8519ac8a0016daa4b",
+    "models/single-works.npz": "6b99d1ada862086358cbad9ddcf834db8d0998d163dc2d26c59dbf4150eeed00",
+    "models/taste-code-1.npz": "22c9d03c9ad95ca4a3dcdc1f751b798305f4530e2f986c6918381631302b61ff",
+    "models/taste-code-12.npz": "3d61ef9260f3d6038bba4d2aa96f8ea360dcbfc296f9198a6320d8a9455ab7c9",
+    "models/taste-code.npz": "49fa449fe62b436e29e476c14bb1dd2ba0f6d27e6abdc44f512827fd7371a671",
+    "models/taste-visual-1.npz": "15fbc7991d3cc4cc9d6f2847d1ceb371c03a3a14726b383f21557f2138ad9f56",
+    "models/taste-visual-12.npz": "ba5eade937d174eb6e0e3d20608875a8e35a291ee86dfa87b2af0f72b6902f5b",
+    "models/taste-visual.npz": "3527e885f86d764fed164b8813208a49b62c3fcfbaee51db40c1a44cc12e3b94",
+    "models/taste-writing-1.npz": "7fb2ea4a30b5639f6cd6cfa91909a87d963bdc18730b6d9029d5368078e5b7df",
+    "models/taste-writing-12.npz": "0f6e5b971f41068fef167ded1eb246134248b7a3b2cee3cfe8e64af99abd822a",
+    "models/taste-writing.npz": "773fb917570876215f1f74c11fd1aff8f05e1828c722c19e095fa3d63e153e35",
+    "models/whole-concepts.npz": "f83e0a9e34e005512793c7dda070745a6725095e9c219ddf49413ca1c96ba818",
+    "models/whole.npz": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd"
+  },
+  "harness": "015d187054289af7f00f58d117f80fd266b971f1a9288a42de40f770b1501b50"
+}

@@ -1,0 +1,28 @@
+# Can an internal goal become an executable program?
+
+14 December 2026 · [Architecture](../design.md) · [Earlier reader limitations](../../intent/conditional/README.md)
+
+The role of this experiment is to test human language, multiple simultaneous bindings, competing plans, ambiguity, computation and evidence using a new source. Reserve the original [Salesforce WikiSQL](https://github.com/salesforce/WikiSQL) train, development and test split. Its natural questions are human paraphrases of supplied relational queries. Some paraphrases may disagree with the original query. The query is a published reference, not a contemporaneous reply from a person. Keep all grades separate from the independent native receipt study and from direct comparison to coding agents.
+
+The internal object is a selected attribute, a reduction and an unordered set of typed predicates. Operations are supplied by the interface. Generate a program by scoring compatible slots in parallel. Print only at the end, using fixed operators, column indexes and bound values in an isolated SQLite instance. Do not feed any submitted text to an executable interpreter. No solution lookup by item, row order, table name, test identity, reference program or answer during inference. Include every test item in the denominator even on unsupported outputs.
+
+## Known bias before evaluation
+
+Correction before model fitting. The first aggregate check overstated cell coverage. In the 56,355 training examples, all 76,729 filter values occur within the question. Of these, 76,286 match a cell after lossy normalization and 75,969 match a cell as a case-insensitive string. The 443 normalized misses are numeric. The first binding routine left 724 complete training programs out of reach, including decimal and spacing variants. Retain the original failed counts, add copying of well-formed numeric literals and the surface span of normalized text matches, and measure availability again. The output column never appears as a predicate column, predicates use different columns, at most four are present, ordered comparisons are numeric, and the reductions other than count and projection use a numeric field. These constraints define a supported fragment for this experiment. They are data regularities, not universal logic. Record how often the fragment, value grounding and training distribution fail. This source makes lookup strong. Include a visible-content baseline and an ablation. Avoid a hard-coded English keyword-to-operation dictionary or trained external answerer. Label any pretrained text features.
+
+## Primary decisions and evidence
+
+Use exact structural agreement on all requests, matching reduction, selected role and complete unordered predicate set using case-insensitive values. Report each component and exact results for one and many simultaneous conditions. Give a separate score for execution agreement on the provided rows. Include the fraction of outputs that match an answer with a different program. For disagreements evaluate counterfactual behavior when the same columns and roles are retained while rows change. Distinguish an observed match from equivalent programs. Re-execute with a separate interpreter against the printed artifact and report discrepancies in numeric and string semantics. Exclude no structural error because the execution happened to match. Do not claim an official score from custom execution semantics.
+
+Measure candidate coverage with a finite alternative budget. Primary raw prediction uses the single highest score. Separate selective results must charge for withholding, include coverage and every false commitment, and never permit immediate action. A branch asking for clarification may get simulated judgments separately. For any apparent gain, report errors under renaming or column permutation, the effect of deleting links and the effect of removing similar training cases. Recompute the intersection across splits by table identity, table contents, schema and normalized request. Leave the published test unopened for scoring until all primary choices are locked. Audit label use and preserve the score after the test.
+
+## Comparisons
+
+- A nonlearned lookup using table matches and surface overlap with column headers, with projection and equality as defaults.
+- A learned shallow, independent reading of roles, operation and bindings on the same offered candidates.
+- A shared model that can condition a role on other roles and use complete-plan reasoning. Evaluate a matched removal of global consistency, a randomized target control, an input with fewer links, training-size curves and multiple seeds. Retain the simplest non-dominated method.
+- Measure p50, p95, memory, full cost, startup and unsupported cases. Development evidence can refine the implementation. Predeclare the final method, seeds, eligibility and scoring before opening the test.
+
+Engineering research target of at least 90% exact programs and zero unsupported claims of verification. Require paired 95% resampling intervals by independent table group above zero versus the strongest matched baseline to claim a learned advantage. Report exact on multiple simultaneous conditions separately, with a 90% target. This does not lower or replace the original requirements on natural user intent. Failed predictions remain failures even if later corrected.
+
+Keep reference queries in a separate grading path and precompute input features without accepting the reference as an argument. Never use newly graded test rows as additional learning data. Use bounded research copies, no commercial deployment. Keep individual submissions and raw tables in private local data.

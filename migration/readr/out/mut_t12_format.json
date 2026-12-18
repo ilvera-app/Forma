@@ -1,0 +1,958 @@
+[
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 2,
+  "kind": "strlit",
+  "desc": "'B' -> \"\"",
+  "caught": true,
+  "by": [
+   "formatBytes=156"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 2,
+  "kind": "strlit",
+  "desc": "'KB' -> \"K\"",
+  "caught": true,
+  "by": [
+   "formatBytes=26"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 2,
+  "kind": "strlit",
+  "desc": "'MB' -> \"M\"",
+  "caught": true,
+  "by": [
+   "formatBytes=5"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 2,
+  "kind": "strlit",
+  "desc": "'GB' -> \"G\"",
+  "caught": true,
+  "by": [
+   "formatBytes=3"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 2,
+  "kind": "strlit",
+  "desc": "'TB' -> \"T\"",
+  "caught": true,
+  "by": [
+   "formatBytes=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 5,
+  "kind": "logic",
+  "desc": "!Number.isFinite(x) -> Number.isFinite(x)",
+  "caught": true,
+  "by": [
+   "formatMoney=194"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 5,
+  "kind": "method",
+  "desc": "isFinite -> isInteger",
+  "caught": true,
+  "by": [
+   "formatMoney=94"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 5,
+  "kind": "strlit",
+  "desc": "'n/a' -> \"n/\"",
+  "caught": true,
+  "by": [
+   "formatMoney=3"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "formatMoney=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 6,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "formatMoney=189"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "formatMoney=26"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "formatMoney=8"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 7,
+  "kind": "method",
+  "desc": "toFixed -> toPrecision",
+  "caught": true,
+  "by": [
+   "formatMoney=181"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 7,
+  "kind": "method",
+  "desc": "abs -> sign",
+  "caught": true,
+  "by": [
+   "formatMoney=187"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "2 -> 3",
+  "caught": true,
+  "by": [
+   "formatMoney=173"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "2 -> 1",
+  "caught": true,
+  "by": [
+   "formatMoney=173"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 8,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "formatMoney=191"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 8,
+  "kind": "strlit",
+  "desc": "'-$' -> \"-\"",
+  "caught": true,
+  "by": [
+   "formatMoney=67"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 8,
+  "kind": "strlit",
+  "desc": "'$' -> \"\"",
+  "caught": true,
+  "by": [
+   "formatMoney=124"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 12,
+  "kind": "strmethod",
+  "desc": "padStart -> padEnd",
+  "caught": true,
+  "by": [
+   "pad2=9",
+   "formatDuration=14"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 12,
+  "kind": "offby1",
+  "desc": "2 -> 3",
+  "caught": true,
+  "by": [
+   "pad2=31",
+   "formatDuration=147"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 12,
+  "kind": "offby1",
+  "desc": "2 -> 1",
+  "caught": true,
+  "by": [
+   "pad2=11",
+   "formatDuration=105"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 12,
+  "kind": "strlit",
+  "desc": "'0' -> \"\"",
+  "caught": true,
+  "by": [
+   "pad2=11",
+   "formatDuration=105"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 16,
+  "kind": "logic",
+  "desc": "!(ms >= 0) -> (ms >= 0)",
+  "caught": true,
+  "by": [
+   "formatDuration=228"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": ">= -> >",
+  "caught": true,
+  "by": [
+   "formatDuration=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 16,
+  "kind": "compare",
+  "desc": ">= -> <=",
+  "caught": true,
+  "by": [
+   "formatDuration=225"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "formatDuration=27"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "formatDuration=14"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 16,
+  "kind": "strlit",
+  "desc": "'invalid' -> \"invali\"",
+  "caught": true,
+  "by": [
+   "formatDuration=80"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 17,
+  "kind": "method",
+  "desc": "floor -> ceil",
+  "caught": true,
+  "by": [
+   "formatDuration=125"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 17,
+  "kind": "method",
+  "desc": "floor -> round",
+  "caught": true,
+  "by": [
+   "formatDuration=22"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 17,
+  "kind": "method",
+  "desc": "floor -> trunc",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 17,
+  "kind": "arith",
+  "desc": "/ -> *",
+  "caught": true,
+  "by": [
+   "formatDuration=133"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "1000 -> 1001",
+  "caught": true,
+  "by": [
+   "formatDuration=32"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "1000 -> 999",
+  "caught": true,
+  "by": [
+   "formatDuration=34"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 18,
+  "kind": "method",
+  "desc": "floor -> ceil",
+  "caught": true,
+  "by": [
+   "formatDuration=43"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 18,
+  "kind": "method",
+  "desc": "floor -> round",
+  "caught": true,
+  "by": [
+   "formatDuration=7"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 18,
+  "kind": "method",
+  "desc": "floor -> trunc",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 18,
+  "kind": "arith",
+  "desc": "/ -> *",
+  "caught": true,
+  "by": [
+   "formatDuration=59"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "3600 -> 3601",
+  "caught": true,
+  "by": [
+   "formatDuration=27"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "3600 -> 3599",
+  "caught": true,
+  "by": [
+   "formatDuration=25"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 19,
+  "kind": "method",
+  "desc": "floor -> ceil",
+  "caught": true,
+  "by": [
+   "formatDuration=56"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 19,
+  "kind": "method",
+  "desc": "floor -> round",
+  "caught": true,
+  "by": [
+   "formatDuration=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 19,
+  "kind": "method",
+  "desc": "floor -> trunc",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 19,
+  "kind": "arith",
+  "desc": "/ -> *",
+  "caught": true,
+  "by": [
+   "formatDuration=59"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 19,
+  "kind": "arith",
+  "desc": "% -> /",
+  "caught": true,
+  "by": [
+   "formatDuration=41"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "3600 -> 3601",
+  "caught": true,
+  "by": [
+   "formatDuration=28"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "3600 -> 3599",
+  "caught": true,
+  "by": [
+   "formatDuration=28"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "60 -> 61",
+  "caught": true,
+  "by": [
+   "formatDuration=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "60 -> 59",
+  "caught": true,
+  "by": [
+   "formatDuration=19"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 20,
+  "kind": "arith",
+  "desc": "% -> /",
+  "caught": true,
+  "by": [
+   "formatDuration=60"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "60 -> 61",
+  "caught": true,
+  "by": [
+   "formatDuration=40"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "60 -> 59",
+  "caught": true,
+  "by": [
+   "formatDuration=40"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": true,
+  "by": [
+   "formatDuration=119"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 21,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": true,
+  "by": [
+   "formatDuration=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "formatDuration=119"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 25,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "formatBytes=204"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 25,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "formatBytes=204"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 27,
+  "kind": "logic",
+  "desc": "&& -> ||",
+  "caught": true,
+  "by": [
+   "formatBytes=205"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 27,
+  "kind": "offby1",
+  "desc": ">= -> >",
+  "caught": true,
+  "by": [
+   "formatBytes=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 27,
+  "kind": "compare",
+  "desc": ">= -> <=",
+  "caught": true,
+  "by": [
+   "formatBytes=204"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 27,
+  "kind": "offby1",
+  "desc": "1024 -> 1025",
+  "caught": true,
+  "by": [
+   "formatBytes=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 27,
+  "kind": "offby1",
+  "desc": "1024 -> 1023",
+  "caught": true,
+  "by": [
+   "formatBytes=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 27,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "formatBytes=13"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 27,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "formatBytes=49"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 27,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "formatBytes=13"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 27,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "formatBytes=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 27,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "formatBytes=13"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 27,
+  "kind": "offby1",
+  "desc": "1024 -> 1025",
+  "caught": true,
+  "by": [
+   "formatBytes=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 27,
+  "kind": "offby1",
+  "desc": "1024 -> 1023",
+  "caught": true,
+  "by": [
+   "formatBytes=26"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 28,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "formatBytes=205"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 28,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "formatBytes=205"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 28,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "formatBytes=175"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 28,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "formatBytes=159"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 28,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "formatBytes=133"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 28,
+  "kind": "method",
+  "desc": "toFixed -> toPrecision",
+  "caught": true,
+  "by": [
+   "formatBytes=48"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 28,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "formatBytes=42"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 28,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "formatBytes=42"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t12_format.ts",
+  "file": "t12_format.ts",
+  "line": 28,
+  "kind": "strlit",
+  "desc": "' ' -> \"\"",
+  "caught": true,
+  "by": [
+   "formatBytes=205"
+  ],
+  "err": null
+ }
+]

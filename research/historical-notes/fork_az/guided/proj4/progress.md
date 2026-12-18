@@ -1,0 +1,17 @@
+# PROJ4 progress
+- 16:37 start. Read proj3 report/pass lines/progress and code, proj2 report/scale/wish, g2 unit builder.
+- 16:38 FREEZE: copied proj3 v2 code (check, wish3, search, pipe, pipeP, prop, common, lifter, title.json, inputs adv/fresh, fix pool fixes.jsonl) and g2 tools (dump_g2, verify, box, night4 closure.js) into proj4/. sha256 in FROZEN.sha256.
+- 16:40 PASS_LINES.md written before any fetch.
+- 16:40 cand4.json: npm search, 8 fixed terms x 2 pages: 3,173 names found; dropped 261 in store, 764 seen by g2, 255 BAD pattern; 2,126 left, seeded shuffle 4040.
+- 16:41 build4.py build started (fetch + g2 units, 1 node at a time, BelowNormal). Yield about 1 qualifying package per 5-10 tried (many have 0 usable exports: ESM-only, missing deps, classes, non-string).
+- 16:43 read4 loop started (second chain, frozen pipe.js read/real + check v2). FIRST LOOK: leak check shows many new functions have the SAME behaviour fingerprint as a store function (string-utils-advanced 10/15, @toolsnap/string-utils 10/10). Same behaviour is not same code, but it means these are not truly new. Will report all numbers on all functions AND on the "new behaviour" subset (decided now, before results).
+- 16:44 wrote wish4.py (frozen wish3.run, PROJ2 run choice) and prop4.py (frozen prop logic, PROJ3 pool). Dry test of run choice OK.
+- 16:50 build at 32 qualifying of 319 tried (10%); read 31 pkgs: 545 fns, 510 exact (94%), 233 same behaviour as a store fn (43%); 91 behaviour reports so far, all re-run same. Wrote EXTRA code now (pipeC.js, chain4.py, group4.py), not run on held-out yet.
+- 17:02 build q=q=80, read 74 pkgs
+- 17:28 build done: 150 qualifying packages. Read done. wish4 started.
+- 17:29 H1 precision sample (seed 5005) labelled: 35 bug / 6 style / 19 false alarm = 58.3% -> FAIL (line 60%, 1 short). False alarms: reverse moving a sigma (7), 2-arg/array fns given a string. New-behaviour subset 11/19. Labels in out/sample60_seed5005_labelled.json.
+- 17:42 wish4 done (225 runs chosen, 27 W3 skipped for no word helper, 198 ran, all with target hits). Rule only 113/198 = 57%; rule+search 163/198 = 82% -> H2 PASS. 0 outside-A changes, 0 guard rises, 77/77 emit==IR. Per wish: W1 2/23, W2 62/67, W3 0/8, W4 89/90, W5 10/10. Without W4+W5: 64/98 = 65%.
+- 17:50 prop4 (transfer, PROJ3 pool only): pool 415 held-out fns with target hits; fixed by pool alone W1 0/53, W2 68/104, W3 2/64, W4 8/194 = 78/415 (19%). All W2/W4 ones were also fixed by their own run; 2 W3 extra.
+- 17:52 looked at examples (look4.py): maskString keeps whole emoji, titleize ligature fi -> Fi, reverseBytes now works on code points (one input now throws, same as the code-point oracle). Results written down BEFORE the extra runs.
+- 17:53 EXTRA (a) chain W4->W3 held-out: W3 reached 0/8 plain -> 3/8 chained (all 3 because W4 already removed the hits; W3's own edits add little). W3 target 141->108 plain; chained start 64 -> 46. Start-code check: 0 mismatches. EXTRA (b) grouping: 504 reports -> 21 (check, witness kind) groups, 11 cover 90%. Sample bugs 35 -> about 8 causes.
+- 17:59 EXTRA (a) store: W3 reached 0/15 alone -> 7/15 after W4. FINAL: frozen hashes all unchanged; no processes left; work/ empty; disk 109 GB free. REPORT.md write refused: report in hand-back.

@@ -1,0 +1,642 @@
+[
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 3,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "binarySearch=49"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 3,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "binarySearch=650"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 3,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "binarySearch=52"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 3,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "binarySearch=26"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 3,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "binarySearch=30"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 4,
+  "kind": "offby1",
+  "desc": "<= -> <",
+  "caught": true,
+  "by": [
+   "binarySearch=17"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 4,
+  "kind": "compare",
+  "desc": "<= -> >=",
+  "caught": true,
+  "by": [
+   "binarySearch=615"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 5,
+  "kind": "arith",
+  "desc": ">>> -> >>",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 5,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "binarySearch=649"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 5,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "binarySearch=648"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 5,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "binarySearch=49"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 6,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "binarySearch=614"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 6,
+  "kind": "neg0",
+  "desc": "mid -> (mid) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 7,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "binarySearch=41"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 7,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "binarySearch=648"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "binarySearch=12"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "binarySearch=648"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 7,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "binarySearch=649"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "binarySearch=5"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "binarySearch=649"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 9,
+  "kind": "neg0",
+  "desc": "-1 -> (-1) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "binarySearch=587"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "binarySearch=587"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 13,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "countOccurrences=598"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "countOccurrences=598"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "countOccurrences=597"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 13,
+  "kind": "neg0",
+  "desc": "0 -> (0) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "countOccurrences=57"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "countOccurrences=57"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 14,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "countOccurrences=551"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 14,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "countOccurrences=551"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 14,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "countOccurrences=88"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 14,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 15,
+  "kind": "compare",
+  "desc": "!== -> ===",
+  "caught": true,
+  "by": [
+   "countOccurrences=608"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 15,
+  "kind": "strmethod",
+  "desc": "indexOf -> lastIndexOf",
+  "caught": true,
+  "by": [
+   "countOccurrences=564"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 15,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "countOccurrences=608"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 15,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "countOccurrences=608"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 15,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "countOccurrences=599"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 16,
+  "kind": "neg0",
+  "desc": "n -> (n) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 20,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "lastIndexOfAny=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "lastIndexOfAny=192"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "lastIndexOfAny=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": ">= -> >",
+  "caught": true,
+  "by": [
+   "lastIndexOfAny=67"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 20,
+  "kind": "compare",
+  "desc": ">= -> <=",
+  "caught": true,
+  "by": [
+   "lastIndexOfAny=606"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "lastIndexOfAny=67"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 20,
+  "kind": "strmethod",
+  "desc": "includes -> startsWith",
+  "caught": true,
+  "by": [
+   "lastIndexOfAny=202"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 20,
+  "kind": "neg0",
+  "desc": "i -> (i) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 21,
+  "kind": "neg0",
+  "desc": "-1 -> (-1) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "lastIndexOfAny=322"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "lastIndexOfAny=322"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 25,
+  "kind": "method",
+  "desc": "some -> every",
+  "caught": true,
+  "by": [
+   "startsWithAny=141"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 25,
+  "kind": "strmethod",
+  "desc": "startsWith -> endsWith",
+  "caught": true,
+  "by": [
+   "startsWithAny=12"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t15_search.ts",
+  "file": "t15_search.ts",
+  "line": 25,
+  "kind": "strmethod",
+  "desc": "startsWith -> includes",
+  "caught": true,
+  "by": [
+   "startsWithAny=16"
+  ],
+  "err": null
+ }
+]

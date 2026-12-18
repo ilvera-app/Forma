@@ -1,0 +1,139 @@
+{
+ "library": "jsesc",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "any string",
+  "JSON-like values",
+  "typed values",
+  "well-formed strings",
+  "strings, numbers",
+  "JSON-like"
+ ],
+ "facts": [
+  {
+   "id": "js.eval_string",
+   "function": "jsesc",
+   "fact": "eval(jsesc(s)) === s (default single quotes)",
+   "source": "README",
+   "confidence": "high",
+   "domain": "any string",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "js.json_string",
+   "function": "jsesc",
+   "fact": "JSON.parse(jsesc(s,{json:true})) === s",
+   "source": "README (json option)",
+   "confidence": "high",
+   "domain": "any string",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "js.quotes",
+   "function": "jsesc",
+   "fact": "for quotes double/backtick: eval(jsesc(s,{quotes})) === s",
+   "source": "README quotes option",
+   "confidence": "high",
+   "domain": "any string",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "js.eval_value",
+   "function": "jsesc",
+   "fact": "eval(jsesc(v)) deep-equals v for numbers/arrays/objects/booleans/null",
+   "source": "README",
+   "confidence": "high",
+   "domain": "JSON-like values",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "js.script_ctx",
+   "function": "jsesc",
+   "fact": "isScriptContext output never contains \"</script\" or \"<!--\" (case-insens)",
+   "source": "README isScriptContext",
+   "confidence": "high",
+   "domain": "any string",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "js.ascii",
+   "function": "jsesc",
+   "fact": "with default options (not minimal) output is pure printable ASCII",
+   "source": "README (escapes all non-ASCII)",
+   "confidence": "high",
+   "domain": "any string",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "js.sets_maps",
+   "function": "jsesc",
+   "fact": "Set/Map/Buffer/BigInt/undefined/NaN/Infinity/Date/RegExp inputs do not throw and eval back to equal value",
+   "source": "README (supports Map, Set, Buffer, bigint...)",
+   "confidence": "medium",
+   "domain": "typed values",
+   "trials": 10,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "js.minimal",
+   "function": "jsesc",
+   "fact": "minimal:true output still evals back to s (U+2028/2029, quotes, backslash, control chars escaped)",
+   "source": "README minimal option",
+   "confidence": "high",
+   "domain": "well-formed strings",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "js.opts_combo",
+   "function": "jsesc",
+   "fact": "every option combination (es6, lowercaseHex, numbers, escapeEverything, compact) round-trips strings/numbers by eval",
+   "source": "README options",
+   "confidence": "high",
+   "domain": "strings, numbers",
+   "trials": 1500,
+   "violations": 3,
+   "status": "REAL-INSIDE"
+  },
+  {
+   "id": "js.indent_nested",
+   "function": "jsesc",
+   "fact": "nested arrays/objects with indent/indentLevel/compact:false eval back equal",
+   "source": "README",
+   "confidence": "high",
+   "domain": "JSON-like",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [
+  {
+   "fact": "js.opts_combo",
+   "verdict": "REAL-INSIDE",
+   "function": "jsesc",
+   "input": "{\"v\":289165.4116101563,\"o\":{\"es6\":false,\"lowercaseHex\":true,\"escapeEverything\":true,\"compact\":true,\"quotes\":\"double\",\"numbers\":\"binary\"}}",
+   "original_output": "{\"es6\":false,\"lowercaseHex\":true,\"escapeEverything\":true,\"compact\":true,\"quotes\":\"double\",\"numbers\":\"binary\"} 0b1000110100110001101.0110100101011111010010001 -> \"__undef__\"",
+   "why_unintended": "numbers:\"hexadecimal\"/\"binary\"/\"octal\" on a NEGATIVE integer gives 0x-3 / 0b-0.1 (invalid JS). README: integer literals. Fractions also give invalid output (outside: README says integers).",
+   "proposed_fix": "Emit \"-0x3\" (sign before prefix).",
+   "reported_reason": "option combo breaks value",
+   "inside_intended_domain": true
+  }
+ ],
+ "own_tests": null
+}

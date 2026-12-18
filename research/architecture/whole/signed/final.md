@@ -1,0 +1,5 @@
+# Freeze the independent database transfer check
+
+Keep the objective and thresholds from [the protocol](protocol.md). Use the five joint checkpoints selected on development as the primary, combining their scores as in the original [inference module](forecast.py). Include all individual seeds, all matched removals, the smaller data fits, the shuffled control and three simpler methods. Keep original statements exclusively in the scoring path. The test split here is the published validation split of Spider 1.0. Do not select or refit based on this measurement. A matched structural operation can still mean something different to the user. An equivalent program may use a different operator, so report what is measured.
+
+Run development evaluation, then lock the code, inputs, development predictions and selected checkpoints. Compute held representations and validate hashes. Lock every held forecast before accessing validation reference queries. Run the independent set scorer and paired resampling by database. Keep unsupported targets. Include the table order stress results and costs. Preserve failures and never authorize an action.

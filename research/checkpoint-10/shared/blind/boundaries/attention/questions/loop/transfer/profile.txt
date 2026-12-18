@@ -1,0 +1,26 @@
+         345417 function calls (323047 primitive calls) in 1.129 seconds
+
+   Ordered by: internal time
+   List reduced from 94 to 18 due to restriction <18>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     1408    0.238    0.000    0.241    0.000 engine.py:42(ask_score)
+      140    0.201    0.001    0.277    0.002 engine.py:63(invent)
+     2848    0.199    0.000    0.264    0.000 engine.py:38(posterior)
+      560    0.095    0.000    0.097    0.000 shape_base.py:218(vstack)
+    32873    0.079    0.000    0.079    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+       88    0.070    0.001    1.119    0.013 engine.py:82(episode)
+25256/2886    0.046    0.000    0.072    0.000 bench.py:29(calc)
+    16736    0.031    0.000    0.031    0.000 {method 'astype' of 'numpy.ndarray' objects}
+     2886    0.018    0.000    0.026    0.000 _stride_tricks_impl.py:447(_broadcast_to)
+     6740    0.012    0.000    0.024    0.000 engine.py:9(signature)
+     2886    0.011    0.000    0.128    0.000 bench.py:41(oracle)
+       88    0.010    0.000    1.129    0.013 engine.py:133(feedback)
+      560    0.008    0.000    0.012    0.000 _index_tricks_impl.py:343(__getitem__)
+     8118    0.008    0.000    0.008    0.000 {built-in method numpy.asarray}
+     7654    0.007    0.000    0.007    0.000 {built-in method numpy.array}
+    11475    0.006    0.000    0.068    0.000 {method 'sum' of 'numpy.ndarray' objects}
+    13792    0.006    0.000    0.025    0.000 {method 'min' of 'numpy.ndarray' objects}
+    51185    0.006    0.000    0.006    0.000 {built-in method builtins.isinstance}
+
+

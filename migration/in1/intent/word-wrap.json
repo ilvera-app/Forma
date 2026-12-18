@@ -1,0 +1,83 @@
+{
+ "library": "word-wrap",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "string, width>=1",
+  "string, width>=1, cut",
+  "any",
+  "edge (outside: width<=0)",
+  "valid",
+  "edge"
+ ],
+ "facts": [
+  {
+   "id": "ww.nolost",
+   "function": "module.exports",
+   "fact": "wrapping never loses or adds non-space characters",
+   "source": "README+name",
+   "confidence": "high",
+   "domain": "string, width>=1",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "ww.width",
+   "function": "module.exports",
+   "fact": "with cut:true, trim:true each output line (minus indent) is at most width chars",
+   "source": "README (width: default 50, cut: break long words)",
+   "confidence": "high",
+   "domain": "string, width>=1, cut",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "ww.nullpass",
+   "function": "module.exports",
+   "fact": "string input returns string",
+   "source": "source guard+JSDoc",
+   "confidence": "high",
+   "domain": "any",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "ww.width0",
+   "function": "module.exports",
+   "fact": "odd width options do not throw",
+   "source": "law",
+   "confidence": "medium",
+   "domain": "edge (outside: width<=0)",
+   "trials": 6,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "ww.opts",
+   "function": "module.exports",
+   "fact": "indent/newline/escape/trim options: lines = original text split at spaces only; escape called per line; trim removes trailing spaces",
+   "source": "README options",
+   "confidence": "high",
+   "domain": "valid",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "ww.zero_width_default",
+   "function": "module.exports",
+   "fact": "width:0 or undefined falls back to 50 (documented default)",
+   "source": "README",
+   "confidence": "medium",
+   "domain": "edge",
+   "trials": 1,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [],
+ "own_tests": null
+}

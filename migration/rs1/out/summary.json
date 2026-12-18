@@ -1,0 +1,63 @@
+{
+ "rows": 181,
+ "pass": 181,
+ "notPass": 0,
+ "fnChanged": 85,
+ "tot": {
+  "before": {
+   "nodes": 16962,
+   "loops": 88,
+   "mutable": 276,
+   "hof": 36,
+   "ifs": 494,
+   "lets": 461
+  },
+  "after": {
+   "nodes": 16496,
+   "loops": 88,
+   "mutable": 276,
+   "hof": 36,
+   "ifs": 454,
+   "lets": 461
+  },
+  "afterMerge": {
+   "nodes": 0
+  }
+ },
+ "modBefore": 19455,
+ "modAfter": 18974,
+ "modMergedPlusShared": 18975,
+ "modMerged": 18974,
+ "sharedNodes": 1,
+ "groups": 0,
+ "dupSaved": 0,
+ "fired": {
+  "membership": 29,
+  "block-unwrap": 256,
+  "cond-simplify": 1,
+  "not-eq": 6,
+  "if-assign-to-cond": 10,
+  "compound-assign": 5,
+  "de-morgan": 3,
+  "const-fold": 11,
+  "nullish-test": 1,
+  "algebra-ieee": 1
+ },
+ "lstats": {
+  "guard-return-to-cond": 30,
+  "flatten-else-after-exit": 28
+ },
+ "lloops": {},
+ "mstats": {
+  "helpers-inlined": 0,
+  "unused-helpers-removed": 0,
+  "duplicate-functions-merged": 0
+ },
+ "egraphStmts": 618,
+ "egSkipped": 0,
+ "egErr": 0,
+ "maxEnodes": 814,
+ "loadErr": [],
+ "seconds": 0,
+ "N": 500
+}

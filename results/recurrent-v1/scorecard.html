@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Forma | Temporal learning</title><style>
+    *{box-sizing:border-box}body{margin:0;background:#f4f4ef;color:#142e38;font:16px/1.5 system-ui,sans-serif}
+    main{max-width:980px;margin:auto;padding:36px 22px 65px}header{font-weight:750;letter-spacing:.13em;font-size:12px;color:#245e58}
+    h1{font-size:clamp(34px,6vw,52px);letter-spacing:-.05em;line-height:1.04;margin:16px 0}
+    h2{letter-spacing:-.025em;font-size:23px;margin:24px 0 12px}
+    p{max-width:80ch}button{background:white;border:1px solid #d5dad9;border-radius:20px;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer}
+    button[aria-pressed=true]{color:white;background:#19394c}nav,.grid,.key{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+    nav{margin-top:24px}.grid article{background:#fff;flex:1;padding:16px;border:1px solid #dfe3dd;border-radius:12px;color:#40556a;font-size:14px;min-width:176px}
+    .grid .main{background:#d7f0e2}.main strong{color:#005a49}
+    strong{font-size:clamp(20px,4vw,32px);display:block;font-variant-numeric:tabular-nums;color:#123748;letter-spacing:-.04em}
+    .key{font-size:13px;margin:22px 0 12px}.row{display:grid;grid-template-columns:125px 1fr 146px;gap:15px;align-items:center;border-top:1px solid #d5dad9;padding:10px 0;font-size:15px}
+    .bar,i{background:#8da0b3;border-radius:3px;height:9px;margin:4px 0}i{width:12px}.current{background:#087d70}
+    .row div:last-child{text-align:right;font-variant-numeric:tabular-nums}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+    td,th{text-align:center;border-bottom:1px solid #cdd7d4;padding:8px}td:nth-child(3),td:nth-child(5){color:#005a49;font-weight:bold}
+    footer{margin-top:22px;padding-top:14px;border-top:1px solid #bac9c4;font-size:14px}
+    @media(max-width:550px){.row{grid-template-columns:92px 1fr 100px;font-size:12px;gap:7px}.grid article{min-width:135px;padding:10px}button{font-size:13px;padding:8px}td,th{padding:4px;font-size:12px}}
+    @media print{section[hidden]{display:block}nav{display:none}section{break-inside:avoid}}
+    </style><main><header>FORMA &nbsp; / &nbsp; RESEARCH &nbsp; · &nbsp; 16 DECEMBER 2026</header>
+    <h1>Learning from transitions</h1><p>Choose the one action among eight that satisfies both requirements. Every case supplies 32 demonstrations. Chance is 12.5%. The target is above 75%.</p>
+    <nav><button data-id="s0">Original cases</button><button data-id="s1">Fresh draws</button><button data-id="s2">Alternate rules</button><button data-id="s3">NumPy behavior</button></nav><section id="s0" ><h2>Original cases · 1,280 cases</h2>
+        <div class="grid"><article>Previous model<strong>42.50%</strong>544 correct</article>
+        <article class="main">New candidate<strong>56.64%</strong>725 correct</article>
+        <article>Choice + exact effect<strong>42.34%</strong>542 correct</article>
+        <article>Constraint failures<strong>356</strong>Previously 458</article></div><div class="key"><i></i> Previous model <i class="current"></i> New candidate</div><div class="row"><b>Arithmetic</b><div><div class="bar" style="width:61.33%"></div>
+            <div class="bar current" style="width:61.33%"></div></div><div>157 → 157 / 256</div></div><div class="row"><b>Interventions</b><div><div class="bar" style="width:46.88%"></div>
+            <div class="bar current" style="width:46.48%"></div></div><div>120 → 119 / 256</div></div><div class="row"><b>Python lists</b><div><div class="bar" style="width:46.48%"></div>
+            <div class="bar current" style="width:60.16%"></div></div><div>119 → 154 / 256</div></div><div class="row"><b>Sequence</b><div><div class="bar" style="width:20.70%"></div>
+            <div class="bar current" style="width:15.23%"></div></div><div>53 → 39 / 256</div></div><div class="row"><b>Spatial</b><div><div class="bar" style="width:37.11%"></div>
+            <div class="bar current" style="width:100.00%"></div></div><div>95 → 256 / 256</div></div><p>Ordered search alone scored 57.66%. Equal weighting scored 57.19%. The first memory checkpoint scored 56.80%.</p></section><section id="s1" hidden><h2>Fresh draws · 1,280 cases</h2>
+        <div class="grid"><article>Previous model<strong>41.95%</strong>537 correct</article>
+        <article class="main">New candidate<strong>57.58%</strong>737 correct</article>
+        <article>Choice + exact effect<strong>43.28%</strong>554 correct</article>
+        <article>Constraint failures<strong>328</strong>Previously 462</article></div><div class="key"><i></i> Previous model <i class="current"></i> New candidate</div><div class="row"><b>Arithmetic</b><div><div class="bar" style="width:62.50%"></div>
+            <div class="bar current" style="width:61.72%"></div></div><div>160 → 158 / 256</div></div><div class="row"><b>Interventions</b><div><div class="bar" style="width:46.48%"></div>
+            <div class="bar current" style="width:45.70%"></div></div><div>119 → 117 / 256</div></div><div class="row"><b>Python lists</b><div><div class="bar" style="width:45.31%"></div>
+            <div class="bar current" style="width:63.28%"></div></div><div>116 → 162 / 256</div></div><div class="row"><b>Sequence</b><div><div class="bar" style="width:16.02%"></div>
+            <div class="bar current" style="width:17.97%"></div></div><div>41 → 46 / 256</div></div><div class="row"><b>Spatial</b><div><div class="bar" style="width:39.45%"></div>
+            <div class="bar current" style="width:99.22%"></div></div><div>101 → 254 / 256</div></div><p>Ordered search alone scored 57.11%. Equal weighting scored 57.97%. The first memory checkpoint scored 57.97%.</p></section><section id="s2" hidden><h2>Alternate rules · 1,280 cases</h2>
+        <div class="grid"><article>Previous model<strong>33.44%</strong>428 correct</article>
+        <article class="main">New candidate<strong>46.41%</strong>594 correct</article>
+        <article>Choice + exact effect<strong>30.94%</strong>396 correct</article>
+        <article>Constraint failures<strong>310</strong>Previously 371</article></div><div class="key"><i></i> Previous model <i class="current"></i> New candidate</div><div class="row"><b>Arithmetic</b><div><div class="bar" style="width:20.70%"></div>
+            <div class="bar current" style="width:18.75%"></div></div><div>53 → 48 / 256</div></div><div class="row"><b>Interventions</b><div><div class="bar" style="width:27.73%"></div>
+            <div class="bar current" style="width:26.56%"></div></div><div>71 → 68 / 256</div></div><div class="row"><b>Python lists</b><div><div class="bar" style="width:67.19%"></div>
+            <div class="bar current" style="width:64.84%"></div></div><div>172 → 166 / 256</div></div><div class="row"><b>Sequence</b><div><div class="bar" style="width:18.36%"></div>
+            <div class="bar current" style="width:22.27%"></div></div><div>47 → 57 / 256</div></div><div class="row"><b>Spatial</b><div><div class="bar" style="width:33.20%"></div>
+            <div class="bar current" style="width:99.61%"></div></div><div>85 → 255 / 256</div></div><p>Ordered search alone scored 46.72%. Equal weighting scored 46.33%. The first memory checkpoint scored 46.17%.</p></section><section id="s3" hidden><h2>NumPy behavior · 575 cases</h2>
+        <div class="grid"><article>Previous model<strong>56.35%</strong>324 correct</article>
+        <article class="main">New candidate<strong>56.35%</strong>324 correct</article>
+        <article>Choice + exact effect<strong>43.65%</strong>251 correct</article>
+        <article>Constraint failures<strong>159</strong>Previously 160</article></div><div class="key"><i></i> Previous model <i class="current"></i> New candidate</div><div class="row"><b>add</b><div><div class="bar" style="width:81.25%"></div>
+            <div class="bar current" style="width:81.25%"></div></div><div>26 → 26 / 32</div></div><div class="row"><b>bitwise_and</b><div><div class="bar" style="width:90.62%"></div>
+            <div class="bar current" style="width:87.50%"></div></div><div>29 → 28 / 32</div></div><div class="row"><b>bitwise_or</b><div><div class="bar" style="width:78.12%"></div>
+            <div class="bar current" style="width:78.12%"></div></div><div>25 → 25 / 32</div></div><div class="row"><b>bitwise_xor</b><div><div class="bar" style="width:87.50%"></div>
+            <div class="bar current" style="width:87.50%"></div></div><div>28 → 28 / 32</div></div><div class="row"><b>floor_divide</b><div><div class="bar" style="width:43.75%"></div>
+            <div class="bar current" style="width:37.50%"></div></div><div>14 → 12 / 32</div></div><div class="row"><b>fmax</b><div><div class="bar" style="width:62.50%"></div>
+            <div class="bar current" style="width:62.50%"></div></div><div>20 → 20 / 32</div></div><div class="row"><b>fmin</b><div><div class="bar" style="width:56.25%"></div>
+            <div class="bar current" style="width:53.12%"></div></div><div>18 → 17 / 32</div></div><div class="row"><b>fmod</b><div><div class="bar" style="width:43.75%"></div>
+            <div class="bar current" style="width:50.00%"></div></div><div>14 → 16 / 32</div></div><div class="row"><b>gcd</b><div><div class="bar" style="width:43.75%"></div>
+            <div class="bar current" style="width:43.75%"></div></div><div>14 → 14 / 32</div></div><div class="row"><b>lcm</b><div><div class="bar" style="width:18.75%"></div>
+            <div class="bar current" style="width:12.50%"></div></div><div>6 → 4 / 32</div></div><div class="row"><b>left_shift</b><div><div class="bar" style="width:65.62%"></div>
+            <div class="bar current" style="width:56.25%"></div></div><div>21 → 18 / 32</div></div><div class="row"><b>maximum</b><div><div class="bar" style="width:53.12%"></div>
+            <div class="bar current" style="width:59.38%"></div></div><div>17 → 19 / 32</div></div><div class="row"><b>minimum</b><div><div class="bar" style="width:59.38%"></div>
+            <div class="bar current" style="width:59.38%"></div></div><div>19 → 19 / 32</div></div><div class="row"><b>multiply</b><div><div class="bar" style="width:18.75%"></div>
+            <div class="bar current" style="width:18.75%"></div></div><div>6 → 6 / 32</div></div><div class="row"><b>power</b><div><div class="bar" style="width:43.75%"></div>
+            <div class="bar current" style="width:56.25%"></div></div><div>14 → 18 / 32</div></div><div class="row"><b>remainder</b><div><div class="bar" style="width:43.75%"></div>
+            <div class="bar current" style="width:43.75%"></div></div><div>14 → 14 / 32</div></div><div class="row"><b>right_shift</b><div><div class="bar" style="width:51.61%"></div>
+            <div class="bar current" style="width:54.84%"></div></div><div>16 → 17 / 31</div></div><div class="row"><b>subtract</b><div><div class="bar" style="width:71.88%"></div>
+            <div class="bar current" style="width:71.88%"></div></div><div>23 → 23 / 32</div></div><p>Ordered search alone scored 56.35%. Equal weighting scored 56.35%. The first memory checkpoint scored 56.00%.</p></section>
+    <h2>How long do predictions stay correct?</h2>
+    <p>Separate rollout experiment on 96 simulated environments. No intermediate answer is shown. Each cell reports the fraction of all 3,072 trajectories whose full state was correct at that horizon.</p>
+    <table><thead><tr><th>Actions</th><th colspan="2">32 observations</th><th colspan="2">128 observations</th></tr>
+    <tr><th></th><th>Previous</th><th>New</th><th>Previous</th><th>New</th></tr></thead><tbody><tr><td>1</td><td>24.2%</td><td>34.3%</td><td>49.6%</td><td>76.1%</td></tr><tr><td>2</td><td>11.5%</td><td>19.2%</td><td>31.0%</td><td>61.8%</td></tr><tr><td>4</td><td>5.8%</td><td>9.5%</td><td>17.0%</td><td>45.9%</td></tr><tr><td>8</td><td>3.5%</td><td>5.0%</td><td>10.3%</td><td>35.3%</td></tr>
+    </tbody></table><footer>These experiments measure finite numerical decisions and simulated behavior. No repository repair or general intelligence claim. Read README.md for assumptions, controls and implementation details.</footer></main>
+    <script>function show(id){document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==id);document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)))}document.querySelectorAll('button').forEach(b=>b.onclick=()=>show(b.dataset.id));show('s0')</script></html>

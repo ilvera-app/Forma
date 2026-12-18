@@ -1,0 +1,106 @@
+{
+ "library": "querystringify",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "string keys (non-empty), string values",
+  "string keys",
+  "edge key \"\"",
+  "strings",
+  "primitive values",
+  "strings w/o leading ? and # (they are stripped by design)"
+ ],
+ "facts": [
+  {
+   "id": "qs.roundtrip",
+   "function": "stringify/parse",
+   "fact": "parse(stringify(obj)) == obj for objects of non-empty string keys and string values",
+   "source": "cross-function inverse; README",
+   "confidence": "high",
+   "domain": "string keys (non-empty), string values",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "qs.roundtrip_proto",
+   "function": "stringify/parse",
+   "fact": "keys like \"__proto__\", \"constructor\", \"toString\" survive round trip",
+   "source": "cross-function inverse",
+   "confidence": "low",
+   "domain": "string keys",
+   "trials": 5,
+   "violations": 5,
+   "status": "DESIGN"
+  },
+  {
+   "id": "qs.emptykey",
+   "function": "stringify/parse",
+   "fact": "empty-string key survives round trip",
+   "source": "cross-function inverse",
+   "confidence": "low",
+   "domain": "edge key \"\"",
+   "trials": 1,
+   "violations": 1,
+   "status": "REAL-INSIDE"
+  },
+  {
+   "id": "qs.nothrow",
+   "function": "parse",
+   "fact": "parse never throws and never changes Object.prototype",
+   "source": "law/security",
+   "confidence": "high",
+   "domain": "strings",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "qs.values",
+   "function": "stringify",
+   "fact": "stringify encodes number/boolean values as string; null/undefined/NaN as empty",
+   "source": "README + source comment",
+   "confidence": "medium",
+   "domain": "primitive values",
+   "trials": 7,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "qs.oracle_usp",
+   "function": "parse",
+   "fact": "parse(q)[k] equals URLSearchParams(q).get(k) (first value) for every key",
+   "source": "oracle: WHATWG URLSearchParams; README",
+   "confidence": "medium",
+   "domain": "strings w/o leading ? and # (they are stripped by design)",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [
+  {
+   "fact": "qs.roundtrip_proto",
+   "verdict": "DESIGN",
+   "function": "stringify/parse",
+   "input": "{\"__proto__\":\"v\"}",
+   "original_output": "{}",
+   "why_unintended": "parse uses `key in result` so keys like constructor/toString/__proto__ are dropped. Source comment says this is on purpose (security), but it also drops legit keys.",
+   "proposed_fix": "Use hasOwnProperty plus a null-prototype result object.",
+   "reported_reason": "key \"__proto__\" lost in round trip (parse uses `key in result`)",
+   "inside_intended_domain": false
+  },
+  {
+   "fact": "qs.emptykey",
+   "verdict": "REAL-INSIDE",
+   "function": "stringify/parse",
+   "input": "{\"\":\"v\"}",
+   "original_output": "{\"v\":\"\"} via =v",
+   "why_unintended": "stringify({\"\":\"v\"}) gives \"=v\"; parse regex needs 1+ key chars so \"=v\" parses as {v:\"\"}: key and value swapped.",
+   "proposed_fix": "Parse \"=v\" as key \"\" value \"v\" (or have stringify skip empty keys).",
+   "reported_reason": "empty key lost",
+   "inside_intended_domain": true
+  }
+ ],
+ "own_tests": null
+}

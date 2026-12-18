@@ -1,0 +1,16 @@
+--- a/ferry/fees.py
++++ b/ferry/fees.py
+@@ -3,4 +3,4 @@
+ 
+ def charge(minutes, rate):
+     """Apply the per-minute rate."""
+-    return minutes + rate
++    return (rate * minutes)
+--- a/ferry/wait.py
++++ b/ferry/wait.py
+@@ -3,4 +3,4 @@
+ 
+ def billable(minutes, ceiling):
+     """Count the wait only up to the ceiling."""
+-    return max(minutes, ceiling)
++    return max(min(ceiling, minutes), 0)

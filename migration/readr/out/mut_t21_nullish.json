@@ -1,0 +1,98 @@
+[
+ {
+  "module": "tests\\t21_nullish.ts",
+  "file": "t21_nullish.ts",
+  "line": 6,
+  "kind": "nullish",
+  "desc": "?? -> ||",
+  "caught": true,
+  "by": [
+   "cityOf=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t21_nullish.ts",
+  "file": "t21_nullish.ts",
+  "line": 6,
+  "kind": "strlit",
+  "desc": "'unknown' -> \"unknow\"",
+  "caught": true,
+  "by": [
+   "cityOf=264"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t21_nullish.ts",
+  "file": "t21_nullish.ts",
+  "line": 11,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "zipOrNull=299"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t21_nullish.ts",
+  "file": "t21_nullish.ts",
+  "line": 15,
+  "kind": "neg0",
+  "desc": "x ?? d -> (x ?? d) + 0",
+  "caught": true,
+  "by": [
+   "defaultTo=17"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t21_nullish.ts",
+  "file": "t21_nullish.ts",
+  "line": 15,
+  "kind": "nullish",
+  "desc": "?? -> ||",
+  "caught": true,
+  "by": [
+   "defaultTo=45"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t21_nullish.ts",
+  "file": "t21_nullish.ts",
+  "line": 19,
+  "kind": "neg0",
+  "desc": "x || d -> (x || d) + 0",
+  "caught": true,
+  "by": [
+   "orDefault=5"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t21_nullish.ts",
+  "file": "t21_nullish.ts",
+  "line": 19,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "orDefault=446"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t21_nullish.ts",
+  "file": "t21_nullish.ts",
+  "line": 19,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "orDefault=43"
+  ],
+  "err": null
+ }
+]

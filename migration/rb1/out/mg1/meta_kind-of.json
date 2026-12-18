@@ -1,0 +1,428 @@
+{
+ "lib": "kind-of",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "kind-of",
+   "file": "index.js",
+   "name": "ctorName",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "val:{\"rec\":[]}[.constructor .constructor]",
+   "nProbe": 33,
+   "nGood": 33,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 17,
+   "goodRows": 17,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "kind-of",
+   "file": "index.js",
+   "name": "isArray",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "val:any[isArray instanceof Array]",
+   "nProbe": 87,
+   "nGood": 87,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "kind-of",
+   "file": "index.js",
+   "name": "isError",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "val:{\"rec\":[]}[instanceof Error .message .constructor .constructor]",
+   "nProbe": 44,
+   "nGood": 44,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 15,
+   "goodRows": 15,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "kind-of",
+   "file": "index.js",
+   "name": "isDate",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "val:{\"rec\":[]}[instanceof Date .toDateString .getDate .setDate]",
+   "nProbe": 53,
+   "nGood": 53,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 14,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "kind-of",
+   "file": "index.js",
+   "name": "isRegexp",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "val:{\"rec\":[]}[instanceof RegExp .flags .ignoreCase .multiline .global]",
+   "nProbe": 53,
+   "nGood": 53,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 14,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "kind-of",
+   "file": "index.js",
+   "name": "isGeneratorFn",
+   "public": false,
+   "calls": [
+    "ctorName"
+   ],
+   "deps": [],
+   "params": [
+    "name",
+    "val"
+   ],
+   "types": [
+    {
+     "rec": []
+    },
+    "any"
+   ],
+   "why": "name:{\"rec\":[]}[callee ctorName]; val:any[]",
+   "nProbe": 384,
+   "nGood": 384,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "kind-of",
+   "file": "index.js",
+   "name": "isGeneratorObj",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "val:{\"rec\":[]}[.throw .return .next]",
+   "nProbe": 53,
+   "nGood": 53,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 14,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "kind-of",
+   "file": "index.js",
+   "name": "isArguments",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "val:{\"rec\":[]}[.length .callee]",
+   "nProbe": 17,
+   "nGood": 17,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 14,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "kind-of",
+   "file": "index.js",
+   "name": "isBuffer",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "val:{\"rec\":[]}[.constructor .constructor .constructor]",
+   "nProbe": 33,
+   "nGood": 33,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 14,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "kind-of",
+   "file": "index.js",
+   "name": "module.exports",
+   "public": true,
+   "calls": [
+    "isGeneratorFn",
+    "isArray",
+    "isBuffer",
+    "isArguments",
+    "isDate",
+    "isError",
+    "isRegexp",
+    "ctorName",
+    "isGeneratorObj"
+   ],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "val:any[callee isArray callee isBuffer callee isArguments callee isDate callee isError callee isRegexp]",
+   "nProbe": 99,
+   "nGood": 99,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 8,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

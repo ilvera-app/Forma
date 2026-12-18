@@ -1,0 +1,72 @@
+sites, distinct functions, packages, families, biggest family sites 986 708 173 146 148
+inputs checked 58970 test pairs 51082
+fold train/test pairs 47180 11790
+fold train/test pairs 47172 11798
+fold train/test pairs 47184 11786
+fold train/test pairs 47163 11807
+fold train/test pairs 47181 11789
+calibration 1 route correct with half credit ties 0.915314401622718 undecided 0.0010141987829614604
+calibration 4 route correct with half credit ties 0.9244421906693712 undecided 0.02028397565922921
+calibration 8 route correct with half credit ties 0.9429513184584178 undecided 0.002535496957403651
+changed helper events / caller output unchanged 73482 12371
+route matters 23387 both altered 22400 both altered and route matters 596
+ALL
+method | brier | accuracy, .5 ties half credit | family mean brier
+count-only 0.25 0.5 0.25
+flat blind 0.16643 0.73094 0.16657
+blind mean 0.16448 0.73461 0.1659
+exact wire 0.07293 0.91329 0.0589
+flat + wire 0.07436 0.91279 0.05778
+wrong wire 0.4798 0.48582 0.49825
+change spreads 0.12109 0.87891 0.09399
+replay definition 0.0 1.0 0.0
+infer 1 0.07701 0.90866 0.06236
+infer 4 0.07183 0.91779 0.05938
+infer 8 0.07448 0.9116 0.05974
+blind mean minus exact wire family interval [0.09685 0.11624]
+blind mean minus infer 8 family interval [0.09558 0.11568]
+change spreads minus exact wire family interval [0.01477 0.05599]
+flat + wire minus exact wire family interval [-0.00609  0.00228]
+DIFFERENT EFFECT
+method | brier | accuracy, .5 ties half credit | family mean brier
+count-only 0.25 0.5 0.25
+flat blind 0.26272 0.5 0.26638
+blind mean 0.26222 0.5 0.26598
+exact wire 0.02687 0.96684 0.03582
+flat + wire 0.02736 0.96973 0.03547
+wrong wire 0.91554 0.03316 0.90255
+change spreads 0.01274 0.98726 0.01755
+replay definition 0.0 1.0 0.0
+infer 1 0.03501 0.9575 0.04981
+infer 4 0.03177 0.96115 0.0441
+infer 8 0.0291 0.9645 0.04166
+blind mean minus exact wire family interval [0.22339 0.23605]
+blind mean minus infer 8 family interval [0.21375 0.23306]
+change spreads minus exact wire family interval [-0.02698 -0.01082]
+flat + wire minus exact wire family interval [-0.00365  0.00255]
+BOTH ALTERED
+method | brier | accuracy, .5 ties half credit | family mean brier
+count-only 0.25 0.5 0.25
+flat blind 0.0793 0.90473 0.06825
+blind mean 0.07494 0.90929 0.06939
+exact wire 0.07477 0.91143 0.06947
+flat + wire 0.07793 0.90674 0.06693
+wrong wire 0.07865 0.90531 0.07391
+change spreads 0.14464 0.85536 0.12154
+replay definition 0.0 1.0 0.0
+infer 1 0.07554 0.91013 0.07034
+infer 4 0.07495 0.91118 0.06966
+infer 8 0.07474 0.91141 0.06939
+blind mean minus exact wire family interval [-0.00126  0.00119]
+blind mean minus infer 8 family interval [-0.00116  0.00125]
+change spreads minus exact wire family interval [0.0218  0.08378]
+flat + wire minus exact wire family interval [-0.01574  0.00535]
+route matters
+@ac-kit/math-scalar angleNormalizeDeg 1695 0 [8, 'nNaN', 'nNaN', 'n123', 'nNaN', 'n123', 'nNaN']
+@ac-kit/math-scalar angleNormalizeDeg 1695 0 [10, 'n3.14', 'n3.14', 'n0', 'n3.14', 'n0', 'n3.14']
+masked
+@arraypress/color-utils readableText 7779 0 [9, 'nNaN', 's#000000', 'n16.148276384578075', 'n19.331320490831292', 's#000000', 's#000000']
+@arraypress/color-utils readableText 7779 0 [11, 'nNaN', 's#000000', 'n20.73063886704892', 'n16.148276384578075', 's#000000', 's#000000']
+nontrivial
+@alien6-studio/elea-content htmlToText 4639 0 [31, 's', 's', 'ssrc/**/*.tsx', 's ', 'ssrc/**/*.tsx', 's']
+@alien6-studio/elea-content htmlToText 4639 1 [31, 's', 's', 'ssrc/**/*.tsx', 's ', 'ssrc/**/*.tsx', 's']

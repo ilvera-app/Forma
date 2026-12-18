@@ -1,0 +1,494 @@
+[
+  {
+    "edges": [
+      "0test",
+      "1!test"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 3,
+        "source": 0,
+        "action": "test",
+        "entity": 1,
+        "sign": 2,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0build",
+      "1!build"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 3,
+        "source": 0,
+        "action": "build",
+        "entity": 1,
+        "sign": 2,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0translate",
+      "1!translate"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 6,
+        "source": 0,
+        "action": "translate",
+        "entity": 1,
+        "sign": 2,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0print",
+      "1!print"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 3,
+        "source": 0,
+        "action": "print",
+        "entity": 1,
+        "sign": 2,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "1speed",
+      "2speed"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 3,
+        "source": 0,
+        "action": "speed",
+        "entity": 2,
+        "sign": 1,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "1restart",
+      "2restart"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 3,
+        "source": 0,
+        "action": "restart",
+        "entity": 2,
+        "sign": 1,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "1design",
+      "2design"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 6,
+        "source": 2,
+        "action": "design",
+        "entity": 2,
+        "sign": 1,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "1test",
+      "2test"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 5,
+        "source": 1,
+        "action": "test",
+        "entity": 2,
+        "sign": 1,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0!test",
+      "2test"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 6,
+        "source": 2,
+        "action": "test",
+        "entity": 0,
+        "sign": 2,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0!install",
+      "2install"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 3,
+        "source": 0,
+        "action": "install",
+        "entity": 0,
+        "sign": 2,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0!backup",
+      "2backup"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 4,
+        "source": null,
+        "action": "backup",
+        "entity": 0,
+        "sign": 2,
+        "origin": "whole previous turn"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0!speed",
+      "2speed"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 3,
+        "source": 0,
+        "action": "speed",
+        "entity": 0,
+        "sign": 2,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0test",
+      "1build",
+      "2build"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 9,
+        "source": 0,
+        "action": "build",
+        "entity": 2,
+        "sign": 1,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0build",
+      "1test",
+      "2test"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 9,
+        "source": 0,
+        "action": "test",
+        "entity": 2,
+        "sign": 1,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0build",
+      "1test",
+      "2build"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 9,
+        "source": 3,
+        "action": "build",
+        "entity": 2,
+        "sign": 1,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0test",
+      "1build",
+      "2test"
+    ],
+    "unresolved": [],
+    "links": [
+      {
+        "token": 9,
+        "source": 3,
+        "action": "test",
+        "entity": 2,
+        "sign": 1,
+        "origin": "previous span"
+      }
+    ],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0test",
+      "1build"
+    ],
+    "unresolved": [
+      {
+        "token": 6,
+        "entity": 2,
+        "sign": 1,
+        "alternatives": [
+          0,
+          3
+        ]
+      }
+    ],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0test",
+      "1print"
+    ],
+    "unresolved": [
+      {
+        "token": 6,
+        "entity": 2,
+        "sign": 2,
+        "alternatives": [
+          0,
+          3
+        ]
+      }
+    ],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0edit",
+      "1speed"
+    ],
+    "unresolved": [
+      {
+        "token": 9,
+        "entity": 2,
+        "sign": 1,
+        "alternatives": [
+          0,
+          3
+        ]
+      }
+    ],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [
+      "1build",
+      "2design"
+    ],
+    "unresolved": [
+      {
+        "token": 9,
+        "entity": 0,
+        "sign": 2,
+        "alternatives": [
+          2,
+          6
+        ]
+      }
+    ],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [],
+    "unresolved": [
+      {
+        "token": 3,
+        "entity": 2,
+        "sign": 1,
+        "alternatives": []
+      }
+    ],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [],
+    "unresolved": [
+      {
+        "token": 6,
+        "entity": 2,
+        "sign": 2,
+        "alternatives": []
+      }
+    ],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [],
+    "unresolved": [
+      {
+        "token": 8,
+        "entity": 2,
+        "sign": 1,
+        "alternatives": []
+      }
+    ],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [],
+    "unresolved": [
+      {
+        "token": 7,
+        "entity": 0,
+        "sign": 2,
+        "alternatives": []
+      }
+    ],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0test",
+      "1print"
+    ],
+    "unresolved": [],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0build",
+      "1print"
+    ],
+    "unresolved": [],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [
+      "1speed",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [
+      "1design",
+      "2!edit"
+    ],
+    "unresolved": [],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0translate",
+      "1!install"
+    ],
+    "unresolved": [],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [
+      "0speed",
+      "1!install"
+    ],
+    "unresolved": [],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [
+      "1test",
+      "2build"
+    ],
+    "unresolved": [],
+    "links": [],
+    "permission": null
+  },
+  {
+    "edges": [
+      "1print",
+      "2build"
+    ],
+    "unresolved": [],
+    "links": [],
+    "permission": null
+  }
+]

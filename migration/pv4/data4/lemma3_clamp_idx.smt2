@@ -1,0 +1,17 @@
+(set-logic ALL)
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun x () (_ FloatingPoint 11 53))
+(declare-fun nb () (_ BitVec 64))
+(assert
+ (let ((?x27 (fp.roundToIntegral roundTowardZero x)))
+(let (($x26 (fp.isInfinite x)))
+(let (($x25 (fp.isNaN x)))
+(let ((?x30 (ite $x25 (_ +zero 11 53) (ite $x26 x (fp.add roundNearestTiesToEven ?x27 (_ +zero 11 53))))))
+(let (($x32 (fp.isInfinite ?x30)))
+(let (($x44 (or $x32 (fp.geq (fp.abs ?x30) ((_ to_fp 11 53) (_ bv4845873199050653696 64))))))
+(let ((?x46 ((_ fp.to_sbv 64) roundTowardZero (ite $x44 (_ +zero 11 53) ?x30))))
+(let ((?x53 (ite $x44 (ite (fp.isNegative ?x30) (_ bv0 64) nb) (ite (bvslt ?x46 (_ bv0 64)) (_ bv0 64) (ite (bvsgt ?x46 nb) nb ?x46)))))
+(let ((?x38 (ite (fp.gt ?x30 ((_ to_fp 11 53) roundNearestTiesToEven nb)) nb ((_ fp.to_sbv 64) roundTowardZero (ite $x32 (_ +zero 11 53) ?x30)))))
+(and (bvult nb (_ bv4294967296 64)) (and (distinct (ite (fp.lt ?x30 (_ +zero 11 53)) (_ bv0 64) ?x38) ?x53) true))))))))))))
+(check-sat)

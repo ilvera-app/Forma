@@ -1,0 +1,3387 @@
+{
+ "n": 300,
+ "solved": 266,
+ "fits": 277,
+ "fam": {
+  "loop-range": [
+   64,
+   61
+  ],
+  "loop-list": [
+   72,
+   64
+  ],
+  "map-set": [
+   40,
+   40
+  ],
+  "early-exit": [
+   28,
+   25
+  ],
+  "coercion-strings": [
+   70,
+   60
+  ],
+  "loop-chars": [
+   50,
+   42
+  ],
+  "recursion": [
+   26,
+   22
+  ]
+ },
+ "rows": [
+  {
+   "i": 0,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S:A),N:1,N:0)))",
+   "found": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S:A),N:1,N:0)))"
+  },
+  {
+   "i": 1,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "ssize(fold:num(IN0,snew,saddn(B1,B0)))",
+   "found": "ssize(fold:num(IN0,snew,saddn(B1,B0)))"
+  },
+  {
+   "i": 2,
+   "fam": [
+    "loop-range",
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "somen(IN0,eq:num(mod(IN0,add(B0,N:2)),N:0))",
+   "found": "somen(IN0,eq:num(mod(IN0,add(B0,N:2)),N:0))"
+  },
+  {
+   "i": 3,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(lt:num(slen(B1),slen(B0)),B0,B1))",
+   "found": "fold:str(IN0,S:,if(lt:num(slen(B1),slen(B0)),B0,B1))"
+  },
+  {
+   "i": 4,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(mhas(IN0,IN1),mget(IN0,IN1),up:null(NULLV))",
+   "found": "if(mhas(IN0,IN1),mget(IN0,IN1),up:null(NULLV))"
+  },
+  {
+   "i": 5,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": false,
+   "fits": true,
+   "same_tree": false,
+   "tree": "tonum(IN0)",
+   "found": "P:m_abs(tonum(IN0))"
+  },
+  {
+   "i": 6,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldc(IN0,N:0,add(B1,P:s_charCodeAt(B0,N:0)))",
+   "found": "if(eq:str(IN0,S:),N:0,add(P:s_charCodeAt(IN0,N:0),SELF#str#num(slice(IN0,N:1,slen(IN0)))))"
+  },
+  {
+   "i": 7,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,cat(B1,B0))",
+   "found": "fold:str(IN0,S:,cat(B1,B0))"
+  },
+  {
+   "i": 8,
+   "fam": [
+    "loop-chars",
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "somec(IN0,eq:str(B0,S:/))",
+   "found": "somec(IN0,eq:str(B0,S:/))"
+  },
+  {
+   "i": 9,
+   "fam": [
+    "loop-range",
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "somen(IN0,eq:num(mod(IN0,add(B0,N:0)),N:0))",
+   "found": "somen(IN0,eq:num(mod(IN0,add(B0,N:2)),N:0))"
+  },
+  {
+   "i": 10,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(le:num(IN1,N:0),N:1,mul(IN0,SELF#num#num#num(IN0,sub(IN1,N:1))))",
+   "found": "if(le:num(IN1,N:0),N:1,mul(IN0,SELF#num#num#num(IN0,sub(IN1,N:1))))"
+  },
+  {
+   "i": 11,
+   "fam": [
+    "loop-range",
+    "coercion-strings"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S:/),tostr(B0))))",
+   "found": null
+  },
+  {
+   "i": 12,
+   "fam": [
+    "loop-range",
+    "early-exit"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "somen(IN0,eq:num(mod(IN0,add(B0,N:5)),N:1))",
+   "found": null
+  },
+  {
+   "i": 13,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "ssize(fold:str(IN0,snew,sadd(B1,B0)))",
+   "found": "ssize(fold:str(IN0,snew,sadd(B1,B0)))"
+  },
+  {
+   "i": 14,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(eq:str(B1,S:),B0,cat(cat(B1,S:;),B0)))",
+   "found": "fold:str(IN0,S:,if(eq:str(B1,S:),B0,cat(cat(B1,S:;),B0)))"
+  },
+  {
+   "i": 15,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "every:num(IN0,lt:num(B0,IN1))",
+   "found": "every:num(IN0,lt:num(B0,IN1))"
+  },
+  {
+   "i": 16,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,cat(B0,S:-)))",
+   "found": "foldc(IN0,S:,cat(B1,cat(B0,S:-)))"
+  },
+  {
+   "i": 17,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,cat(B0,S:a)))",
+   "found": "foldc(IN0,S:,cat(B1,cat(B0,S:a)))"
+  },
+  {
+   "i": 18,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,N:0,sub(B1,slen(B0)))",
+   "found": "fold:str(IN0,N:0,sub(B1,slen(B0)))"
+  },
+  {
+   "i": 19,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,S:,cat(B1,IN0))",
+   "found": "foldn(IN1,S:,cat(B1,IN0))"
+  },
+  {
+   "i": 20,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,N:0,add(B1,P:s_charCodeAt(B0,N:0)))",
+   "found": "foldc(IN0,N:0,add(B1,P:s_charCodeAt(B0,N:0)))"
+  },
+  {
+   "i": 21,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,N:1,mul(B1,add(B0,N:1)))",
+   "found": "foldn(IN0,N:1,mul(B1,add(B0,N:1)))"
+  },
+  {
+   "i": 22,
+   "fam": [
+    "recursion",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(lt:num(IN0,N:2),tostr(IN0),cat(SELF#num#str(floor(div(IN0,N:2))),tostr(mod(IN0,N:2))))",
+   "found": "if(lt:num(IN0,N:2),tostr(IN0),cat(SELF#num#str(floor(div(IN0,N:2))),tostr(mod(IN0,N:2))))"
+  },
+  {
+   "i": 23,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,cat(B1,B0))",
+   "found": "fold:str(IN0,S:,cat(B1,B0))"
+  },
+  {
+   "i": 24,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S:/),N:10,N:0)))",
+   "found": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S:/),N:10,N:0)))"
+  },
+  {
+   "i": 25,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(le:num(IN0,N:0),eq:num(IN0,N:0),not(SELF#num#bool(sub(IN0,N:1))))",
+   "found": "if(le:num(IN0,N:0),eq:num(IN0,N:0),not(SELF#num#bool(sub(IN0,N:1))))"
+  },
+  {
+   "i": 26,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:a,B1))",
+   "found": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:a,B1))"
+  },
+  {
+   "i": 27,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "add(foldn(IN0,N:0,add(B1,add(B0,N:1))),N:-1)",
+   "found": "add(foldn(IN0,N:0,add(B1,add(B0,N:1))),N:-1)"
+  },
+  {
+   "i": 28,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(le:num(IN0,N:0),eq:num(IN0,N:0),not(SELF#num#bool(sub(IN0,N:1))))",
+   "found": "if(le:num(IN0,N:0),eq:num(IN0,N:0),not(SELF#num#bool(sub(IN0,N:1))))"
+  },
+  {
+   "i": 29,
+   "fam": [
+    "loop-chars",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "ssize(foldc(IN0,snew,sadd(B1,B0)))",
+   "found": "msize(foldc(IN0,mnew,mset(B1,B0,up:num(N:1))))"
+  },
+  {
+   "i": 30,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "ssize(fold:num(IN0,snew,saddn(B1,B0)))",
+   "found": "ssize(fold:num(IN0,snew,saddn(B1,B0)))"
+  },
+  {
+   "i": 31,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldc(IN0,S:,cat(B0,B1))",
+   "found": "if(eq:str(IN0,S:),S:,cat(SELF#str#str(slice(IN0,N:1,slen(IN0))),sat(IN0,N:0)))"
+  },
+  {
+   "i": 32,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:a),S:-,B0)))",
+   "found": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:a),S:-,B0)))"
+  },
+  {
+   "i": 33,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:a,B1))",
+   "found": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:a,B1))"
+  },
+  {
+   "i": 34,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(eq:str(IN0,S:),N:0,add(N:1,SELF#str#num(slice(IN0,N:1,slen(IN0)))))",
+   "found": "if(eq:str(IN0,S:),N:0,add(N:1,SELF#str#num(slice(IN0,N:1,slen(IN0)))))"
+  },
+  {
+   "i": 35,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,cat(B0,S:e)))",
+   "found": "foldc(IN0,S:,cat(B1,cat(B0,S:e)))"
+  },
+  {
+   "i": 36,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:1),S:,B0)))",
+   "found": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:1),S:,B0)))"
+  },
+  {
+   "i": 37,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(slen(IN0),S:,cat(sat(IN0,sub(sub(slen(IN0),B0),N:5)),B1))",
+   "found": "foldn(slen(IN0),S:,cat(sat(IN0,sub(sub(slen(IN0),B0),N:5)),B1))"
+  },
+  {
+   "i": 38,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,cat(B0,S:a)))",
+   "found": "foldc(IN0,S:,cat(B1,cat(B0,S:a)))"
+  },
+  {
+   "i": 39,
+   "fam": [
+    "loop-range",
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "everyn(floor(div(slen(IN0),N:2)),eq:str(sat(IN0,B0),sat(IN0,sub(sub(slen(IN0),B0),N:1))))",
+   "found": "everyn(floor(div(slen(IN0),N:2)),eq:str(sat(IN0,B0),sat(IN0,sub(sub(slen(IN0),B0),N:1))))"
+  },
+  {
+   "i": 40,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(P:n_isNaN(tonum(IN0)),N:5,tonum(IN0))",
+   "found": "if(P:n_isNaN(tonum(IN0)),N:5,tonum(IN0))"
+  },
+  {
+   "i": 41,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "ssize(fold:str(IN0,snew,sadd(B1,B0)))",
+   "found": "msize(fold:str(IN0,mnew,mset(B1,B0,up:num(N:1))))"
+  },
+  {
+   "i": 42,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": false,
+   "fits": true,
+   "same_tree": false,
+   "tree": "add(fold:num(IN0,N:0,sub(B1,if(lt:num(N:1,B0),B0,N:0))),N:20)",
+   "found": "fold:num(IN0,N:20,sub(B1,if(lt:num(N:1,B0),B0,N:0)))"
+  },
+  {
+   "i": 43,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "ssize(fold:str(IN0,snew,sadd(B1,B0)))",
+   "found": "msize(fold:str(IN0,mnew,mset(B1,B0,up:num(N:1))))"
+  },
+  {
+   "i": 44,
+   "fam": [
+    "loop-range",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,S:,cat(B1,tostr(B0)))",
+   "found": "foldn(IN0,S:,cat(B1,tostr(B0)))"
+  },
+  {
+   "i": 45,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,N:0,add(mul(B1,N:10),sub(P:s_charCodeAt(B0,N:0),N:48)))",
+   "found": "foldc(IN0,N:0,add(mul(B1,N:10),sub(P:s_charCodeAt(B0,N:0),N:48)))"
+  },
+  {
+   "i": 46,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "cat(S:/,tostr(IN0))",
+   "found": null
+  },
+  {
+   "i": 47,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,N:0,add(B1,mul(B0,B0)))",
+   "found": "foldn(IN0,N:0,add(B1,mul(B0,B0)))"
+  },
+  {
+   "i": 48,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(eq:str(B1,S:),B0,cat(cat(B1,S:, ),B0)))",
+   "found": "fold:str(IN0,S:,if(eq:str(B1,S:),B0,cat(cat(B1,S:, ),B0)))"
+  },
+  {
+   "i": 49,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "not(P:n_isNaN(tonum(IN0)))",
+   "found": "P:n_isInteger(tonum(IN0))"
+  },
+  {
+   "i": 50,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(P:n_isNaN(tonumU(IN0)),N:10,tonumU(IN0))",
+   "found": "if(P:n_isNaN(tonumU(IN0)),N:10,tonumU(IN0))"
+  },
+  {
+   "i": 51,
+   "fam": [
+    "recursion",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(lt:num(IN0,N:2),tostr(IN0),cat(SELF#num#str(floor(div(IN0,N:2))),tostr(mod(IN0,N:2))))",
+   "found": "if(lt:num(IN0,N:2),tostr(IN0),cat(SELF#num#str(floor(div(IN0,N:2))),tostr(mod(IN0,N:2))))"
+  },
+  {
+   "i": 52,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(lt:num(slen(B1),slen(B0)),B0,B1))",
+   "found": "fold:str(IN0,S:,if(lt:num(slen(B1),slen(B0)),B0,B1))"
+  },
+  {
+   "i": 53,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "P:s_padStart(tostr(IN0),IN1,S:-)",
+   "found": "P:s_padStart(tostr(IN0),IN1,S:-)"
+  },
+  {
+   "i": 54,
+   "fam": [
+    "loop-range",
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "everyn(IN0,not(eq:num(mod(IN0,add(B0,N:2)),N:7)))",
+   "found": "everyn(IN0,not(eq:num(mod(IN0,add(B0,N:2)),N:7)))"
+  },
+  {
+   "i": 55,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "find:num(IN0,lt:num(IN1,B0),N:0)",
+   "found": "find:num(IN0,lt:num(IN1,B0),N:0)"
+  },
+  {
+   "i": 56,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "not(P:n_isNaN(tonum(IN0)))",
+   "found": "P:n_isInteger(tonum(IN0))"
+  },
+  {
+   "i": 57,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:1),B1))",
+   "found": "foldc(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:1),B1))"
+  },
+  {
+   "i": 58,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:0,add(B1,if(lt:num(B0,N:1),N:1,N:0)))",
+   "found": "fold:num(IN0,N:0,add(B1,if(lt:num(B0,N:1),N:1,N:0)))"
+  },
+  {
+   "i": 59,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(lt:num(IN0,N:2),IN0,add(SELF#num#num(sub(IN0,N:1)),SELF#num#num(sub(IN0,N:2))))",
+   "found": "if(lt:num(IN0,N:2),IN0,add(SELF#num#num(sub(IN0,N:1)),SELF#num#num(sub(IN0,N:2))))"
+  },
+  {
+   "i": 60,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "findi:str(IN0,eq:str(B0,IN1))",
+   "found": "findi:str(IN0,eq:str(B0,IN1))"
+  },
+  {
+   "i": 61,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "findi:str(IN0,eq:str(B0,IN1))",
+   "found": "findi:str(IN0,eq:str(B0,IN1))"
+  },
+  {
+   "i": 62,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "fold:num(IN0,N:0,add(B1,if(lt:num(B0,N:2),N:1,N:100)))",
+   "found": null
+  },
+  {
+   "i": 63,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:0,if(lt:num(B1,B0),B0,B1))",
+   "found": "fold:num(IN0,N:0,if(lt:num(B1,B0),B0,B1))"
+  },
+  {
+   "i": 64,
+   "fam": [
+    "recursion",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(lt:num(IN0,N:2),tostr(IN0),cat(SELF#num#str(floor(div(IN0,N:2))),tostr(mod(IN0,N:2))))",
+   "found": "if(lt:num(IN0,N:2),tostr(IN0),cat(SELF#num#str(floor(div(IN0,N:2))),tostr(mod(IN0,N:2))))"
+  },
+  {
+   "i": 65,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": false,
+   "fits": true,
+   "same_tree": false,
+   "tree": "not(P:n_isNaN(tonum(IN0)))",
+   "found": "everyc(IN0,lt:num(P:s_charCodeAt(B0,N:0),N:65))"
+  },
+  {
+   "i": 66,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(eq:str(B1,S:),B0,cat(cat(B1,S:, ),B0)))",
+   "found": "fold:str(IN0,S:,if(eq:str(B1,S:),B0,cat(cat(B1,S:, ),B0)))"
+  },
+  {
+   "i": 67,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "msize(IN0)",
+   "found": "msize(IN0)"
+  },
+  {
+   "i": 68,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(lt:num(IN0,N:2),IN0,add(SELF#num#num(sub(IN0,N:1)),SELF#num#num(sub(IN0,N:2))))",
+   "found": "if(lt:num(IN0,N:2),IN0,add(SELF#num#num(sub(IN0,N:1)),SELF#num#num(sub(IN0,N:2))))"
+  },
+  {
+   "i": 69,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "P:s_padStart(tostr(IN0),IN1,S::)",
+   "found": "P:s_padStart(tostr(IN0),IN1,S::)"
+  },
+  {
+   "i": 70,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldc(IN0,N:0,if(eq:str(B0,S:e),add(B1,N:1),B1))",
+   "found": "if(eq:str(IN0,S:),N:0,add(if(eq:str(sat(IN0,N:0),S:e),N:1,N:0),SELF#str#num(slice(IN0,N:1,slen(IN0)))))"
+  },
+  {
+   "i": 71,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "cat(S:1,tostr(IN0))",
+   "found": null
+  },
+  {
+   "i": 72,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "some:num(IN0,lt:num(B0,IN1))",
+   "found": "some:num(IN0,lt:num(B0,IN1))"
+  },
+  {
+   "i": 73,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "msize(IN0)",
+   "found": "msize(IN0)"
+  },
+  {
+   "i": 74,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "tostrU(IN0)",
+   "found": "tostrU(IN0)"
+  },
+  {
+   "i": 75,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "not(P:n_isNaN(tonum(IN0)))",
+   "found": "P:n_isInteger(tonum(IN0))"
+  },
+  {
+   "i": 76,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "fold:str(IN0,N:1,if(eq:str(B0,IN1),add(B1,N:10),B1))",
+   "found": null
+  },
+  {
+   "i": 77,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S:x),N:1,N:0)))",
+   "found": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S:x),N:1,N:0)))"
+  },
+  {
+   "i": 78,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S:.),N:1,N:0.5)))",
+   "found": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S:.),N:1,N:0.5)))"
+  },
+  {
+   "i": 79,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:_),S:.,B0)))",
+   "found": null
+  },
+  {
+   "i": 80,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldc(IN0,S:,cat(B0,B1))",
+   "found": "if(eq:str(IN0,S:),S:,cat(SELF#str#str(slice(IN0,N:1,slen(IN0))),sat(IN0,N:0)))"
+  },
+  {
+   "i": 81,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "tonumU(IN0)",
+   "found": "tonumU(IN0)"
+  },
+  {
+   "i": 82,
+   "fam": [
+    "loop-range",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S:.),tostr(B0))))",
+   "found": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S:.),tostr(B0))))"
+  },
+  {
+   "i": 83,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldc(IN0,N:20,add(B1,P:s_charCodeAt(B0,N:0)))",
+   "found": "foldn(slen(IN0),N:20,add(B1,P:s_charCodeAt(sat(IN0,B0),N:0)))"
+  },
+  {
+   "i": 84,
+   "fam": [
+    "loop-range",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S::),tostr(B0))))",
+   "found": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S::),tostr(B0))))"
+  },
+  {
+   "i": 85,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "P:n_isFinite(tonum(IN0))",
+   "found": "P:n_isInteger(tonum(IN0))"
+  },
+  {
+   "i": 86,
+   "fam": [
+    "recursion"
+   ],
+   "solved": false,
+   "fits": true,
+   "same_tree": false,
+   "tree": "if(le:num(IN1,N:0),S:,cat(IN0,SELF#str#num#str(IN0,sub(IN1,N:1))))",
+   "found": "foldn(IN1,S:,cat(B1,IN0))"
+  },
+  {
+   "i": 87,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": false,
+   "fits": true,
+   "same_tree": false,
+   "tree": "fold:num(IN0,N:1,add(B1,if(le:num(B0,N:2),N:1,N:0)))",
+   "found": "fold:num(IN0,N:1,add(B1,if(lt:num(B0,N:3),N:1,N:0)))"
+  },
+  {
+   "i": 88,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:100,if(lt:num(B1,B0),B0,B1))",
+   "found": "fold:num(IN0,N:100,if(lt:num(B1,B0),B0,B1))"
+  },
+  {
+   "i": 89,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(eq:str(IN0,S:),N:0,add(if(eq:str(sat(IN0,N:0),S:e),N:1,N:0),SELF#str#num(slice(IN0,N:1,slen(IN0)))))",
+   "found": "if(eq:str(IN0,S:),N:0,add(if(eq:str(sat(IN0,N:0),S:e),N:1,N:0),SELF#str#num(slice(IN0,N:1,slen(IN0)))))"
+  },
+  {
+   "i": 90,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "shas(fold:str(IN0,snew,sadd(B1,B0)),IN1)",
+   "found": "shas(fold:str(IN0,snew,sadd(B1,B0)),IN1)"
+  },
+  {
+   "i": 91,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "find:num(IN0,lt:num(IN1,B0),N:0)",
+   "found": "find:num(IN0,lt:num(IN1,B0),N:0)"
+  },
+  {
+   "i": 92,
+   "fam": [
+    "loop-chars",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "ssize(foldc(IN0,snew,sadd(B1,B0)))",
+   "found": "ssize(foldc(IN0,snew,sadd(B1,B0)))"
+  },
+  {
+   "i": 93,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "fold:num(IN0,N:1,add(B1,if(lt:num(B0,N:5),N:3,N:0)))",
+   "found": null
+  },
+  {
+   "i": 94,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "shas(fold:str(IN0,snew,sadd(B1,B0)),IN1)",
+   "found": "shas(fold:str(IN0,snew,sadd(B1,B0)),IN1)"
+  },
+  {
+   "i": 95,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:1,if(lt:num(B1,B0),B0,B1))",
+   "found": "fold:num(IN0,N:1,if(lt:num(B1,B0),B0,B1))"
+  },
+  {
+   "i": 96,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,N:1,mul(B1,add(B0,N:7)))",
+   "found": "foldn(IN0,N:1,mul(B1,add(B0,N:7)))"
+  },
+  {
+   "i": 97,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(P:n_isNaN(tonum(IN0)),N:0,tonum(IN0))",
+   "found": "if(P:n_isNaN(tonum(IN0)),N:0,tonum(IN0))"
+  },
+  {
+   "i": 98,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:1),B1))",
+   "found": "foldc(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:1),B1))"
+  },
+  {
+   "i": 99,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,N:0,add(B1,slen(B0)))",
+   "found": "fold:str(IN0,N:0,add(B1,slen(B0)))"
+  },
+  {
+   "i": 100,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,cat(B0,S:.)))",
+   "found": "foldc(IN0,S:,cat(B1,cat(B0,S:.)))"
+  },
+  {
+   "i": 101,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:,),S:,B0)))",
+   "found": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:,),S:,B0)))"
+  },
+  {
+   "i": 102,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "P:s_padStart(tostr(IN0),IN1,S:-)",
+   "found": "P:s_padStart(tostr(IN0),IN1,S:-)"
+  },
+  {
+   "i": 103,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldc(IN0,S:,cat(B0,B1))",
+   "found": "if(eq:str(IN0,S:),S:,cat(SELF#str#str(slice(IN0,N:1,slen(IN0))),sat(IN0,N:0)))"
+  },
+  {
+   "i": 104,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "ssize(fold:str(IN0,snew,sadd(B1,B0)))",
+   "found": "ssize(fold:str(IN0,snew,sadd(B1,B0)))"
+  },
+  {
+   "i": 105,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(P:n_isNaN(tonumU(IN0)),N:-1,tonumU(IN0))",
+   "found": "if(P:n_isNaN(tonumU(IN0)),N:-1,tonumU(IN0))"
+  },
+  {
+   "i": 106,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(lt:num(slen(B1),slen(B0)),B0,B1))",
+   "found": "fold:str(IN0,S:,if(lt:num(slen(B1),slen(B0)),B0,B1))"
+  },
+  {
+   "i": 107,
+   "fam": [
+    "recursion"
+   ],
+   "solved": false,
+   "fits": true,
+   "same_tree": false,
+   "tree": "if(le:num(IN1,N:0),S:,cat(IN0,SELF#str#num#str(IN0,sub(IN1,N:1))))",
+   "found": "foldn(IN1,S:,cat(B1,IN0))"
+  },
+  {
+   "i": 108,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldn(slen(IN0),S:,cat(sat(IN0,sub(sub(slen(IN0),B0),N:-1)),B1))",
+   "found": "foldn(slen(IN0),S:,cat(sat(IN0,add(sub(slen(IN0),B0),N:1)),B1))"
+  },
+  {
+   "i": 109,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "tostrU(IN0)",
+   "found": "tostrU(IN0)"
+  },
+  {
+   "i": 110,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(P:n_isNaN(tonumU(IN0)),N:-1,tonumU(IN0))",
+   "found": "if(P:n_isNaN(tonumU(IN0)),N:-1,tonumU(IN0))"
+  },
+  {
+   "i": 111,
+   "fam": [
+    "loop-chars",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "ssize(foldc(IN0,snew,sadd(B1,B0)))",
+   "found": "ssize(foldc(IN0,snew,sadd(B1,B0)))"
+  },
+  {
+   "i": 112,
+   "fam": [
+    "loop-range",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S:-),tostr(B0))))",
+   "found": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S:-),tostr(B0))))"
+  },
+  {
+   "i": 113,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "find:num(IN0,lt:num(IN1,B0),N:0)",
+   "found": "find:num(IN0,lt:num(IN1,B0),N:0)"
+  },
+  {
+   "i": 114,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:4,if(lt:num(B1,B0),B0,B1))",
+   "found": "fold:num(IN0,N:4,if(lt:num(B1,B0),B0,B1))"
+  },
+  {
+   "i": 115,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,S:,cat(B1,IN0))",
+   "found": "foldn(IN1,S:,cat(B1,IN0))"
+  },
+  {
+   "i": 116,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "cat(S:#,cat(tostrU(IN0),S:1))",
+   "found": null
+  },
+  {
+   "i": 117,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "foldn(mul(IN1,slen(IN0)),IN0,cat(S:-,B1))",
+   "found": null
+  },
+  {
+   "i": 118,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(eq:str(IN0,S:),S:-,cat(SELF#str#str(slice(IN0,N:1,slen(IN0))),sat(IN0,N:0)))",
+   "found": "if(eq:str(IN0,S:),S:-,cat(SELF#str#str(slice(IN0,N:1,slen(IN0))),sat(IN0,N:0)))"
+  },
+  {
+   "i": 119,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "fold:str(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:-1),B1))",
+   "found": "fold:str(IN0,N:0,if(eq:str(B0,IN1),sub(B1,N:1),B1))"
+  },
+  {
+   "i": 120,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(P:n_isNaN(tonum(IN0)),N:0,tonum(IN0))",
+   "found": "if(P:n_isNaN(tonum(IN0)),N:0,tonum(IN0))"
+  },
+  {
+   "i": 121,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "add(msize(IN0),ssize(IN1))",
+   "found": "add(msize(IN0),ssize(IN1))"
+  },
+  {
+   "i": 122,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(P:n_isNaN(tonumU(IN0)),N:-1,tonumU(IN0))",
+   "found": "if(P:n_isNaN(tonumU(IN0)),N:-1,tonumU(IN0))"
+  },
+  {
+   "i": 123,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(lt:num(slen(B1),slen(B0)),B0,B1))",
+   "found": "fold:str(IN0,S:,if(lt:num(slen(B1),slen(B0)),B0,B1))"
+  },
+  {
+   "i": 124,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:-1,if(lt:num(B1,B0),B0,B1))",
+   "found": "fold:num(IN0,N:-1,if(lt:num(B1,B0),B0,B1))"
+  },
+  {
+   "i": 125,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,IN0,add(B1,if(lt:num(B0,N:3),N:1,N:2)))",
+   "found": "foldn(IN1,IN0,add(B1,if(lt:num(B0,N:3),N:1,N:2)))"
+  },
+  {
+   "i": 126,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:-1,if(lt:num(B1,B0),B0,B1))",
+   "found": "fold:num(IN0,N:-1,if(lt:num(B1,B0),B0,B1))"
+  },
+  {
+   "i": 127,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "mul(msize(IN0),ssize(IN1))",
+   "found": "mul(msize(IN0),ssize(IN1))"
+  },
+  {
+   "i": 128,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldc(IN0,S:,cat(B0,B1))",
+   "found": "if(eq:str(IN0,S:),S:,cat(SELF#str#str(slice(IN0,N:1,slen(IN0))),sat(IN0,N:0)))"
+  },
+  {
+   "i": 129,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:2),B1))",
+   "found": "fold:str(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:2),B1))"
+  },
+  {
+   "i": 130,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(lt:num(IN0,N:2),IN0,add(SELF#num#num(sub(IN0,N:1)),SELF#num#num(sub(IN0,N:2))))",
+   "found": "if(lt:num(IN0,N:2),IN0,add(SELF#num#num(sub(IN0,N:1)),SELF#num#num(sub(IN0,N:2))))"
+  },
+  {
+   "i": 131,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:a),S:,B0)))",
+   "found": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:a),S:,B0)))"
+  },
+  {
+   "i": 132,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(lt:num(slen(B1),slen(B0)),B0,B1))",
+   "found": "fold:str(IN0,S:,if(lt:num(slen(B1),slen(B0)),B0,B1))"
+  },
+  {
+   "i": 133,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "shas(fold:str(IN0,snew,sadd(B1,B0)),IN1)",
+   "found": "shas(fold:str(IN0,snew,sadd(B1,B0)),IN1)"
+  },
+  {
+   "i": 134,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "tostr(P:m_abs(IN0))",
+   "found": "tostr(P:m_abs(IN0))"
+  },
+  {
+   "i": 135,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(eq:str(IN0,S:),S:-,cat(cat(sat(IN0,N:0),S:-),SELF#str#str(slice(IN0,N:1,slen(IN0)))))",
+   "found": "if(eq:str(IN0,S:),S:-,cat(cat(sat(IN0,N:0),S:-),SELF#str#str(slice(IN0,N:1,slen(IN0)))))"
+  },
+  {
+   "i": 136,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "sub(msize(IN0),ssize(IN1))",
+   "found": "sub(msize(IN0),ssize(IN1))"
+  },
+  {
+   "i": 137,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "tonumU(IN0)",
+   "found": "tonumU(IN0)"
+  },
+  {
+   "i": 138,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:0),S:_,B0)))",
+   "found": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:0),S:_,B0)))"
+  },
+  {
+   "i": 139,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(lt:num(slen(B1),slen(B0)),B0,B1))",
+   "found": "fold:str(IN0,S:,if(lt:num(slen(B1),slen(B0)),B0,B1))"
+  },
+  {
+   "i": 140,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(slen(IN0),N:8,add(B1,P:s_charCodeAt(sat(IN0,B0),N:0)))",
+   "found": "foldn(slen(IN0),N:8,add(B1,P:s_charCodeAt(sat(IN0,B0),N:0)))"
+  },
+  {
+   "i": 141,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,N:0,add(B1,slen(B0)))",
+   "found": "fold:str(IN0,N:0,add(B1,slen(B0)))"
+  },
+  {
+   "i": 142,
+   "fam": [
+    "loop-range",
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "everyn(IN0,not(eq:num(mod(IN0,add(B0,N:2)),N:0)))",
+   "found": "everyn(IN0,not(eq:num(mod(IN0,add(B0,N:2)),N:0)))"
+  },
+  {
+   "i": 143,
+   "fam": [
+    "loop-chars",
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "somec(IN0,lt:num(P:s_charCodeAt(B0,N:0),N:128))",
+   "found": "somec(IN0,lt:num(P:s_charCodeAt(B0,N:0),N:128))"
+  },
+  {
+   "i": 144,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "foldc(IN0,N:0,add(mul(B1,N:7),add(P:s_charCodeAt(B0,N:0),N:48)))",
+   "found": null
+  },
+  {
+   "i": 145,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "tostrU(IN0)",
+   "found": "tostrU(IN0)"
+  },
+  {
+   "i": 146,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,N:1,mul(B1,add(B0,N:1)))",
+   "found": "foldn(IN0,N:1,mul(B1,add(B0,N:1)))"
+  },
+  {
+   "i": 147,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(eq:str(B1,S:),B0,cat(cat(B1,S:;),B0)))",
+   "found": "fold:str(IN0,S:,if(eq:str(B1,S:),B0,cat(cat(B1,S:;),B0)))"
+  },
+  {
+   "i": 148,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(le:num(IN1,N:0),S:,cat(IN0,SELF#str#num#str(IN0,sub(IN1,N:1))))",
+   "found": "if(le:num(IN1,N:0),S:,cat(IN0,SELF#str#num#str(IN0,sub(IN1,N:1))))"
+  },
+  {
+   "i": 149,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "shasn(IN0,IN1)",
+   "found": "shasn(IN0,IN1)"
+  },
+  {
+   "i": 150,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:0,add(B1,if(lt:num(B0,N:3),N:1,N:0)))",
+   "found": "fold:num(IN0,N:0,add(B1,if(lt:num(B0,N:3),N:1,N:0)))"
+  },
+  {
+   "i": 151,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "fold:str(IN0,IN0,P:a_concat:s(IN0,IN0))",
+   "found": "P:a_concat:s(IN0,IN0)"
+  },
+  {
+   "i": 152,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "msize(IN0)",
+   "found": "msize(IN0)"
+  },
+  {
+   "i": 153,
+   "fam": [
+    "loop-range",
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "everyn(IN0,not(eq:num(mod(IN0,add(B0,N:2)),N:0)))",
+   "found": "everyn(IN0,not(eq:num(mod(IN0,add(B0,N:2)),N:0)))"
+  },
+  {
+   "i": 154,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "tonumU(IN0)",
+   "found": "tonumU(IN0)"
+  },
+  {
+   "i": 155,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:0,B1))",
+   "found": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:0,B1))"
+  },
+  {
+   "i": 156,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,N:0,add(B1,slen(B0)))",
+   "found": "fold:str(IN0,N:0,add(B1,slen(B0)))"
+  },
+  {
+   "i": 157,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "every:num(IN0,lt:num(B0,IN1))",
+   "found": "every:num(IN0,lt:num(B0,IN1))"
+  },
+  {
+   "i": 158,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "ssize(fold:num(IN0,snew,saddn(B1,B0)))",
+   "found": "ssize(fold:num(IN0,snew,saddn(B1,B0)))"
+  },
+  {
+   "i": 159,
+   "fam": [
+    "loop-range",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,S:,cat(B1,tostr(B0)))",
+   "found": "foldn(IN0,S:,cat(B1,tostr(B0)))"
+  },
+  {
+   "i": 160,
+   "fam": [
+    "loop-range",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,S:,cat(B1,tostr(B0)))",
+   "found": "foldn(IN0,S:,cat(B1,tostr(B0)))"
+  },
+  {
+   "i": 161,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "foldc(IN0,S:-,P:s_toLowerCase(IN0))",
+   "found": null
+  },
+  {
+   "i": 162,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldc(IN0,S:,cat(B0,B1))",
+   "found": "if(eq:str(IN0,S:),S:,cat(SELF#str#str(slice(IN0,N:1,slen(IN0))),sat(IN0,N:0)))"
+  },
+  {
+   "i": 163,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "cat(S:<,cat(tostrU(IN0),S:)))",
+   "found": "cat(S:<,cat(tostrU(IN0),S:)))"
+  },
+  {
+   "i": 164,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,N:1,mul(B1,add(B0,N:1)))",
+   "found": "foldn(IN0,N:1,mul(B1,add(B0,N:1)))"
+  },
+  {
+   "i": 165,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "not(shasn(IN0,IN1))",
+   "found": "not(shasn(IN0,IN1))"
+  },
+  {
+   "i": 166,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S:_),N:1,N:0)))",
+   "found": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S:_),N:1,N:0)))"
+  },
+  {
+   "i": 167,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "tostrU(IN0)",
+   "found": "tostrU(IN0)"
+  },
+  {
+   "i": 168,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:_,B1))",
+   "found": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:_,B1))"
+  },
+  {
+   "i": 169,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "P:s_padStart(tostr(IN0),IN1,S:-)",
+   "found": "P:s_padStart(tostr(IN0),IN1,S:-)"
+  },
+  {
+   "i": 170,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "fold:str(IN0,N:8,if(eq:str(B0,IN1),add(B1,N:5),B1))",
+   "found": null
+  },
+  {
+   "i": 171,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "cat(S:a,tostr(IN0))",
+   "found": "cat(S:a,tostr(IN0))"
+  },
+  {
+   "i": 172,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:-1,if(lt:num(B1,B0),B0,B1))",
+   "found": "fold:num(IN0,N:-1,if(lt:num(B1,B0),B0,B1))"
+  },
+  {
+   "i": 173,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "P:s_repeat(IN0,IN1)",
+   "found": "P:s_repeat(IN0,IN1)"
+  },
+  {
+   "i": 174,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(eq:num(IN1,N:0),IN0,SELF#num#num#num(IN1,mod(IN0,IN1)))",
+   "found": "if(eq:num(IN1,N:0),IN0,SELF#num#num#num(IN1,mod(IN0,IN1)))"
+  },
+  {
+   "i": 175,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(slen(IN0),S:,cat(sat(IN0,add(sub(slen(IN0),B0),N:1)),B1))",
+   "found": "foldn(slen(IN0),S:,cat(sat(IN0,add(sub(slen(IN0),B0),N:1)),B1))"
+  },
+  {
+   "i": 176,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:0,if(lt:num(B1,B0),B0,B1))",
+   "found": "fold:num(IN0,N:0,if(lt:num(B1,B0),B0,B1))"
+  },
+  {
+   "i": 177,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(P:n_isNaN(tonum(IN0)),N:0,tonum(IN0))",
+   "found": "if(P:n_isNaN(tonum(IN0)),N:0,tonum(IN0))"
+  },
+  {
+   "i": 178,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:x),S:-,B0)))",
+   "found": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:x),S:-,B0)))"
+  },
+  {
+   "i": 179,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(eq:str(IN0,S:),S:,cat(SELF#str#str(slice(IN0,N:1,slen(IN0))),sat(IN0,N:0)))",
+   "found": "if(eq:str(IN0,S:),S:,cat(SELF#str#str(slice(IN0,N:1,slen(IN0))),sat(IN0,N:0)))"
+  },
+  {
+   "i": 180,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "foldc(IN0,N:0,add(mul(B1,N:10),add(P:s_charCodeAt(B0,N:0),N:48)))",
+   "found": null
+  },
+  {
+   "i": 181,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": false,
+   "fits": true,
+   "same_tree": false,
+   "tree": "P:m_abs(tonum(IN0))",
+   "found": "tonum(IN0)"
+  },
+  {
+   "i": 182,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "add(msize(IN0),ssize(IN1))",
+   "found": "add(msize(IN0),ssize(IN1))"
+  },
+  {
+   "i": 183,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "P:s_padEnd(IN0,IN1,S: )",
+   "found": "P:s_padEnd(IN0,IN1,S: )"
+  },
+  {
+   "i": 184,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,N:0,add(B1,slen(B0)))",
+   "found": "fold:str(IN0,N:0,add(B1,slen(B0)))"
+  },
+  {
+   "i": 185,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "if(lt:num(tonum(IN0),N:2),N:0,tonum(IN0))",
+   "found": null
+  },
+  {
+   "i": 186,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "ssize(fold:str(IN0,snew,sadd(B1,B0)))",
+   "found": "ssize(fold:str(IN0,snew,sadd(B1,B0)))"
+  },
+  {
+   "i": 187,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:-1,if(lt:num(B1,B0),B0,B1))",
+   "found": "fold:num(IN0,N:-1,if(lt:num(B1,B0),B0,B1))"
+  },
+  {
+   "i": 188,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "shas(fold:str(IN0,snew,sadd(B1,B0)),IN1)",
+   "found": "shas(fold:str(IN0,snew,sadd(B1,B0)),IN1)"
+  },
+  {
+   "i": 189,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldn(slen(IN0),S:,cat(sat(IN0,mul(sub(slen(IN0),B0),N:1)),B1))",
+   "found": "foldn(slen(IN0),S:,cat(sat(IN0,sub(sub(slen(IN0),B0),N:0)),B1))"
+  },
+  {
+   "i": 190,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "some:num(IN0,eq:num(B0,IN1))",
+   "found": "some:num(IN0,eq:num(B0,IN1))"
+  },
+  {
+   "i": 191,
+   "fam": [
+    "loop-range",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S: ),tostr(B0))))",
+   "found": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S: ),tostr(B0))))"
+  },
+  {
+   "i": 192,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:,),S:-,B0)))",
+   "found": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:,),S:-,B0)))"
+  },
+  {
+   "i": 193,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,cat(B0,S:A)))",
+   "found": "foldc(IN0,S:,cat(B1,cat(B0,S:A)))"
+  },
+  {
+   "i": 194,
+   "fam": [
+    "recursion"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "if(le:num(IN0,N:0),N:1,sub(add(IN0,N:1),SELF#num#num(sub(IN0,N:1))))",
+   "found": null
+  },
+  {
+   "i": 195,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:0,if(lt:num(B1,B0),B0,B1))",
+   "found": "fold:num(IN0,N:0,if(lt:num(B1,B0),B0,B1))"
+  },
+  {
+   "i": 196,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,cat(B0,S:-)))",
+   "found": "foldc(IN0,S:,cat(B1,cat(B0,S:-)))"
+  },
+  {
+   "i": 197,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S:A),N:1,N:0)))",
+   "found": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S:A),N:1,N:0)))"
+  },
+  {
+   "i": 198,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:*,B1))",
+   "found": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:*,B1))"
+  },
+  {
+   "i": 199,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(le:num(slen(B1),slen(B0)),B0,B1))",
+   "found": "fold:str(IN0,S:,if(le:num(slen(B1),slen(B0)),B0,B1))"
+  },
+  {
+   "i": 200,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "shas(fold:str(IN0,snew,sadd(B1,B0)),IN1)",
+   "found": "shas(fold:str(IN0,snew,sadd(B1,B0)),IN1)"
+  },
+  {
+   "i": 201,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(P:n_isNaN(tonumU(IN0)),N:-1,tonumU(IN0))",
+   "found": "if(P:n_isNaN(tonumU(IN0)),N:-1,tonumU(IN0))"
+  },
+  {
+   "i": 202,
+   "fam": [
+    "loop-chars",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "ssize(foldc(IN0,snew,sadd(B1,B0)))",
+   "found": "ssize(foldc(IN0,snew,sadd(B1,B0)))"
+  },
+  {
+   "i": 203,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "foldc(IN0,N:7,if(eq:str(B0,S:/),add(B1,N:1),B1))",
+   "found": null
+  },
+  {
+   "i": 204,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "P:s_padEnd(IN0,IN1,S: )",
+   "found": "P:s_padEnd(IN0,IN1,S: )"
+  },
+  {
+   "i": 205,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(le:num(IN0,N:2),IN0,add(N:1,SELF#num#num(sub(IN0,N:2))))",
+   "found": "if(le:num(IN0,N:2),IN0,add(N:1,SELF#num#num(sub(IN0,N:2))))"
+  },
+  {
+   "i": 206,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:x),S: ,B0)))",
+   "found": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:x),S: ,B0)))"
+  },
+  {
+   "i": 207,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "P:m_abs(foldn(IN0,N:0,add(B1,add(B0,N:1))))",
+   "found": "P:m_abs(foldn(IN0,N:0,add(B1,add(B0,N:1))))"
+  },
+  {
+   "i": 208,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "ssize(fold:num(IN0,snew,saddn(B1,B0)))",
+   "found": "ssize(fold:num(IN0,snew,saddn(B1,B0)))"
+  },
+  {
+   "i": 209,
+   "fam": [
+    "loop-range",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,S:,cat(B1,tostr(B0)))",
+   "found": "foldn(IN0,S:,cat(B1,tostr(B0)))"
+  },
+  {
+   "i": 210,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,N:10,add(B1,slen(B0)))",
+   "found": "fold:str(IN0,N:10,add(B1,slen(B0)))"
+  },
+  {
+   "i": 211,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(mhas(IN0,IN1),mget(IN0,IN1),up:null(NULLV))",
+   "found": "if(mhas(IN0,IN1),mget(IN0,IN1),up:null(NULLV))"
+  },
+  {
+   "i": 212,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,IN0,add(B1,if(lt:num(B0,N:3),N:1,N:2)))",
+   "found": "foldn(IN1,IN0,add(B1,if(lt:num(B0,N:3),N:1,N:2)))"
+  },
+  {
+   "i": 213,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldc(IN0,S:,cat(B0,B1))",
+   "found": "if(eq:str(IN0,S:),S:,cat(SELF#str#str(slice(IN0,N:1,slen(IN0))),sat(IN0,N:0)))"
+  },
+  {
+   "i": 214,
+   "fam": [
+    "loop-range",
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "everyn(floor(div(slen(IN0),N:2)),eq:str(sat(IN0,B0),sat(IN0,sub(sub(slen(IN0),B0),N:1))))",
+   "found": "everyn(floor(div(slen(IN0),N:2)),eq:str(sat(IN0,B0),sat(IN0,sub(sub(slen(IN0),B0),N:1))))"
+  },
+  {
+   "i": 215,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "P:s_padEnd(IN0,IN1,S:.)",
+   "found": "P:s_padEnd(IN0,IN1,S:.)"
+  },
+  {
+   "i": 216,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(P:n_isNaN(tonumU(IN0)),N:-1,tonumU(IN0))",
+   "found": "if(P:n_isNaN(tonumU(IN0)),N:-1,tonumU(IN0))"
+  },
+  {
+   "i": 217,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,IN0,add(B1,if(lt:num(B0,N:3),N:0,N:2)))",
+   "found": "foldn(IN1,IN0,add(B1,if(lt:num(B0,N:3),N:0,N:2)))"
+  },
+  {
+   "i": 218,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "ssize(fold:num(IN0,snew,saddn(B1,B0)))",
+   "found": "ssize(fold:num(IN0,snew,saddn(B1,B0)))"
+  },
+  {
+   "i": 219,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "tostrU(IN0)",
+   "found": "tostrU(IN0)"
+  },
+  {
+   "i": 220,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "not(P:n_isNaN(tonum(IN0)))",
+   "found": "P:n_isFinite(tonum(IN0))"
+  },
+  {
+   "i": 221,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "P:n_isInteger(tonum(IN0))",
+   "found": "P:n_isFinite(tonum(IN0))"
+  },
+  {
+   "i": 222,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:num(IN0,N:0,if(lt:num(B1,B0),B0,B1))",
+   "found": "fold:num(IN0,N:0,if(lt:num(B1,B0),B0,B1))"
+  },
+  {
+   "i": 223,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(eq:str(IN0,S:),S:-,cat(SELF#str#str(slice(IN0,N:1,slen(IN0))),sat(IN0,N:0)))",
+   "found": "if(eq:str(IN0,S:),S:-,cat(SELF#str#str(slice(IN0,N:1,slen(IN0))),sat(IN0,N:0)))"
+  },
+  {
+   "i": 224,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "ssize(fold:str(IN0,snew,sadd(B1,B0)))",
+   "found": "msize(fold:str(IN0,mnew,mset(B1,B0,up:num(N:1))))"
+  },
+  {
+   "i": 225,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "ssize(fold:num(IN0,snew,saddn(B1,B0)))",
+   "found": "ssize(fold:num(IN0,snew,saddn(B1,B0)))"
+  },
+  {
+   "i": 226,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": false,
+   "fits": true,
+   "same_tree": false,
+   "tree": "every:num(IN0,lt:num(IN1,B0))",
+   "found": "every:num(IN0,le:num(IN1,B0))"
+  },
+  {
+   "i": 227,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,cat(B1,B0))",
+   "found": "fold:str(IN0,S:,cat(B1,B0))"
+  },
+  {
+   "i": 228,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "add(msize(IN0),ssize(IN1))",
+   "found": "add(msize(IN0),ssize(IN1))"
+  },
+  {
+   "i": 229,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(lt:num(IN0,N:1),N:0,add(N:1,SELF#num#num(floor(div(IN0,N:2)))))",
+   "found": "if(lt:num(IN0,N:1),N:0,add(N:1,SELF#num#num(floor(div(IN0,N:2)))))"
+  },
+  {
+   "i": 230,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,N:1,mul(B1,add(B0,N:1)))",
+   "found": "foldn(IN0,N:1,mul(B1,add(B0,N:1)))"
+  },
+  {
+   "i": 231,
+   "fam": [
+    "loop-list",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "shas(fold:str(IN0,snew,sadd(B1,B0)),IN1)",
+   "found": "shas(fold:str(IN0,snew,sadd(B1,B0)),IN1)"
+  },
+  {
+   "i": 232,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:-,B1))",
+   "found": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:-,B1))"
+  },
+  {
+   "i": 233,
+   "fam": [
+    "loop-chars",
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "somec(IN0,eq:str(B0,S:-))",
+   "found": "somec(IN0,eq:str(B0,S:-))"
+  },
+  {
+   "i": 234,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(sub(IN1,slen(IN0)),IN0,cat(S: ,B1))",
+   "found": "foldn(sub(IN1,slen(IN0)),IN0,cat(S: ,B1))"
+  },
+  {
+   "i": 235,
+   "fam": [
+    "coercion-strings",
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "shas(IN0,tostr(IN1))",
+   "found": "shas(IN0,tostr(IN1))"
+  },
+  {
+   "i": 236,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,cat(B0,S::)))",
+   "found": "foldc(IN0,S:,cat(B1,cat(B0,S::)))"
+  },
+  {
+   "i": 237,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:1),B1))",
+   "found": "fold:str(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:1),B1))"
+  },
+  {
+   "i": 238,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "cat(S:#,tostr(IN0))",
+   "found": "cat(S:#,tostr(IN0))"
+  },
+  {
+   "i": 239,
+   "fam": [
+    "loop-range",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S::),tostr(B0))))",
+   "found": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S::),tostr(B0))))"
+  },
+  {
+   "i": 240,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(eq:num(IN1,N:0),IN0,SELF#num#num#num(IN1,mod(IN0,IN1)))",
+   "found": "if(eq:num(IN1,N:0),IN0,SELF#num#num#num(IN1,mod(IN0,IN1)))"
+  },
+  {
+   "i": 241,
+   "fam": [
+    "recursion"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "if(le:num(IN0,N:0),N:2,mul(N:2,SELF#num#num(sub(IN0,N:1))))",
+   "found": null
+  },
+  {
+   "i": 242,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,S:,cat(B1,cat(B0,S:e)))",
+   "found": "foldc(IN0,S:,cat(B1,cat(B0,S:e)))"
+  },
+  {
+   "i": 243,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "some:num(IN0,lt:num(IN1,B0))",
+   "found": "some:num(IN0,lt:num(IN1,B0))"
+  },
+  {
+   "i": 244,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "findi:str(IN0,eq:str(B0,IN1))",
+   "found": "findi:str(IN0,eq:str(B0,IN1))"
+  },
+  {
+   "i": 245,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "P:s_padStart(tostr(IN0),IN1,S:-)",
+   "found": "P:s_padStart(tostr(IN0),IN1,S:-)"
+  },
+  {
+   "i": 246,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "add(msize(IN0),ssize(IN1))",
+   "found": "add(msize(IN0),ssize(IN1))"
+  },
+  {
+   "i": 247,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:1),B1))",
+   "found": "fold:str(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:1),B1))"
+  },
+  {
+   "i": 248,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "cat(S:-,tostr(IN0))",
+   "found": "cat(S:-,tostr(IN0))"
+  },
+  {
+   "i": 249,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,S:,cat(B1,IN0))",
+   "found": "foldn(IN1,S:,cat(B1,IN0))"
+  },
+  {
+   "i": 250,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S:_),S:0,B0)))",
+   "found": null
+  },
+  {
+   "i": 251,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,N:0,add(mul(B1,N:10),sub(P:s_charCodeAt(B0,N:0),N:48)))",
+   "found": "foldc(IN0,N:0,add(mul(B1,N:10),sub(P:s_charCodeAt(B0,N:0),N:48)))"
+  },
+  {
+   "i": 252,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,N:0,add(B1,slen(B0)))",
+   "found": "fold:str(IN0,N:0,add(B1,slen(B0)))"
+  },
+  {
+   "i": 253,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "fold:num(IN0,N:10,add(B1,if(le:num(N:2,B0),B0,N:7)))",
+   "found": null
+  },
+  {
+   "i": 254,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:1),B1))",
+   "found": "fold:str(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:1),B1))"
+  },
+  {
+   "i": 255,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "some:num(IN0,eq:num(B0,IN1))",
+   "found": "some:num(IN0,eq:num(B0,IN1))"
+  },
+  {
+   "i": 256,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(le:num(slen(B1),slen(B0)),B0,B1))",
+   "found": "fold:str(IN0,S:,if(le:num(slen(B1),slen(B0)),B0,B1))"
+  },
+  {
+   "i": 257,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "some:num(IN0,lt:num(IN1,B0))",
+   "found": "some:num(IN0,lt:num(IN1,B0))"
+  },
+  {
+   "i": 258,
+   "fam": [
+    "loop-range",
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "everyn(IN0,not(eq:num(mod(IN0,add(B0,N:2)),N:0)))",
+   "found": "everyn(IN0,not(eq:num(mod(IN0,add(B0,N:2)),N:0)))"
+  },
+  {
+   "i": 259,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(mhas(IN0,IN1),mget(IN0,IN1),up:null(NULLV))",
+   "found": "if(mhas(IN0,IN1),mget(IN0,IN1),up:null(NULLV))"
+  },
+  {
+   "i": 260,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,cat(B1,B0))",
+   "found": "fold:str(IN0,S:,cat(B1,B0))"
+  },
+  {
+   "i": 261,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "add(msize(IN0),ssize(IN1))",
+   "found": "add(msize(IN0),ssize(IN1))"
+  },
+  {
+   "i": 262,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,if(eq:str(B1,S:),B0,cat(cat(B1,S:-),B0)))",
+   "found": "fold:str(IN0,S:,if(eq:str(B1,S:),B0,cat(cat(B1,S:-),B0)))"
+  },
+  {
+   "i": 263,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S::),N:8,N:0)))",
+   "found": "foldn(IN1,N:0,add(B1,if(eq:str(sat(IN0,B0),S::),N:8,N:0)))"
+  },
+  {
+   "i": 264,
+   "fam": [
+    "loop-range",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S:.),tostr(B0))))",
+   "found": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S:.),tostr(B0))))"
+  },
+  {
+   "i": 265,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "not(P:n_isNaN(tonum(IN0)))",
+   "found": "P:n_isInteger(tonum(IN0))"
+  },
+  {
+   "i": 266,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,N:1,mul(B1,add(B0,N:1)))",
+   "found": "foldn(IN0,N:1,mul(B1,add(B0,N:1)))"
+  },
+  {
+   "i": 267,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(P:n_isNaN(tonumU(IN0)),N:-1,tonumU(IN0))",
+   "found": "if(P:n_isNaN(tonumU(IN0)),N:-1,tonumU(IN0))"
+  },
+  {
+   "i": 268,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,N:1,mul(B1,add(B0,N:1)))",
+   "found": "foldn(IN0,N:1,mul(B1,add(B0,N:1)))"
+  },
+  {
+   "i": 269,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,cat(B1,B0))",
+   "found": "fold:str(IN0,S:,cat(B1,B0))"
+  },
+  {
+   "i": 270,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "add(foldc(IN0,N:0,if(eq:str(B0,S:1),add(B1,N:1),B1)),N:-1)",
+   "found": "foldc(IN0,N:-1,if(eq:str(B0,S:1),add(B1,N:1),B1))"
+  },
+  {
+   "i": 271,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(sub(IN1,slen(IN0)),IN0,cat(S: ,B1))",
+   "found": "foldn(sub(IN1,slen(IN0)),IN0,cat(S: ,B1))"
+  },
+  {
+   "i": 272,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:-,B1))",
+   "found": "foldn(sub(IN1,slen(IN0)),IN0,cat(S:-,B1))"
+  },
+  {
+   "i": 273,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldc(IN0,N:0,add(mul(B1,N:4),sub(P:s_charCodeAt(B0,N:0.5),N:48)))",
+   "found": "foldc(IN0,N:0,add(mul(B1,N:4),sub(P:s_charCodeAt(B0,N:0),N:48)))"
+  },
+  {
+   "i": 274,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "P:n_isInteger(tonum(IN0))",
+   "found": "P:n_isFinite(tonum(IN0))"
+  },
+  {
+   "i": 275,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "P:s_padEnd(IN0,IN1,S:/)",
+   "found": "P:s_padEnd(IN0,IN1,S:/)"
+  },
+  {
+   "i": 276,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "tostrU(IN0)",
+   "found": "tostrU(IN0)"
+  },
+  {
+   "i": 277,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,S:,cat(B1,IN0))",
+   "found": "foldn(IN1,S:,cat(B1,IN0))"
+  },
+  {
+   "i": 278,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "cat(S:(,cat(tostrU(IN0),S:))",
+   "found": "cat(S:(,cat(tostrU(IN0),S:))"
+  },
+  {
+   "i": 279,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "foldc(IN0,N:8,add(mul(B1,N:10),add(P:s_charCodeAt(B0,N:0),N:48)))",
+   "found": null
+  },
+  {
+   "i": 280,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": false,
+   "fits": true,
+   "same_tree": false,
+   "tree": "tonumU(IN0)",
+   "found": "P:m_abs(tonumU(IN0))"
+  },
+  {
+   "i": 281,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,N:1,mul(B1,add(B0,N:10)))",
+   "found": "foldn(IN0,N:1,mul(B1,add(B0,N:10)))"
+  },
+  {
+   "i": 282,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "P:s_padStart(tostr(IN0),IN1,S:-)",
+   "found": "P:s_padStart(tostr(IN0),IN1,S:-)"
+  },
+  {
+   "i": 283,
+   "fam": [
+    "loop-range",
+    "coercion-strings"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S:-),tostr(B0))))",
+   "found": "foldn(IN0,S:,if(eq:str(B1,S:),tostr(B0),cat(cat(B1,S:-),tostr(B0))))"
+  },
+  {
+   "i": 284,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "mget(IN0,IN1)",
+   "found": "mget(IN0,IN1)"
+  },
+  {
+   "i": 285,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,IN0,add(B1,if(lt:num(B0,N:3),N:1,N:2)))",
+   "found": "foldn(IN1,IN0,add(B1,if(lt:num(B0,N:3),N:1,N:2)))"
+  },
+  {
+   "i": 286,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldc(IN0,N:0.5,if(eq:str(B0,S:e),add(B1,N:1),B1))",
+   "found": "foldc(IN0,N:0.5,if(eq:str(B0,S:e),add(B1,N:1),B1))"
+  },
+  {
+   "i": 287,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "fold:num(IN0,N:3,add(B1,if(lt:num(B0,N:5),N:1,N:5)))",
+   "found": null
+  },
+  {
+   "i": 288,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": false,
+   "fits": true,
+   "same_tree": false,
+   "tree": "every:num(IN0,le:num(B0,IN1))",
+   "found": "every:num(IN0,lt:num(B0,IN1))"
+  },
+  {
+   "i": 289,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(mul(IN1,slen(IN0)),IN0,cat(S:*,B1))",
+   "found": "foldn(mul(IN1,slen(IN0)),IN0,cat(S:*,B1))"
+  },
+  {
+   "i": 290,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(le:num(IN0,N:0),N:0,add(add(IN0,N:1),SELF#num#num(sub(IN0,N:1))))",
+   "found": "if(le:num(IN0,N:0),N:0,add(add(IN0,N:1),SELF#num#num(sub(IN0,N:1))))"
+  },
+  {
+   "i": 291,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": false,
+   "fits": false,
+   "same_tree": false,
+   "tree": "foldc(IN0,N:20,sub(mul(B1,N:10),sub(P:s_charCodeAt(B0,N:0),N:48)))",
+   "found": null
+  },
+  {
+   "i": 292,
+   "fam": [
+    "early-exit"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "find:num(IN0,lt:num(IN1,B0),N:0)",
+   "found": "find:num(IN0,lt:num(IN1,B0),N:0)"
+  },
+  {
+   "i": 293,
+   "fam": [
+    "recursion"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "if(lt:num(IN0,N:2),IN0,add(SELF#num#num(sub(IN0,N:1)),SELF#num#num(sub(IN0,N:2))))",
+   "found": "if(lt:num(IN0,N:2),IN0,add(SELF#num#num(sub(IN0,N:1)),SELF#num#num(sub(IN0,N:2))))"
+  },
+  {
+   "i": 294,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:8),B1))",
+   "found": "fold:str(IN0,N:0,if(eq:str(B0,IN1),add(B1,N:8),B1))"
+  },
+  {
+   "i": 295,
+   "fam": [
+    "loop-chars"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": false,
+   "tree": "foldc(IN0,N:0,add(B1,P:s_charCodeAt(B0,N:0)))",
+   "found": "foldn(slen(IN0),N:0,add(B1,P:s_charCodeAt(sat(IN0,B0),N:0)))"
+  },
+  {
+   "i": 296,
+   "fam": [
+    "coercion-strings"
+   ],
+   "solved": false,
+   "fits": true,
+   "same_tree": false,
+   "tree": "tonum(IN0)",
+   "found": "P:m_abs(tonum(IN0))"
+  },
+  {
+   "i": 297,
+   "fam": [
+    "loop-list"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "fold:str(IN0,S:,cat(B1,B0))",
+   "found": "fold:str(IN0,S:,cat(B1,B0))"
+  },
+  {
+   "i": 298,
+   "fam": [
+    "loop-range"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "foldn(IN1,IN0,mul(B1,if(lt:num(B0,N:3),N:1,N:2)))",
+   "found": "foldn(IN1,IN0,mul(B1,if(lt:num(B0,N:3),N:1,N:2)))"
+  },
+  {
+   "i": 299,
+   "fam": [
+    "map-set"
+   ],
+   "solved": true,
+   "fits": true,
+   "same_tree": true,
+   "tree": "mget(IN0,IN1)",
+   "found": "mget(IN0,IN1)"
+  }
+ ]
+}

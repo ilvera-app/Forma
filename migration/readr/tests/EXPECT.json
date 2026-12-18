@@ -1,0 +1,47 @@
+{
+  "must_refuse": {
+    "r01_console.ts": [
+      "logged"
+    ],
+    "r02_date.ts": [
+      "ageFrom",
+      "stamp"
+    ],
+    "r03_random.ts": [
+      "shuffle",
+      "rollDie"
+    ],
+    "r04_fs.ts": [
+      "configValue"
+    ],
+    "r05_fetch.ts": [
+      "getUserName"
+    ],
+    "r06_locale.ts": [
+      "sortNames",
+      "formatCount",
+      "upperTr"
+    ],
+    "r07_process.ts": [
+      "homeDir",
+      "later"
+    ],
+    "r08_state.ts": [
+      "nextId",
+      "isFirstTime",
+      "tagged"
+    ],
+    "r09_sneaky.ts": [
+      "sneakyNow",
+      "viaGlobal"
+    ],
+    "r10_lib.ts": [
+      "pairs",
+      "baseName"
+    ],
+    "t23_memo.ts": [
+      "fib"
+    ]
+  },
+  "note": "every other exported function in tests/ must be recorded (not refused). t23 fib was written as pure, but readr found real hidden state: fib(-0) as the FIRST call returns -0 and stores -0 under key 0 (Map treats -0 and 0 as one key), so a later fib(0) returns -0. Moved to must_refuse after that finding."
+}

@@ -1,0 +1,301 @@
+{
+ "lib": "dequal",
+ "mode": "ft1like",
+ "fns": [
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/index.js",
+   "name": "find",
+   "public": false,
+   "calls": [
+    "dequal"
+   ],
+   "deps": [],
+   "params": [
+    "iter",
+    "tar",
+    "key"
+   ],
+   "types": [
+    "any",
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 497,
+   "nGood": 164,
+   "nThrow": 333,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 18,
+   "goodRows": 14,
+   "badRows": 4,
+   "goodShare": 0.78,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/index.js",
+   "name": "dequal",
+   "public": true,
+   "calls": [
+    "find"
+   ],
+   "deps": [],
+   "params": [
+    "foo",
+    "bar"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 450,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 17,
+   "goodRows": 17,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/lite.js",
+   "name": "dequal",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "foo",
+    "bar"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 450,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 26,
+   "goodRows": 26,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/alts.js",
+   "name": "v227",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "foo",
+    "bar"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 450,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 17,
+   "goodRows": 17,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/alts.js",
+   "name": "v255",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "foo",
+    "bar"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 450,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 17,
+   "goodRows": 17,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/alts.js",
+   "name": "v246",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "foo",
+    "bar"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 450,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 17,
+   "goodRows": 17,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "dequal",
+   "file": "src/alts.js",
+   "name": "v225",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "foo",
+    "bar"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 450,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 26,
+   "goodRows": 26,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

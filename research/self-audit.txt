@@ -1,0 +1,40 @@
+held-out label masking: pass
+train, meta, heldout, packages 3442 885 1037 64
+validation losses ridge rate lookup [0.06496267 0.11324828 0.06355101] fixed 2
+joint choices [694   7 336] changed from fixed 701 best ties included 256 better/worse than fixed 132 569
+predicted and observed loss means [0.04080929 0.06884346 0.04000106] [0.04761764 0.06594069 0.04846304]
+loss correlations 0.6575 0.725 0.7056
+gain correlations vs ridge 0.4262 0.071
+separate choices [683   0 354] changed from fixed 683 best ties included 259 better/worse than fixed 126 557
+shuffle choices [  16    0 1021] changed from fixed 16 best ties included 160 better/worse than fixed 5 11
+policy function-error package-error
+ridge 0.04761764 0.04786135
+rate 0.06594069 0.06401911
+lookup 0.04846304 0.04877050
+fixed 0.04846304 0.04877050
+random 0.05400713 0.05355032
+average 0.04862433 0.04813802
+world 0.05323614 0.05441364
+worldonly 0.05369867 0.05473938
+joint 0.04812548 0.04878385
+wrong-label 0.04875471 0.04867171
+separate 0.04794769 0.04842285
+shuffle 0.04839886 0.04897678
+oracle 0.04103506 0.04054667
+pattern_oracle 0.04538710 0.04572235
+error saved fixed minus joint 0.0003376 95pct [-0.00033504  0.00105881]
+error saved separate minus joint -0.0001778 95pct [-0.00064919  0.00025792]
+error saved average minus joint 0.0004988 95pct [-0.00192756  0.00336271]
+error saved shuffle minus joint 0.0002734 95pct [-0.00057659  0.0011483 ]
+error saved worldonly minus world 0.0004625 95pct [-6.22059740e-05  1.02057278e-03]
+Follow-up
+world-implied worldonly choices [ 39  35 963] error 0.048233801172174726 same as joint 0.3076181292189007
+fixed minus world-implied 0.0002292431941659332 [-0.00066864  0.00130189]
+joint minus world-implied -0.00010831881995331586 [-0.00094369  0.00086423]
+world-implied world choices [ 41  31 965] error 0.04788574756343464 same as joint 0.3085824493731919
+fixed minus world-implied 0.0005772968029060142 [-0.00040514  0.0017384 ]
+joint minus world-implied 0.00023973478878676528 [-0.00064689  0.00125131]
+total improvement 1.248036732096814 total worsening 0.8979849234551532
+median improvement when improved 0.0004758503247542928 median worsening when worse 9.428316652150049e-05
+largest group 641 mean fixed error 0.007806883845634165 mean joint error 0.00781723324635257 wins/losses 102 539
+gap to oracle blocked by same inputs fraction 0.5858972428962863

@@ -1,0 +1,542 @@
+[
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 6,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "toSnake=269",
+   "toKebab=254",
+   "toCamel=254"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 7,
+  "kind": "surrogate",
+  "desc": "s -> (s as any).split?.('') ?? s",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 8,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "toSnake=156",
+   "toKebab=122",
+   "toCamel=130"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 8,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "toSnake=missing",
+   "toKebab=missing",
+   "toCamel=missing"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 8,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "toSnake=122",
+   "toKebab=108",
+   "toCamel=113"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 8,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "toSnake=missing",
+   "toKebab=missing",
+   "toCamel=missing"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 8,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "toSnake=259",
+   "toKebab=245",
+   "toCamel=245"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 8,
+  "kind": "strlit",
+  "desc": "'_' -> \"\"",
+  "caught": true,
+  "by": [
+   "toSnake=54",
+   "toKebab=66",
+   "toCamel=71"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 8,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "toSnake=259",
+   "toKebab=245",
+   "toCamel=245"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 8,
+  "kind": "strlit",
+  "desc": "'-' -> \"\"",
+  "caught": true,
+  "by": [
+   "toSnake=100",
+   "toKebab=64",
+   "toCamel=69"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 8,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "toSnake=264",
+   "toKebab=249",
+   "toCamel=249"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 8,
+  "kind": "strlit",
+  "desc": "' ' -> \"\"",
+  "caught": true,
+  "by": [
+   "toSnake=124",
+   "toKebab=98",
+   "toCamel=100"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 8,
+  "kind": "method",
+  "desc": "push -> unshift",
+  "caught": true,
+  "by": [
+   "toSnake=74",
+   "toKebab=66",
+   "toCamel=67"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 8,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "toSnake=173",
+   "toKebab=152",
+   "toCamel=151"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 9,
+  "kind": "logic",
+  "desc": "&& -> ||",
+  "caught": true,
+  "by": [
+   "toSnake=253",
+   "toKebab=240",
+   "toCamel=188"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 9,
+  "kind": "logic",
+  "desc": "&& -> ||",
+  "caught": true,
+  "by": [
+   "toSnake=201",
+   "toKebab=190",
+   "toCamel=142"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 9,
+  "kind": "logic",
+  "desc": "!UPPER.test(cur[cur.length - 1]) -> UPPER.test(cur[cur.length - 1])",
+  "caught": true,
+  "by": [
+   "toSnake=50",
+   "toKebab=66",
+   "toCamel=72"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 9,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "toSnake=4",
+   "toKebab=15",
+   "toCamel=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "toSnake=7",
+   "toKebab=21",
+   "toCamel=12"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "toSnake=4",
+   "toKebab=15",
+   "toCamel=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 9,
+  "kind": "method",
+  "desc": "push -> unshift",
+  "caught": true,
+  "by": [
+   "toSnake=30",
+   "toKebab=28",
+   "toCamel=33"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 10,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "toSnake=253",
+   "toKebab=240",
+   "toCamel=240"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 12,
+  "kind": "method",
+  "desc": "push -> unshift",
+  "caught": true,
+  "by": [
+   "toSnake=99",
+   "toKebab=93",
+   "toCamel=100"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 16,
+  "kind": "strmethod",
+  "desc": "toLowerCase -> toUpperCase",
+  "caught": true,
+  "by": [
+   "toSnake=206"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 16,
+  "kind": "strlit",
+  "desc": "'_' -> \"\"",
+  "caught": true,
+  "by": [
+   "toSnake=135"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 17,
+  "kind": "strmethod",
+  "desc": "toLowerCase -> toUpperCase",
+  "caught": true,
+  "by": [
+   "toKebab=201"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 17,
+  "kind": "strlit",
+  "desc": "'-' -> \"\"",
+  "caught": true,
+  "by": [
+   "toKebab=118"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "toCamel=176"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "toCamel=164"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "toCamel=121"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "strmethod",
+  "desc": "toLowerCase -> toUpperCase",
+  "caught": true,
+  "by": [
+   "toCamel=170"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "toCamel=126"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "strmethod",
+  "desc": "toUpperCase -> toLowerCase",
+  "caught": true,
+  "by": [
+   "toCamel=108"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "strmethod",
+  "desc": "charAt -> at",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "toCamel=124"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "toCamel=127"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "strmethod",
+  "desc": "toLowerCase -> toUpperCase",
+  "caught": true,
+  "by": [
+   "toCamel=73"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "strmethod",
+  "desc": "slice -> substring",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "strmethod",
+  "desc": "slice -> substr",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "toCamel=98"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "toCamel=127"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t07_case.ts",
+  "file": "t07_case.ts",
+  "line": 19,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "toCamel=127"
+  ],
+  "err": null
+ }
+]

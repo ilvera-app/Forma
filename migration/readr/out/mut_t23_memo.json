@@ -1,0 +1,340 @@
+[
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 5,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 5,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 5,
+  "kind": "offby1",
+  "desc": "2 -> 3",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 5,
+  "kind": "offby1",
+  "desc": "2 -> 1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 5,
+  "kind": "neg0",
+  "desc": "n -> (n) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 6,
+  "kind": "neg0",
+  "desc": "fib(n - 1) + fib(n - 2) -> (fib(n - 1) + fib(n - 2)) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 6,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 6,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 6,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "2 -> 3",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "2 -> 1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "MAX_FIB=missing"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "MAX_FIB=missing"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "logic",
+  "desc": "!Number.isInteger(n) -> Number.isInteger(n)",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "method",
+  "desc": "isInteger -> isFinite",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "offby1",
+  "desc": "90 -> 91",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "offby1",
+  "desc": "90 -> 89",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 10,
+  "kind": "neg0",
+  "desc": "NaN -> (NaN) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 12,
+  "kind": "compare",
+  "desc": "!== -> ===",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 12,
+  "kind": "neg0",
+  "desc": "hit -> (hit) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 15,
+  "kind": "neg0",
+  "desc": "v -> (v) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "90 -> 91",
+  "caught": true,
+  "by": [
+   "MAX_FIB (value)=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t23_memo.ts",
+  "file": "t23_memo.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "90 -> 89",
+  "caught": true,
+  "by": [
+   "MAX_FIB (value)=1"
+  ],
+  "err": null
+ }
+]

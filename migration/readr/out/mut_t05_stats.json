@@ -1,0 +1,491 @@
+[
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 2,
+  "kind": "surrogate",
+  "desc": "[...a] -> (a as any).split('')",
+  "caught": true,
+  "by": [
+   "median=350"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 2,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "median=164"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 5,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "mean=333",
+   "variance=310",
+   "stddev=297"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 5,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "mean=62",
+   "variance=54",
+   "stddev=57"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 5,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 5,
+  "kind": "neg0",
+  "desc": "NaN -> (NaN) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "mean=258",
+   "variance=229",
+   "stddev=212"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "mean=262",
+   "variance=181",
+   "stddev=166"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 7,
+  "kind": "surrogate",
+  "desc": "a -> (a as any).split?.('') ?? a",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 7,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "mean=327",
+   "variance=324",
+   "stddev=290"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 8,
+  "kind": "neg0",
+  "desc": "s / a.length -> (s / a.length) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 8,
+  "kind": "arith",
+  "desc": "/ -> *",
+  "caught": true,
+  "by": [
+   "mean=243",
+   "variance=215",
+   "stddev=211"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 12,
+  "kind": "logic",
+  "desc": "!Number.isNaN(x) -> Number.isNaN(x)",
+  "caught": true,
+  "by": [
+   "median=345"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 12,
+  "kind": "method",
+  "desc": "isNaN -> isFinite",
+  "caught": true,
+  "by": [
+   "median=328"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 13,
+  "kind": "logic",
+  "desc": "!s.length -> s.length",
+  "caught": true,
+  "by": [
+   "median=345"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 13,
+  "kind": "neg0",
+  "desc": "NaN -> (NaN) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 14,
+  "kind": "arith",
+  "desc": ">> -> >>>",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 14,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "median=264"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 14,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "median=345"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 15,
+  "kind": "neg0",
+  "desc": "s.length % 2 ? s[m] : (s[m - 1] + s[m])  -> (s.length % 2 ? s[m] : (s[m - 1] + s[m])",
+  "caught": true,
+  "by": [
+   "median=5"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 15,
+  "kind": "arith",
+  "desc": "% -> /",
+  "caught": true,
+  "by": [
+   "median=131"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 15,
+  "kind": "offby1",
+  "desc": "2 -> 3",
+  "caught": true,
+  "by": [
+   "median=174"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 15,
+  "kind": "offby1",
+  "desc": "2 -> 1",
+  "caught": true,
+  "by": [
+   "median=168"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 15,
+  "kind": "arith",
+  "desc": "/ -> *",
+  "caught": true,
+  "by": [
+   "median=144"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 15,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "median=144"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 15,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "median=154"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 15,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "median=142"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 15,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "median=131"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 15,
+  "kind": "offby1",
+  "desc": "2 -> 3",
+  "caught": true,
+  "by": [
+   "median=143"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 15,
+  "kind": "offby1",
+  "desc": "2 -> 1",
+  "caught": true,
+  "by": [
+   "median=144"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 20,
+  "kind": "neg0",
+  "desc": "mean(a.map(x => (x - m) ** 2)) -> (mean(a.map(x => (x - m) ** 2))) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 20,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "variance=287",
+   "stddev=295"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "2 -> 3",
+  "caught": true,
+  "by": [
+   "variance=245",
+   "stddev=230"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "2 -> 1",
+  "caught": true,
+  "by": [
+   "variance=245",
+   "stddev=230"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 24,
+  "kind": "neg0",
+  "desc": "Math.sqrt(variance(a)) -> (Math.sqrt(variance(a))) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 24,
+  "kind": "method",
+  "desc": "sqrt -> cbrt",
+  "caught": true,
+  "by": [
+   "stddev=205"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 28,
+  "kind": "neg0",
+  "desc": "Math.sqrt(x * x + y * y) -> (Math.sqrt(x * x + y * y)) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 28,
+  "kind": "method",
+  "desc": "sqrt -> cbrt",
+  "caught": true,
+  "by": [
+   "hypot2=446"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 28,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "hypot2=448"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 28,
+  "kind": "arith",
+  "desc": "* -> /",
+  "caught": true,
+  "by": [
+   "hypot2=464"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t05_stats.ts",
+  "file": "t05_stats.ts",
+  "line": 28,
+  "kind": "arith",
+  "desc": "* -> /",
+  "caught": true,
+  "by": [
+   "hypot2=458"
+  ],
+  "err": null
+ }
+]

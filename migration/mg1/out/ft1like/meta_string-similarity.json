@@ -1,0 +1,134 @@
+{
+ "lib": "string-similarity",
+ "mode": "ft1like",
+ "fns": [
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": true,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "string-similarity",
+   "file": "src/index.js",
+   "name": "compareTwoStrings",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "first",
+    "second"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 450 typed probes (throws 449, hangs 0)",
+   "nProbe": 450,
+   "nGood": 1,
+   "nThrow": 449,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 3,
+   "goodRows": 1,
+   "badRows": 2,
+   "goodShare": 0.33,
+   "distinctOut": 1,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "string-similarity",
+   "file": "src/index.js",
+   "name": "findBestMatch",
+   "public": true,
+   "calls": [
+    "areArgsValid",
+    "compareTwoStrings"
+   ],
+   "deps": [],
+   "params": [
+    "mainString",
+    "targetStrings"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 4,
+   "nThrow": 446,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 6,
+   "goodRows": 4,
+   "badRows": 2,
+   "goodShare": 0.67,
+   "distinctOut": 4,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "string-similarity",
+   "file": "src/index.js",
+   "name": "areArgsValid",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "mainString",
+    "targetStrings"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 450,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 18,
+   "goodRows": 18,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

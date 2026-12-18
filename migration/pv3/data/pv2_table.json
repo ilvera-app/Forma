@@ -1,0 +1,368 @@
+[
+ {
+  "lib": "word-wrap",
+  "name": "trimEnd",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 1 of 1 goals"
+ },
+ {
+  "lib": "word-wrap",
+  "name": "identity",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "compare-versions",
+  "name": "isWildcard",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "compare-versions",
+  "name": "forceType",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['str', 'str'] -> Vec<str>"
+ },
+ {
+  "lib": "compare-versions",
+  "name": "validateStrict",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "content-type",
+  "name": "isTypeValid",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 354 of 354 goals"
+ },
+ {
+  "lib": "content-type",
+  "name": "isTokenValid",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 132 of 140 goals"
+ },
+ {
+  "lib": "content-type",
+  "name": "isTokenCode",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "content-type",
+  "name": "unescapeQuotedPairs",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 2 of 2 goals"
+ },
+ {
+  "lib": "range-parser",
+  "name": "parsePos",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 17 of 17 goals"
+ },
+ {
+  "lib": "parse-link-header",
+  "name": "checkHeader",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "tinyduration",
+  "name": "r",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_commonPrefix",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 5 of 7 goals"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_commonSuffix",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 5 of 7 goals"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "is_surrogate_pair_start",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "fast-diff",
+  "name": "is_surrogate_pair_end",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "fast-diff",
+  "name": "starts_with_pair_end",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 1 of 3 goals"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "ends_with_pair_start",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 3 of 3 goals"
+ },
+ {
+  "lib": "minimist",
+  "name": "isNumber",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "strip-json-comments",
+  "name": "stripWithoutWhitespace",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "jsesc",
+  "name": "fourHexEscape",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 1 of 1 goals"
+ },
+ {
+  "lib": "jsesc",
+  "name": "isString",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "jsesc",
+  "name": "isNumber",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "color-diff",
+  "name": "degrees",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "color-diff",
+  "name": "radians",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "color-diff",
+  "name": "hpF",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "color-diff",
+  "name": "dhpF",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "color-diff",
+  "name": "aHpF",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "color-diff",
+  "name": "xyzToLab",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['{X:num,Y:num,Z:num}'] -> {L:num,a:num,b:num}"
+ },
+ {
+  "lib": "markdown-table",
+  "name": "defaultStringLength",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "ngeohash",
+  "name": "encode_int",
+  "verdict": "NOT-RUN",
+  "why": ""
+ },
+ {
+  "lib": "ngeohash",
+  "name": "decode_bbox_int",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['num', 'num'] -> Vec<num>"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "get_bit",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "ngeohash",
+  "name": "ensure_valid_lon",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 1 of 3 goals"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "ensure_valid_lat",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "fromJulian",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['num'] -> date"
+ },
+ {
+  "lib": "suncalc",
+  "name": "toDays",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['date'] -> num"
+ },
+ {
+  "lib": "suncalc",
+  "name": "deltaT",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 2 of 7 goals"
+ },
+ {
+  "lib": "suncalc",
+  "name": "toDaysTT",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 2 of 7 goals"
+ },
+ {
+  "lib": "suncalc",
+  "name": "azimuth",
+  "verdict": "NOT-RUN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "altitude",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "siderealTime",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "astroRefraction",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "sunCoords",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['num'] -> {ra:num,dec:num,lon:num}"
+ },
+ {
+  "lib": "suncalc",
+  "name": "getPosition",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['date', 'num', 'num'] -> {azimuth:num,altitude:num}"
+ },
+ {
+  "lib": "suncalc",
+  "name": "observerAngle",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "wrapPi",
+  "verdict": "UNKNOWN",
+  "why": "solver: timeout on 1 of 1 goals"
+ },
+ {
+  "lib": "suncalc",
+  "name": "solarTransit",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: rust token at  #[derive(Debug, Clone, Partia"
+ },
+ {
+  "lib": "suncalc",
+  "name": "civilMidnight",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['date', 'num'] -> num"
+ },
+ {
+  "lib": "suncalc",
+  "name": "nutationObliquity",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['num'] -> {dpsi:num,eps:num}"
+ },
+ {
+  "lib": "suncalc",
+  "name": "moonCoords",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['num'] -> {ra:num,dec:num,dist:num,lon:num}"
+ },
+ {
+  "lib": "suncalc",
+  "name": "getMoonPosition",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['date', 'num', 'num'] -> {azimuth:num,altitude:num,distance:num,parallacticAngle:num}"
+ },
+ {
+  "lib": "suncalc",
+  "name": "getMoonIllumination",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['Option<date>'] -> {fraction:num,phase:num,angle:num,waxing:bool}"
+ },
+ {
+  "lib": "suncalc",
+  "name": "hoursLater",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['date', 'num'] -> date"
+ },
+ {
+  "lib": "suncalc",
+  "name": "moonHeight",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['date', 'num', 'num'] -> num"
+ },
+ {
+  "lib": "suncalc",
+  "name": "refineMoonCross",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: new Date"
+ },
+ {
+  "lib": "suncalc",
+  "name": "moonHourAngle",
+  "verdict": "UNKNOWN",
+  "why": "unsupported: type ['date', 'num'] -> num"
+ },
+ {
+  "lib": "percentile",
+  "name": "lessThanZeroError",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "percentile",
+  "name": "greaterThanHundredError",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "percentile",
+  "name": "nanError",
+  "verdict": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "percentile",
+  "name": "getPsValue",
+  "verdict": "PROVEN",
+  "why": ""
+ }
+]

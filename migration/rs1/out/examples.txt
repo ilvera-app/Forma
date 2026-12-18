@@ -1,0 +1,4677 @@
+### shell-quote/parseInternal  nodes 872 -> 826
+--- before
+function parseInternal(string, env, opts) {
+  if (!opts)
+    {
+      opts = {};
+    }
+  var BS = (opts.escape || "\\");
+  var ifs = ((opts.splitUnquoted === true) ? " \t\n" : ((typeof opts.splitUnquoted === "string") ? opts.splitUnquoted : ""));
+  var BAREWORD = ((((((((("(\\" + BS) + "['\"$\\") + BS) + META) + "]|\\$\\$|\\$(?!") + ANSI_C_QUOTE.slice(2)) + ")|[^\\s'\"$") + META) + "])+");
+  var DOUBLE_QUOTE = (((("\"(?:\\" + BS) + "[\\s\\S]|[^\"\\") + BS) + "])*\"");
+  var chunker = new RegExp([(("(" + CONTROL) + ")"), (((((((("(" + ANSI_C_QUOTE) + "|") + BAREWORD) + "|") + DOUBLE_QUOTE) + "|") + SINGLE_QUOTE) + ")+")].join("|"), "g");
+  var matches = matchAll(string, chunker);
+  if ((matches.length === 0))
+    {
+      return [];
+    }
+  if (!env)
+    {
+      env = {};
+    }
+  var commented = false;
+  return matches.map(function (match) {
+  var s = match[0];
+  if ((!s || commented))
+    {
+      return void undefined;
+    }
+  if (controlRE.test(s))
+    {
+      return {op: s};
+    }
+  var quote = false;
+  var esc = false;
+  var out = "";
+  var words = [];
+  var sawQuote = false;
+  var pendingNw = null;
+  var isGlob = false;
+  var i;
+  function parseEnvVarparseEnvVar() {
+    i += 1;
+    var varend;
+    var varname;
+    var char = s.charAt(i);
+    if ((char === "{"))
+      {
+        i += 1;
+        if ((s.charAt(i) === "}"))
+          {
+            throw new Error(("Bad substitution: " + s.slice((i - 2), (i + 1))));
+          }
+        var depth = 1;
+        varend = i;
+        while (((depth > 0) && (varend < s.length)))
+          {
+            if (((s.charAt(varend) === "{") && (s.charAt((varend - 1)) === "$")))
+              {
+                depth += 1;
+              }
+            else
+              if ((s.charAt(varend) === "}"))
+                {
+                  depth -= 1;
+                }
+            varend += 1;
+          }
+        if ((depth !== 0))
+          {
+            throw new Error(("Bad substitution: " + s.slice(i)));
+          }
+        varend -= 1;
+        varname = s.slice(i, varend);
+        i = varend;
+      }
+    else
+      if (/[*@#?$!-]/.test(char))
+        {
+          varname = char;
+        }
+      else
+        {
+          var slicedFromI = s.slice(i);
+          varend = slicedFromI.match(/[^\w\d_]/);
+          if (!varend)
+            {
+              varname = slicedFromI;
+              i = s.length;
+            }
+          else
+            {
+              varname = slicedFromI.slice(0, varend.index);
+              i += (varend.index - 1);
+            }
+        }
+    return getVar(env, "", varname);
+  }  function flushRunflushRun() {
+    if ((pendingNw === null))
+      {
+        return;
+      }
+    if ((pendingNw === 0))
+      {
+        if ((out !== ""))
+          {
+            words[words.length] = out;
+            out = "";
+          }
+      }
+    else
+      {
+        words[words.length] = out;
+        out = "";
+        for (var fe = 1; (fe < pendingNw); fe += 1)
+          {
+            words[words.length] = "";
+          }
+      }
+    pendingNw = null;
+  }  for (i = 0; (i < s.length); i++)
+    {
+      var c = s.charAt(i);
+      if ((ifs && (c !== DS)))
+        {
+          flushRun();
+        }
+      isGlob = (isGlob || (!quote && ((c === "*") || (c === "?"))));
+      if (esc)
+        {
+          out += c;
+          esc = false;
+        }
+      else
+        if (quote)
+          {
+            if ((c === quote))
+              {
+                quote = false;
+              }
+            else
+              if ((quote == SQ))
+                {
+                  out += c;
+                }
+              else
+                {
+                  if ((c === BS))
+                    {
+                      i += 1;
+                      c = s.charAt(i);
+                      if ((((c === DQ) || (c === BS)) || (c === DS)))
+                        {
+                          out += c;
+                        }
+                      else
+                        {
+                          out += (BS + c);
+                        }
+                    }
+                  else
+                    if ((c === DS))
+                      {
+                        out += parseEnvVar();
+                      }
+                    else
+                      {
+                        out += c;
+                      }
+                }
+          }
+        else
+          if (((c === DQ) || (c === SQ)))
+            {
+              quote = c;
+              sawQuote = true;
+            }
+          else
+            if (controlRE.test(c))
+              {
+                return {op: s};
+              }
+            else
+              if (hash.test(c))
+                {
+                  commented = true;
+                  var commentObj = {comment: string.slice(((match.index + i) + 1))};
+                  if (out.length)
+                    {
+                      return [out, commentObj];
+                    }
+                  return [commentObj];
+                }
+              else
+                if ((c === BS))
+                  {
+                    esc = true;
+                  }
+                else
+                  if ((((c === DS) && (s.charAt((i + 1)) === SQ)) && closesAnsiC(s, i)))
+                    {
+                      flushRun();
+                      sawQuote = true;
+                      out += expandAnsiC(s.slice((i + 2), (ansiCAt.lastIndex - 1)));
+                      i = (ansiCAt.lastIndex - 1);
+                    }
+                  else
+                    if ((c === DS))
+                      {
+                        var value = parseEnvVar();
+                        if (!ifs)
+                          {
+                            out += value;
+                          }
+                        else
+                          {
+                            for (var vi = 0; (vi < value.length); vi += 1)
+                              {
+                                var vc = value.charAt(vi);
+                                if ((ifs.indexOf(vc) < 0))
+                                  {
+                                    flushRun();
+                                    out += vc;
+                                  }
+                                else
+                                  if ((pendingNw === null))
+                                    {
+                                      pendingNw = ((((vc === " ") || (vc === "\t")) || (vc === "\n")) ? 0 : 1);
+                                    }
+                                  else
+                                    if ((((vc !== " ") && (vc !== "\t")) && (vc !== "\n")))
+                                      {
+                                        pendingNw += 1;
+                                      }
+                              }
+                          }
+                      }
+                    else
+                      {
+                        out += c;
+                      }
+    }
+  if (isGlob)
+    {
+      return {op: "glob", pattern: out};
+    }
+  if (ifs)
+    {
+      if (((pendingNw !== null) && (pendingNw > 0)))
+        {
+          words[words.length] = out;
+          out = "";
+          for (var te = 1; (te < pendingNw); te += 1)
+            {
+              words[words.length] = "";
+            }
+        }
+      if (((out !== "") || (sawQuote && (words.length === 0))))
+        {
+          words[words.length] = out;
+        }
+      return words;
+    }
+  return out;
+}).reduce(function (prev, arg) {
+  if ((typeof arg === "undefined"))
+    {
+      return prev;
+    }
+  [].concat(arg).forEach(function (entry) {
+  prev[prev.length] = entry;
+});
+  return prev;
+}, []);
+}
+--- after
+function parseInternal(string, env, opts) {
+  if (!opts)
+    opts = {};
+  var BS = (opts.escape || "\\");
+  var ifs = ((opts.splitUnquoted === true) ? " \t\n" : ((typeof opts.splitUnquoted === "string") ? opts.splitUnquoted : ""));
+  var BAREWORD = ((((((((("(\\" + BS) + "['\"$\\") + BS) + META) + "]|\\$\\$|\\$(?!") + ANSI_C_QUOTE.slice(2)) + ")|[^\\s'\"$") + META) + "])+");
+  var DOUBLE_QUOTE = (((("\"(?:\\" + BS) + "[\\s\\S]|[^\"\\") + BS) + "])*\"");
+  var chunker = new RegExp([(("(" + CONTROL) + ")"), (((((((("(" + ANSI_C_QUOTE) + "|") + BAREWORD) + "|") + DOUBLE_QUOTE) + "|") + SINGLE_QUOTE) + ")+")].join("|"), "g");
+  var matches = matchAll(string, chunker);
+  if ((matches.length === 0))
+    return [];
+  if (!env)
+    env = {};
+  var commented = false;
+  return matches.map(function (match) {
+  var s = match[0];
+  if ((!s || commented))
+    return void undefined;
+  if (controlRE.test(s))
+    return {op: s};
+  var quote = false;
+  var esc = false;
+  var out = "";
+  var words = [];
+  var sawQuote = false;
+  var pendingNw = null;
+  var isGlob = false;
+  var i;
+  function parseEnvVarparseEnvVar() {
+    i += 1;
+    var varend;
+    var varname;
+    var char = s.charAt(i);
+    if ((char === "{"))
+      {
+        i += 1;
+        if ((s.charAt(i) === "}"))
+          throw new Error(("Bad substitution: " + s.slice((i - 2), (i + 1))));
+        var depth = 1;
+        varend = i;
+        while (((depth > 0) && (varend < s.length)))
+          {
+            if (((s.charAt(varend) === "{") && (s.charAt((varend - 1)) === "$")))
+              depth += 1;
+            else
+              if ((s.charAt(varend) === "}"))
+                depth -= 1;
+            varend += 1;
+          }
+        if ((depth !== 0))
+          throw new Error(("Bad substitution: " + s.slice(i)));
+        varend -= 1;
+        varname = s.slice(i, varend);
+        i = varend;
+      }
+    else
+      if (/[*@#?$!-]/.test(char))
+        varname = char;
+      else
+        {
+          var slicedFromI = s.slice(i);
+          varend = slicedFromI.match(/[^\w\d_]/);
+          if (!varend)
+            {
+              varname = slicedFromI;
+              i = s.length;
+            }
+          else
+            {
+              varname = slicedFromI.slice(0, varend.index);
+              i += (varend.index - 1);
+            }
+        }
+    return getVar(env, "", varname);
+  }  function flushRunflushRun() {
+    if ((pendingNw === null))
+      return;
+    if ((pendingNw === 0))
+      if ((out !== ""))
+        {
+          words[words.length] = out;
+          out = "";
+        }
+    else
+      {
+        words[words.length] = out;
+        out = "";
+        for (var fe = 1; (fe < pendingNw); fe += 1)
+          words[words.length] = "";
+      }
+    pendingNw = null;
+  }  for (i = 0; (i < s.length); i++)
+    {
+      var c = s.charAt(i);
+      if ((ifs && (c !== DS)))
+        flushRun();
+      isGlob = (isGlob || (!quote && ["*", "?"].includes(c)));
+      if (esc)
+        {
+          out += c;
+          esc = false;
+        }
+      else
+        if (quote)
+          if ((c === quote))
+            quote = false;
+          else
+            if ((quote == SQ))
+              out += c;
+            else
+              if ((c === BS))
+                {
+                  i += 1;
+                  c = s.charAt(i);
+                  if ((((c === DQ) || (c === BS)) || (c === DS)))
+                    out += c;
+                  else
+                    out += (BS + c);
+                }
+              else
+                if ((c === DS))
+                  out += parseEnvVar();
+                else
+                  out += c;
+        else
+          if (((c === DQ) || (c === SQ)))
+            {
+              quote = c;
+              sawQuote = true;
+            }
+          else
+            if (controlRE.test(c))
+              return {op: s};
+            else
+              if (hash.test(c))
+                {
+                  commented = true;
+                  var commentObj = {comment: string.slice(((match.index + i) + 1))};
+                  return (out.length ? [out, commentObj] : [commentObj]);
+                }
+              else
+                if ((c === BS))
+                  esc = true;
+                else
+                  if ((((c === DS) && (s.charAt((i + 1)) === SQ)) && closesAnsiC(s, i)))
+                    {
+                      flushRun();
+                      sawQuote = true;
+                      out += expandAnsiC(s.slice((i + 2), (ansiCAt.lastIndex - 1)));
+                      i = (ansiCAt.lastIndex - 1);
+                    }
+                  else
+                    if ((c === DS))
+                      {
+                        var value = parseEnvVar();
+                        if (!ifs)
+                          out += value;
+                        else
+                          for (var vi = 0; (vi < value.length); vi += 1)
+                            {
+                              var vc = value.charAt(vi);
+                              if ((ifs.indexOf(vc) < 0))
+                                {
+                                  flushRun();
+                                  out += vc;
+                                }
+                              else
+                                if ((pendingNw === null))
+                                  pendingNw = ([" ", "\t", "\n"].includes(vc) ? 0 : 1);
+                                else
+                                  if (![" ", "\t", "\n"].includes(vc))
+                                    pendingNw += 1;
+                            }
+                      }
+                    else
+                      out += c;
+    }
+  if (isGlob)
+    return {op: "glob", pattern: out};
+  if (ifs)
+    {
+      if (((pendingNw !== null) && (pendingNw > 0)))
+        {
+          words[words.length] = out;
+          out = "";
+          for (var te = 1; (te < pendingNw); te += 1)
+            words[words.length] = "";
+        }
+      if (((out !== "") || (sawQuote && (words.length === 0))))
+        words[words.length] = out;
+      return words;
+    }
+  return out;
+}).reduce(function (prev, arg) {
+  if ((typeof arg === "undefined"))
+    return prev;
+  [].concat(arg).forEach(function (entry) {
+  prev[prev.length] = entry;
+});
+  return prev;
+}, []);
+}
+
+### jsesc/jsesc  nodes 841 -> 801
+--- before
+function (argument, options) {
+  const increaseIndentation = function () {
+  oldIndent = indent;
+  ++options.indentLevel;
+  indent = options.indent.repeat(options.indentLevel);
+};
+  const defaults = {escapeEverything: false, minimal: false, isScriptContext: false, quotes: "single", wrap: false, es6: false, json: false, compact: true, lowercaseHex: false, numbers: "decimal", indent: "\t", indentLevel: 0, __inline1__: false, __inline2__: false};
+  const json = (options && options.json);
+  if (json)
+    {
+      defaults.quotes = "double";
+      defaults.wrap = true;
+    }
+  options = extend(defaults, options);
+  if ((((options.quotes != "single") && (options.quotes != "double")) && (options.quotes != "backtick")))
+    {
+      options.quotes = "single";
+    }
+  const quote = ((options.quotes == "double") ? "\"" : ((options.quotes == "backtick") ? "`" : "'"));
+  const compact = options.compact;
+  const lowercaseHex = options.lowercaseHex;
+  let indent = options.indent.repeat(options.indentLevel);
+  let oldIndent = "";
+  const inline1 = options.__inline1__;
+  const inline2 = options.__inline2__;
+  const newLine = (compact ? "" : "\n");
+  let result;
+  let isEmpty = true;
+  const useBinNumbers = (options.numbers == "binary");
+  const useOctNumbers = (options.numbers == "octal");
+  const useDecNumbers = (options.numbers == "decimal");
+  const useHexNumbers = (options.numbers == "hexadecimal");
+  if (((json && argument) && isFunction(argument.toJSON)))
+    {
+      argument = argument.toJSON();
+    }
+  if (!isString(argument))
+    {
+      if (isMap(argument))
+        {
+          if ((argument.size == 0))
+            {
+              return "new Map()";
+            }
+          if (!compact)
+            {
+              options.__inline1__ = true;
+              options.__inline2__ = false;
+            }
+          return (("new Map(" + jsesc(Array.from(argument), options)) + ")");
+        }
+      if (isSet(argument))
+        {
+          if ((argument.size == 0))
+            {
+              return "new Set()";
+            }
+          return (("new Set(" + jsesc(Array.from(argument), options)) + ")");
+        }
+      if (isBuffer(argument))
+        {
+          if ((argument.length == 0))
+            {
+              return "Buffer.from([])";
+            }
+          return (("Buffer.from(" + jsesc(Array.from(argument), options)) + ")");
+        }
+      if (isArray(argument))
+        {
+          result = [];
+          options.wrap = true;
+          if (inline1)
+            {
+              options.__inline1__ = false;
+              options.__inline2__ = true;
+            }
+          if (!inline2)
+            {
+              increaseIndentation();
+            }
+          forEach(argument, function (value) {
+  isEmpty = false;
+  if (inline2)
+    {
+      options.__inline2__ = false;
+    }
+  result.push((((compact || inline2) ? "" : indent) + jsesc(value, options)));
+});
+          if (isEmpty)
+            {
+              return "[]";
+            }
+          if (inline2)
+            {
+              return (("[" + result.join(", ")) + "]");
+            }
+          return ((((("[" + newLine) + result.join(("," + newLine))) + newLine) + (compact ? "" : oldIndent)) + "]");
+        }
+      else
+        if ((isNumber(argument) || isBigInt(argument)))
+          {
+            if (json)
+              {
+                return JSON.stringify(Number(argument));
+              }
+            let result;
+            if (useDecNumbers)
+              {
+                result = String(argument);
+              }
+            else
+              if (useHexNumbers)
+                {
+                  let hexadecimal = argument.toString(16);
+                  if (!lowercaseHex)
+                    {
+                      hexadecimal = hexadecimal.toUpperCase();
+                    }
+                  result = ("0x" + hexadecimal);
+                }
+              else
+                if (useBinNumbers)
+                  {
+                    result = ("0b" + argument.toString(2));
+                  }
+                else
+                  if (useOctNumbers)
+                    {
+                      result = ("0o" + argument.toString(8));
+                    }
+            if (isBigInt(argument))
+              {
+                return (result + "n");
+              }
+            return result;
+          }
+        else
+          if (isBigInt(argument))
+            {
+              if (json)
+                {
+                  return JSON.stringify(Number(argument));
+                }
+              return (argument + "n");
+            }
+          else
+            if (!isObject(argument))
+              {
+                if (json)
+                  {
+                    return (JSON.stringify(argument) || "null");
+                  }
+                return String(argument);
+              }
+            else
+              {
+                result = [];
+                options.wrap = true;
+                increaseIndentation();
+                forOwn(argument, function (key, value) {
+  isEmpty = false;
+  result.push((((((compact ? "" : indent) + jsesc(key, options)) + ":") + (compact ? "" : " ")) + jsesc(value, options)));
+});
+                if (isEmpty)
+                  {
+                    return "{}";
+                  }
+                return ((((("{" + newLine) + result.join(("," + newLine))) + newLine) + (compact ? "" : oldIndent)) + "}");
+              }
+    }
+  const regex = (options.escapeEverything ? escapeEverythingRegex : escapeNonAsciiRegex);
+  result = argument.replace(regex, function (char, pair, lone, quoteChar, index, string) {
+  if (pair)
+    {
+      if (options.minimal)
+        return pair;
+      const first = pair.charCodeAt(0);
+      const second = pair.charCodeAt(1);
+      if (options.es6)
+        {
+          const codePoint = (((((first - 55296) * 1024) + second) - 56320) + 65536);
+          const hex = hexadecimal(codePoint, lowercaseHex);
+          return (("\\u{" + hex) + "}");
+        }
+      return (fourHexEscape(hexadecimal(first, lowercaseHex)) + fourHexEscape(hexadecimal(second, lowercaseHex)));
+    }
+  if (lone)
+    {
+      return fourHexEscape(hexadecimal(lone.charCodeAt(0), lowercaseHex));
+    }
+  if ((((char == "\u0000") && !json) && !regexDigit.test(string.charAt((index + 1)))))
+    {
+      return "\\0";
+    }
+  if (quoteChar)
+    {
+      if (((quoteChar == quote) || options.escapeEverything))
+        {
+          return ("\\" + quoteChar);
+        }
+      return quoteChar;
+    }
+  if (regexSingleEscape.test(char))
+    {
+      return singleEscapes[char];
+    }
+  if ((options.minimal && !regexWhitespace.test(char)))
+    {
+      return char;
+    }
+  const hex = hexadecimal(char.charCodeAt(0), lowercaseHex);
+  if ((json || (hex.length > 2)))
+    {
+      return fourHexEscape(hex);
+    }
+  return ("\\x" + ("00" + hex).slice(-2));
+});
+  if ((quote == "`"))
+    {
+      result = result.replace(/\$\{/g, "\\${");
+    }
+  if (options.isScriptContext)
+    {
+      result = result.replace(/<\/(script|style)/gi, "<\\/$1").replace(/<!--/g, (json ? "\\u003C!--" : "\\x3C!--"));
+    }
+  if (options.wrap)
+    {
+      result = ((quote + result) + quote);
+    }
+  return result;
+}
+--- after
+function (argument, options) {
+  const increaseIndentation = function () {
+  oldIndent = indent;
+  ++options.indentLevel;
+  indent = options.indent.repeat(options.indentLevel);
+};
+  const defaults = {escapeEverything: false, minimal: false, isScriptContext: false, quotes: "single", wrap: false, es6: false, json: false, compact: true, lowercaseHex: false, numbers: "decimal", indent: "\t", indentLevel: 0, __inline1__: false, __inline2__: false};
+  const json = (options && options.json);
+  if (json)
+    {
+      defaults.quotes = "double";
+      defaults.wrap = true;
+    }
+  options = extend(defaults, options);
+  if ((((options.quotes != "single") && (options.quotes != "double")) && (options.quotes != "backtick")))
+    options.quotes = "single";
+  const quote = ((options.quotes == "double") ? "\"" : ((options.quotes == "backtick") ? "`" : "'"));
+  const compact = options.compact;
+  const lowercaseHex = options.lowercaseHex;
+  let indent = options.indent.repeat(options.indentLevel);
+  let oldIndent = "";
+  const inline1 = options.__inline1__;
+  const inline2 = options.__inline2__;
+  const newLine = (compact ? "" : "\n");
+  let result;
+  let isEmpty = true;
+  const useBinNumbers = (options.numbers == "binary");
+  const useOctNumbers = (options.numbers == "octal");
+  const useDecNumbers = (options.numbers == "decimal");
+  const useHexNumbers = (options.numbers == "hexadecimal");
+  if (((json && argument) && isFunction(argument.toJSON)))
+    argument = argument.toJSON();
+  if (!isString(argument))
+    {
+      if (isMap(argument))
+        {
+          if ((argument.size == 0))
+            return "new Map()";
+          if (!compact)
+            {
+              options.__inline1__ = true;
+              options.__inline2__ = false;
+            }
+          return (("new Map(" + jsesc(Array.from(argument), options)) + ")");
+        }
+      if (isSet(argument))
+        return ((argument.size == 0) ? "new Set()" : (("new Set(" + jsesc(Array.from(argument), options)) + ")"));
+      if (isBuffer(argument))
+        return ((argument.length == 0) ? "Buffer.from([])" : (("Buffer.from(" + jsesc(Array.from(argument), options)) + ")"));
+      if (isArray(argument))
+        {
+          result = [];
+          options.wrap = true;
+          if (inline1)
+            {
+              options.__inline1__ = false;
+              options.__inline2__ = true;
+            }
+          if (!inline2)
+            increaseIndentation();
+          forEach(argument, function (value) {
+  isEmpty = false;
+  if (inline2)
+    options.__inline2__ = false;
+  result.push((((compact || inline2) ? "" : indent) + jsesc(value, options)));
+});
+          if (isEmpty)
+            return "[]";
+          if (inline2)
+            return (("[" + result.join(", ")) + "]");
+          return ((((("[" + newLine) + result.join(("," + newLine))) + newLine) + (compact ? "" : oldIndent)) + "]");
+        }
+      if ((isNumber(argument) || isBigInt(argument)))
+        {
+          if (json)
+            return JSON.stringify(Number(argument));
+          let result;
+          if (useDecNumbers)
+            result = String(argument);
+          else
+            if (useHexNumbers)
+              {
+                let hexadecimal = argument.toString(16);
+                if (!lowercaseHex)
+                  hexadecimal = hexadecimal.toUpperCase();
+                result = ("0x" + hexadecimal);
+              }
+            else
+              if (useBinNumbers)
+                result = ("0b" + argument.toString(2));
+              else
+                if (useOctNumbers)
+                  result = ("0o" + argument.toString(8));
+          return (isBigInt(argument) ? (result + "n") : result);
+        }
+      if (isBigInt(argument))
+        return (json ? JSON.stringify(Number(argument)) : (argument + "n"));
+      if (!isObject(argument))
+        return (json ? (JSON.stringify(argument) || "null") : String(argument));
+      result = [];
+      options.wrap = true;
+      increaseIndentation();
+      forOwn(argument, function (key, value) {
+  isEmpty = false;
+  result.push((((((compact ? "" : indent) + jsesc(key, options)) + ":") + (compact ? "" : " ")) + jsesc(value, options)));
+});
+      if (isEmpty)
+        return "{}";
+      return ((((("{" + newLine) + result.join(("," + newLine))) + newLine) + (compact ? "" : oldIndent)) + "}");
+    }
+  const regex = (options.escapeEverything ? escapeEverythingRegex : escapeNonAsciiRegex);
+  result = argument.replace(regex, function (char, pair, lone, quoteChar, index, string) {
+  if (pair)
+    {
+      if (options.minimal)
+        return pair;
+      const first = pair.charCodeAt(0);
+      const second = pair.charCodeAt(1);
+      if (options.es6)
+        {
+          const codePoint = (((((first - 55296) * 1024) + second) - 56320) + 65536);
+          const hex = hexadecimal(codePoint, lowercaseHex);
+          return (("\\u{" + hex) + "}");
+        }
+      return (fourHexEscape(hexadecimal(first, lowercaseHex)) + fourHexEscape(hexadecimal(second, lowercaseHex)));
+    }
+  if (lone)
+    return fourHexEscape(hexadecimal(lone.charCodeAt(0), lowercaseHex));
+  if ((((char == "\u0000") && !json) && !regexDigit.test(string.charAt((index + 1)))))
+    return "\\0";
+  if (quoteChar)
+    return (((quoteChar == quote) || options.escapeEverything) ? ("\\" + quoteChar) : quoteChar);
+  if (regexSingleEscape.test(char))
+    return singleEscapes[char];
+  if ((options.minimal && !regexWhitespace.test(char)))
+    return char;
+  const hex = hexadecimal(char.charCodeAt(0), lowercaseHex);
+  return ((json || (hex.length > 2)) ? fourHexEscape(hex) : ("\\x" + ("00" + hex).slice(-2)));
+});
+  if ((quote == "`"))
+    result = result.replace(/\$\{/g, "\\${");
+  if (options.isScriptContext)
+    result = result.replace(/<\/(script|style)/gi, "<\\/$1").replace(/<!--/g, (json ? "\\u003C!--" : "\\x3C!--"));
+  if (options.wrap)
+    result = ((quote + result) + quote);
+  return result;
+}
+
+### minimist/module.exports  nodes 1076 -> 1051
+--- before
+function (args, opts) {
+  if (!opts)
+    {
+      opts = {};
+    }
+  var flags = {bools: {}, strings: {}, unknownFn: null};
+  if ((typeof opts.unknown === "function"))
+    {
+      flags.unknownFn = opts.unknown;
+    }
+  if (((typeof opts.boolean === "boolean") && opts.boolean))
+    {
+      flags.allBools = true;
+    }
+  else
+    {
+      [].concat(opts.boolean).filter(Boolean).forEach(function (key) {
+  flags.bools[key] = true;
+});
+    }
+  var aliases = {};
+  function aliasIsBooleanaliasIsBoolean(key) {
+    return aliases[key].some(function (x) {
+  return flags.bools[x];
+});
+  }  Object.keys((opts.alias || {})).forEach(function (key) {
+  aliases[key] = [].concat(opts.alias[key]);
+  aliases[key].forEach(function (x) {
+  aliases[x] = [key].concat(aliases[key].filter(function (y) {
+  return (x !== y);
+}));
+});
+});
+  [].concat(opts.string).filter(Boolean).forEach(function (key) {
+  flags.strings[key] = true;
+  if (aliases[key])
+    {
+      [].concat(aliases[key]).forEach(function (k) {
+  flags.strings[k] = true;
+});
+    }
+});
+  var defaults = (opts.default || {});
+  var argv = {_: []};
+  function argDefinedargDefined(key, arg) {
+    return ((((flags.allBools && /^--[^=]+$/.test(arg)) || flags.strings[key]) || flags.bools[key]) || aliases[key]);
+  }  function setKeysetKey(obj, keys, value) {
+    var o = obj;
+    for (var i = 0; (i < (keys.length - 1)); i++)
+      {
+        var key = keys[i];
+        if (isConstructorOrProto(o, key))
+          {
+            return;
+          }
+        if ((o[key] === undefined))
+          {
+            o[key] = {};
+          }
+        if ((((o[key] === Object.prototype) || (o[key] === Number.prototype)) || (o[key] === String.prototype)))
+          {
+            o[key] = {};
+          }
+        if ((o[key] === Array.prototype))
+          {
+            o[key] = [];
+          }
+        o = o[key];
+      }
+    var lastKey = keys[(keys.length - 1)];
+    if (isConstructorOrProto(o, lastKey))
+      {
+        return;
+      }
+    if ((((o === Object.prototype) || (o === Number.prototype)) || (o === String.prototype)))
+      {
+        o = {};
+      }
+    if ((o === Array.prototype))
+      {
+        o = [];
+      }
+    if ((((o[lastKey] === undefined) || flags.bools[lastKey]) || (typeof o[lastKey] === "boolean")))
+      {
+        o[lastKey] = value;
+      }
+    else
+      if (Array.isArray(o[lastKey]))
+        {
+          o[lastKey].push(value);
+        }
+      else
+        {
+          o[lastKey] = [o[lastKey], value];
+        }
+  }  function setArgsetArg(key, val, arg) {
+    if (((arg && flags.unknownFn) && !argDefined(key, arg)))
+      {
+        if ((flags.unknownFn(arg) === false))
+          {
+            return;
+          }
+      }
+    var value = ((!flags.strings[key] && isNumber(val)) ? Number(val) : val);
+    setKey(argv, key.split("."), value);
+    (aliases[key] || []).forEach(function (x) {
+  setKey(argv, x.split("."), value);
+});
+  }  Object.keys(flags.bools).forEach(function (key) {
+  setArg(key, ((defaults[key] === undefined) ? false : defaults[key]));
+});
+  var notFlags = [];
+  if ((args.indexOf("--") !== -1))
+    {
+      notFlags = args.slice((args.indexOf("--") + 1));
+      args = args.slice(0, args.indexOf("--"));
+    }
+  for (var i = 0; (i < args.length); i++)
+    {
+      var arg = args[i];
+      var key;
+      var next;
+      if (/^--.+=/.test(arg))
+        {
+          var m = arg.match(/^--([^=]+)=([\s\S]*)$/);
+          key = m[1];
+          var value = m[2];
+          if (flags.bools[key])
+            {
+              value = (value !== "false");
+            }
+          setArg(key, value, arg);
+        }
+      else
+        if (/^--no-.+/.test(arg))
+          {
+            key = arg.match(/^--no-(.+)/)[1];
+            setArg(key, false, arg);
+          }
+        else
+          if (/^--.+/.test(arg))
+            {
+              key = arg.match(/^--(.+)/)[1];
+              next = args[(i + 1)];
+              if ((((((next !== undefined) && !/^(-|--)[^-]/.test(next)) && !flags.bools[key]) && !flags.allBools) && (aliases[key] ? !aliasIsBoolean(key) : true)))
+                {
+                  setArg(key, next, arg);
+                  i += 1;
+                }
+              else
+                if (/^(true|false)$/.test(next))
+                  {
+                    setArg(key, (next === "true"), arg);
+                    i += 1;
+                  }
+                else
+                  {
+                    setArg(key, (flags.strings[key] ? "" : true), arg);
+                  }
+            }
+          else
+            if (/^-[^-]+/.test(arg))
+              {
+                var letters = arg.slice(1, -1).split("");
+                var broken = false;
+                for (var j = 0; (j < letters.length); j++)
+                  {
+                    next = arg.slice((j + 2));
+                    if ((next === "-"))
+                      {
+                        setArg(letters[j], next, arg);
+                        continue;
+                      }
+                    if ((/[A-Za-z]/.test(letters[j]) && (next[0] === "=")))
+                      {
+                        setArg(letters[j], next.slice(1), arg);
+                        broken = true;
+                        break;
+                      }
+                    if ((/[A-Za-z]/.test(letters[j]) && /-?\d+(\.\d*)?(e-?\d+)?$/.test(next)))
+                      {
+                        setArg(letters[j], next, arg);
+                        broken = true;
+                        break;
+                      }
+                    if ((letters[(j + 1)] && letters[(j + 1)].match(/\W/)))
+                      {
+                        setArg(letters[j], arg.slice((j + 2)), arg);
+                        broken = true;
+                        break;
+                      }
+                    else
+                      {
+                        setArg(letters[j], (flags.strings[letters[j]] ? "" : true), arg);
+                      }
+                  }
+                key = arg.slice(-1)[0];
+                if ((!broken && (key !== "-")))
+                  {
+                    if ((((args[(i + 1)] && !/^(-|--)[^-]/.test(args[(i + 1)])) && !flags.bools[key]) && (aliases[key] ? !aliasIsBoolean(key) : true)))
+                      {
+                        setArg(key, args[(i + 1)], arg);
+                        i += 1;
+                      }
+                    else
+                      if ((args[(i + 1)] && /^(true|false)$/.test(args[(i + 1)])))
+                        {
+                          setArg(key, (args[(i + 1)] === "true"), arg);
+                          i += 1;
+                        }
+                      else
+                        {
+                          setArg(key, (flags.strings[key] ? "" : true), arg);
+                        }
+                  }
+              }
+            else
+              {
+                if ((!flags.unknownFn || (flags.unknownFn(arg) !== false)))
+                  {
+                    argv._.push(((flags.strings._ || !isNumber(arg)) ? arg : Number(arg)));
+                  }
+                if (opts.stopEarly)
+                  {
+                    argv._.push.apply(argv._, args.slice((i + 1)));
+                    break;
+                  }
+              }
+    }
+  Object.keys(defaults).forEach(function (k) {
+  if (!hasKey(argv, k.split(".")))
+    {
+      setKey(argv, k.split("."), defaults[k]);
+      (aliases[k] || []).forEach(function (x) {
+  setKey(argv, x.split("."), defaults[k]);
+});
+    }
+});
+  if (opts["--"])
+    {
+      argv["--"] = notFlags.slice();
+    }
+  else
+    {
+      notFlags.forEach(function (k) {
+  argv._.push(k);
+});
+    }
+  return argv;
+}
+--- after
+function (args, opts) {
+  if (!opts)
+    opts = {};
+  var flags = {bools: {}, strings: {}, unknownFn: null};
+  if ((typeof opts.unknown === "function"))
+    flags.unknownFn = opts.unknown;
+  if (((typeof opts.boolean === "boolean") && opts.boolean))
+    flags.allBools = true;
+  else
+    [].concat(opts.boolean).filter(Boolean).forEach(function (key) {
+  flags.bools[key] = true;
+});
+  var aliases = {};
+  function aliasIsBooleanaliasIsBoolean(key) {
+    return aliases[key].some(function (x) {
+  return flags.bools[x];
+});
+  }  Object.keys((opts.alias || {})).forEach(function (key) {
+  aliases[key] = [].concat(opts.alias[key]);
+  aliases[key].forEach(function (x) {
+  aliases[x] = [key].concat(aliases[key].filter(function (y) {
+  return (x !== y);
+}));
+});
+});
+  [].concat(opts.string).filter(Boolean).forEach(function (key) {
+  flags.strings[key] = true;
+  if (aliases[key])
+    [].concat(aliases[key]).forEach(function (k) {
+  flags.strings[k] = true;
+});
+});
+  var defaults = (opts.default || {});
+  var argv = {_: []};
+  function argDefinedargDefined(key, arg) {
+    return ((((flags.allBools && /^--[^=]+$/.test(arg)) || flags.strings[key]) || flags.bools[key]) || aliases[key]);
+  }  function setKeysetKey(obj, keys, value) {
+    var o = obj;
+    for (var i = 0; (i < (keys.length - 1)); i++)
+      {
+        var key = keys[i];
+        if (isConstructorOrProto(o, key))
+          return;
+        if ((o[key] === undefined))
+          o[key] = {};
+        if ((((o[key] === Object.prototype) || (o[key] === Number.prototype)) || (o[key] === String.prototype)))
+          o[key] = {};
+        if ((o[key] === Array.prototype))
+          o[key] = [];
+        o = o[key];
+      }
+    var lastKey = keys[(keys.length - 1)];
+    if (isConstructorOrProto(o, lastKey))
+      return;
+    if ((((o === Object.prototype) || (o === Number.prototype)) || (o === String.prototype)))
+      o = {};
+    if ((o === Array.prototype))
+      o = [];
+    if ((((o[lastKey] === undefined) || flags.bools[lastKey]) || (typeof o[lastKey] === "boolean")))
+      o[lastKey] = value;
+    else
+      if (Array.isArray(o[lastKey]))
+        o[lastKey].push(value);
+      else
+        o[lastKey] = [o[lastKey], value];
+  }  function setArgsetArg(key, val, arg) {
+    if (((arg && flags.unknownFn) && !argDefined(key, arg)))
+      if ((flags.unknownFn(arg) === false))
+        return;
+    var value = ((!flags.strings[key] && isNumber(val)) ? Number(val) : val);
+    setKey(argv, key.split("."), value);
+    (aliases[key] || []).forEach(function (x) {
+  setKey(argv, x.split("."), value);
+});
+  }  Object.keys(flags.bools).forEach(function (key) {
+  setArg(key, ((defaults[key] === undefined) ? false : defaults[key]));
+});
+  var notFlags = [];
+  if ((args.indexOf("--") !== -1))
+    {
+      notFlags = args.slice((args.indexOf("--") + 1));
+      args = args.slice(0, args.indexOf("--"));
+    }
+  for (var i = 0; (i < args.length); i++)
+    {
+      var arg = args[i];
+      var key;
+      var next;
+      if (/^--.+=/.test(arg))
+        {
+          var m = arg.match(/^--([^=]+)=([\s\S]*)$/);
+          key = m[1];
+          var value = m[2];
+          if (flags.bools[key])
+            value = (value !== "false");
+          setArg(key, value, arg);
+        }
+      else
+        if (/^--no-.+/.test(arg))
+          {
+            key = arg.match(/^--no-(.+)/)[1];
+            setArg(key, false, arg);
+          }
+        else
+          if (/^--.+/.test(arg))
+            {
+              key = arg.match(/^--(.+)/)[1];
+              next = args[(i + 1)];
+              if ((((((next !== undefined) && !/^(-|--)[^-]/.test(next)) && !flags.bools[key]) && !flags.allBools) && (aliases[key] ? !aliasIsBoolean(key) : true)))
+                {
+                  setArg(key, next, arg);
+                  i += 1;
+                }
+              else
+                if (/^(true|false)$/.test(next))
+                  {
+                    setArg(key, (next === "true"), arg);
+                    i += 1;
+                  }
+                else
+                  setArg(key, (flags.strings[key] ? "" : true), arg);
+            }
+          else
+            if (/^-[^-]+/.test(arg))
+              {
+                var letters = arg.slice(1, -1).split("");
+                var broken = false;
+                for (var j = 0; (j < letters.length); j++)
+                  {
+                    next = arg.slice((j + 2));
+                    if ((next === "-"))
+                      {
+                        setArg(letters[j], next, arg);
+                        continue;
+                      }
+                    if ((/[A-Za-z]/.test(letters[j]) && (next[0] === "=")))
+                      {
+                        setArg(letters[j], next.slice(1), arg);
+                        broken = true;
+                        break;
+                      }
+                    if ((/[A-Za-z]/.test(letters[j]) && /-?\d+(\.\d*)?(e-?\d+)?$/.test(next)))
+                      {
+                        setArg(letters[j], next, arg);
+                        broken = true;
+                        break;
+                      }
+                    if ((letters[(j + 1)] && letters[(j + 1)].match(/\W/)))
+                      {
+                        setArg(letters[j], arg.slice((j + 2)), arg);
+                        broken = true;
+                        break;
+                      }
+                    setArg(letters[j], (flags.strings[letters[j]] ? "" : true), arg);
+                  }
+                key = arg.slice(-1)[0];
+                if ((!broken && (key !== "-")))
+                  if ((((args[(i + 1)] && !/^(-|--)[^-]/.test(args[(i + 1)])) && !flags.bools[key]) && (aliases[key] ? !aliasIsBoolean(key) : true)))
+                    {
+                      setArg(key, args[(i + 1)], arg);
+                      i += 1;
+                    }
+                  else
+                    if ((args[(i + 1)] && /^(true|false)$/.test(args[(i + 1)])))
+                      {
+                        setArg(key, (args[(i + 1)] === "true"), arg);
+                        i += 1;
+                      }
+                    else
+                      setArg(key, (flags.strings[key] ? "" : true), arg);
+              }
+            else
+              {
+                if ((!flags.unknownFn || (flags.unknownFn(arg) !== false)))
+                  argv._.push(((flags.strings._ || !isNumber(arg)) ? arg : Number(arg)));
+                if (opts.stopEarly)
+                  {
+                    argv._.push.apply(argv._, args.slice((i + 1)));
+                    break;
+                  }
+              }
+    }
+  Object.keys(defaults).forEach(function (k) {
+  if (!hasKey(argv, k.split(".")))
+    {
+      setKey(argv, k.split("."), defaults[k]);
+      (aliases[k] || []).forEach(function (x) {
+  setKey(argv, x.split("."), defaults[k]);
+});
+    }
+});
+  if (opts["--"])
+    argv["--"] = notFlags.slice();
+  else
+    notFlags.forEach(function (k) {
+  argv._.push(k);
+});
+  return argv;
+}
+
+### color-diff/xyzToLab  nodes 131 -> 110
+--- before
+function xyzToLab(c) {
+  const refY = 100;
+  const refZ = 108.883;
+  const refX = 95.047;
+  let Y = (c.Y / refY);
+  let Z = (c.Z / refZ);
+  let X = (c.X / refX);
+  if ((X > 0.008856))
+    X = Math.pow(X, (1 / 3));
+  else
+    X = ((7.787 * X) + (16 / 116));
+  if ((Y > 0.008856))
+    Y = Math.pow(Y, (1 / 3));
+  else
+    Y = ((7.787 * Y) + (16 / 116));
+  if ((Z > 0.008856))
+    Z = Math.pow(Z, (1 / 3));
+  else
+    Z = ((7.787 * Z) + (16 / 116));
+  const L = ((116 * Y) - 16);
+  const a = (500 * (X - Y));
+  const b = (200 * (Y - Z));
+  return {L: L, a: a, b: b};
+}
+--- after
+function xyzToLab(c) {
+  const refY = 100;
+  const refZ = 108.883;
+  const refX = 95.047;
+  let Y = (c.Y / refY);
+  let Z = (c.Z / refZ);
+  let X = (c.X / refX);
+  X = ((X > 0.008856) ? Math.pow(X, 0.3333333333333333) : ((7.787 * X) + 0.13793103448275862));
+  Y = ((Y > 0.008856) ? Math.pow(Y, 0.3333333333333333) : ((7.787 * Y) + 0.13793103448275862));
+  Z = ((Z > 0.008856) ? Math.pow(Z, 0.3333333333333333) : ((7.787 * Z) + 0.13793103448275862));
+  const L = ((116 * Y) - 16);
+  const a = (500 * (X - Y));
+  const b = (200 * (Y - Z));
+  return {L: L, a: a, b: b};
+}
+
+### strip-json-comments/stripJsonComments  nodes 320 -> 302
+--- before
+function stripJsonComments(jsonString, {"whitespace": whitespace = true, "trailingCommas": trailingCommas = false} = {}) {
+  if ((typeof jsonString !== "string"))
+    {
+      throw new TypeError(`Expected argument `jsonString` to be a `string`, got `${typeof jsonString}``);
+    }
+  const strip = (whitespace ? stripWithWhitespace : stripWithoutWhitespace);
+  let isInsideString = false;
+  let isInsideComment = false;
+  let offset = 0;
+  let buffer = "";
+  let result = "";
+  let commaIndex = -1;
+  for (let index = 0; (index < jsonString.length); index++)
+    {
+      const currentCharacter = jsonString[index];
+      const nextCharacter = jsonString[(index + 1)];
+      if ((!isInsideComment && (currentCharacter === "\"")))
+        {
+          const escaped = isEscaped(jsonString, index);
+          if (!escaped)
+            {
+              isInsideString = !isInsideString;
+            }
+        }
+      if (isInsideString)
+        {
+          continue;
+        }
+      if (((!isInsideComment && (currentCharacter === "/")) && ((nextCharacter === "/") || (nextCharacter === "*"))))
+        {
+          buffer += jsonString.slice(offset, index);
+          offset = index;
+          isInsideComment = ((nextCharacter === "/") ? singleComment : multiComment);
+          index++;
+        }
+      else
+        if (((isInsideComment === singleComment) && ((currentCharacter === "\n") || (currentCharacter === "\r"))))
+          {
+            isInsideComment = false;
+            buffer += strip(jsonString, offset, index);
+            offset = index;
+          }
+        else
+          if ((((isInsideComment === multiComment) && (currentCharacter === "*")) && (nextCharacter === "/")))
+            {
+              index++;
+              isInsideComment = false;
+              buffer += strip(jsonString, offset, (index + 1));
+              offset = (index + 1);
+            }
+          else
+            if ((trailingCommas && !isInsideComment))
+              {
+                if ((commaIndex !== -1))
+                  {
+                    if (((currentCharacter === "}") || (currentCharacter === "]")))
+                      {
+                        buffer += jsonString.slice(offset, index);
+                        result += (strip(buffer, 0, 1) + buffer.slice(1));
+                        buffer = "";
+                        offset = index;
+                        commaIndex = -1;
+                      }
+                    else
+                      if (((((currentCharacter !== " ") && (currentCharacter !== "\t")) && (currentCharacter !== "\r")) && (currentCharacter !== "\n")))
+                        {
+                          buffer += jsonString.slice(offset, index);
+                          offset = index;
+                          commaIndex = -1;
+                        }
+                  }
+                else
+                  if ((currentCharacter === ","))
+                    {
+                      result += (buffer + jsonString.slice(offset, index));
+                      buffer = "";
+                      offset = index;
+                      commaIndex = index;
+                    }
+              }
+    }
+  const remaining = ((isInsideComment === singleComment) ? strip(jsonString, offset) : jsonString.slice(offset));
+  return ((result + buffer) + remaining);
+}
+--- after
+function stripJsonComments(jsonString, {"whitespace": whitespace = true, "trailingCommas": trailingCommas = false} = {}) {
+  if ((typeof jsonString !== "string"))
+    throw new TypeError(`Expected argument `jsonString` to be a `string`, got `${typeof jsonString}``);
+  const strip = (whitespace ? stripWithWhitespace : stripWithoutWhitespace);
+  let isInsideString = false;
+  let isInsideComment = false;
+  let offset = 0;
+  let buffer = "";
+  let result = "";
+  let commaIndex = -1;
+  for (let index = 0; (index < jsonString.length); index++)
+    {
+      const currentCharacter = jsonString[index];
+      const nextCharacter = jsonString[(index + 1)];
+      if ((!isInsideComment && (currentCharacter === "\"")))
+        {
+          const escaped = isEscaped(jsonString, index);
+          if (!escaped)
+            isInsideString = !isInsideString;
+        }
+      if (isInsideString)
+        continue;
+      if (((!isInsideComment && (currentCharacter === "/")) && ["/", "*"].includes(nextCharacter)))
+        {
+          buffer += jsonString.slice(offset, index);
+          offset = index;
+          isInsideComment = ((nextCharacter === "/") ? singleComment : multiComment);
+          index++;
+        }
+      else
+        if (((isInsideComment === singleComment) && ["\n", "\r"].includes(currentCharacter)))
+          {
+            isInsideComment = false;
+            buffer += strip(jsonString, offset, index);
+            offset = index;
+          }
+        else
+          if ((((isInsideComment === multiComment) && (currentCharacter === "*")) && (nextCharacter === "/")))
+            {
+              index++;
+              isInsideComment = false;
+              buffer += strip(jsonString, offset, (index + 1));
+              offset = (index + 1);
+            }
+          else
+            if ((trailingCommas && !isInsideComment))
+              if ((commaIndex !== -1))
+                if (["}", "]"].includes(currentCharacter))
+                  {
+                    buffer += jsonString.slice(offset, index);
+                    result += (strip(buffer, 0, 1) + buffer.slice(1));
+                    buffer = "";
+                    offset = index;
+                    commaIndex = -1;
+                  }
+                else
+                  if (![" ", "\t", "\r", "\n"].includes(currentCharacter))
+                    {
+                      buffer += jsonString.slice(offset, index);
+                      offset = index;
+                      commaIndex = -1;
+                    }
+              else
+                if ((currentCharacter === ","))
+                  {
+                    result += (buffer + jsonString.slice(offset, index));
+                    buffer = "";
+                    offset = index;
+                    commaIndex = index;
+                  }
+    }
+  const remaining = ((isInsideComment === singleComment) ? strip(jsonString, offset) : jsonString.slice(offset));
+  return ((result + buffer) + remaining);
+}
+
+### markdown-table/markdownTable  nodes 613 -> 596
+--- before
+function markdownTable(table, options) {
+  const settings = (options || {});
+  const align = (settings.align || []).concat();
+  const stringLength = (settings.stringLength || defaultStringLength);
+  const alignments = [];
+  const cellMatrix = [];
+  const sizeMatrix = [];
+  const longestCellByColumn = [];
+  let mostCellsPerRow = 0;
+  let rowIndex = -1;
+  while ((++rowIndex < table.length))
+    {
+      const row = [];
+      const sizes = [];
+      let columnIndex = -1;
+      if ((table[rowIndex].length > mostCellsPerRow))
+        {
+          mostCellsPerRow = table[rowIndex].length;
+        }
+      while ((++columnIndex < table[rowIndex].length))
+        {
+          const cell = serialize(table[rowIndex][columnIndex]);
+          if ((settings.alignDelimiters !== false))
+            {
+              const size = stringLength(cell);
+              sizes[columnIndex] = size;
+              if (((longestCellByColumn[columnIndex] === undefined) || (size > longestCellByColumn[columnIndex])))
+                {
+                  longestCellByColumn[columnIndex] = size;
+                }
+            }
+          row.push(cell);
+        }
+      cellMatrix[rowIndex] = row;
+      sizeMatrix[rowIndex] = sizes;
+    }
+  let columnIndex = -1;
+  if (((typeof align === "object") && ("length" in align)))
+    {
+      while ((++columnIndex < mostCellsPerRow))
+        {
+          alignments[columnIndex] = toAlignment(align[columnIndex]);
+        }
+    }
+  else
+    {
+      const code = toAlignment(align);
+      while ((++columnIndex < mostCellsPerRow))
+        {
+          alignments[columnIndex] = code;
+        }
+    }
+  columnIndex = -1;
+  const row = [];
+  const sizes = [];
+  while ((++columnIndex < mostCellsPerRow))
+    {
+      const code = alignments[columnIndex];
+      let before = "";
+      let after = "";
+      if ((code === 99))
+        {
+          before = ":";
+          after = ":";
+        }
+      else
+        if ((code === 108))
+          {
+            before = ":";
+          }
+        else
+          if ((code === 114))
+            {
+              after = ":";
+            }
+      let size = ((settings.alignDelimiters === false) ? 1 : Math.max(1, ((longestCellByColumn[columnIndex] - before.length) - after.length)));
+      const cell = ((before + "-".repeat(size)) + after);
+      if ((settings.alignDelimiters !== false))
+        {
+          size = ((before.length + size) + after.length);
+          if ((size > longestCellByColumn[columnIndex]))
+            {
+              longestCellByColumn[columnIndex] = size;
+            }
+          sizes[columnIndex] = size;
+        }
+      row[columnIndex] = cell;
+    }
+  cellMatrix.splice(1, 0, row);
+  sizeMatrix.splice(1, 0, sizes);
+  rowIndex = -1;
+  const lines = [];
+  while ((++rowIndex < cellMatrix.length))
+    {
+      const row = cellMatrix[rowIndex];
+      const sizes = sizeMatrix[rowIndex];
+      const cellsInRow = ((settings.fillRows === false) ? Math.max(1, cellMatrix[((rowIndex === 1) ? 0 : rowIndex)].length) : mostCellsPerRow);
+      columnIndex = -1;
+      const line = [];
+      while ((++columnIndex < cellsInRow))
+        {
+          const cell = (row[columnIndex] || "");
+          let before = "";
+          let after = "";
+          if ((settings.alignDelimiters !== false))
+            {
+              const size = (longestCellByColumn[columnIndex] - (sizes[columnIndex] || 0));
+              const code = alignments[columnIndex];
+              if ((code === 114))
+                {
+                  before = " ".repeat(size);
+                }
+              else
+                if ((code === 99))
+                  {
+                    const half = (size / 2);
+                    if ((size % 2))
+                      {
+                        before = " ".repeat((half + 0.5));
+                        after = " ".repeat((half - 0.5));
+                      }
+                    else
+                      {
+                        before = " ".repeat(half);
+                        after = before;
+                      }
+                  }
+                else
+                  {
+                    after = " ".repeat(size);
+                  }
+            }
+          if (((settings.delimiterStart !== false) && !columnIndex))
+            {
+              line.push("|");
+            }
+          if ((((settings.padding !== false) && !((settings.alignDelimiters === false) && (cell === ""))) && ((settings.delimiterStart !== false) || columnIndex)))
+            {
+              line.push(" ");
+            }
+          if ((settings.alignDelimiters !== false))
+            {
+              line.push(before);
+            }
+          line.push(cell);
+          if ((settings.alignDelimiters !== false))
+            {
+              line.push(after);
+            }
+          if ((settings.padding !== false))
+            {
+              line.push(" ");
+            }
+          if (((settings.delimiterEnd !== false) || (columnIndex !== (cellsInRow - 1))))
+            {
+              line.push("|");
+            }
+        }
+      lines.push(((settings.delimiterEnd === false) ? line.join("").replace(/ +$/, "") : line.join("")));
+    }
+  return lines.join("\n");
+}
+--- after
+function markdownTable(table, options) {
+  const settings = (options || {});
+  const align = (settings.align || []).concat();
+  const stringLength = (settings.stringLength || defaultStringLength);
+  const alignments = [];
+  const cellMatrix = [];
+  const sizeMatrix = [];
+  const longestCellByColumn = [];
+  let mostCellsPerRow = 0;
+  let rowIndex = -1;
+  while ((++rowIndex < table.length))
+    {
+      const row = [];
+      const sizes = [];
+      let columnIndex = -1;
+      if ((table[rowIndex].length > mostCellsPerRow))
+        mostCellsPerRow = table[rowIndex].length;
+      while ((++columnIndex < table[rowIndex].length))
+        {
+          const cell = serialize(table[rowIndex][columnIndex]);
+          if ((settings.alignDelimiters !== false))
+            {
+              const size = stringLength(cell);
+              sizes[columnIndex] = size;
+              if (((longestCellByColumn[columnIndex] === undefined) || (size > longestCellByColumn[columnIndex])))
+                longestCellByColumn[columnIndex] = size;
+            }
+          row.push(cell);
+        }
+      cellMatrix[rowIndex] = row;
+      sizeMatrix[rowIndex] = sizes;
+    }
+  let columnIndex = -1;
+  if (((typeof align === "object") && ("length" in align)))
+    while ((++columnIndex < mostCellsPerRow))
+      alignments[columnIndex] = toAlignment(align[columnIndex]);
+  else
+    {
+      const code = toAlignment(align);
+      while ((++columnIndex < mostCellsPerRow))
+        alignments[columnIndex] = code;
+    }
+  columnIndex = -1;
+  const row = [];
+  const sizes = [];
+  while ((++columnIndex < mostCellsPerRow))
+    {
+      const code = alignments[columnIndex];
+      let before = "";
+      let after = "";
+      if ((code === 99))
+        {
+          before = ":";
+          after = ":";
+        }
+      else
+        if ((code === 108))
+          before = ":";
+        else
+          if ((code === 114))
+            after = ":";
+      let size = ((settings.alignDelimiters === false) ? 1 : Math.max(1, ((longestCellByColumn[columnIndex] - before.length) - after.length)));
+      const cell = ((before + "-".repeat(size)) + after);
+      if ((settings.alignDelimiters !== false))
+        {
+          size = ((before.length + size) + after.length);
+          if ((size > longestCellByColumn[columnIndex]))
+            longestCellByColumn[columnIndex] = size;
+          sizes[columnIndex] = size;
+        }
+      row[columnIndex] = cell;
+    }
+  cellMatrix.splice(1, 0, row);
+  sizeMatrix.splice(1, 0, sizes);
+  rowIndex = -1;
+  const lines = [];
+  while ((++rowIndex < cellMatrix.length))
+    {
+      const row = cellMatrix[rowIndex];
+      const sizes = sizeMatrix[rowIndex];
+      const cellsInRow = ((settings.fillRows === false) ? Math.max(1, cellMatrix[((rowIndex === 1) ? 0 : rowIndex)].length) : mostCellsPerRow);
+      columnIndex = -1;
+      const line = [];
+      while ((++columnIndex < cellsInRow))
+        {
+          const cell = (row[columnIndex] || "");
+          let before = "";
+          let after = "";
+          if ((settings.alignDelimiters !== false))
+            {
+              const size = (longestCellByColumn[columnIndex] - (sizes[columnIndex] || 0));
+              const code = alignments[columnIndex];
+              if ((code === 114))
+                before = " ".repeat(size);
+              else
+                if ((code === 99))
+                  {
+                    const half = (size / 2);
+                    if ((size % 2))
+                      {
+                        before = " ".repeat((half + 0.5));
+                        after = " ".repeat((half - 0.5));
+                      }
+                    else
+                      {
+                        before = " ".repeat(half);
+                        after = before;
+                      }
+                  }
+                else
+                  after = " ".repeat(size);
+            }
+          if (((settings.delimiterStart !== false) && !columnIndex))
+            line.push("|");
+          if ((((settings.padding !== false) && ((settings.alignDelimiters !== false) || (cell !== ""))) && ((settings.delimiterStart !== false) || columnIndex)))
+            line.push(" ");
+          if ((settings.alignDelimiters !== false))
+            line.push(before);
+          line.push(cell);
+          if ((settings.alignDelimiters !== false))
+            line.push(after);
+          if ((settings.padding !== false))
+            line.push(" ");
+          if (((settings.delimiterEnd !== false) || (columnIndex !== (cellsInRow - 1))))
+            line.push("|");
+        }
+      lines.push(((settings.delimiterEnd === false) ? line.join("").replace(/ +$/, "") : line.join("")));
+    }
+  return lines.join("\n");
+}
+
+### fast-diff/diff_bisect_  nodes 457 -> 441
+--- before
+function diff_bisect_(text1, text2) {
+  var text1_length = text1.length;
+  var text2_length = text2.length;
+  var max_d = Math.ceil(((text1_length + text2_length) / 2));
+  var v_offset = max_d;
+  var v_length = (2 * max_d);
+  var v1 = new Array(v_length);
+  var v2 = new Array(v_length);
+  for (var x = 0; (x < v_length); x++)
+    {
+      v1[x] = -1;
+      v2[x] = -1;
+    }
+  v1[(v_offset + 1)] = 0;
+  v2[(v_offset + 1)] = 0;
+  var delta = (text1_length - text2_length);
+  var front = ((delta % 2) !== 0);
+  var k1start = 0;
+  var k1end = 0;
+  var k2start = 0;
+  var k2end = 0;
+  for (var d = 0; (d < max_d); d++)
+    {
+      for (var k1 = (-d + k1start); (k1 <= (d - k1end)); k1 += 2)
+        {
+          var k1_offset = (v_offset + k1);
+          var x1;
+          if (((k1 === -d) || ((k1 !== d) && (v1[(k1_offset - 1)] < v1[(k1_offset + 1)]))))
+            {
+              x1 = v1[(k1_offset + 1)];
+            }
+          else
+            {
+              x1 = (v1[(k1_offset - 1)] + 1);
+            }
+          var y1 = (x1 - k1);
+          while ((((x1 < text1_length) && (y1 < text2_length)) && (text1.charAt(x1) === text2.charAt(y1))))
+            {
+              x1++;
+              y1++;
+            }
+          v1[k1_offset] = x1;
+          if ((x1 > text1_length))
+            {
+              k1end += 2;
+            }
+          else
+            if ((y1 > text2_length))
+              {
+                k1start += 2;
+              }
+            else
+              if (front)
+                {
+                  var k2_offset = ((v_offset + delta) - k1);
+                  if ((((k2_offset >= 0) && (k2_offset < v_length)) && (v2[k2_offset] !== -1)))
+                    {
+                      var x2 = (text1_length - v2[k2_offset]);
+                      if ((x1 >= x2))
+                        {
+                          return diff_bisectSplit_(text1, text2, x1, y1);
+                        }
+                    }
+                }
+        }
+      for (var k2 = (-d + k2start); (k2 <= (d - k2end)); k2 += 2)
+        {
+          var k2_offset = (v_offset + k2);
+          var x2;
+          if (((k2 === -d) || ((k2 !== d) && (v2[(k2_offset - 1)] < v2[(k2_offset + 1)]))))
+            {
+              x2 = v2[(k2_offset + 1)];
+            }
+          else
+            {
+              x2 = (v2[(k2_offset - 1)] + 1);
+            }
+          var y2 = (x2 - k2);
+          while ((((x2 < text1_length) && (y2 < text2_length)) && (text1.charAt(((text1_length - x2) - 1)) === text2.charAt(((text2_length - y2) - 1)))))
+            {
+              x2++;
+              y2++;
+            }
+          v2[k2_offset] = x2;
+          if ((x2 > text1_length))
+            {
+              k2end += 2;
+            }
+          else
+            if ((y2 > text2_length))
+              {
+                k2start += 2;
+              }
+            else
+              if (!front)
+                {
+                  var k1_offset = ((v_offset + delta) - k2);
+                  if ((((k1_offset >= 0) && (k1_offset < v_length)) && (v1[k1_offset] !== -1)))
+                    {
+                      var x1 = v1[k1_offset];
+                      var y1 = ((v_offset + x1) - k1_offset);
+                      x2 = (text1_length - x2);
+                      if ((x1 >= x2))
+                        {
+                          return diff_bisectSplit_(text1, text2, x1, y1);
+                        }
+                    }
+                }
+        }
+    }
+  return [[DIFF_DELETE, text1], [DIFF_INSERT, text2]];
+}
+--- after
+function diff_bisect_(text1, text2) {
+  var text1_length = text1.length;
+  var text2_length = text2.length;
+  var max_d = Math.ceil(((text1_length + text2_length) / 2));
+  var v_offset = max_d;
+  var v_length = (2 * max_d);
+  var v1 = new Array(v_length);
+  var v2 = new Array(v_length);
+  for (var x = 0; (x < v_length); x++)
+    {
+      v1[x] = -1;
+      v2[x] = -1;
+    }
+  v1[(v_offset + 1)] = 0;
+  v2[(v_offset + 1)] = 0;
+  var delta = (text1_length - text2_length);
+  var front = ((delta % 2) !== 0);
+  var k1start = 0;
+  var k1end = 0;
+  var k2start = 0;
+  var k2end = 0;
+  for (var d = 0; (d < max_d); d++)
+    {
+      for (var k1 = (-d + k1start); (k1 <= (d - k1end)); k1 += 2)
+        {
+          var k1_offset = (v_offset + k1);
+          var x1;
+          x1 = (((k1 === -d) || ((k1 !== d) && (v1[(k1_offset - 1)] < v1[(k1_offset + 1)]))) ? v1[(k1_offset + 1)] : (v1[(k1_offset - 1)] + 1));
+          var y1 = (x1 - k1);
+          while ((((x1 < text1_length) && (y1 < text2_length)) && (text1.charAt(x1) === text2.charAt(y1))))
+            {
+              x1++;
+              y1++;
+            }
+          v1[k1_offset] = x1;
+          if ((x1 > text1_length))
+            k1end += 2;
+          else
+            if ((y1 > text2_length))
+              k1start += 2;
+            else
+              if (front)
+                {
+                  var k2_offset = ((v_offset + delta) - k1);
+                  if ((((k2_offset >= 0) && (k2_offset < v_length)) && (v2[k2_offset] !== -1)))
+                    {
+                      var x2 = (text1_length - v2[k2_offset]);
+                      if ((x1 >= x2))
+                        return diff_bisectSplit_(text1, text2, x1, y1);
+                    }
+                }
+        }
+      for (var k2 = (-d + k2start); (k2 <= (d - k2end)); k2 += 2)
+        {
+          var k2_offset = (v_offset + k2);
+          var x2;
+          x2 = (((k2 === -d) || ((k2 !== d) && (v2[(k2_offset - 1)] < v2[(k2_offset + 1)]))) ? v2[(k2_offset + 1)] : (v2[(k2_offset - 1)] + 1));
+          var y2 = (x2 - k2);
+          while ((((x2 < text1_length) && (y2 < text2_length)) && (text1.charAt(((text1_length - x2) - 1)) === text2.charAt(((text2_length - y2) - 1)))))
+            {
+              x2++;
+              y2++;
+            }
+          v2[k2_offset] = x2;
+          if ((x2 > text1_length))
+            k2end += 2;
+          else
+            if ((y2 > text2_length))
+              k2start += 2;
+            else
+              if (!front)
+                {
+                  var k1_offset = ((v_offset + delta) - k2);
+                  if ((((k1_offset >= 0) && (k1_offset < v_length)) && (v1[k1_offset] !== -1)))
+                    {
+                      var x1 = v1[k1_offset];
+                      var y1 = ((v_offset + x1) - k1_offset);
+                      x2 = (text1_length - x2);
+                      if ((x1 >= x2))
+                        return diff_bisectSplit_(text1, text2, x1, y1);
+                    }
+                }
+        }
+    }
+  return [[DIFF_DELETE, text1], [DIFF_INSERT, text2]];
+}
+
+### suncalc/moonCoords  nodes 513 -> 497
+--- before
+function moonCoords(d) {
+  const t = (d / 36525);
+  const Lp = (218.3164477 + (t * (481267.88123421 + (t * (-0.0015786 + (t * ((1 / 538841) - (t / 65194000))))))));
+  const D = (297.8501921 + (t * (445267.1114034 + (t * (-0.0018819 + (t * ((1 / 545868) - (t / 113065000))))))));
+  const M = (357.5291092 + (t * (35999.0502909 + (t * (-0.0001536 + (t / 24490000))))));
+  const Mp = (134.9633964 + (t * (477198.8675055 + (t * (0.0087414 + (t * ((1 / 69699) - (t / 14712000))))))));
+  const F = (93.272095 + (t * (483202.0175233 + (t * (-0.0036539 + (t * ((-1 / 3526000) + (t / 863310000))))))));
+  const A1 = (119.75 + (131.849 * t));
+  const A2 = (53.09 + (479264.29 * t));
+  const A3 = (313.45 + (481266.484 * t));
+  const E = (1 - (t * (0.002516 + (t * 0.0000074))));
+  const Dr = (rad * D);
+  const Mr = (rad * M);
+  const Mpr = (rad * Mp);
+  const Fr = (rad * F);
+  let sl = 0;
+  let sr = 0;
+  let sb = 0;
+  for (let i = 0; (i < moonLon.length); i += 6)
+    {
+      const m = moonLon[(i + 1)];
+      const arg = ((((moonLon[i] * Dr) + (m * Mr)) + (moonLon[(i + 2)] * Mpr)) + (moonLon[(i + 3)] * Fr));
+      const f = (((m === 1) || (m === -1)) ? E : (((m === 2) || (m === -2)) ? (E * E) : 1));
+      sl += ((moonLon[(i + 4)] * f) * sin(arg));
+      sr += ((moonLon[(i + 5)] * f) * cos(arg));
+    }
+  for (let i = 0; (i < moonLat.length); i += 5)
+    {
+      const m = moonLat[(i + 1)];
+      const arg = ((((moonLat[i] * Dr) + (m * Mr)) + (moonLat[(i + 2)] * Mpr)) + (moonLat[(i + 3)] * Fr));
+      const f = (((m === 1) || (m === -1)) ? E : (((m === 2) || (m === -2)) ? (E * E) : 1));
+      sb += ((moonLat[(i + 4)] * f) * sin(arg));
+    }
+  const A1r = (rad * A1);
+  const Lpr = (rad * Lp);
+  sl += (((3958 * sin(A1r)) + (1962 * sin((Lpr - Fr)))) + (318 * sin((rad * A2))));
+  sb += ((((((-2235 * sin(Lpr)) + (382 * sin((rad * A3)))) + (175 * sin((A1r - Fr)))) + (175 * sin((A1r + Fr)))) + (127 * sin((Lpr - Mpr)))) - (115 * sin((Lpr + Mpr))));
+  const {"dpsi": dpsi, "eps": eps} = nutationObliquity(t);
+  const l = (rad * ((Lp + (sl / 1000000)) + dpsi));
+  const b = (rad * (sb / 1000000));
+  return {ra: atan(((sin(l) * cos(eps)) - (tan(b) * sin(eps))), cos(l)), dec: asin(((sin(b) * cos(eps)) + ((cos(b) * sin(eps)) * sin(l)))), dist: (385000.56 + (sr / 1000)), lon: l};
+}
+--- after
+function moonCoords(d) {
+  const t = (d / 36525);
+  const Lp = (218.3164477 + (t * (481267.88123421 + (t * (-0.0015786 + (t * (0.000001855835023689734 - (t / 65194000))))))));
+  const D = (297.8501921 + (t * (445267.1114034 + (t * (-0.0018819 + (t * (0.0000018319447192361523 - (t / 113065000))))))));
+  const M = (357.5291092 + (t * (35999.0502909 + (t * (-0.0001536 + (t / 24490000))))));
+  const Mp = (134.9633964 + (t * (477198.8675055 + (t * (0.0087414 + (t * (0.000014347408140719379 - (t / 14712000))))))));
+  const F = (93.272095 + (t * (483202.0175233 + (t * (-0.0036539 + (t * (-2.8360748723766307e-7 + (t / 863310000))))))));
+  const A1 = (119.75 + (131.849 * t));
+  const A2 = (53.09 + (479264.29 * t));
+  const A3 = (313.45 + (481266.484 * t));
+  const E = (1 - (t * (0.002516 + (t * 0.0000074))));
+  const Dr = (rad * D);
+  const Mr = (rad * M);
+  const Mpr = (rad * Mp);
+  const Fr = (rad * F);
+  let sl = 0;
+  let sr = 0;
+  let sb = 0;
+  for (let i = 0; (i < moonLon.length); i += 6)
+    {
+      const m = moonLon[(i + 1)];
+      const arg = ((((moonLon[i] * Dr) + (m * Mr)) + (moonLon[(i + 2)] * Mpr)) + (moonLon[(i + 3)] * Fr));
+      const f = ([1, -1].includes(m) ? E : ([2, -2].includes(m) ? (E * E) : 1));
+      sl += ((moonLon[(i + 4)] * f) * sin(arg));
+      sr += ((moonLon[(i + 5)] * f) * cos(arg));
+    }
+  for (let i = 0; (i < moonLat.length); i += 5)
+    {
+      const m = moonLat[(i + 1)];
+      const arg = ((((moonLat[i] * Dr) + (m * Mr)) + (moonLat[(i + 2)] * Mpr)) + (moonLat[(i + 3)] * Fr));
+      const f = ([1, -1].includes(m) ? E : ([2, -2].includes(m) ? (E * E) : 1));
+      sb += ((moonLat[(i + 4)] * f) * sin(arg));
+    }
+  const A1r = (rad * A1);
+  const Lpr = (rad * Lp);
+  sl += (((3958 * sin(A1r)) + (1962 * sin((Lpr - Fr)))) + (318 * sin((rad * A2))));
+  sb += ((((((-2235 * sin(Lpr)) + (382 * sin((rad * A3)))) + (175 * sin((A1r - Fr)))) + (175 * sin((A1r + Fr)))) + (127 * sin((Lpr - Mpr)))) - (115 * sin((Lpr + Mpr))));
+  const {"dpsi": dpsi, "eps": eps} = nutationObliquity(t);
+  const l = (rad * ((Lp + (sl / 1000000)) + dpsi));
+  const b = (rad * (sb / 1000000));
+  return {ra: atan(((sin(l) * cos(eps)) - (tan(b) * sin(eps))), cos(l)), dec: asin(((sin(b) * cos(eps)) + ((cos(b) * sin(eps)) * sin(l)))), dist: (385000.56 + (sr / 1000)), lon: l};
+}
+
+### fast-diff/diff_halfMatch_  nodes 335 -> 321
+--- before
+function diff_halfMatch_(text1, text2) {
+  var longtext = ((text1.length > text2.length) ? text1 : text2);
+  var shorttext = ((text1.length > text2.length) ? text2 : text1);
+  if (((longtext.length < 4) || ((shorttext.length * 2) < longtext.length)))
+    {
+      return null;
+    }
+  function diff_halfMatchI_diff_halfMatchI_(longtext, shorttext, i) {
+    var seed = longtext.substring(i, (i + Math.floor((longtext.length / 4))));
+    var j = -1;
+    var best_common = "";
+    var best_longtext_a;
+    var best_longtext_b;
+    var best_shorttext_a;
+    var best_shorttext_b;
+    while ((j = shorttext.indexOf(seed, (j + 1)) !== -1))
+      {
+        var prefixLength = diff_commonPrefix(longtext.substring(i), shorttext.substring(j));
+        var suffixLength = diff_commonSuffix(longtext.substring(0, i), shorttext.substring(0, j));
+        if ((best_common.length < (suffixLength + prefixLength)))
+          {
+            best_common = (shorttext.substring((j - suffixLength), j) + shorttext.substring(j, (j + prefixLength)));
+            best_longtext_a = longtext.substring(0, (i - suffixLength));
+            best_longtext_b = longtext.substring((i + prefixLength));
+            best_shorttext_a = shorttext.substring(0, (j - suffixLength));
+            best_shorttext_b = shorttext.substring((j + prefixLength));
+          }
+      }
+    if (((best_common.length * 2) >= longtext.length))
+      {
+        return [best_longtext_a, best_longtext_b, best_shorttext_a, best_shorttext_b, best_common];
+      }
+    else
+      {
+        return null;
+      }
+  }  var hm1 = diff_halfMatchI_(longtext, shorttext, Math.ceil((longtext.length / 4)));
+  var hm2 = diff_halfMatchI_(longtext, shorttext, Math.ceil((longtext.length / 2)));
+  var hm;
+  if ((!hm1 && !hm2))
+    {
+      return null;
+    }
+  else
+    if (!hm2)
+      {
+        hm = hm1;
+      }
+    else
+      if (!hm1)
+        {
+          hm = hm2;
+        }
+      else
+        {
+          hm = ((hm1[4].length > hm2[4].length) ? hm1 : hm2);
+        }
+  var text1_a;
+  var text1_b;
+  var text2_a;
+  var text2_b;
+  if ((text1.length > text2.length))
+    {
+      text1_a = hm[0];
+      text1_b = hm[1];
+      text2_a = hm[2];
+      text2_b = hm[3];
+    }
+  else
+    {
+      text2_a = hm[0];
+      text2_b = hm[1];
+      text1_a = hm[2];
+      text1_b = hm[3];
+    }
+  var mid_common = hm[4];
+  return [text1_a, text1_b, text2_a, text2_b, mid_common];
+}
+--- after
+function diff_halfMatch_(text1, text2) {
+  var longtext = ((text1.length > text2.length) ? text1 : text2);
+  var shorttext = ((text1.length > text2.length) ? text2 : text1);
+  if (((longtext.length < 4) || ((shorttext.length * 2) < longtext.length)))
+    return null;
+  function diff_halfMatchI_diff_halfMatchI_(longtext, shorttext, i) {
+    var seed = longtext.substring(i, (i + Math.floor((longtext.length / 4))));
+    var j = -1;
+    var best_common = "";
+    var best_longtext_a;
+    var best_longtext_b;
+    var best_shorttext_a;
+    var best_shorttext_b;
+    while ((j = shorttext.indexOf(seed, (j + 1)) !== -1))
+      {
+        var prefixLength = diff_commonPrefix(longtext.substring(i), shorttext.substring(j));
+        var suffixLength = diff_commonSuffix(longtext.substring(0, i), shorttext.substring(0, j));
+        if ((best_common.length < (suffixLength + prefixLength)))
+          {
+            best_common = (shorttext.substring((j - suffixLength), j) + shorttext.substring(j, (j + prefixLength)));
+            best_longtext_a = longtext.substring(0, (i - suffixLength));
+            best_longtext_b = longtext.substring((i + prefixLength));
+            best_shorttext_a = shorttext.substring(0, (j - suffixLength));
+            best_shorttext_b = shorttext.substring((j + prefixLength));
+          }
+      }
+    return (((best_common.length * 2) >= longtext.length) ? [best_longtext_a, best_longtext_b, best_shorttext_a, best_shorttext_b, best_common] : null);
+  }  var hm1 = diff_halfMatchI_(longtext, shorttext, Math.ceil((longtext.length / 4)));
+  var hm2 = diff_halfMatchI_(longtext, shorttext, Math.ceil((longtext.length / 2)));
+  var hm;
+  if ((!hm1 && !hm2))
+    return null;
+  hm = (!hm2 ? hm1 : (!hm1 ? hm2 : ((hm1[4].length > hm2[4].length) ? hm1 : hm2)));
+  var text1_a;
+  var text1_b;
+  var text2_a;
+  var text2_b;
+  if ((text1.length > text2.length))
+    {
+      text1_a = hm[0];
+      text1_b = hm[1];
+      text2_a = hm[2];
+      text2_b = hm[3];
+    }
+  else
+    {
+      text2_a = hm[0];
+      text2_b = hm[1];
+      text1_a = hm[2];
+      text1_b = hm[3];
+    }
+  var mid_common = hm[4];
+  return [text1_a, text1_b, text2_a, text2_b, mid_common];
+}
+
+### shell-quote/module.exports  nodes 220 -> 208
+--- before
+function quote(xs) {
+  var sawComment = false;
+  return xs.map(function (s) {
+  if (((sawComment && (typeof s === "string")) && LINE_TERMINATORS.test(s)))
+    {
+      throw new TypeError("a token after a `comment` must not contain line terminators");
+    }
+  if ((s === ""))
+    {
+      return "''";
+    }
+  if ((s && (typeof s === "object")))
+    {
+      if ((("op" in s) && (s.op === "glob")))
+        {
+          if ((typeof s.pattern !== "string"))
+            {
+              throw new TypeError("glob token requires a string `pattern`");
+            }
+          if (LINE_TERMINATORS.test(s.pattern))
+            {
+              throw new TypeError("glob `pattern` must not contain line terminators");
+            }
+          if ((s.pattern === ""))
+            {
+              return "''";
+            }
+          return s.pattern.replace(GLOB_SHELL_SPECIAL, "\\$&");
+        }
+      if ((("op" in s) && (typeof s.op === "string")))
+        {
+          if ((OPS.indexOf(s.op) < 0))
+            {
+              throw new TypeError(("invalid `op` value: " + JSON.stringify(s.op)));
+            }
+          return s.op.replace(/[\s\S]/g, "\\$&");
+        }
+      if ((("comment" in s) && (typeof s.comment === "string")))
+        {
+          if (LINE_TERMINATORS.test(s.comment))
+            {
+              throw new TypeError("`comment` must not contain line terminators");
+            }
+          sawComment = true;
+          return ("#" + s.comment);
+        }
+      throw new TypeError("unrecognized object token shape");
+    }
+  if ((/'/.test(s) && /!/.test(s)))
+    {
+      return (("'" + s.replace(/'/g, "'\"'\"'")) + "'");
+    }
+  if ((/["\s\\]/.test(s) && !/'/.test(s)))
+    {
+      return (("'" + s) + "'");
+    }
+  if (/["'\s]/.test(s))
+    {
+      return (("\"" + s.replace(/(["\\$`])/g, "\\$1")) + "\"");
+    }
+  return String(s).replace(/([A-Za-z]:)?([#!"$&'()*,:;<=>?@[\\\]^`{|}~])/g, "$1\\$2");
+}).join(" ");
+}
+--- after
+function quote(xs) {
+  var sawComment = false;
+  return xs.map(function (s) {
+  if (((sawComment && (typeof s === "string")) && LINE_TERMINATORS.test(s)))
+    throw new TypeError("a token after a `comment` must not contain line terminators");
+  if ((s === ""))
+    return "''";
+  if ((s && (typeof s === "object")))
+    {
+      if ((("op" in s) && (s.op === "glob")))
+        {
+          if ((typeof s.pattern !== "string"))
+            throw new TypeError("glob token requires a string `pattern`");
+          if (LINE_TERMINATORS.test(s.pattern))
+            throw new TypeError("glob `pattern` must not contain line terminators");
+          return ((s.pattern === "") ? "''" : s.pattern.replace(GLOB_SHELL_SPECIAL, "\\$&"));
+        }
+      if ((("op" in s) && (typeof s.op === "string")))
+        {
+          if ((OPS.indexOf(s.op) < 0))
+            throw new TypeError(("invalid `op` value: " + JSON.stringify(s.op)));
+          return s.op.replace(/[\s\S]/g, "\\$&");
+        }
+      if ((("comment" in s) && (typeof s.comment === "string")))
+        {
+          if (LINE_TERMINATORS.test(s.comment))
+            throw new TypeError("`comment` must not contain line terminators");
+          sawComment = true;
+          return ("#" + s.comment);
+        }
+      throw new TypeError("unrecognized object token shape");
+    }
+  if ((/'/.test(s) && /!/.test(s)))
+    return (("'" + s.replace(/'/g, "'\"'\"'")) + "'");
+  if ((/["\s\\]/.test(s) && !/'/.test(s)))
+    return (("'" + s) + "'");
+  return (/["'\s]/.test(s) ? (("\"" + s.replace(/(["\\$`])/g, "\\$1")) + "\"") : String(s).replace(/([A-Za-z]:)?([#!"$&'()*,:;<=>?@[\\\]^`{|}~])/g, "$1\\$2"));
+}).join(" ");
+}
+
+### jsonpointer/setter  nodes 141 -> 130
+--- before
+function setter(obj, pointer, value) {
+  var part;
+  var hasNextPart;
+  for (var p = 1;
+var len = pointer.length; (p < len); )
+    {
+      if ((((pointer[p] === "constructor") || (pointer[p] === "prototype")) || (pointer[p] === "__proto__")))
+        return obj;
+      part = untilde(pointer[p++]);
+      hasNextPart = (len > p);
+      if ((typeof obj[part] === "undefined"))
+        {
+          if ((Array.isArray(obj) && (part === "-")))
+            {
+              part = obj.length;
+            }
+          if (hasNextPart)
+            {
+              if ((((pointer[p] !== "") && (pointer[p] < Infinity)) || (pointer[p] === "-")))
+                obj[part] = [];
+              else
+                obj[part] = {};
+            }
+        }
+      if (!hasNextPart)
+        break;
+      obj = obj[part];
+    }
+  var oldValue = obj[part];
+  if ((value === undefined))
+    delete obj[part];
+  else
+    obj[part] = value;
+  return oldValue;
+}
+--- after
+function setter(obj, pointer, value) {
+  var part;
+  var hasNextPart;
+  for (var p = 1;
+var len = pointer.length; (p < len); )
+    {
+      if (["constructor", "prototype", "__proto__"].includes(pointer[p]))
+        return obj;
+      part = untilde(pointer[p++]);
+      hasNextPart = (len > p);
+      if ((typeof obj[part] === "undefined"))
+        {
+          if ((Array.isArray(obj) && (part === "-")))
+            part = obj.length;
+          if (hasNextPart)
+            if ((((pointer[p] !== "") && (pointer[p] < Infinity)) || (pointer[p] === "-")))
+              obj[part] = [];
+            else
+              obj[part] = {};
+        }
+      if (!hasNextPart)
+        break;
+      obj = obj[part];
+    }
+  var oldValue = obj[part];
+  if ((value === undefined))
+    delete obj[part];
+  else
+    obj[part] = value;
+  return oldValue;
+}
+
+### fast-diff/find_cursor_edit_diff  nodes 361 -> 351
+--- before
+function find_cursor_edit_diff(oldText, newText, cursor_pos) {
+  var oldRange = ((typeof cursor_pos === "number") ? {index: cursor_pos, length: 0} : cursor_pos.oldRange);
+  var newRange = ((typeof cursor_pos === "number") ? null : cursor_pos.newRange);
+  var oldLength = oldText.length;
+  var newLength = newText.length;
+  if (((oldRange.length === 0) && ((newRange === null) || (newRange.length === 0))))
+    {
+      var oldCursor = oldRange.index;
+      var oldBefore = oldText.slice(0, oldCursor);
+      var oldAfter = oldText.slice(oldCursor);
+      var maybeNewCursor = (newRange ? newRange.index : null);
+      editBefore:
+      {
+        var newCursor = ((oldCursor + newLength) - oldLength);
+        if (((maybeNewCursor !== null) && (maybeNewCursor !== newCursor)))
+          {
+            break;
+          }
+        if (((newCursor < 0) || (newCursor > newLength)))
+          {
+            break;
+          }
+        var newBefore = newText.slice(0, newCursor);
+        var newAfter = newText.slice(newCursor);
+        if ((newAfter !== oldAfter))
+          {
+            break;
+          }
+        var prefixLength = Math.min(oldCursor, newCursor);
+        var oldPrefix = oldBefore.slice(0, prefixLength);
+        var newPrefix = newBefore.slice(0, prefixLength);
+        if ((oldPrefix !== newPrefix))
+          {
+            break;
+          }
+        var oldMiddle = oldBefore.slice(prefixLength);
+        var newMiddle = newBefore.slice(prefixLength);
+        return make_edit_splice(oldPrefix, oldMiddle, newMiddle, oldAfter);
+      }
+      editAfter:
+      {
+        if (((maybeNewCursor !== null) && (maybeNewCursor !== oldCursor)))
+          {
+            break;
+          }
+        var cursor = oldCursor;
+        var newBefore = newText.slice(0, cursor);
+        var newAfter = newText.slice(cursor);
+        if ((newBefore !== oldBefore))
+          {
+            break;
+          }
+        var suffixLength = Math.min((oldLength - cursor), (newLength - cursor));
+        var oldSuffix = oldAfter.slice((oldAfter.length - suffixLength));
+        var newSuffix = newAfter.slice((newAfter.length - suffixLength));
+        if ((oldSuffix !== newSuffix))
+          {
+            break;
+          }
+        var oldMiddle = oldAfter.slice(0, (oldAfter.length - suffixLength));
+        var newMiddle = newAfter.slice(0, (newAfter.length - suffixLength));
+        return make_edit_splice(oldBefore, oldMiddle, newMiddle, oldSuffix);
+      }
+    }
+  if ((((oldRange.length > 0) && newRange) && (newRange.length === 0)))
+    {
+      replaceRange:
+      {
+        var oldPrefix = oldText.slice(0, oldRange.index);
+        var oldSuffix = oldText.slice((oldRange.index + oldRange.length));
+        var prefixLength = oldPrefix.length;
+        var suffixLength = oldSuffix.length;
+        if ((newLength < (prefixLength + suffixLength)))
+          {
+            break;
+          }
+        var newPrefix = newText.slice(0, prefixLength);
+        var newSuffix = newText.slice((newLength - suffixLength));
+        if (((oldPrefix !== newPrefix) || (oldSuffix !== newSuffix)))
+          {
+            break;
+          }
+        var oldMiddle = oldText.slice(prefixLength, (oldLength - suffixLength));
+        var newMiddle = newText.slice(prefixLength, (newLength - suffixLength));
+        return make_edit_splice(oldPrefix, oldMiddle, newMiddle, oldSuffix);
+      }
+    }
+  return null;
+}
+--- after
+function find_cursor_edit_diff(oldText, newText, cursor_pos) {
+  var oldRange = ((typeof cursor_pos === "number") ? {index: cursor_pos, length: 0} : cursor_pos.oldRange);
+  var newRange = ((typeof cursor_pos === "number") ? null : cursor_pos.newRange);
+  var oldLength = oldText.length;
+  var newLength = newText.length;
+  if (((oldRange.length === 0) && ((newRange === null) || (newRange.length === 0))))
+    {
+      var oldCursor = oldRange.index;
+      var oldBefore = oldText.slice(0, oldCursor);
+      var oldAfter = oldText.slice(oldCursor);
+      var maybeNewCursor = (newRange ? newRange.index : null);
+      editBefore:
+      {
+        var newCursor = ((oldCursor + newLength) - oldLength);
+        if (((maybeNewCursor !== null) && (maybeNewCursor !== newCursor)))
+          break;
+        if (((newCursor < 0) || (newCursor > newLength)))
+          break;
+        var newBefore = newText.slice(0, newCursor);
+        var newAfter = newText.slice(newCursor);
+        if ((newAfter !== oldAfter))
+          break;
+        var prefixLength = Math.min(oldCursor, newCursor);
+        var oldPrefix = oldBefore.slice(0, prefixLength);
+        var newPrefix = newBefore.slice(0, prefixLength);
+        if ((oldPrefix !== newPrefix))
+          break;
+        var oldMiddle = oldBefore.slice(prefixLength);
+        var newMiddle = newBefore.slice(prefixLength);
+        return make_edit_splice(oldPrefix, oldMiddle, newMiddle, oldAfter);
+      }
+      editAfter:
+      {
+        if (((maybeNewCursor !== null) && (maybeNewCursor !== oldCursor)))
+          break;
+        var cursor = oldCursor;
+        var newBefore = newText.slice(0, cursor);
+        var newAfter = newText.slice(cursor);
+        if ((newBefore !== oldBefore))
+          break;
+        var suffixLength = Math.min((oldLength - cursor), (newLength - cursor));
+        var oldSuffix = oldAfter.slice((oldAfter.length - suffixLength));
+        var newSuffix = newAfter.slice((newAfter.length - suffixLength));
+        if ((oldSuffix !== newSuffix))
+          break;
+        var oldMiddle = oldAfter.slice(0, (oldAfter.length - suffixLength));
+        var newMiddle = newAfter.slice(0, (newAfter.length - suffixLength));
+        return make_edit_splice(oldBefore, oldMiddle, newMiddle, oldSuffix);
+      }
+    }
+  if ((((oldRange.length > 0) && newRange) && (newRange.length === 0)))
+    replaceRange:
+    {
+      var oldPrefix = oldText.slice(0, oldRange.index);
+      var oldSuffix = oldText.slice((oldRange.index + oldRange.length));
+      var prefixLength = oldPrefix.length;
+      var suffixLength = oldSuffix.length;
+      if ((newLength < (prefixLength + suffixLength)))
+        break;
+      var newPrefix = newText.slice(0, prefixLength);
+      var newSuffix = newText.slice((newLength - suffixLength));
+      if (((oldPrefix !== newPrefix) || (oldSuffix !== newSuffix)))
+        break;
+      var oldMiddle = oldText.slice(prefixLength, (oldLength - suffixLength));
+      var newMiddle = newText.slice(prefixLength, (newLength - suffixLength));
+      return make_edit_splice(oldPrefix, oldMiddle, newMiddle, oldSuffix);
+    }
+  return null;
+}
+
+### ngeohash/encode  nodes 208 -> 198
+--- before
+function (latitude, longitude, numberOfChars) {
+  if ((numberOfChars === ENCODE_AUTO))
+    {
+      if (((typeof latitude === "number") || (typeof longitude === "number")))
+        {
+          throw new Error("string notation required for auto precision.");
+        }
+      var decSigFigsLat = latitude.split(".")[1].length;
+      var decSigFigsLong = longitude.split(".")[1].length;
+      var numberOfSigFigs = Math.max(decSigFigsLat, decSigFigsLong);
+      numberOfChars = SIGFIG_HASH_LENGTH[numberOfSigFigs];
+    }
+  else
+    if ((numberOfChars === undefined))
+      {
+        numberOfChars = 9;
+      }
+  var chars = [];
+  var bits = 0;
+  var bitsTotal = 0;
+  var hash_value = 0;
+  var maxLat = MAX_LAT;
+  var minLat = MIN_LAT;
+  var maxLon = MAX_LON;
+  var minLon = MIN_LON;
+  var mid;
+  while ((chars.length < numberOfChars))
+    {
+      if (((bitsTotal % 2) === 0))
+        {
+          mid = ((maxLon + minLon) / 2);
+          if ((longitude > mid))
+            {
+              hash_value = ((hash_value << 1) + 1);
+              minLon = mid;
+            }
+          else
+            {
+              hash_value = ((hash_value << 1) + 0);
+              maxLon = mid;
+            }
+        }
+      else
+        {
+          mid = ((maxLat + minLat) / 2);
+          if ((latitude > mid))
+            {
+              hash_value = ((hash_value << 1) + 1);
+              minLat = mid;
+            }
+          else
+            {
+              hash_value = ((hash_value << 1) + 0);
+              maxLat = mid;
+            }
+        }
+      bits++;
+      bitsTotal++;
+      if ((bits === 5))
+        {
+          var code = BASE32_CODES[hash_value];
+          chars.push(code);
+          bits = 0;
+          hash_value = 0;
+        }
+    }
+  return chars.join("");
+}
+--- after
+function (latitude, longitude, numberOfChars) {
+  if ((numberOfChars === ENCODE_AUTO))
+    {
+      if (((typeof latitude === "number") || (typeof longitude === "number")))
+        throw new Error("string notation required for auto precision.");
+      var decSigFigsLat = latitude.split(".")[1].length;
+      var decSigFigsLong = longitude.split(".")[1].length;
+      var numberOfSigFigs = Math.max(decSigFigsLat, decSigFigsLong);
+      numberOfChars = SIGFIG_HASH_LENGTH[numberOfSigFigs];
+    }
+  else
+    if ((numberOfChars === undefined))
+      numberOfChars = 9;
+  var chars = [];
+  var bits = 0;
+  var bitsTotal = 0;
+  var hash_value = 0;
+  var maxLat = MAX_LAT;
+  var minLat = MIN_LAT;
+  var maxLon = MAX_LON;
+  var minLon = MIN_LON;
+  var mid;
+  while ((chars.length < numberOfChars))
+    {
+      if (((bitsTotal % 2) === 0))
+        {
+          mid = ((maxLon + minLon) / 2);
+          if ((longitude > mid))
+            {
+              hash_value = ((hash_value << 1) + 1);
+              minLon = mid;
+            }
+          else
+            {
+              hash_value <<= 1;
+              maxLon = mid;
+            }
+        }
+      else
+        {
+          mid = ((maxLat + minLat) / 2);
+          if ((latitude > mid))
+            {
+              hash_value = ((hash_value << 1) + 1);
+              minLat = mid;
+            }
+          else
+            {
+              hash_value <<= 1;
+              maxLat = mid;
+            }
+        }
+      bits++;
+      bitsTotal++;
+      if ((bits === 5))
+        {
+          var code = BASE32_CODES[hash_value];
+          chars.push(code);
+          bits = 0;
+          hash_value = 0;
+        }
+    }
+  return chars.join("");
+}
+
+### fast-diff/diff_cleanupSemanticLossless  nodes 375 -> 366
+--- before
+function diff_cleanupSemanticLossless(diffs) {
+  function diff_cleanupSemanticScore_diff_cleanupSemanticScore_(one, two) {
+    if ((!one || !two))
+      {
+        return 6;
+      }
+    var char1 = one.charAt((one.length - 1));
+    var char2 = two.charAt(0);
+    var nonAlphaNumeric1 = char1.match(nonAlphaNumericRegex_);
+    var nonAlphaNumeric2 = char2.match(nonAlphaNumericRegex_);
+    var whitespace1 = (nonAlphaNumeric1 && char1.match(whitespaceRegex_));
+    var whitespace2 = (nonAlphaNumeric2 && char2.match(whitespaceRegex_));
+    var lineBreak1 = (whitespace1 && char1.match(linebreakRegex_));
+    var lineBreak2 = (whitespace2 && char2.match(linebreakRegex_));
+    var blankLine1 = (lineBreak1 && one.match(blanklineEndRegex_));
+    var blankLine2 = (lineBreak2 && two.match(blanklineStartRegex_));
+    if ((blankLine1 || blankLine2))
+      {
+        return 5;
+      }
+    else
+      if ((lineBreak1 || lineBreak2))
+        {
+          return 4;
+        }
+      else
+        if (((nonAlphaNumeric1 && !whitespace1) && whitespace2))
+          {
+            return 3;
+          }
+        else
+          if ((whitespace1 || whitespace2))
+            {
+              return 2;
+            }
+          else
+            if ((nonAlphaNumeric1 || nonAlphaNumeric2))
+              {
+                return 1;
+              }
+    return 0;
+  }  var pointer = 1;
+  while ((pointer < (diffs.length - 1)))
+    {
+      if (((diffs[(pointer - 1)][0] == DIFF_EQUAL) && (diffs[(pointer + 1)][0] == DIFF_EQUAL)))
+        {
+          var equality1 = diffs[(pointer - 1)][1];
+          var edit = diffs[pointer][1];
+          var equality2 = diffs[(pointer + 1)][1];
+          var commonOffset = diff_commonSuffix(equality1, edit);
+          if (commonOffset)
+            {
+              var commonString = edit.substring((edit.length - commonOffset));
+              equality1 = equality1.substring(0, (equality1.length - commonOffset));
+              edit = (commonString + edit.substring(0, (edit.length - commonOffset)));
+              equality2 = (commonString + equality2);
+            }
+          var bestEquality1 = equality1;
+          var bestEdit = edit;
+          var bestEquality2 = equality2;
+          var bestScore = (diff_cleanupSemanticScore_(equality1, edit) + diff_cleanupSemanticScore_(edit, equality2));
+          while ((edit.charAt(0) === equality2.charAt(0)))
+            {
+              equality1 += edit.charAt(0);
+              edit = (edit.substring(1) + equality2.charAt(0));
+              equality2 = equality2.substring(1);
+              var score = (diff_cleanupSemanticScore_(equality1, edit) + diff_cleanupSemanticScore_(edit, equality2));
+              if ((score >= bestScore))
+                {
+                  bestScore = score;
+                  bestEquality1 = equality1;
+                  bestEdit = edit;
+                  bestEquality2 = equality2;
+                }
+            }
+          if ((diffs[(pointer - 1)][1] != bestEquality1))
+            {
+              if (bestEquality1)
+                {
+                  diffs[(pointer - 1)][1] = bestEquality1;
+                }
+              else
+                {
+                  diffs.splice((pointer - 1), 1);
+                  pointer--;
+                }
+              diffs[pointer][1] = bestEdit;
+              if (bestEquality2)
+                {
+                  diffs[(pointer + 1)][1] = bestEquality2;
+                }
+              else
+                {
+                  diffs.splice((pointer + 1), 1);
+                  pointer--;
+                }
+            }
+        }
+      pointer++;
+    }
+}
+--- after
+function diff_cleanupSemanticLossless(diffs) {
+  function diff_cleanupSemanticScore_diff_cleanupSemanticScore_(one, two) {
+    if ((!one || !two))
+      return 6;
+    var char1 = one.charAt((one.length - 1));
+    var char2 = two.charAt(0);
+    var nonAlphaNumeric1 = char1.match(nonAlphaNumericRegex_);
+    var nonAlphaNumeric2 = char2.match(nonAlphaNumericRegex_);
+    var whitespace1 = (nonAlphaNumeric1 && char1.match(whitespaceRegex_));
+    var whitespace2 = (nonAlphaNumeric2 && char2.match(whitespaceRegex_));
+    var lineBreak1 = (whitespace1 && char1.match(linebreakRegex_));
+    var lineBreak2 = (whitespace2 && char2.match(linebreakRegex_));
+    var blankLine1 = (lineBreak1 && one.match(blanklineEndRegex_));
+    var blankLine2 = (lineBreak2 && two.match(blanklineStartRegex_));
+    if ((blankLine1 || blankLine2))
+      return 5;
+    if ((lineBreak1 || lineBreak2))
+      return 4;
+    if (((nonAlphaNumeric1 && !whitespace1) && whitespace2))
+      return 3;
+    if ((whitespace1 || whitespace2))
+      return 2;
+    return ((nonAlphaNumeric1 || nonAlphaNumeric2) ? 1 : 0);
+  }  var pointer = 1;
+  while ((pointer < (diffs.length - 1)))
+    {
+      if (((diffs[(pointer - 1)][0] == DIFF_EQUAL) && (diffs[(pointer + 1)][0] == DIFF_EQUAL)))
+        {
+          var equality1 = diffs[(pointer - 1)][1];
+          var edit = diffs[pointer][1];
+          var equality2 = diffs[(pointer + 1)][1];
+          var commonOffset = diff_commonSuffix(equality1, edit);
+          if (commonOffset)
+            {
+              var commonString = edit.substring((edit.length - commonOffset));
+              equality1 = equality1.substring(0, (equality1.length - commonOffset));
+              edit = (commonString + edit.substring(0, (edit.length - commonOffset)));
+              equality2 = (commonString + equality2);
+            }
+          var bestEquality1 = equality1;
+          var bestEdit = edit;
+          var bestEquality2 = equality2;
+          var bestScore = (diff_cleanupSemanticScore_(equality1, edit) + diff_cleanupSemanticScore_(edit, equality2));
+          while ((edit.charAt(0) === equality2.charAt(0)))
+            {
+              equality1 += edit.charAt(0);
+              edit = (edit.substring(1) + equality2.charAt(0));
+              equality2 = equality2.substring(1);
+              var score = (diff_cleanupSemanticScore_(equality1, edit) + diff_cleanupSemanticScore_(edit, equality2));
+              if ((score >= bestScore))
+                {
+                  bestScore = score;
+                  bestEquality1 = equality1;
+                  bestEdit = edit;
+                  bestEquality2 = equality2;
+                }
+            }
+          if ((diffs[(pointer - 1)][1] != bestEquality1))
+            {
+              if (bestEquality1)
+                diffs[(pointer - 1)][1] = bestEquality1;
+              else
+                {
+                  diffs.splice((pointer - 1), 1);
+                  pointer--;
+                }
+              diffs[pointer][1] = bestEdit;
+              if (bestEquality2)
+                diffs[(pointer + 1)][1] = bestEquality2;
+              else
+                {
+                  diffs.splice((pointer + 1), 1);
+                  pointer--;
+                }
+            }
+        }
+      pointer++;
+    }
+}
+
+### color-diff/rgbToXyz  nodes 146 -> 137
+--- before
+function rgbToXyz(c) {
+  let R = (c.R / 255);
+  let G = (c.G / 255);
+  let B = (c.B / 255);
+  if ((R > 0.04045))
+    R = Math.pow(((R + 0.055) / 1.055), 2.4);
+  else
+    R = (R / 12.92);
+  if ((G > 0.04045))
+    G = Math.pow(((G + 0.055) / 1.055), 2.4);
+  else
+    G = (G / 12.92);
+  if ((B > 0.04045))
+    B = Math.pow(((B + 0.055) / 1.055), 2.4);
+  else
+    B = (B / 12.92);
+  R *= 100;
+  G *= 100;
+  B *= 100;
+  const X = (((R * 0.4124) + (G * 0.3576)) + (B * 0.1805));
+  const Y = (((R * 0.2126) + (G * 0.7152)) + (B * 0.0722));
+  const Z = (((R * 0.0193) + (G * 0.1192)) + (B * 0.9505));
+  return {X: X, Y: Y, Z: Z};
+}
+--- after
+function rgbToXyz(c) {
+  let R = (c.R / 255);
+  let G = (c.G / 255);
+  let B = (c.B / 255);
+  R = ((R > 0.04045) ? Math.pow(((R + 0.055) / 1.055), 2.4) : (R / 12.92));
+  G = ((G > 0.04045) ? Math.pow(((G + 0.055) / 1.055), 2.4) : (G / 12.92));
+  B = ((B > 0.04045) ? Math.pow(((B + 0.055) / 1.055), 2.4) : (B / 12.92));
+  R *= 100;
+  G *= 100;
+  B *= 100;
+  const X = (((R * 0.4124) + (G * 0.3576)) + (B * 0.1805));
+  const Y = (((R * 0.2126) + (G * 0.7152)) + (B * 0.0722));
+  const Z = (((R * 0.0193) + (G * 0.1192)) + (B * 0.9505));
+  return {X: X, Y: Y, Z: Z};
+}
+
+### compare-versions/satisfies  nodes 222 -> 214
+--- before
+function (version, range) {
+  range = range.replace(/([><=]+)\s+/g, "$1");
+  if (range.includes("||"))
+    {
+      return range.split("||").some((r) => satisfies(version, r));
+    }
+  else
+    if (range.includes(" - "))
+      {
+        const [a, b] = range.split(" - ", 2);
+        return satisfies(version, `>=${a} <=${b}`);
+      }
+    else
+      if (range.includes(" "))
+        {
+          return range.trim().replace(/\s{2,}/g, " ").split(" ").every((r) => satisfies(version, r));
+        }
+  const m = range.match(/^([<>=~^]+)/);
+  const op = (m ? m[1] : "=");
+  if (((op !== "^") && (op !== "~")))
+    return compare(version, range, op);
+  const [v1, v2, v3, , vp] = validateAndParse(version);
+  const [r1, r2, r3, , rp] = validateAndParse(range);
+  const v = [v1, v2, v3];
+  const r = [r1, (((r2 !== null) && (r2 !== void 0)) ? r2 : "x"), (((r3 !== null) && (r3 !== void 0)) ? r3 : "x")];
+  if (rp)
+    {
+      if (!vp)
+        return false;
+      if ((compareSegments(v, r) !== 0))
+        return false;
+      if ((compareSegments(vp.split("."), rp.split(".")) === -1))
+        return false;
+    }
+  const nonZero = (r.findIndex((v) => (v !== "0")) + 1);
+  const i = ((op === "~") ? 2 : ((nonZero > 1) ? nonZero : 1));
+  if ((compareSegments(v.slice(0, i), r.slice(0, i)) !== 0))
+    return false;
+  if ((compareSegments(v.slice(i), r.slice(i)) === -1))
+    return false;
+  return true;
+}
+--- after
+function (version, range) {
+  range = range.replace(/([><=]+)\s+/g, "$1");
+  if (range.includes("||"))
+    return range.split("||").some((r) => satisfies(version, r));
+  if (range.includes(" - "))
+    {
+      const [a, b] = range.split(" - ", 2);
+      return satisfies(version, `>=${a} <=${b}`);
+    }
+  if (range.includes(" "))
+    return range.trim().replace(/\s{2,}/g, " ").split(" ").every((r) => satisfies(version, r));
+  const m = range.match(/^([<>=~^]+)/);
+  const op = (m ? m[1] : "=");
+  if (!["^", "~"].includes(op))
+    return compare(version, range, op);
+  const [v1, v2, v3, , vp] = validateAndParse(version);
+  const [r1, r2, r3, , rp] = validateAndParse(range);
+  const v = [v1, v2, v3];
+  const r = [r1, (((r2 !== null) && (r2 !== void 0)) ? r2 : "x"), (((r3 !== null) && (r3 !== void 0)) ? r3 : "x")];
+  if (rp)
+    {
+      if (!vp)
+        return false;
+      if ((compareSegments(v, r) !== 0))
+        return false;
+      if ((compareSegments(vp.split("."), rp.split(".")) === -1))
+        return false;
+    }
+  const nonZero = (r.findIndex((v) => (v !== "0")) + 1);
+  const i = ((op === "~") ? 2 : ((nonZero > 1) ? nonZero : 1));
+  return ((compareSegments(v.slice(0, i), r.slice(0, i)) !== 0) ? false : (compareSegments(v.slice(i), r.slice(i)) !== -1));
+}
+
+### content-type/parseParameters  nodes 370 -> 363
+--- before
+function parseParameters(header, type, index, len, stopFlags) {
+  const parameters = new NullObject();
+  parameter:
+  while ((index < len))
+    {
+      index++;
+      while (((CHAR_MAP[header.charCodeAt(index)] & OWS) !== 0))
+        {
+          index++;
+        }
+      const keyStart = index;
+      let keyFlags = 0;
+      let keyWhitespace = -1;
+      while ((index < len))
+        {
+          const code = header.charCodeAt(index);
+          const flags = CHAR_MAP[code];
+          if (((flags & stopFlags) !== 0))
+            {
+              if (((flags & COMMA_FLAG) !== 0))
+                break;
+              continue;
+            }
+          if ((code === EQ))
+            {
+              const keyEnd = ((keyWhitespace === -1) ? index : keyWhitespace);
+              const value = header.slice(keyStart, keyEnd);
+              const key = (((keyFlags & CASE_FLAGS) === 0) ? value : value.toLowerCase());
+              index++;
+              while (((CHAR_MAP[header.charCodeAt(index)] & OWS) !== 0))
+                {
+                  index++;
+                }
+              if (((index < len) && (header.charCodeAt(index) === DQUOTE)))
+                {
+                  const quotedStart = ++index;
+                  let escaped = false;
+                  while ((index < len))
+                    {
+                      const code = header.charCodeAt(index);
+                      if ((code === DQUOTE))
+                        {
+                          if ((parameters[key] === undefined))
+                            {
+                              parameters[key] = (escaped ? unescapeQuotedPairs(header, quotedStart, index) : header.slice(quotedStart, index));
+                            }
+                          index++;
+                          let stop = 0;
+                          while ((index < len))
+                            {
+                              const code = header.charCodeAt(index);
+                              const flags = CHAR_MAP[code];
+                              if (((flags & stopFlags) !== 0))
+                                {
+                                  stop = (flags & COMMA_FLAG);
+                                  break;
+                                }
+                              index++;
+                            }
+                          if ((stop !== 0))
+                            break;
+                          continue;
+                        }
+                      if (((code === BSLASH) && ((index + 1) < len)))
+                        {
+                          escaped = true;
+                          index += 2;
+                          continue;
+                        }
+                      index++;
+                    }
+                  continue;
+                }
+              const valueStart = index;
+              let stop = 0;
+              let valueWhitespace = -1;
+              while ((index < len))
+                {
+                  const code = header.charCodeAt(index);
+                  const flags = CHAR_MAP[code];
+                  if (((flags & stopFlags) !== 0))
+                    {
+                      stop = (flags & COMMA_FLAG);
+                      break;
+                    }
+                  if (((flags & OWS) !== 0))
+                    {
+                      if ((valueWhitespace === -1))
+                        valueWhitespace = index;
+                    }
+                  else
+                    {
+                      valueWhitespace = -1;
+                    }
+                  index++;
+                }
+              if ((parameters[key] === undefined))
+                {
+                  const valueEnd = ((valueWhitespace === -1) ? index : valueWhitespace);
+                  parameters[key] = header.slice(valueStart, valueEnd);
+                }
+              if ((stop !== 0))
+                break;
+              continue;
+            }
+          if (((flags & OWS) !== 0))
+            {
+              if ((keyWhitespace === -1))
+                keyWhitespace = index;
+            }
+          else
+            {
+              keyWhitespace = -1;
+            }
+          keyFlags |= ((code & NON_ASCII) | flags);
+          index++;
+        }
+    }
+  return {type: type, index: index, parameters: parameters};
+}
+--- after
+function parseParameters(header, type, index, len, stopFlags) {
+  const parameters = new NullObject();
+  parameter:
+  while ((index < len))
+    {
+      index++;
+      while (((CHAR_MAP[header.charCodeAt(index)] & OWS) !== 0))
+        index++;
+      const keyStart = index;
+      let keyFlags = 0;
+      let keyWhitespace = -1;
+      while ((index < len))
+        {
+          const code = header.charCodeAt(index);
+          const flags = CHAR_MAP[code];
+          if (((flags & stopFlags) !== 0))
+            {
+              if (((flags & COMMA_FLAG) !== 0))
+                break;
+              continue;
+            }
+          if ((code === EQ))
+            {
+              const keyEnd = ((keyWhitespace === -1) ? index : keyWhitespace);
+              const value = header.slice(keyStart, keyEnd);
+              const key = (((keyFlags & CASE_FLAGS) === 0) ? value : value.toLowerCase());
+              index++;
+              while (((CHAR_MAP[header.charCodeAt(index)] & OWS) !== 0))
+                index++;
+              if (((index < len) && (header.charCodeAt(index) === DQUOTE)))
+                {
+                  const quotedStart = ++index;
+                  let escaped = false;
+                  while ((index < len))
+                    {
+                      const code = header.charCodeAt(index);
+                      if ((code === DQUOTE))
+                        {
+                          if ((parameters[key] === undefined))
+                            parameters[key] = (escaped ? unescapeQuotedPairs(header, quotedStart, index) : header.slice(quotedStart, index));
+                          index++;
+                          let stop = 0;
+                          while ((index < len))
+                            {
+                              const code = header.charCodeAt(index);
+                              const flags = CHAR_MAP[code];
+                              if (((flags & stopFlags) !== 0))
+                                {
+                                  stop = (flags & COMMA_FLAG);
+                                  break;
+                                }
+                              index++;
+                            }
+                          if ((stop !== 0))
+                            break;
+                          continue;
+                        }
+                      if (((code === BSLASH) && ((index + 1) < len)))
+                        {
+                          escaped = true;
+                          index += 2;
+                          continue;
+                        }
+                      index++;
+                    }
+                  continue;
+                }
+              const valueStart = index;
+              let stop = 0;
+              let valueWhitespace = -1;
+              while ((index < len))
+                {
+                  const code = header.charCodeAt(index);
+                  const flags = CHAR_MAP[code];
+                  if (((flags & stopFlags) !== 0))
+                    {
+                      stop = (flags & COMMA_FLAG);
+                      break;
+                    }
+                  if (((flags & OWS) !== 0))
+                    if ((valueWhitespace === -1))
+                      valueWhitespace = index;
+                  else
+                    valueWhitespace = -1;
+                  index++;
+                }
+              if ((parameters[key] === undefined))
+                {
+                  const valueEnd = ((valueWhitespace === -1) ? index : valueWhitespace);
+                  parameters[key] = header.slice(valueStart, valueEnd);
+                }
+              if ((stop !== 0))
+                break;
+              continue;
+            }
+          if (((flags & OWS) !== 0))
+            if ((keyWhitespace === -1))
+              keyWhitespace = index;
+          else
+            keyWhitespace = -1;
+          keyFlags |= ((code & NON_ASCII) | flags);
+          index++;
+        }
+    }
+  return {type: type, index: index, parameters: parameters};
+}
+
+### tinyduration/parseNum  nodes 22 -> 15
+--- before
+function parseNum(s) {
+  if ((((s === "") || (s === undefined)) || (s === null)))
+    {
+      return undefined;
+    }
+  return parseFloat(s.replace(",", "."));
+}
+--- after
+function parseNum(s) {
+  return (["", undefined, null].includes(s) ? undefined : parseFloat(s.replace(",", ".")));
+}
+
+### fast-diff/diff_main  nodes 132 -> 125
+--- before
+function diff_main(text1, text2, cursor_pos, cleanup, _fix_unicode) {
+  if ((text1 === text2))
+    {
+      if (text1)
+        {
+          return [[DIFF_EQUAL, text1]];
+        }
+      return [];
+    }
+  if ((cursor_pos != null))
+    {
+      var editdiff = find_cursor_edit_diff(text1, text2, cursor_pos);
+      if (editdiff)
+        {
+          return editdiff;
+        }
+    }
+  var commonlength = diff_commonPrefix(text1, text2);
+  var commonprefix = text1.substring(0, commonlength);
+  text1 = text1.substring(commonlength);
+  text2 = text2.substring(commonlength);
+  commonlength = diff_commonSuffix(text1, text2);
+  var commonsuffix = text1.substring((text1.length - commonlength));
+  text1 = text1.substring(0, (text1.length - commonlength));
+  text2 = text2.substring(0, (text2.length - commonlength));
+  var diffs = diff_compute_(text1, text2);
+  if (commonprefix)
+    {
+      diffs.unshift([DIFF_EQUAL, commonprefix]);
+    }
+  if (commonsuffix)
+    {
+      diffs.push([DIFF_EQUAL, commonsuffix]);
+    }
+  diff_cleanupMerge(diffs, _fix_unicode);
+  if (cleanup)
+    {
+      diff_cleanupSemantic(diffs);
+    }
+  return diffs;
+}
+--- after
+function diff_main(text1, text2, cursor_pos, cleanup, _fix_unicode) {
+  if ((text1 === text2))
+    return (text1 ? [[DIFF_EQUAL, text1]] : []);
+  if ((cursor_pos != null))
+    {
+      var editdiff = find_cursor_edit_diff(text1, text2, cursor_pos);
+      if (editdiff)
+        return editdiff;
+    }
+  var commonlength = diff_commonPrefix(text1, text2);
+  var commonprefix = text1.substring(0, commonlength);
+  text1 = text1.substring(commonlength);
+  text2 = text2.substring(commonlength);
+  commonlength = diff_commonSuffix(text1, text2);
+  var commonsuffix = text1.substring((text1.length - commonlength));
+  text1 = text1.substring(0, (text1.length - commonlength));
+  text2 = text2.substring(0, (text2.length - commonlength));
+  var diffs = diff_compute_(text1, text2);
+  if (commonprefix)
+    diffs.unshift([DIFF_EQUAL, commonprefix]);
+  if (commonsuffix)
+    diffs.push([DIFF_EQUAL, commonsuffix]);
+  diff_cleanupMerge(diffs, _fix_unicode);
+  if (cleanup)
+    diff_cleanupSemantic(diffs);
+  return diffs;
+}
+
+### fast-diff/diff_cleanupMerge  nodes 844 -> 837
+--- before
+function diff_cleanupMerge(diffs, fix_unicode) {
+  diffs.push([DIFF_EQUAL, ""]);
+  var pointer = 0;
+  var count_delete = 0;
+  var count_insert = 0;
+  var text_delete = "";
+  var text_insert = "";
+  var commonlength;
+  while ((pointer < diffs.length))
+    {
+      if (((pointer < (diffs.length - 1)) && !diffs[pointer][1]))
+        {
+          diffs.splice(pointer, 1);
+          continue;
+        }
+      switch (diffs[pointer][0]) {...}
+    }
+  if ((diffs[(diffs.length - 1)][1] === ""))
+    {
+      diffs.pop();
+    }
+  var changes = false;
+  pointer = 1;
+  while ((pointer < (diffs.length - 1)))
+    {
+      if (((diffs[(pointer - 1)][0] === DIFF_EQUAL) && (diffs[(pointer + 1)][0] === DIFF_EQUAL)))
+        {
+          if ((diffs[pointer][1].substring((diffs[pointer][1].length - diffs[(pointer - 1)][1].length)) === diffs[(pointer - 1)][1]))
+            {
+              diffs[pointer][1] = (diffs[(pointer - 1)][1] + diffs[pointer][1].substring(0, (diffs[pointer][1].length - diffs[(pointer - 1)][1].length)));
+              diffs[(pointer + 1)][1] = (diffs[(pointer - 1)][1] + diffs[(pointer + 1)][1]);
+              diffs.splice((pointer - 1), 1);
+              changes = true;
+            }
+          else
+            if ((diffs[pointer][1].substring(0, diffs[(pointer + 1)][1].length) == diffs[(pointer + 1)][1]))
+              {
+                diffs[(pointer - 1)][1] += diffs[(pointer + 1)][1];
+                diffs[pointer][1] = (diffs[pointer][1].substring(diffs[(pointer + 1)][1].length) + diffs[(pointer + 1)][1]);
+                diffs.splice((pointer + 1), 1);
+                changes = true;
+              }
+        }
+      pointer++;
+    }
+  if (changes)
+    {
+      diff_cleanupMerge(diffs, fix_unicode);
+    }
+}
+--- after
+function diff_cleanupMerge(diffs, fix_unicode) {
+  diffs.push([DIFF_EQUAL, ""]);
+  var pointer = 0;
+  var count_delete = 0;
+  var count_insert = 0;
+  var text_delete = "";
+  var text_insert = "";
+  var commonlength;
+  while ((pointer < diffs.length))
+    {
+      if (((pointer < (diffs.length - 1)) && !diffs[pointer][1]))
+        {
+          diffs.splice(pointer, 1);
+          continue;
+        }
+      switch (diffs[pointer][0]) {...}
+    }
+  if ((diffs[(diffs.length - 1)][1] === ""))
+    diffs.pop();
+  var changes = false;
+  pointer = 1;
+  while ((pointer < (diffs.length - 1)))
+    {
+      if (((diffs[(pointer - 1)][0] === DIFF_EQUAL) && (diffs[(pointer + 1)][0] === DIFF_EQUAL)))
+        if ((diffs[pointer][1].substring((diffs[pointer][1].length - diffs[(pointer - 1)][1].length)) === diffs[(pointer - 1)][1]))
+          {
+            diffs[pointer][1] = (diffs[(pointer - 1)][1] + diffs[pointer][1].substring(0, (diffs[pointer][1].length - diffs[(pointer - 1)][1].length)));
+            diffs[(pointer + 1)][1] = (diffs[(pointer - 1)][1] + diffs[(pointer + 1)][1]);
+            diffs.splice((pointer - 1), 1);
+            changes = true;
+          }
+        else
+          if ((diffs[pointer][1].substring(0, diffs[(pointer + 1)][1].length) == diffs[(pointer + 1)][1]))
+            {
+              diffs[(pointer - 1)][1] += diffs[(pointer + 1)][1];
+              diffs[pointer][1] = (diffs[pointer][1].substring(diffs[(pointer + 1)][1].length) + diffs[(pointer + 1)][1]);
+              diffs.splice((pointer + 1), 1);
+              changes = true;
+            }
+      pointer++;
+    }
+  if (changes)
+    diff_cleanupMerge(diffs, fix_unicode);
+}
+
+### shell-quote/expandAnsiCEscape  nodes 111 -> 104
+--- before
+function expandAnsiCEscape(m, escape) {
+  var kind = escape.charAt(0);
+  if ((kind === "c"))
+    {
+      var ctrl = escape.charAt(1);
+      return ((ctrl === "?") ? "" : String.fromCharCode((ctrl.charCodeAt(0) & 31)));
+    }
+  if ((((kind === "x") || (kind === "u")) || (kind === "U")))
+    {
+      var cp = parseInt(escape.slice(1), 16);
+      if ((cp > 1114111))
+        {
+          return m;
+        }
+      return String.fromCharCode.apply(null, ((cp > 65535) ? [(55232 + (cp >> 10)), (56320 + (cp & 1023))] : [cp]));
+    }
+  if (((kind >= "0") && (kind <= "7")))
+    {
+      return String.fromCharCode((parseInt(escape, 8) & 255));
+    }
+  var letter = ANSI_C_LETTERS.indexOf(escape);
+  return ((letter < 0) ? escape : ANSI_C_CHARS.charAt(letter));
+}
+--- after
+function expandAnsiCEscape(m, escape) {
+  var kind = escape.charAt(0);
+  if ((kind === "c"))
+    {
+      var ctrl = escape.charAt(1);
+      return ((ctrl === "?") ? "" : String.fromCharCode((ctrl.charCodeAt(0) & 31)));
+    }
+  if (["x", "u", "U"].includes(kind))
+    {
+      var cp = parseInt(escape.slice(1), 16);
+      if ((cp > 1114111))
+        return m;
+      return String.fromCharCode.apply(null, ((cp > 65535) ? [(55232 + (cp >> 10)), (56320 + (cp & 1023))] : [cp]));
+    }
+  if (((kind >= "0") && (kind <= "7")))
+    return String.fromCharCode((parseInt(escape, 8) & 255));
+  var letter = ANSI_C_LETTERS.indexOf(escape);
+  return ((letter < 0) ? escape : ANSI_C_CHARS.charAt(letter));
+}
+
+### markdown-table/toAlignment  nodes 40 -> 34
+--- before
+function toAlignment(value) {
+  const code = ((typeof value === "string") ? value.codePointAt(0) : 0);
+  return (((code === 67) || (code === 99)) ? 99 : (((code === 76) || (code === 108)) ? 108 : (((code === 82) || (code === 114)) ? 114 : 0)));
+}
+--- after
+function toAlignment(value) {
+  const code = ((typeof value === "string") ? value.codePointAt(0) : 0);
+  return ([67, 99].includes(code) ? 99 : ([76, 108].includes(code) ? 108 : ([82, 114].includes(code) ? 114 : 0)));
+}
+
+### compare-versions/isWildcard  nodes 11 -> 6
+--- before
+(s) => (((s === "*") || (s === "x")) || (s === "X"))
+--- after
+(s) => ["*", "x", "X"].includes(s)
+
+### tinyduration/parse  nodes 106 -> 101
+--- before
+function parse(durationStr, config = DEFAULT_PARSE_CONFIG) {
+  const match = durationRegex.exec(durationStr);
+  if ((!match || !match.groups))
+    {
+      throw exports.InvalidDurationError;
+    }
+  let empty = true;
+  let decimalFractionCount = 0;
+  const values = {};
+  for (const {"unit": unit} of units)
+    {
+      if (match.groups[unit])
+        {
+          empty = false;
+          values[unit] = parseNum(match.groups[unit]);
+          if ((!config.allowMultipleFractions && !Number.isInteger(values[unit])))
+            {
+              decimalFractionCount++;
+              if ((decimalFractionCount > 1))
+                {
+                  throw exports.MultipleFractionsError;
+                }
+            }
+        }
+    }
+  if (empty)
+    {
+      throw exports.InvalidDurationError;
+    }
+  const duration = values;
+  if (match.groups.negative)
+    {
+      duration.negative = true;
+    }
+  return duration;
+}
+--- after
+function parse(durationStr, config = DEFAULT_PARSE_CONFIG) {
+  const match = durationRegex.exec(durationStr);
+  if ((!match || !match.groups))
+    throw exports.InvalidDurationError;
+  let empty = true;
+  let decimalFractionCount = 0;
+  const values = {};
+  for (const {"unit": unit} of units)
+    if (match.groups[unit])
+      {
+        empty = false;
+        values[unit] = parseNum(match.groups[unit]);
+        if ((!config.allowMultipleFractions && !Number.isInteger(values[unit])))
+          {
+            decimalFractionCount++;
+            if ((decimalFractionCount > 1))
+              throw exports.MultipleFractionsError;
+          }
+      }
+  if (empty)
+    throw exports.InvalidDurationError;
+  const duration = values;
+  if (match.groups.negative)
+    duration.negative = true;
+  return duration;
+}
+
+### fast-diff/diff_commonOverlap_  nodes 114 -> 109
+--- before
+function diff_commonOverlap_(text1, text2) {
+  var text1_length = text1.length;
+  var text2_length = text2.length;
+  if (((text1_length == 0) || (text2_length == 0)))
+    {
+      return 0;
+    }
+  if ((text1_length > text2_length))
+    {
+      text1 = text1.substring((text1_length - text2_length));
+    }
+  else
+    if ((text1_length < text2_length))
+      {
+        text2 = text2.substring(0, text1_length);
+      }
+  var text_length = Math.min(text1_length, text2_length);
+  if ((text1 == text2))
+    {
+      return text_length;
+    }
+  var best = 0;
+  var length = 1;
+  while (true)
+    {
+      var pattern = text1.substring((text_length - length));
+      var found = text2.indexOf(pattern);
+      if ((found == -1))
+        {
+          return best;
+        }
+      length += found;
+      if (((found == 0) || (text1.substring((text_length - length)) == text2.substring(0, length))))
+        {
+          best = length;
+          length++;
+        }
+    }
+}
+--- after
+function diff_commonOverlap_(text1, text2) {
+  var text1_length = text1.length;
+  var text2_length = text2.length;
+  if (((text1_length == 0) || (text2_length == 0)))
+    return 0;
+  if ((text1_length > text2_length))
+    text1 = text1.substring((text1_length - text2_length));
+  else
+    if ((text1_length < text2_length))
+      text2 = text2.substring(0, text1_length);
+  var text_length = Math.min(text1_length, text2_length);
+  if ((text1 == text2))
+    return text_length;
+  var best = 0;
+  var length = 1;
+  while (true)
+    {
+      var pattern = text1.substring((text_length - length));
+      var found = text2.indexOf(pattern);
+      if ((found == -1))
+        return best;
+      length += found;
+      if (((found == 0) || (text1.substring((text_length - length)) == text2.substring(0, length))))
+        {
+          best = length;
+          length++;
+        }
+    }
+}
+
+### fast-diff/diff_cleanupSemantic  nodes 419 -> 414
+--- before
+function diff_cleanupSemantic(diffs) {
+  var changes = false;
+  var equalities = [];
+  var equalitiesLength = 0;
+  var lastequality = null;
+  var pointer = 0;
+  var length_insertions1 = 0;
+  var length_deletions1 = 0;
+  var length_insertions2 = 0;
+  var length_deletions2 = 0;
+  while ((pointer < diffs.length))
+    {
+      if ((diffs[pointer][0] == DIFF_EQUAL))
+        {
+          equalities[equalitiesLength++] = pointer;
+          length_insertions1 = length_insertions2;
+          length_deletions1 = length_deletions2;
+          length_insertions2 = 0;
+          length_deletions2 = 0;
+          lastequality = diffs[pointer][1];
+        }
+      else
+        {
+          if ((diffs[pointer][0] == DIFF_INSERT))
+            {
+              length_insertions2 += diffs[pointer][1].length;
+            }
+          else
+            {
+              length_deletions2 += diffs[pointer][1].length;
+            }
+          if (((lastequality && (lastequality.length <= Math.max(length_insertions1, length_deletions1))) && (lastequality.length <= Math.max(length_insertions2, length_deletions2))))
+            {
+              diffs.splice(equalities[(equalitiesLength - 1)], 0, [DIFF_DELETE, lastequality]);
+              diffs[(equalities[(equalitiesLength - 1)] + 1)][0] = DIFF_INSERT;
+              equalitiesLength--;
+              equalitiesLength--;
+              pointer = ((equalitiesLength > 0) ? equalities[(equalitiesLength - 1)] : -1);
+              length_insertions1 = 0;
+              length_deletions1 = 0;
+              length_insertions2 = 0;
+              length_deletions2 = 0;
+              lastequality = null;
+              changes = true;
+            }
+        }
+      pointer++;
+    }
+  if (changes)
+    {
+      diff_cleanupMerge(diffs);
+    }
+  diff_cleanupSemanticLossless(diffs);
+  pointer = 1;
+  while ((pointer < diffs.length))
+    {
+      if (((diffs[(pointer - 1)][0] == DIFF_DELETE) && (diffs[pointer][0] == DIFF_INSERT)))
+        {
+          var deletion = diffs[(pointer - 1)][1];
+          var insertion = diffs[pointer][1];
+          var overlap_length1 = diff_commonOverlap_(deletion, insertion);
+          var overlap_length2 = diff_commonOverlap_(insertion, deletion);
+          if ((overlap_length1 >= overlap_length2))
+            {
+              if (((overlap_length1 >= (deletion.length / 2)) || (overlap_length1 >= (insertion.length / 2))))
+                {
+                  diffs.splice(pointer, 0, [DIFF_EQUAL, insertion.substring(0, overlap_length1)]);
+                  diffs[(pointer - 1)][1] = deletion.substring(0, (deletion.length - overlap_length1));
+                  diffs[(pointer + 1)][1] = insertion.substring(overlap_length1);
+                  pointer++;
+                }
+            }
+          else
+            {
+              if (((overlap_length2 >= (deletion.length / 2)) || (overlap_length2 >= (insertion.length / 2))))
+                {
+                  diffs.splice(pointer, 0, [DIFF_EQUAL, deletion.substring(0, overlap_length2)]);
+                  diffs[(pointer - 1)][0] = DIFF_INSERT;
+                  diffs[(pointer - 1)][1] = insertion.substring(0, (insertion.length - overlap_length2));
+                  diffs[(pointer + 1)][0] = DIFF_DELETE;
+                  diffs[(pointer + 1)][1] = deletion.substring(overlap_length2);
+                  pointer++;
+                }
+            }
+          pointer++;
+        }
+      pointer++;
+    }
+}
+--- after
+function diff_cleanupSemantic(diffs) {
+  var changes = false;
+  var equalities = [];
+  var equalitiesLength = 0;
+  var lastequality = null;
+  var pointer = 0;
+  var length_insertions1 = 0;
+  var length_deletions1 = 0;
+  var length_insertions2 = 0;
+  var length_deletions2 = 0;
+  while ((pointer < diffs.length))
+    {
+      if ((diffs[pointer][0] == DIFF_EQUAL))
+        {
+          equalities[equalitiesLength++] = pointer;
+          length_insertions1 = length_insertions2;
+          length_deletions1 = length_deletions2;
+          length_insertions2 = 0;
+          length_deletions2 = 0;
+          lastequality = diffs[pointer][1];
+        }
+      else
+        {
+          if ((diffs[pointer][0] == DIFF_INSERT))
+            length_insertions2 += diffs[pointer][1].length;
+          else
+            length_deletions2 += diffs[pointer][1].length;
+          if (((lastequality && (lastequality.length <= Math.max(length_insertions1, length_deletions1))) && (lastequality.length <= Math.max(length_insertions2, length_deletions2))))
+            {
+              diffs.splice(equalities[(equalitiesLength - 1)], 0, [DIFF_DELETE, lastequality]);
+              diffs[(equalities[(equalitiesLength - 1)] + 1)][0] = DIFF_INSERT;
+              equalitiesLength--;
+              equalitiesLength--;
+              pointer = ((equalitiesLength > 0) ? equalities[(equalitiesLength - 1)] : -1);
+              length_insertions1 = 0;
+              length_deletions1 = 0;
+              length_insertions2 = 0;
+              length_deletions2 = 0;
+              lastequality = null;
+              changes = true;
+            }
+        }
+      pointer++;
+    }
+  if (changes)
+    diff_cleanupMerge(diffs);
+  diff_cleanupSemanticLossless(diffs);
+  pointer = 1;
+  while ((pointer < diffs.length))
+    {
+      if (((diffs[(pointer - 1)][0] == DIFF_DELETE) && (diffs[pointer][0] == DIFF_INSERT)))
+        {
+          var deletion = diffs[(pointer - 1)][1];
+          var insertion = diffs[pointer][1];
+          var overlap_length1 = diff_commonOverlap_(deletion, insertion);
+          var overlap_length2 = diff_commonOverlap_(insertion, deletion);
+          if ((overlap_length1 >= overlap_length2))
+            if (((overlap_length1 >= (deletion.length / 2)) || (overlap_length1 >= (insertion.length / 2))))
+              {
+                diffs.splice(pointer, 0, [DIFF_EQUAL, insertion.substring(0, overlap_length1)]);
+                diffs[(pointer - 1)][1] = deletion.substring(0, (deletion.length - overlap_length1));
+                diffs[(pointer + 1)][1] = insertion.substring(overlap_length1);
+                pointer++;
+              }
+          else
+            if (((overlap_length2 >= (deletion.length / 2)) || (overlap_length2 >= (insertion.length / 2))))
+              {
+                diffs.splice(pointer, 0, [DIFF_EQUAL, deletion.substring(0, overlap_length2)]);
+                diffs[(pointer - 1)][0] = DIFF_INSERT;
+                diffs[(pointer - 1)][1] = insertion.substring(0, (insertion.length - overlap_length2));
+                diffs[(pointer + 1)][0] = DIFF_DELETE;
+                diffs[(pointer + 1)][1] = deletion.substring(overlap_length2);
+                pointer++;
+              }
+          pointer++;
+        }
+      pointer++;
+    }
+}
+
+### word-wrap/module.exports  nodes 132 -> 128
+--- before
+function (str, options) {
+  options = (options || {});
+  if ((str == null))
+    {
+      return str;
+    }
+  var width = (options.width || 50);
+  var indent = ((typeof options.indent === "string") ? options.indent : "  ");
+  var newline = (options.newline || ("\n" + indent));
+  var escape = ((typeof options.escape === "function") ? options.escape : identity);
+  var regexString = ((".{1," + width) + "}");
+  if ((options.cut !== true))
+    {
+      regexString += "([\\s​]+|$)|[^\\s​]+?([\\s​]+|$)";
+    }
+  var re = new RegExp(regexString, "g");
+  var lines = (str.match(re) || []);
+  var result = (indent + lines.map(function (line) {
+  if ((line.slice(-1) === "\n"))
+    {
+      line = line.slice(0, (line.length - 1));
+    }
+  return escape(line);
+}).join(newline));
+  if ((options.trim === true))
+    {
+      result = trimTabAndSpaces(result);
+    }
+  return result;
+}
+--- after
+function (str, options) {
+  options = (options || {});
+  if ((str == null))
+    return str;
+  var width = (options.width || 50);
+  var indent = ((typeof options.indent === "string") ? options.indent : "  ");
+  var newline = (options.newline || ("\n" + indent));
+  var escape = ((typeof options.escape === "function") ? options.escape : identity);
+  var regexString = ((".{1," + width) + "}");
+  if ((options.cut !== true))
+    regexString += "([\\s​]+|$)|[^\\s​]+?([\\s​]+|$)";
+  var re = new RegExp(regexString, "g");
+  var lines = (str.match(re) || []);
+  var result = (indent + lines.map(function (line) {
+  if ((line.slice(-1) === "\n"))
+    line = line.slice(0, (line.length - 1));
+  return escape(line);
+}).join(newline));
+  if ((options.trim === true))
+    result = trimTabAndSpaces(result);
+  return result;
+}
+
+### content-type/parse  nodes 174 -> 170
+--- before
+function parse(header, options) {
+  const stopFlags = (SEMI_FLAG | ((options?.comma === true) ? COMMA_FLAG : 0));
+  const len = header.length;
+  let valueStart = (options?.start ?? 0);
+  while (((CHAR_MAP[header.charCodeAt(valueStart)] & OWS) !== 0))
+    {
+      valueStart++;
+    }
+  let index = valueStart;
+  let typeFlags = 0;
+  let whitespace = -1;
+  let stop = ((options?.parameters === false) ? COMMA_FLAG : 0);
+  while ((index < len))
+    {
+      const code = header.charCodeAt(index);
+      const flags = CHAR_MAP[code];
+      if (((flags & stopFlags) !== 0))
+        {
+          stop |= (flags & COMMA_FLAG);
+          break;
+        }
+      if (((flags & OWS) !== 0))
+        {
+          if ((whitespace === -1))
+            whitespace = index;
+        }
+      else
+        {
+          whitespace = -1;
+        }
+      typeFlags |= ((code & NON_ASCII) | flags);
+      index++;
+    }
+  const valueEnd = ((whitespace === -1) ? index : whitespace);
+  const value = header.slice(valueStart, valueEnd);
+  const type = (((typeFlags & CASE_FLAGS) === 0) ? value : value.toLowerCase());
+  if (((index === len) || (stop !== 0)))
+    {
+      return {type: type, index: index, parameters: new NullObject()};
+    }
+  return parseParameters(header, type, index, len, stopFlags);
+}
+--- after
+function parse(header, options) {
+  const stopFlags = (SEMI_FLAG | ((options?.comma === true) ? COMMA_FLAG : 0));
+  const len = header.length;
+  let valueStart = (options?.start ?? 0);
+  while (((CHAR_MAP[header.charCodeAt(valueStart)] & OWS) !== 0))
+    valueStart++;
+  let index = valueStart;
+  let typeFlags = 0;
+  let whitespace = -1;
+  let stop = ((options?.parameters === false) ? COMMA_FLAG : 0);
+  while ((index < len))
+    {
+      const code = header.charCodeAt(index);
+      const flags = CHAR_MAP[code];
+      if (((flags & stopFlags) !== 0))
+        {
+          stop |= (flags & COMMA_FLAG);
+          break;
+        }
+      if (((flags & OWS) !== 0))
+        if ((whitespace === -1))
+          whitespace = index;
+      else
+        whitespace = -1;
+      typeFlags |= ((code & NON_ASCII) | flags);
+      index++;
+    }
+  const valueEnd = ((whitespace === -1) ? index : whitespace);
+  const value = header.slice(valueStart, valueEnd);
+  const type = (((typeFlags & CASE_FLAGS) === 0) ? value : value.toLowerCase());
+  if (((index === len) || (stop !== 0)))
+    return {type: type, index: index, parameters: new NullObject()};
+  return parseParameters(header, type, index, len, stopFlags);
+}
+
+### range-parser/parse  nodes 340 -> 336
+--- before
+function parse(size, str) {
+  if ((!Number.isSafeInteger(size) || (size < 0)))
+    {
+      throw new TypeError(`Invalid size: ${size}`);
+    }
+  const ranges = [];
+  const eqIndex = str.indexOf("=");
+  if ((eqIndex === -1))
+    return {code: 1, type: "", ranges: ranges};
+  const type = str.slice(0, eqIndex).toLowerCase();
+  const len = str.length;
+  let index = (eqIndex + 1);
+  let code = 0;
+  let hasRange = false;
+  let dashIndex = -1;
+  do
+    {
+      const commaIndex = str.indexOf(",", index);
+      const endIndex = ((commaIndex !== -1) ? commaIndex : len);
+      let startStrIndex = index;
+      let endStrIndex = endIndex;
+      while (((str.charCodeAt(startStrIndex) === 32) || (str.charCodeAt(startStrIndex) === 9)))
+        startStrIndex++;
+      while (((str.charCodeAt((endStrIndex - 1)) === 32) || (str.charCodeAt((endStrIndex - 1)) === 9)))
+        endStrIndex--;
+      index = (endIndex + 1);
+      if ((startStrIndex >= endStrIndex))
+        {
+          continue;
+        }
+      hasRange = true;
+      if ((dashIndex < startStrIndex))
+        {
+          dashIndex = str.indexOf("-", startStrIndex);
+          if ((dashIndex === -1))
+            dashIndex = len;
+        }
+      if ((dashIndex >= endStrIndex))
+        {
+          code |= 1;
+          continue;
+        }
+      let start = NaN;
+      let end = NaN;
+      if ((startStrIndex === dashIndex))
+        {
+          if ((endStrIndex === (dashIndex + 1)))
+            {
+              code |= 1;
+              continue;
+            }
+          const suffixLength = parsePos(str, (dashIndex + 1), endStrIndex);
+          if (((size === 0) && (suffixLength > 0)))
+            continue;
+          start = Math.max((size - suffixLength), 0);
+          end = (size - 1);
+        }
+      else
+        {
+          start = parsePos(str, startStrIndex, dashIndex);
+          if ((endStrIndex === (dashIndex + 1)))
+            {
+              end = (size - 1);
+            }
+          else
+            {
+              end = parsePos(str, (dashIndex + 1), endStrIndex);
+              if ((start > end))
+                {
+                  code |= 1;
+                  continue;
+                }
+              if ((end > (size - 1)))
+                end = (size - 1);
+            }
+        }
+      if ((Number.isNaN(start) || Number.isNaN(end)))
+        {
+          code |= 1;
+          continue;
+        }
+      if ((start > end))
+        {
+          code |= 2;
+          continue;
+        }
+      ranges.push({start: start, end: end});
+    }
+  while ((index < len))
+  if (!hasRange)
+    return {code: 1, type: type, ranges: ranges};
+  return {code: code, type: type, ranges: ranges};
+}
+--- after
+function parse(size, str) {
+  if ((!Number.isSafeInteger(size) || (size < 0)))
+    throw new TypeError(`Invalid size: ${size}`);
+  const ranges = [];
+  const eqIndex = str.indexOf("=");
+  if ((eqIndex === -1))
+    return {code: 1, type: "", ranges: ranges};
+  const type = str.slice(0, eqIndex).toLowerCase();
+  const len = str.length;
+  let index = (eqIndex + 1);
+  let code = 0;
+  let hasRange = false;
+  let dashIndex = -1;
+  do
+    {
+      const commaIndex = str.indexOf(",", index);
+      const endIndex = ((commaIndex !== -1) ? commaIndex : len);
+      let startStrIndex = index;
+      let endStrIndex = endIndex;
+      while (((str.charCodeAt(startStrIndex) === 32) || (str.charCodeAt(startStrIndex) === 9)))
+        startStrIndex++;
+      while (((str.charCodeAt((endStrIndex - 1)) === 32) || (str.charCodeAt((endStrIndex - 1)) === 9)))
+        endStrIndex--;
+      index = (endIndex + 1);
+      if ((startStrIndex >= endStrIndex))
+        continue;
+      hasRange = true;
+      if ((dashIndex < startStrIndex))
+        {
+          dashIndex = str.indexOf("-", startStrIndex);
+          if ((dashIndex === -1))
+            dashIndex = len;
+        }
+      if ((dashIndex >= endStrIndex))
+        {
+          code |= 1;
+          continue;
+        }
+      let start = NaN;
+      let end = NaN;
+      if ((startStrIndex === dashIndex))
+        {
+          if ((endStrIndex === (dashIndex + 1)))
+            {
+              code |= 1;
+              continue;
+            }
+          const suffixLength = parsePos(str, (dashIndex + 1), endStrIndex);
+          if (((size === 0) && (suffixLength > 0)))
+            continue;
+          start = Math.max((size - suffixLength), 0);
+          end = (size - 1);
+        }
+      else
+        {
+          start = parsePos(str, startStrIndex, dashIndex);
+          if ((endStrIndex === (dashIndex + 1)))
+            end = (size - 1);
+          else
+            {
+              end = parsePos(str, (dashIndex + 1), endStrIndex);
+              if ((start > end))
+                {
+                  code |= 1;
+                  continue;
+                }
+              if ((end > (size - 1)))
+                end = (size - 1);
+            }
+        }
+      if ((Number.isNaN(start) || Number.isNaN(end)))
+        {
+          code |= 1;
+          continue;
+        }
+      if ((start > end))
+        {
+          code |= 2;
+          continue;
+        }
+      ranges.push({start: start, end: end});
+    }
+  while ((index < len))
+  return (!hasRange ? {code: 1, type: type, ranges: ranges} : {code: code, type: type, ranges: ranges});
+}
+
+### fast-diff/diff_compute_  nodes 175 -> 171
+--- before
+function diff_compute_(text1, text2) {
+  var diffs;
+  if (!text1)
+    {
+      return [[DIFF_INSERT, text2]];
+    }
+  if (!text2)
+    {
+      return [[DIFF_DELETE, text1]];
+    }
+  var longtext = ((text1.length > text2.length) ? text1 : text2);
+  var shorttext = ((text1.length > text2.length) ? text2 : text1);
+  var i = longtext.indexOf(shorttext);
+  if ((i !== -1))
+    {
+      diffs = [[DIFF_INSERT, longtext.substring(0, i)], [DIFF_EQUAL, shorttext], [DIFF_INSERT, longtext.substring((i + shorttext.length))]];
+      if ((text1.length > text2.length))
+        {
+          diffs[0][0] = diffs[2][0] = DIFF_DELETE;
+        }
+      return diffs;
+    }
+  if ((shorttext.length === 1))
+    {
+      return [[DIFF_DELETE, text1], [DIFF_INSERT, text2]];
+    }
+  var hm = diff_halfMatch_(text1, text2);
+  if (hm)
+    {
+      var text1_a = hm[0];
+      var text1_b = hm[1];
+      var text2_a = hm[2];
+      var text2_b = hm[3];
+      var mid_common = hm[4];
+      var diffs_a = diff_main(text1_a, text2_a);
+      var diffs_b = diff_main(text1_b, text2_b);
+      return diffs_a.concat([[DIFF_EQUAL, mid_common]], diffs_b);
+    }
+  return diff_bisect_(text1, text2);
+}
+--- after
+function diff_compute_(text1, text2) {
+  var diffs;
+  if (!text1)
+    return [[DIFF_INSERT, text2]];
+  if (!text2)
+    return [[DIFF_DELETE, text1]];
+  var longtext = ((text1.length > text2.length) ? text1 : text2);
+  var shorttext = ((text1.length > text2.length) ? text2 : text1);
+  var i = longtext.indexOf(shorttext);
+  if ((i !== -1))
+    {
+      diffs = [[DIFF_INSERT, longtext.substring(0, i)], [DIFF_EQUAL, shorttext], [DIFF_INSERT, longtext.substring((i + shorttext.length))]];
+      if ((text1.length > text2.length))
+        diffs[0][0] = diffs[2][0] = DIFF_DELETE;
+      return diffs;
+    }
+  if ((shorttext.length === 1))
+    return [[DIFF_DELETE, text1], [DIFF_INSERT, text2]];
+  var hm = diff_halfMatch_(text1, text2);
+  if (hm)
+    {
+      var text1_a = hm[0];
+      var text1_b = hm[1];
+      var text2_a = hm[2];
+      var text2_b = hm[3];
+      var mid_common = hm[4];
+      var diffs_a = diff_main(text1_a, text2_a);
+      var diffs_b = diff_main(text1_b, text2_b);
+      return diffs_a.concat([[DIFF_EQUAL, mid_common]], diffs_b);
+    }
+  return diff_bisect_(text1, text2);
+}
+
+### shell-quote/getVar  nodes 57 -> 53
+--- before
+function getVar(env, pre, key) {
+  var r = ((typeof env === "function") ? env(key) : env[key]);
+  if (((typeof r === "undefined") && (key != "")))
+    {
+      r = "";
+    }
+  else
+    if ((typeof r === "undefined"))
+      {
+        r = "$";
+      }
+  if ((typeof r === "object"))
+    {
+      return (((pre + TOKEN) + JSON.stringify(r)) + TOKEN);
+    }
+  return (pre + r);
+}
+--- after
+function getVar(env, pre, key) {
+  var r = ((typeof env === "function") ? env(key) : env[key]);
+  if (((typeof r === "undefined") && (key != "")))
+    r = "";
+  else
+    if ((typeof r === "undefined"))
+      r = "$";
+  return ((typeof r === "object") ? (((pre + TOKEN) + JSON.stringify(r)) + TOKEN) : (pre + r));
+}
+
+### markdown-table/serialize  nodes 13 -> 9
+--- before
+function serialize(value) {
+  return (((value === null) || (value === undefined)) ? "" : String(value));
+}
+--- after
+function serialize(value) {
+  return ((value == null) ? "" : String(value));
+}
+
+### jsonpointer/compilePointer  nodes 54 -> 50
+--- before
+function compilePointer(pointer) {
+  if ((typeof pointer === "string"))
+    {
+      pointer = pointer.split("/");
+      if ((pointer[0] === ""))
+        return pointer;
+      throw new Error("Invalid JSON pointer.");
+    }
+  else
+    if (Array.isArray(pointer))
+      {
+        for (const part of pointer)
+          {
+            if (((typeof part !== "string") && (typeof part !== "number")))
+              {
+                throw new Error("Invalid JSON pointer. Must be of type string or number.");
+              }
+          }
+        return pointer;
+      }
+  throw new Error("Invalid JSON pointer.");
+}
+--- after
+function compilePointer(pointer) {
+  if ((typeof pointer === "string"))
+    {
+      pointer = pointer.split("/");
+      if ((pointer[0] === ""))
+        return pointer;
+      throw new Error("Invalid JSON pointer.");
+    }
+  if (Array.isArray(pointer))
+    {
+      for (const part of pointer)
+        if (!["string", "number"].includes(typeof part))
+          throw new Error("Invalid JSON pointer. Must be of type string or number.");
+      return pointer;
+    }
+  throw new Error("Invalid JSON pointer.");
+}
+
+### ngeohash/decode_bbox  nodes 124 -> 120
+--- before
+function (hash_string) {
+  var isLon = true;
+  var maxLat = MAX_LAT;
+  var minLat = MIN_LAT;
+  var maxLon = MAX_LON;
+  var minLon = MIN_LON;
+  var mid;
+  var hashValue = 0;
+  for (var i = 0;
+var l = hash_string.length; (i < l); i++)
+    {
+      var code = hash_string[i].toLowerCase();
+      hashValue = BASE32_CODES_DICT[code];
+      for (var bits = 4; (bits >= 0); bits--)
+        {
+          var bit = ((hashValue >> bits) & 1);
+          if (isLon)
+            {
+              mid = ((maxLon + minLon) / 2);
+              if ((bit === 1))
+                {
+                  minLon = mid;
+                }
+              else
+                {
+                  maxLon = mid;
+                }
+            }
+          else
+            {
+              mid = ((maxLat + minLat) / 2);
+              if ((bit === 1))
+                {
+                  minLat = mid;
+                }
+              else
+                {
+                  maxLat = mid;
+                }
+            }
+          isLon = !isLon;
+        }
+    }
+  return [minLat, minLon, maxLat, maxLon];
+}
+--- after
+function (hash_string) {
+  var isLon = true;
+  var maxLat = MAX_LAT;
+  var minLat = MIN_LAT;
+  var maxLon = MAX_LON;
+  var minLon = MIN_LON;
+  var mid;
+  var hashValue = 0;
+  for (var i = 0;
+var l = hash_string.length; (i < l); i++)
+    {
+      var code = hash_string[i].toLowerCase();
+      hashValue = BASE32_CODES_DICT[code];
+      for (var bits = 4; (bits >= 0); bits--)
+        {
+          var bit = ((hashValue >> bits) & 1);
+          if (isLon)
+            {
+              mid = ((maxLon + minLon) / 2);
+              if ((bit === 1))
+                minLon = mid;
+              else
+                maxLon = mid;
+            }
+          else
+            {
+              mid = ((maxLat + minLat) / 2);
+              if ((bit === 1))
+                minLat = mid;
+              else
+                maxLat = mid;
+            }
+          isLon = !isLon;
+        }
+    }
+  return [minLat, minLon, maxLat, maxLon];
+}
+
+### ngeohash/decode_bbox_int  nodes 126 -> 122
+--- before
+function (hashInt, bitDepth) {
+  bitDepth = (bitDepth || 52);
+  var maxLat = MAX_LAT;
+  var minLat = MIN_LAT;
+  var maxLon = MAX_LON;
+  var minLon = MIN_LON;
+  var lonBits = Math.ceil((bitDepth / 2));
+  var latBits = Math.floor((bitDepth / 2));
+  for (var i = 0; (i < lonBits); i++)
+    {
+      var lonBit = get_bit(hashInt, ((bitDepth - 1) - (i * 2)));
+      if ((lonBit === 0))
+        {
+          maxLon = ((maxLon + minLon) / 2);
+        }
+      else
+        {
+          minLon = ((maxLon + minLon) / 2);
+        }
+    }
+  for (var j = 0; (j < latBits); j++)
+    {
+      var latBit = get_bit(hashInt, ((bitDepth - 2) - (j * 2)));
+      if ((latBit === 0))
+        {
+          maxLat = ((maxLat + minLat) / 2);
+        }
+      else
+        {
+          minLat = ((maxLat + minLat) / 2);
+        }
+    }
+  return [minLat, minLon, maxLat, maxLon];
+}
+--- after
+function (hashInt, bitDepth) {
+  bitDepth = (bitDepth || 52);
+  var maxLat = MAX_LAT;
+  var minLat = MIN_LAT;
+  var maxLon = MAX_LON;
+  var minLon = MIN_LON;
+  var lonBits = Math.ceil((bitDepth / 2));
+  var latBits = Math.floor((bitDepth / 2));
+  for (var i = 0; (i < lonBits); i++)
+    {
+      var lonBit = get_bit(hashInt, ((bitDepth - 1) - (i * 2)));
+      if ((lonBit === 0))
+        maxLon = ((maxLon + minLon) / 2);
+      else
+        minLon = ((maxLon + minLon) / 2);
+    }
+  for (var j = 0; (j < latBits); j++)
+    {
+      var latBit = get_bit(hashInt, ((bitDepth - 2) - (j * 2)));
+      if ((latBit === 0))
+        maxLat = ((maxLat + minLat) / 2);
+      else
+        minLat = ((maxLat + minLat) / 2);
+    }
+  return [minLat, minLon, maxLat, maxLon];
+}
+
+### suncalc/deltaT  nodes 193 -> 189
+--- before
+function deltaT(d) {
+  const y = (2000 + (d / 365.2425));
+  let t;
+  if ((y < 1920))
+    {
+      t = (y - 1900);
+      return (-2.79 + (t * (1.494119 + (t * (-0.0598939 + (t * (0.0061966 - (t * 0.000197))))))));
+    }
+  if ((y < 1941))
+    {
+      t = (y - 1920);
+      return (21.2 + (t * (0.84493 + (t * (-0.0761 + (t * 0.0020936))))));
+    }
+  if ((y < 1961))
+    {
+      t = (y - 1950);
+      return (29.07 + (t * (0.407 + (t * ((-1 / 233) + (t / 2547))))));
+    }
+  if ((y < 1986))
+    {
+      t = (y - 1975);
+      return (45.45 + (t * (1.067 + (t * ((-1 / 260) - (t / 718))))));
+    }
+  if ((y < 2005))
+    {
+      t = (y - 2000);
+      return (63.86 + (t * (0.3345 + (t * (-0.060374 + (t * (0.0017275 + (t * (0.000651814 + (t * 0.00002373599))))))))));
+    }
+  if ((y < 2050))
+    {
+      t = (y - 2000);
+      return (62.92 + (t * (0.32217 + (t * 0.005589))));
+    }
+  t = ((y - 1820) / 100);
+  return ((-20 + ((32 * t) * t)) - (0.5628 * (2150 - y)));
+}
+--- after
+function deltaT(d) {
+  const y = (2000 + (d / 365.2425));
+  let t;
+  if ((y < 1920))
+    {
+      t = (y - 1900);
+      return (-2.79 + (t * (1.494119 + (t * (-0.0598939 + (t * (0.0061966 - (t * 0.000197))))))));
+    }
+  if ((y < 1941))
+    {
+      t = (y - 1920);
+      return (21.2 + (t * (0.84493 + (t * (-0.0761 + (t * 0.0020936))))));
+    }
+  if ((y < 1961))
+    {
+      t = (y - 1950);
+      return (29.07 + (t * (0.407 + (t * (-0.004291845493562232 + (t / 2547))))));
+    }
+  if ((y < 1986))
+    {
+      t = (y - 1975);
+      return (45.45 + (t * (1.067 + (t * (-0.0038461538461538464 - (t / 718))))));
+    }
+  if ((y < 2005))
+    {
+      t = (y - 2000);
+      return (63.86 + (t * (0.3345 + (t * (-0.060374 + (t * (0.0017275 + (t * (0.000651814 + (t * 0.00002373599))))))))));
+    }
+  if ((y < 2050))
+    {
+      t = (y - 2000);
+      return (62.92 + (t * (0.32217 + (t * 0.005589))));
+    }
+  t = ((y - 1820) / 100);
+  return ((-20 + ((32 * t) * t)) - (0.5628 * (2150 - y)));
+}
+
+### percentile/percentile  nodes 106 -> 102
+--- before
+function percentile(pOrPs, list, fn) {
+  var ps = (Array.isArray(pOrPs) ? pOrPs : [pOrPs]);
+  var validationErrors = validateInput(ps);
+  if (validationErrors.length)
+    {
+      throw new Error(validationErrors.join(" "));
+    }
+  list = list.slice().sort(function (a, b) {
+  if (fn)
+    {
+      a = fn(a);
+      b = fn(b);
+    }
+  a = (Number.isNaN(a) ? Number.NEGATIVE_INFINITY : a);
+  b = (Number.isNaN(b) ? Number.NEGATIVE_INFINITY : b);
+  if ((a > b))
+    return 1;
+  if ((a < b))
+    return -1;
+  return 0;
+});
+  if ((ps.length === 1))
+    {
+      return getPsValue(ps[0], list);
+    }
+  return ps.map(function (p) {
+  return getPsValue(p, list);
+});
+}
+--- after
+function percentile(pOrPs, list, fn) {
+  var ps = (Array.isArray(pOrPs) ? pOrPs : [pOrPs]);
+  var validationErrors = validateInput(ps);
+  if (validationErrors.length)
+    throw new Error(validationErrors.join(" "));
+  list = list.slice().sort(function (a, b) {
+  if (fn)
+    {
+      a = fn(a);
+      b = fn(b);
+    }
+  a = (Number.isNaN(a) ? Number.NEGATIVE_INFINITY : a);
+  b = (Number.isNaN(b) ? Number.NEGATIVE_INFINITY : b);
+  if ((a > b))
+    return 1;
+  return ((a < b) ? -1 : 0);
+});
+  return ((ps.length === 1) ? getPsValue(ps[0], list) : ps.map(function (p) {
+  return getPsValue(p, list);
+}));
+}
+
+### word-wrap/trimEnd  nodes 35 -> 32
+--- before
+function trimEnd(str) {
+  let lastCharPos = (str.length - 1);
+  let lastChar = str[lastCharPos];
+  while (((lastChar === " ") || (lastChar === "\t")))
+    {
+      lastChar = str[--lastCharPos];
+    }
+  return str.substring(0, (lastCharPos + 1));
+}
+--- after
+function trimEnd(str) {
+  let lastCharPos = (str.length - 1);
+  let lastChar = str[lastCharPos];
+  while ([" ", "\t"].includes(lastChar))
+    lastChar = str[--lastCharPos];
+  return str.substring(0, (lastCharPos + 1));
+}
+
+### content-type/parameterValue  nodes 104 -> 101
+--- before
+function parameterValue(str) {
+  const len = str.length;
+  if ((len === 0))
+    return "\"\"";
+  let index = 0;
+  while (((index < len) && isTokenCode(str.charCodeAt(index))))
+    index++;
+  if ((index === len))
+    return str;
+  let result = "\"";
+  let start = 0;
+  while ((index < len))
+    {
+      const code = str.charCodeAt(index);
+      if (((code !== HTAB) && (((code < SP) || (code === 127)) || (code > 255))))
+        {
+          throw new TypeError(`Invalid parameter value: ${str}`);
+        }
+      if (((code === 34) || (code === 92)))
+        {
+          result += `${str.slice(start, index)}\`;
+          start = index;
+        }
+      index++;
+    }
+  return `${result}${str.slice(start)}"`;
+}
+--- after
+function parameterValue(str) {
+  const len = str.length;
+  if ((len === 0))
+    return "\"\"";
+  let index = 0;
+  while (((index < len) && isTokenCode(str.charCodeAt(index))))
+    index++;
+  if ((index === len))
+    return str;
+  let result = "\"";
+  let start = 0;
+  while ((index < len))
+    {
+      const code = str.charCodeAt(index);
+      if (((code !== HTAB) && (((code < SP) || (code === 127)) || (code > 255))))
+        throw new TypeError(`Invalid parameter value: ${str}`);
+      if ([34, 92].includes(code))
+        {
+          result += `${str.slice(start, index)}\`;
+          start = index;
+        }
+      index++;
+    }
+  return `${result}${str.slice(start)}"`;
+}
+
+### content-type/format  nodes 59 -> 56
+--- before
+function format(obj) {
+  const {"type": type, "parameters": parameters} = obj;
+  if ((!type || !isTypeValid(type)))
+    {
+      throw new TypeError(`Invalid type: ${type}`);
+    }
+  let result = type;
+  if (parameters)
+    {
+      for (const param of Object.keys(parameters))
+        {
+          if (!isTokenValid(param))
+            {
+              throw new TypeError(`Invalid parameter name: ${param}`);
+            }
+          result += `; ${param}=${parameterValue(parameters[param])}`;
+        }
+    }
+  return result;
+}
+--- after
+function format(obj) {
+  const {"type": type, "parameters": parameters} = obj;
+  if ((!type || !isTypeValid(type)))
+    throw new TypeError(`Invalid type: ${type}`);
+  let result = type;
+  if (parameters)
+    for (const param of Object.keys(parameters))
+      {
+        if (!isTokenValid(param))
+          throw new TypeError(`Invalid parameter name: ${param}`);
+        result += `; ${param}=${parameterValue(parameters[param])}`;
+      }
+  return result;
+}

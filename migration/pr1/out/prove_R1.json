@@ -1,0 +1,193 @@
+{
+ "suncalc/toDays": {
+  "verdict": "PROVEN",
+  "bounds": null,
+  "counterexample": null,
+  "why": null,
+  "tests": {
+   "n": 300,
+   "values": 300,
+   "diff": 0,
+   "ex": null
+  },
+  "seconds": 2.4,
+  "rs_sha16": "d212f87e4c1cf11d",
+  "types": [
+   "date"
+  ],
+  "ret": "num"
+ },
+ "suncalc/hoursLater": {
+  "verdict": "PROVEN",
+  "bounds": null,
+  "counterexample": null,
+  "why": null,
+  "tests": {
+   "n": 300,
+   "values": 300,
+   "diff": 0,
+   "ex": null
+  },
+  "seconds": 1.5,
+  "rs_sha16": "2e756bf63fe598e1",
+  "types": [
+   "date",
+   "num"
+  ],
+  "ret": "date"
+ },
+ "suncalc/civilMidnight": {
+  "verdict": "PROVEN",
+  "bounds": null,
+  "counterexample": null,
+  "why": null,
+  "tests": {
+   "n": 300,
+   "values": 300,
+   "diff": 0,
+   "ex": null
+  },
+  "seconds": 1.4,
+  "rs_sha16": "e787b8c5860a0a66",
+  "types": [
+   "date",
+   "num"
+  ],
+  "ret": "num"
+ },
+ "suncalc/moonHourAngle": {
+  "verdict": "PROVEN",
+  "bounds": null,
+  "counterexample": null,
+  "why": null,
+  "tests": {
+   "n": 300,
+   "values": 300,
+   "diff": 0,
+   "ex": null
+  },
+  "seconds": 31.5,
+  "rs_sha16": "0b3c4424ec01d2a9",
+  "types": [
+   "date",
+   "num"
+  ],
+  "ret": "num"
+ },
+ "suncalc/moonHeight": {
+  "verdict": "PROVEN",
+  "bounds": null,
+  "counterexample": null,
+  "why": null,
+  "tests": {
+   "n": 300,
+   "values": 300,
+   "diff": 0,
+   "ex": null
+  },
+  "seconds": 41.3,
+  "rs_sha16": "03e2b8966d6c116a",
+  "types": [
+   "date",
+   "num",
+   "num"
+  ],
+  "ret": "num"
+ },
+ "suncalc/getPosition": {
+  "verdict": "PROVEN",
+  "bounds": null,
+  "counterexample": null,
+  "why": null,
+  "tests": {
+   "n": 300,
+   "values": 300,
+   "diff": 0,
+   "ex": null
+  },
+  "seconds": 5.1,
+  "rs_sha16": "298db80fda406d6e",
+  "types": [
+   "date",
+   "num",
+   "num"
+  ],
+  "ret": "{azimuth:num,altitude:num}"
+ },
+ "suncalc/getMoonPosition": {
+  "verdict": "PROVEN",
+  "bounds": null,
+  "counterexample": null,
+  "why": null,
+  "tests": {
+   "n": 300,
+   "values": 300,
+   "diff": 0,
+   "ex": null
+  },
+  "seconds": 35.5,
+  "rs_sha16": "6f7df9e822519304",
+  "types": [
+   "date",
+   "num",
+   "num"
+  ],
+  "ret": "{azimuth:num,altitude:num,distance:num,parallacticAngle:num}"
+ },
+ "suncalc/getMoonIllumination": {
+  "verdict": "PROVEN",
+  "bounds": null,
+  "counterexample": null,
+  "why": null,
+  "tests": {
+   "n": 300,
+   "values": 300,
+   "diff": 0,
+   "ex": null
+  },
+  "seconds": 13.1,
+  "rs_sha16": "735b26e33a92035f",
+  "types": [
+   "Option<date>"
+  ],
+  "ret": "{fraction:num,phase:num,angle:num,waxing:bool}"
+ },
+ "suncalc/getSetJ": {
+  "verdict": "UNKNOWN",
+  "bounds": null,
+  "counterexample": null,
+  "why": "unsupported: the Rust file does not compile",
+  "tests": null,
+  "seconds": 0.6,
+  "rs_sha16": "51cf5075db29e6cb",
+  "types": [
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num"
+ },
+ "ngeohash/bboxes_int": {
+  "verdict": "UNKNOWN",
+  "bounds": null,
+  "counterexample": null,
+  "why": "unsupported: rust atom [",
+  "tests": null,
+  "seconds": 0.7,
+  "rs_sha16": "8924311a5ec87a5c",
+  "types": [
+   "num",
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "Vec<num>"
+ }
+}

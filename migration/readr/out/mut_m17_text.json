@@ -1,0 +1,465 @@
+[
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 4,
+  "kind": "neg0",
+  "desc": "tokenize(s).length -> (tokenize(s).length) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 9,
+  "kind": "surrogate",
+  "desc": "contentWords(s) -> (contentWords(s) as any).split?.('') ?? ",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 9,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "topWord=248"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 9,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "topWord=248"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 9,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "topWord=248"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "topWord=248"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 10,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "topWord=236"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 10,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 11,
+  "kind": "surrogate",
+  "desc": "counts -> (counts as any).split?.('') ?? counts",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 11,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "topWord=248"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 11,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "topWord=53"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 11,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": true,
+  "by": [
+   "topWord=62"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 11,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": true,
+  "by": [
+   "topWord=248"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 11,
+  "kind": "logic",
+  "desc": "&& -> ||",
+  "caught": true,
+  "by": [
+   "topWord=67"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 11,
+  "kind": "logic",
+  "desc": "&& -> ||",
+  "caught": true,
+  "by": [
+   "topWord=67"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 11,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "topWord=58"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 11,
+  "kind": "compare",
+  "desc": "!== -> ===",
+  "caught": true,
+  "by": [
+   "topWord=53"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 11,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 11,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "topWord=97"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 16,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "longestWord=84"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 17,
+  "kind": "surrogate",
+  "desc": "tokenize(s) -> (tokenize(s) as any).split?.('') ?? toke",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": true,
+  "by": [
+   "longestWord=38"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "stats.ts",
+  "line": 17,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": true,
+  "by": [
+   "longestWord=205"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 1,
+  "kind": "strlit",
+  "desc": "'the' -> \"th\"",
+  "caught": true,
+  "by": [
+   "topWord=8"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 1,
+  "kind": "strlit",
+  "desc": "'a' -> \"\"",
+  "caught": true,
+  "by": [
+   "topWord=40"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 1,
+  "kind": "strlit",
+  "desc": "'an' -> \"a\"",
+  "caught": true,
+  "by": [
+   "topWord=10"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 1,
+  "kind": "strlit",
+  "desc": "'and' -> \"an\"",
+  "caught": true,
+  "by": [
+   "topWord=10"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 1,
+  "kind": "strlit",
+  "desc": "'or' -> \"o\"",
+  "caught": true,
+  "by": [
+   "topWord=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 1,
+  "kind": "strlit",
+  "desc": "'of' -> \"o\"",
+  "caught": true,
+  "by": [
+   "topWord=7"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 4,
+  "kind": "strmethod",
+  "desc": "toLowerCase -> toUpperCase",
+  "caught": true,
+  "by": [
+   "wordCount=212",
+   "topWord=218",
+   "longestWord=182",
+   "tokenize=212"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 4,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": true,
+  "by": [
+   "wordCount=197",
+   "topWord=152",
+   "tokenize=186"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 4,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": true,
+  "by": [
+   "wordCount=254",
+   "topWord=248",
+   "longestWord=205",
+   "tokenize=231"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 4,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "wordCount=166",
+   "topWord=78",
+   "longestWord=70",
+   "tokenize=156"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 4,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "wordCount=197",
+   "topWord=152",
+   "tokenize=186"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 8,
+  "kind": "logic",
+  "desc": "!STOP.has(w) -> STOP.has(w)",
+  "caught": true,
+  "by": [
+   "topWord=290"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m17_text",
+  "file": "words.ts",
+  "line": 8,
+  "kind": "method",
+  "desc": "has -> delete",
+  "caught": true,
+  "by": [
+   "topWord=73"
+  ],
+  "err": null
+ }
+]

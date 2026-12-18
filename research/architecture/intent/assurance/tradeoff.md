@@ -1,0 +1,5 @@
+# Operating-point diagnosis
+
+The 0.75 veto failed the tag example and left five of 24 unresolved-criterion contrast cases misread. The detector emits a score with label smoothing, not a calibrated probability. After reviewing the failures, inspect the tradeoff between withholding and a false confirmation over multiple thresholds. Use 0.25 as the follow-up operating point. In a calibrated binary decision with the cost of a false answer three times the cost of an unnecessary question, a veto would trigger when 3p > 1−p. This is a motivating analogy only. All previous evaluations informed the choice, so all are exposed.
+
+Freeze a final 80-question annotated-tag wording set. Use the same native fixture, separate shuffled batch and one-way veto. Apply the original 54/60, 20/20, 108/120 and zero false requirements without threshold changes. Evaluate the original and revised operating points. Count exact scope, lost valid answers and false links. Do not select another threshold on this new set. Report all results and block release absent independent human evidence.

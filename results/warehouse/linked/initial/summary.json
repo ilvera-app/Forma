@@ -1,0 +1,134 @@
+{
+  "advisories": [],
+  "artifacts": {
+    "confirmation.json": "988128e541810f7b6645205c1957b3b7bdffb98384b1d597a59e29e38431bdf5",
+    "inspection.json": "8997fbfd0cdad69c95746213dae0bed7b8fcce666c288879911d583cf3228d00",
+    "search.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "world.json": "5a463c7cf0f96861d80b273b5de940f22e34b5c75eeff9fb24fa9f5f40d4c5f9"
+  },
+  "attention": [
+    {
+      "affected": [
+        "stock.py"
+      ],
+      "depends_on": [],
+      "path": "stock.py",
+      "probability": 0.023817718029022217,
+      "query_score": 0.0,
+      "source": "f038e0606900fbe2ce7063adb2c40b42702794db54f1627f79e3b0ed73245d6f",
+      "spans": [
+        [
+          "storage_charge",
+          4,
+          10
+        ]
+      ]
+    }
+  ],
+  "callers": null,
+  "checkpoint": "6fb38b6ba4ea134cf4f2beff33fc73e5d4688d7284e5b0c4c8adcdd299b274f4",
+  "coverage": {
+    "assert": 4,
+    "assertions_seen": 4,
+    "conflicts": 0,
+    "executable": 1,
+    "functions": 1,
+    "modules": 1,
+    "subjects": 1,
+    "unique_inputs": 4
+  },
+  "decision": {
+    "chosen": null,
+    "external_changes": 0,
+    "general_correctness": "unknown",
+    "limitations": [],
+    "permission": null,
+    "questions": 0,
+    "remaining": [],
+    "status": "inspection only",
+    "unknown": [],
+    "unverified": []
+  },
+  "detected": [],
+  "diagnostics": [],
+  "episode": "4261f2741cb34e292291773401b8f9e67e8954cf78ec6299f3c863266b894d07",
+  "excluded": {},
+  "history": {
+    "ms": 0.016,
+    "previous": null,
+    "reason": "no prior observation",
+    "restored": 0
+  },
+  "learning": null,
+  "limits": {
+    "checks_only": true,
+    "discover": false,
+    "edits": 64,
+    "fresh": false,
+    "learn_changes": false,
+    "methods": [
+      "full"
+    ],
+    "parallel": 1,
+    "study": 0,
+    "subjects": 4
+  },
+  "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+  "observed": {
+    "agreed": 4,
+    "digest": "cf67f5c28eafa3e051629551972e74fbc593067959abf84e33ffa6bf8a8cf26b",
+    "disagreed": 0,
+    "observations": 4,
+    "performance": {
+      "batches": 1,
+      "fuel": 921865851,
+      "invoked": 1,
+      "seconds": 1.796
+    },
+    "project": "warehouse",
+    "reader": "fd457b340965240e22b5153858ef9f2cf49fbc9c02da5bb168ec6318bebc518e",
+    "reported_errors": 0,
+    "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+    "states": {
+      "agree": 1
+    },
+    "total": 4
+  },
+  "request": "Find disagreements with existing examples. Report only.",
+  "reviewed": 0,
+  "scope": "literal positive examples and statically owned Python projections",
+  "second": {
+    "agreed": 4,
+    "digest": "cf67f5c28eafa3e051629551972e74fbc593067959abf84e33ffa6bf8a8cf26b",
+    "disagreed": 0,
+    "observations": 4,
+    "performance": {
+      "batches": 1,
+      "fuel": 921865851,
+      "invoked": 1,
+      "seconds": 1.796
+    },
+    "project": "warehouse",
+    "reader": "fd457b340965240e22b5153858ef9f2cf49fbc9c02da5bb168ec6318bebc518e",
+    "reported_errors": 0,
+    "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+    "states": {
+      "agree": 1
+    },
+    "total": 4
+  },
+  "source": {
+    "coverage": "selected source files and statically identifiable references",
+    "files": 1,
+    "links": 0,
+    "omitted": 0,
+    "possible_links": 0,
+    "project": "warehouse",
+    "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+    "status": {
+      "parsed": 1
+    },
+    "symbols": 1
+  },
+  "study": "project inspection"
+}

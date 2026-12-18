@@ -1,0 +1,75 @@
+{
+ "markdown-table/defaultStringLength": {
+  "lib": "markdown-table",
+  "fn": "index.js::defaultStringLength",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/markdown-table__defaultStringLength.exe",
+  "recorded": 512,
+  "lock": true,
+  "n": 377,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 135
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "markdown-table/markdownTable": {
+  "lib": "markdown-table",
+  "fn": "index.js::markdownTable",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "method concat",
+  "recorded": 861,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "markdown-table/serialize": {
+  "lib": "markdown-table",
+  "fn": "index.js::serialize",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "str",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/markdown-table__serialize.exe",
+  "recorded": 506,
+  "lock": true,
+  "n": 143,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 363
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "markdown-table/toAlignment": {
+  "lib": "markdown-table",
+  "fn": "index.js::toAlignment",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "Option<str>"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/markdown-table__toAlignment.exe",
+  "recorded": 430,
+  "lock": true,
+  "n": 262,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 168
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ }
+}

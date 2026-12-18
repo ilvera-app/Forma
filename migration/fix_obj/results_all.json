@@ -1,0 +1,639 @@
+[
+ {
+  "name": "addLeadingZeros",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "weekStartsOn",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "normalizeOptions",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 414,
+  "cands": 10808,
+  "js": "({\"weekStartsOn\": (v_o[\"weekStartsOn\"] ?? 0), \"first\": (v_o[\"first\"] ?? 1)})",
+  "size": 9,
+  "src": "(o)=>({weekStartsOn:o.weekStartsOn??0,first:o.first??1})",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "prefixIssue",
+  "status": "CANT",
+  "reason": "no program found (size<=7 / time / split failed)",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 5029,
+  "cands": 132586,
+  "js": null,
+  "size": null,
+  "src": "(i,k)=>({...i,path:[k,...i.path]})",
+  "detail": null
+ },
+ {
+  "name": "prefixIssues",
+  "status": "CANT",
+  "reason": "no program found (size<=7 / time / split failed)",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 5052,
+  "cands": 126453,
+  "js": null,
+  "size": null,
+  "src": "(p,is)=>is.map(i=>({...i,path:[p,...i.path]}))",
+  "detail": null
+ },
+ {
+  "name": "formatPath",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "errMessage",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "capitalize",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "decapitalize",
+  "status": "CANT",
+  "reason": "no program found (size<=7 / time / split failed)",
+  "rounds": 2,
+  "examples": 46,
+  "thrown": 0,
+  "ms": 5048,
+  "cands": 132541,
+  "js": null,
+  "size": null,
+  "src": "(s)=>s.charAt(0).toLowerCase()+s.slice(1)",
+  "detail": null
+ },
+ {
+  "name": "isEmptyDict",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 258,
+  "cands": 6233,
+  "js": "Object.keys(v_o).every((v_x_0) => false)",
+  "size": 4,
+  "src": "(o)=>Object.keys(o).length===0",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "hasKeyIn",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "dictGet0",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 1459,
+  "cands": 32702,
+  "js": "((Object.hasOwn(v_o, v_k) ? v_o[v_k] : undefined) ?? 0)",
+  "size": 5,
+  "src": "(o,k)=>Object.hasOwn(o,k)?o[k]:0",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "dictAdd",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "dictKeys",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 315,
+  "cands": 4101,
+  "js": "Object.keys(v_o)",
+  "size": 2,
+  "src": "(o)=>Object.keys(o)",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "keyCount",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 395,
+  "cands": 5066,
+  "js": "Object.keys(v_o).length",
+  "size": 3,
+  "src": "(o)=>Object.keys(o).length",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "defaultA",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 367,
+  "cands": 8783,
+  "js": "({...v_o, [\"a\"]: (v_o[\"a\"] ?? 0)})",
+  "size": 6,
+  "src": "(o)=>({a:o.a??0,b:o.b})",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "omitC",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 71,
+  "cands": 0,
+  "js": "((({ [\"c\"]: _omit, ...rest }) => rest)(v_o))",
+  "size": 2,
+  "src": "(o)=>{const {c,...rest}=o;return rest;}",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "setA",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 65,
+  "cands": 0,
+  "js": "({...v_o, [\"a\"]: v_v})",
+  "size": 3,
+  "src": "(o,v)=>({...o,a:v})",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "incCount",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 313,
+  "cands": 7757,
+  "js": "({...v_o, [\"count\"]: (v_o[\"count\"] + 1)})",
+  "size": 6,
+  "src": "(o)=>({...o,count:o.count+1})",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "toggle",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 60,
+  "cands": 144,
+  "js": "({...v_o, [\"on\"]: (!v_o[\"on\"])})",
+  "size": 5,
+  "src": "(o)=>({...o,on:!o.on})",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "manhattan",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "area",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 456,
+  "cands": 12411,
+  "js": "(v_r[\"h\"] * v_r[\"w\"])",
+  "size": 5,
+  "src": "(r)=>r.w*r.h",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "clampTo",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "makeRange",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 72,
+  "cands": 990,
+  "js": "({\"start\": Math.min(v_a, v_b), \"end\": Math.max(v_a, v_b)})",
+  "size": 7,
+  "src": "(a,b)=>({start:Math.min(a,b),end:Math.max(a,b)})",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "fullName",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "initials",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "summary",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "lineTotals",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "userNames",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 543,
+  "cands": 8203,
+  "js": "v_us.map((v_x_0) => v_x_0[\"name\"])",
+  "size": 4,
+  "src": "(us)=>us.map(u=>u.name)",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "adults",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "hasAdult",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "allNamed",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 1595,
+  "cands": 29327,
+  "js": "v_us.every((v_x_0) => (\"\" < v_x_0[\"name\"]))",
+  "size": 6,
+  "src": "(us)=>us.every(u=>u.name.length>0)",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "findByName",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 2561,
+  "cands": 64309,
+  "js": "v_us.find((v_x_0) => (v_x_0[\"name\"] === v_n))",
+  "size": 6,
+  "src": "(us,n)=>us.find(u=>u.name===n)",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "namesUpper",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 698,
+  "cands": 11518,
+  "js": "v_us.map((v_x_0) => v_x_0[\"name\"].toUpperCase())",
+  "size": 5,
+  "src": "(us)=>us.map(u=>u.name.toUpperCase())",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "activeIds",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "withLabel",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "lastItem",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 438,
+  "cands": 6897,
+  "js": "[...v_l].reverse().find((v_x_0) => true)",
+  "size": 4,
+  "src": "(l)=>l[l.length-1]",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "firstOr",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "splitPair",
+  "status": "WRONG",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 314,
+  "cands": 7405,
+  "js": "v_s.split(String(10))",
+  "size": 4,
+  "src": "(s)=>s.split(\":\")",
+  "detail": {
+   "count": 19,
+   "example": {
+    "in": "[\"1101b\"]",
+    "orig": "[\"1101b\"]",
+    "cand": "[\"1\",\"1b\"]"
+   },
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "getExt",
+  "status": "CANT",
+  "reason": "no program found (size<=7 / time / split failed)",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 5058,
+  "cands": 172501,
+  "js": null,
+  "size": null,
+  "src": "(f)=>f.indexOf(\".\")<0?\"\":f.slice(f.indexOf(\".\")+1)",
+  "detail": null
+ },
+ {
+  "name": "trimSlash",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "ensureSlash",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "isUrl",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 22,
+  "cands": 0,
+  "js": "false",
+  "size": 1,
+  "src": "(s)=>s.startsWith(\"http://\")||s.startsWith(\"https://\")",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "pluralize",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "formatCount",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "pad2",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "countWords",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 446,
+  "cands": 11017,
+  "js": "v_s.trim().split(\" \").length",
+  "size": 5,
+  "src": "(s)=>s.trim().split(\" \").length",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "maxOfPair",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 423,
+  "cands": 14149,
+  "js": "Math.max(v_p[\"a\"], v_p[\"b\"])",
+  "size": 5,
+  "src": "(p)=>Math.max(p.a,p.b)",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "cellText",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "normalizeUser",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "dropEmptyNick",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 318,
+  "cands": 7555,
+  "js": "((!(v_u[\"nick\"] === undefined)) ? v_u : ({\"name\": v_u[\"name\"]}))",
+  "size": 9,
+  "src": "(u)=>u.nick===undefined?{name:u.name}:{name:u.name,nick:u.nick}",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "hasTag",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 387,
+  "cands": 9098,
+  "js": "v_o[\"tags\"].includes(v_t)",
+  "size": 4,
+  "src": "(o,t)=>o.tags.includes(t)",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "addTag",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "userLabel",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "renameUser",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 89,
+  "cands": 169,
+  "js": "({...v_o, [\"user\"]: ({\"name\": v_n, \"age\": v_o[\"user\"][\"age\"]})})",
+  "size": 7,
+  "src": "(o,n)=>({...o,user:{...o.user,name:n}})",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "deepOpt",
+  "status": "RIGHT",
+  "reason": "",
+  "rounds": 1,
+  "examples": 40,
+  "thrown": 0,
+  "ms": 629,
+  "cands": 18709,
+  "js": "(v_o?.[\"a\"]?.[\"b\"] ?? (-1))",
+  "size": 5,
+  "src": "(o)=>o?.a?.b ?? -1",
+  "detail": {
+   "judged": 6000,
+   "AvsB": 0
+  }
+ },
+ {
+  "name": "pickIds",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "sumAll",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ },
+ {
+  "name": "sortedKeys",
+  "status": "CANT",
+  "reason": "process died (out of memory/timeout)"
+ }
+]

@@ -1,0 +1,224 @@
+[
+  {
+    "step": "timeout",
+    "snapshot": 0,
+    "parent": null,
+    "plan": "wait",
+    "check": "overwrite on resend",
+    "ui": [
+      false,
+      null,
+      "quiet"
+    ],
+    "support": [
+      13,
+      14,
+      16,
+      17,
+      21,
+      22,
+      23
+    ],
+    "features": [
+      "current_author",
+      "dispatch"
+    ]
+  },
+  {
+    "step": "imagined receipt",
+    "snapshot": 1,
+    "parent": [
+      "a06519943bbc429bba6f4413465f1fca",
+      0,
+      "a06519943bbc429bba6f4413465f1fca"
+    ],
+    "plan": "wait",
+    "check": "overwrite on resend",
+    "ui": [
+      true,
+      null,
+      "quiet"
+    ],
+    "support": [
+      13,
+      14,
+      16,
+      17,
+      21,
+      22,
+      23
+    ],
+    "features": [
+      "current_author",
+      "dispatch"
+    ]
+  },
+  {
+    "step": "change goal",
+    "snapshot": 1,
+    "parent": null,
+    "plan": "resend",
+    "check": "overwrite on resend",
+    "ui": [
+      false,
+      null,
+      "quiet"
+    ],
+    "support": [
+      13,
+      14,
+      16,
+      17,
+      21,
+      22,
+      23
+    ],
+    "features": [
+      "current_author",
+      "dispatch"
+    ]
+  },
+  {
+    "step": "reader reports revision 7",
+    "snapshot": 2,
+    "parent": null,
+    "plan": "resend",
+    "check": "overwrite on resend",
+    "ui": [
+      true,
+      null,
+      "quiet"
+    ],
+    "support": [
+      13,
+      14,
+      16,
+      17,
+      21,
+      22,
+      23
+    ],
+    "features": [
+      "current_author",
+      "dispatch"
+    ]
+  },
+  {
+    "step": "change preference",
+    "snapshot": 3,
+    "parent": null,
+    "plan": "resend",
+    "check": "overwrite on resend",
+    "ui": [
+      true,
+      null,
+      "prominent"
+    ],
+    "support": [
+      13,
+      14,
+      16,
+      17,
+      21,
+      22,
+      23
+    ],
+    "features": [
+      "current_author",
+      "dispatch"
+    ]
+  },
+  {
+    "step": "broken account scope",
+    "snapshot": 4,
+    "parent": null,
+    "plan": "resend",
+    "check": "overwrite on resend",
+    "ui": [
+      false,
+      null,
+      "prominent"
+    ],
+    "support": [
+      13,
+      22,
+      23
+    ],
+    "features": [
+      "current_author",
+      "dispatch"
+    ]
+  },
+  {
+    "step": "scoped confirmation and peer edit",
+    "snapshot": 5,
+    "parent": null,
+    "plan": "resend",
+    "check": "overwrite on resend",
+    "ui": [
+      true,
+      true,
+      "prominent"
+    ],
+    "support": [
+      13,
+      14,
+      16,
+      17,
+      21,
+      22,
+      23
+    ],
+    "features": [
+      "current_author",
+      "dispatch"
+    ]
+  },
+  {
+    "step": "remove learned distinctions",
+    "snapshot": 6,
+    "parent": null,
+    "plan": "resend",
+    "check": "overwrite on resend",
+    "ui": [
+      true,
+      true,
+      "prominent"
+    ],
+    "support": [
+      13,
+      14,
+      16,
+      17,
+      21,
+      22,
+      23
+    ],
+    "features": []
+  },
+  {
+    "step": "restore learned view",
+    "snapshot": 7,
+    "parent": null,
+    "plan": "resend",
+    "check": "overwrite on resend",
+    "ui": [
+      true,
+      true,
+      "prominent"
+    ],
+    "support": [
+      13,
+      14,
+      16,
+      17,
+      21,
+      22,
+      23
+    ],
+    "features": [
+      "current_author",
+      "dispatch"
+    ]
+  }
+]

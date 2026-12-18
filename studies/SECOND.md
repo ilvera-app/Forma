@@ -1,0 +1,5 @@
+# Which question earns the second attempt?
+
+Revisiting every alternative at once fixed one previously held project. In [192 additional examples](../results/reopen/results.json) it helped five times and lost seven. Keep the first attempt unchanged. On the existing second attempt, revisit verified competitors on the same subject. Reapply the same judgment regardless of the previous choice.
+
+This repeat is development evidence. Use the same anonymous examples and the same earlier verified predictions as inputs. Compare the conservative one-pass favorite (320 evaluations), a wider favorite (640), the previous two-attempt search (320 and up to 320 with composition and partition), that same second attempt with access to competitors, and two favorite passes with rivals only on the second pass. Keep the favorite's first answer if it exists. Score all outputs, holds and cost, including the first pass. Do not select by a held answer. The larger one-pass search is allowed to be better. Repeat the two incompatible continuations through the integrated project path. Disclose how many cases actually benefit.

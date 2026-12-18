@@ -1,0 +1,6 @@
+# Reliability and omitted interactions
+
+Use the previous [diagnostic](protocol.md) unchanged. Two assumptions deserve separate tests.
+
+1. With a trusted bound of one wrong independent observation in the whole session, query twice. A disagreement spends the entire error budget, so a third observation settles it and subsequent probes need only one. Bind each observation to a project, exact subject, goal version, plan and distinct source. Withhold on an unsupported bound, missing observation, stale event or duplicate source. Measure every possible first fault on the archived clean paths, compare unprotected failures, and compare the budget against three observations per query. Also show a failure when two sources lie consistently.
+2. After reconstruction, test the free slots at both extremes and at complementary binary partitions of slot indices. This covers all four assignments of every pair of free slots. It can expose a hidden pair rule that excludes part of the predicted accepted region. Refuse when challenged. It cannot certify that a plan outside that region is never acceptable. Check both directions explicitly. Count queries on the archive under honest judgments. No real reviewer or permission.

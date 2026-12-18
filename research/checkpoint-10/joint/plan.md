@@ -1,0 +1,5 @@
+# Last diagnostic before returning to architecture planning
+
+Use only previously measured three to five slot conditions. Reuse 16 observations shared by all previous methods. Keep 16 source relationships ranked by marginal fit over their input assignments and both polarities. Each question costs one bit. Every method receives 16 more answers. Joint search chooses the input with maximum predictive disagreement over all remaining relationship and role combinations. Staged search spends eight questions distinguishing relationships then eight distinguishing roles within its leading relationship. Both keep all hypotheses and use identical posterior forecasting. A third arm chooses randomly. Also measure the earlier full loop on its own 32 questions as a practical benchmark. No training, threshold tuning or follow-up variants.
+
+Primary comparison is joint minus staged, owner-averaged Brier loss on the previous test set. Show 95% paired owner resampling, other sets, latency and broad rule failures. Count cases where both the top relation and top assignment change. Return to architecture planning regardless of outcome. This reused benchmark is diagnostic only.

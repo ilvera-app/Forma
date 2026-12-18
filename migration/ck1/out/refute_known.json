@@ -1,0 +1,122 @@
+{
+ "is_surrogate_pair_end": {
+  "lib": "fast-diff",
+  "strong_n": 387,
+  "strong_bad": 6,
+  "first": [
+   {
+    "in": [
+     57
+    ],
+    "real": false,
+    "cand": true,
+    "rich": false
+   },
+   {
+    "in": [
+     56320
+    ],
+    "real": true,
+    "cand": false,
+    "rich": false
+   },
+   {
+    "in": [
+     56321
+    ],
+    "real": true,
+    "cand": false,
+    "rich": false
+   }
+  ],
+  "module_literals": {
+   "files": 1,
+   "regexes": 5,
+   "nstr": 129,
+   "nnum": 233
+  },
+  "old_checker_bad": 0,
+  "old_checker_n": 556,
+  "mustChange": false
+ },
+ "untilde": {
+  "lib": "jsonpointer",
+  "strong_n": 509,
+  "strong_bad": 6,
+  "first": [
+   {
+    "in": [
+     ":"
+    ],
+    "real": ":",
+    "cand": " ",
+    "rich": false
+   },
+   {
+    "in": [
+     "a:b"
+    ],
+    "real": "a:b",
+    "cand": "a b",
+    "rich": false
+   },
+   {
+    "in": [
+     "::"
+    ],
+    "real": "::",
+    "cand": "  ",
+    "rich": false
+   }
+  ],
+  "module_literals": {
+   "files": 1,
+   "regexes": 2,
+   "nstr": 146,
+   "nnum": 228
+  },
+  "old_checker_bad": 0,
+  "old_checker_n": 1418,
+  "mustChange": false
+ },
+ "trimEnd": {
+  "lib": "word-wrap",
+  "strong_n": 50,
+  "strong_bad": 6,
+  "first": [
+   {
+    "in": [
+     "\n"
+    ],
+    "real": "\n",
+    "cand": "",
+    "rich": false
+   },
+   {
+    "in": [
+     "\n\n"
+    ],
+    "real": "\n\n",
+    "cand": "",
+    "rich": false
+   },
+   {
+    "in": [
+     "x \n"
+    ],
+    "real": "x \n",
+    "cand": "x",
+    "rich": false
+   }
+  ],
+  "module_literals": {
+   "files": 1,
+   "regexes": 0,
+   "nstr": 122,
+   "nnum": 224
+  },
+  "old_checker_bad": 0,
+  "old_checker_n": 1443,
+  "mustChange": false
+ }
+}

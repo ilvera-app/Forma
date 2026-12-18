@@ -1,0 +1,5 @@
+# Supplementary file-ranking experiment · exposed development records
+
+The file-path baseline won the preceding trial. Test whether prior experience adds information beyond filenames. Keep that trial's 90-day delay, full 500-case denominator and evidence restrictions. Build training tasks from the non-Verified historical archive itself, with each request allowed to see only older history by the same rule. All scored requests in a repository use a ranker fitted on other repositories only. Keep the 500 evaluation labels out of the fit and write rankings before grading. No extra learned text embeddings.
+
+Inputs are frequency, path match and past issue, patch and fail-to-pass similarities. Compare learned path plus frequency alone, adding language and code, and adding linked outcomes. Require combined top five to exceed the frozen 212/500 direct path baseline, the learned path-and-frequency control and the matched model without outcomes. Report per-project counts, macro and reachability. No retuning or automatic permissions. This is post hoc development, not new independent evidence.

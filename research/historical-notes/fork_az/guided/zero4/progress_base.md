@@ -1,0 +1,8 @@
+BASE plain: 68/192 per level {6: 8, 7: 8, 8: 7, 9: 8, 10: 13, 11: 8, 12: 5, 13: 11} f50 10 dagmean 1.6 bad 0 (29s)
+BASE hand: 81/192 per level {6: 9, 7: 11, 8: 10, 9: 10, 10: 12, 11: 8, 12: 9, 13: 12} f50 13 dagmean 2.3 bad 0 (37s)
+BASE hand_mix: 82/192 per level {6: 8, 7: 11, 8: 10, 9: 10, 10: 14, 11: 9, 12: 6, 13: 14} f50 13 dagmean 2.2 bad 0 (39s)
+BASE randnet_mix: 43/192 per level {6: 6, 7: 4, 8: 3, 9: 6, 10: 7, 11: 7, 12: 4, 13: 6} f50 0 dagmean 1.1 bad 0 (124s)
+BASE plain_4x: 87/192 per level {6: 12, 7: 10, 8: 11, 9: 11, 10: 13, 11: 9, 12: 8, 13: 13} f50 13 dagmean 1.9 bad 0 (107s)
+BASE hand_mix_4x: 102/192 per level {6: 12, 7: 12, 8: 15, 9: 12, 10: 15, 11: 11, 12: 9, 13: 16} f50 13 dagmean 2.5 bad 0 (167s)
+BASE named plain (BN=1000000): strict ['abs', 'sign', 'ispow2', 'lowbit', 'clearlow', 'lowzero', 'maskthru', 'setlz', 'iszero', 'isneg', 'gray', 'smearl', 'smearr', 'times7', 'min', 'max', 'eq', 'ltmask', 'carry', 'cmp', 'bsel', 'clamp'] found-not-strict [] (45s)
+BASE named hand_mix (BN=1000000): strict ['abs', 'sign', 'lowbit', 'clearlow', 'lowzero', 'maskthru', 'setlz', 'iszero', 'isneg', 'gray', 'smearl', 'smearr', 'times7', 'min', 'max', 'eq', 'ltmask', 'carry', 'cmp', 'bsel', 'maj', 'clamp', 'med3'] found-not-strict [] (67s)

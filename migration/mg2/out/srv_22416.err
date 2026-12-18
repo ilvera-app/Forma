@@ -1,0 +1,22 @@
+
+<--- Last few GCs --->
+
+[32640:0000024A42BD0000]   390672 ms: Scavenge (interleaved) 2259.9 (2325.5) -> 2196.0 (2325.5) MB, pooled: 1 MB, 0.58 / 0.00 ms  (average mu = 0.951, current mu = 0.709) allocation failure; 
+[32640:0000024A42BD0000]   390739 ms: Scavenge (interleaved) 2259.9 (2325.5) -> 2196.0 (2325.5) MB, pooled: 1 MB, 0.60 / 0.00 ms  (average mu = 0.951, current mu = 0.709) allocation failure; 
+
+FATAL ERROR: invalid table size Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 00007FF6283DC36F node::OnFatalError+1343
+ 2: 00007FF629024D77 v8::Function::NewInstance+423
+ 3: 00007FF628E25467 v8::base::AddressSpaceReservation::AddressSpaceReservation+322071
+ 4: 00007FF628B406CE v8::RegExp::GetFlags+68318
+ 5: 00007FF628C3C0B6 v8::TypecheckWitness::TypecheckWitness+77158
+ 6: 00007FF628BD5219 v8::RegExp::GetFlags+677417
+ 7: 00007FF628C56355 v8::TypecheckWitness::TypecheckWitness+184325
+ 8: 00007FF628C55086 v8::TypecheckWitness::TypecheckWitness+179510
+ 9: 00007FF628BD926E v8::RegExp::GetFlags+693886
+10: 00007FF628B4F357 v8::RegExp::GetFlags+128871
+11: 00007FF628BCC16B v8::RegExp::GetFlags+640379
+12: 00007FF628D78454 v8::platform::DefaultPlatform::CurrentClockTimeMillis+205812
+13: 0000024A7AAF733A 

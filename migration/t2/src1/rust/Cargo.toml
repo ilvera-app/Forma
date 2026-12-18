@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["jsrt", "percentile_typed", "lib_word_wrap", "lib_compare_versions", "lib_content_type", "lib_range_parser", "lib_parse_link_header", "lib_querystringify", "lib_tinyduration", "lib_fast_diff", "lib_minimist", "lib_strip_json_comments", "lib_shell_quote", "lib_jsesc", "lib_color_diff", "lib_markdown_table", "lib_jsonpointer", "lib_ngeohash", "lib_suncalc", "lib_leb128", "lib_kind_of", "lib_percentile"]
+
+[profile.release]
+opt-level = 2

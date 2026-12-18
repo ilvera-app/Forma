@@ -1,0 +1,7 @@
+# Evidence must distinguish the alternatives
+
+The first [transfer](transfer-results.json) found 82 errors when both programs passed the base tests. This is a retrospective rule change. Keep the prior predictions and grades unchanged. Give a recommendation on the tested behavior only when exactly one program passes and the other has a witnessed failure. Keep the raw preference separately. Never issue an execution grant. A trusted evidence index must exist independently of the payload under review. Refuse foreign, incomplete, duplicate, stale and altered records.
+
+For the 108 pairs with an interface mismatch use only the single literal assertion supplied in that exact prompt. Never rewrite a test to fit. Require one direct function call with literal arguments compared to a literal result. The prompt itself is the supplied claim in this condition, so no reference program is needed. Use the same bounded guest, exclusions and candidate pair as before. Report this secondary panel separately. No additional EvalPlus cases or answers during selection.
+
+Challenge the new policy on the 51 earlier complete LBPP pairs using their fixed first two tests, then rotate over every possible two-test subset. Report wins and errors on the remaining cases, and separate how many errors would still have had a working alternative. Keep tasks equally weighted for the rotation. Unlike the public correctness labels, here there may be two passing or two failing programs. Retain all abstentions. No claim of independent confirmation on a matrix already seen.

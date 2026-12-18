@@ -1,0 +1,2191 @@
+{
+ "fast-diff/diff.js::diff_main": {
+  "id": "fast-diff/diff.js::diff_main",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::diff_main",
+  "file": "diff.js",
+  "name": "diff_main",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 1443,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "recursive type"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "diff_main",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 1373,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 70,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 120,
+     "cap": 152
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::diff_compute_": {
+  "id": "fast-diff/diff.js::diff_compute_",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::diff_compute_",
+  "file": "diff.js",
+  "name": "diff_compute_",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 914,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": ".length of num"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "diff_compute",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 886,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 1
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 148,
+     "cap": 173
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::diff_bisect_": {
+  "id": "fast-diff/diff.js::diff_bisect_",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::diff_bisect_",
+  "file": "diff.js",
+  "name": "diff_bisect_",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 912,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "expression new"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "diff_bisect",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 884,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 1
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "505 Rust lines > cap 332 (3 x 94 + 50)",
+     "rust_lines": 505,
+     "cap": 332
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::diff_bisectSplit_": {
+  "id": "fast-diff/diff.js::diff_bisectSplit_",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::diff_bisectSplit_",
+  "file": "diff.js",
+  "name": "diff_bisectSplit_",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 1190,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "recursive type"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "diff_bisect_split",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 1162,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 28,
+     "cap": 77
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::diff_commonPrefix": {
+  "id": "fast-diff/diff.js::diff_commonPrefix",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::diff_commonPrefix",
+  "file": "diff.js",
+  "name": "diff_commonPrefix",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 915,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/fast-diff__diff_commonPrefix.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/fast-diff__diff_commonPrefix.exe",
+   "types": [
+    "str",
+    "str"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "error: this boolean expression can be simplified",
+   "engine": "t2"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "diff_common_prefix",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 378,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 537,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 0,
+   "bad": 0,
+   "state": "skipped"
+  },
+  "proof": {
+   "verdict": "SKIPPED",
+   "why": "policy skipped proving",
+   "bounds": null,
+   "cx": null
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 36,
+     "cap": 125
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(12, 'this boolean expression can be simplified'), (12, 'this boolean expression can be simplified'), (12, 'this boolean expression can be simplified'), (12, 'this boolean expression can be simplified'), (49, 'manual `RangeInclusive::contains` implementation')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(12, 'this boolean expression can be simplified'), (12, 'this boolean expression can be simplified'), (12, 'this boolean expression can be simplified'), (12, 'this boolean expression can be simplified'), (49, 'manual `RangeInclusive::contains` implementation')]"
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::diff_commonOverlap_": {
+  "id": "fast-diff/diff.js::diff_commonOverlap_",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::diff_commonOverlap_",
+  "file": "diff.js",
+  "name": "diff_commonOverlap_",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 911,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "rustc rejected: error: denote infinite loops with `loop { ... }`"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "diff_common_overlap",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 883,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 106,
+     "cap": 149
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::diff_commonSuffix": {
+  "id": "fast-diff/diff.js::diff_commonSuffix",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::diff_commonSuffix",
+  "file": "diff.js",
+  "name": "diff_commonSuffix",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 915,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/fast-diff__diff_commonSuffix.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/fast-diff__diff_commonSuffix.exe",
+   "types": [
+    "str",
+    "str"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "error: this boolean expression can be simplified",
+   "engine": "t2"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "diff_common_suffix",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 407,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 508,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 0,
+   "bad": 0,
+   "state": "skipped"
+  },
+  "proof": {
+   "verdict": "SKIPPED",
+   "why": "policy skipped proving",
+   "bounds": null,
+   "cx": null
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 42,
+     "cap": 125
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(12, 'this boolean expression can be simplified'), (12, 'this boolean expression can be simplified'), (12, 'this boolean expression can be simplified'), (12, 'this boolean expression can be simplified'), (55, 'manual `RangeInclusive::contains` implementation')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(12, 'this boolean expression can be simplified'), (12, 'this boolean expression can be simplified'), (12, 'this boolean expression can be simplified'), (12, 'this boolean expression can be simplified'), (55, 'manual `RangeInclusive::contains` implementation')]"
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::diff_halfMatch_": {
+  "id": "fast-diff/diff.js::diff_halfMatch_",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::diff_halfMatch_",
+  "file": "diff.js",
+  "name": "diff_halfMatch_",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 915,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "nested function (closure)"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "diff_half_match",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 887,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": false,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "289 Rust lines > cap 281 (3 x 77 + 50)",
+     "rust_lines": 289,
+     "cap": 281
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: 2 clippy warnings in this function",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: 2 clippy warnings in this function"
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.375
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::diff_cleanupSemantic": {
+  "id": "fast-diff/diff.js::diff_cleanupSemantic",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::diff_cleanupSemantic",
+  "file": "diff.js",
+  "name": "diff_cleanupSemantic",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 551,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "index of Option<?>"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "diff_cleanup_semantic",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 544,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "467 Rust lines > cap 356 (3 x 102 + 50)",
+     "rust_lines": 467,
+     "cap": 356
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::diff_cleanupSemanticLossless": {
+  "id": "fast-diff/diff.js::diff_cleanupSemanticLossless",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::diff_cleanupSemanticLossless",
+  "file": "diff.js",
+  "name": "diff_cleanupSemanticLossless",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 556,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "nested function (closure)"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "diff_cleanup_semantic_lossless",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 549,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "457 Rust lines > cap 299 (3 x 83 + 50)",
+     "rust_lines": 457,
+     "cap": 299
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::diff_cleanupMerge": {
+  "id": "fast-diff/diff.js::diff_cleanupMerge",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::diff_cleanupMerge",
+  "file": "diff.js",
+  "name": "diff_cleanupMerge",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 923,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type clash num vs str"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "diff_cleanup_merge",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 895,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": false,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "1016 Rust lines > cap 575 (3 x 175 + 50)",
+     "rust_lines": 1016,
+     "cap": 575
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: 1 clippy warnings in this function",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: 1 clippy warnings in this function"
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.375
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 363,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::is_surrogate_pair_start": {
+  "id": "fast-diff/diff.js::is_surrogate_pair_start",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::is_surrogate_pair_start",
+  "file": "diff.js",
+  "name": "is_surrogate_pair_start",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 417,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/fast-diff__is_surrogate_pair_start.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/fast-diff__is_surrogate_pair_start.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "bool",
+   "throws": false,
+   "clippy_claim": "error: manual `RangeInclusive::contains` implementation",
+   "engine": "t2"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_surrogate_pair_start",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 386,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 31,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 417,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "p2"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(9, 'unused import: `rtlib::*`'), (12, 'manual `RangeInclusive::contains` implementation')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(9, 'unused import: `rtlib::*`'), (12, 'manual `RangeInclusive::contains` implementation')]"
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::is_surrogate_pair_end": {
+  "id": "fast-diff/diff.js::is_surrogate_pair_end",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::is_surrogate_pair_end",
+  "file": "diff.js",
+  "name": "is_surrogate_pair_end",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 416,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/fast-diff__is_surrogate_pair_end.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/fast-diff__is_surrogate_pair_end.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "bool",
+   "throws": false,
+   "clippy_claim": "error: manual `RangeInclusive::contains` implementation",
+   "engine": "t2"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_surrogate_pair_end",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 382,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 34,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 416,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "p2"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(9, 'unused import: `rtlib::*`'), (12, 'manual `RangeInclusive::contains` implementation')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(9, 'unused import: `rtlib::*`'), (12, 'manual `RangeInclusive::contains` implementation')]"
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::starts_with_pair_end": {
+  "id": "fast-diff/diff.js::starts_with_pair_end",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::starts_with_pair_end",
+  "file": "diff.js",
+  "name": "starts_with_pair_end",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 452,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/fast-diff__starts_with_pair_end.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/fast-diff__starts_with_pair_end.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "bool",
+   "throws": false,
+   "clippy_claim": "error: manual `RangeInclusive::contains` implementation",
+   "engine": "t2"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "starts_with_pair_end",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 421,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 31,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 452,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "SKIPPED",
+   "why": "policy skipped proving",
+   "bounds": null,
+   "cx": null
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(16, 'manual `RangeInclusive::contains` implementation')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(16, 'manual `RangeInclusive::contains` implementation')]"
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::ends_with_pair_start": {
+  "id": "fast-diff/diff.js::ends_with_pair_start",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::ends_with_pair_start",
+  "file": "diff.js",
+  "name": "ends_with_pair_start",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 545,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/fast-diff__ends_with_pair_start.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/fast-diff__ends_with_pair_start.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "bool",
+   "throws": false,
+   "clippy_claim": "error: manual `RangeInclusive::contains` implementation",
+   "engine": "t2"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "ends_with_pair_start",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 384,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 161,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 538,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "SKIPPED",
+   "why": "policy skipped proving",
+   "bounds": null,
+   "cx": null
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(16, 'manual `RangeInclusive::contains` implementation')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(16, 'manual `RangeInclusive::contains` implementation')]"
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::remove_empty_tuples": {
+  "id": "fast-diff/diff.js::remove_empty_tuples",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::remove_empty_tuples",
+  "file": "diff.js",
+  "name": "remove_empty_tuples",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 558,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "index of Option<?>"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "remove_empty_tuples",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 551,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 43,
+     "cap": 77
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::make_edit_splice": {
+  "id": "fast-diff/diff.js::make_edit_splice",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::make_edit_splice",
+  "file": "diff.js",
+  "name": "make_edit_splice",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 1339,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": ".length on an undetermined type"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "make_edit_splice",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 1283,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 56,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 37,
+     "cap": 83
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::find_cursor_edit_diff": {
+  "id": "fast-diff/diff.js::find_cursor_edit_diff",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::find_cursor_edit_diff",
+  "file": "diff.js",
+  "name": "find_cursor_edit_diff",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 1013,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "recursive type"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "find_cursor_edit_diff",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 971,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 42,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "423 Rust lines > cap 284 (3 x 78 + 50)",
+     "rust_lines": 423,
+     "cap": 284
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "fast-diff/diff.js::diff": {
+  "id": "fast-diff/diff.js::diff",
+  "lib": "fast-diff",
+  "kind": "fn",
+  "fn": "diff.js::diff",
+  "file": "diff.js",
+  "name": "diff",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 1325,
+  "intent": {
+   "facts": 8,
+   "violated": 5,
+   "bugs": 5
+  },
+  "bug_flags": [
+   {
+    "fact": "fd.reconstruct",
+    "verdict": "REAL-OUTSIDE",
+    "input": "[\"b\ud83d\ude00 \ud83d\ude00c\\ude00b\\ud83d\",\"\\nca\\n\\n\\ud83db \\ud83d\"]"
+   },
+   {
+    "fact": "fd.normalform",
+    "verdict": "REAL-OUTSIDE",
+    "input": "[\"\ud83d\ude00\\nb\\ude00\\ud83d\u00e9\\ud83da\",\"\\ud83d \\ude00\\n\\nc\"]"
+   },
+   {
+    "fact": "fd.cursor",
+    "verdict": "REAL-OUTSIDE",
+    "input": "[\"\\ud83d\u00e9\\ude00\\nc\\ude00\\n\ud83d\ude00\",\"\ud83d\ude00\ud83d\ude00  \",6]"
+   },
+   {
+    "fact": "fd.prefix",
+    "verdict": "FALSE-ALARM",
+    "input": "[\"ab\",\"acbcab\"]"
+   },
+   {
+    "fact": "fd.lone_nocrash",
+    "verdict": "REAL-OUTSIDE",
+    "input": "[\"\\ude00\ud83d\ude00\\ud83d\\ud83d\u00e9\\ud83d\",\"\ud83d\ude00\\ud83d\"]"
+   }
+  ],
+  "typed": {
+   "status": "none",
+   "why": "recursive type"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "diff",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_fast_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 1269,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 56,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 14,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "LIB:fast-diff": {
+  "id": "LIB:fast-diff",
+  "lib": "fast-diff",
+  "kind": "lib",
+  "assembled": 1,
+  "built": 1,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/lp1/out/fast-diff/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "fast-diff/diff.js::diff_main": "dynamic",
+   "fast-diff/diff.js::diff_compute_": "dynamic",
+   "fast-diff/diff.js::diff_bisect_": "dynamic",
+   "fast-diff/diff.js::diff_bisectSplit_": "dynamic",
+   "fast-diff/diff.js::diff_commonPrefix": "typed",
+   "fast-diff/diff.js::diff_commonOverlap_": "dynamic",
+   "fast-diff/diff.js::diff_commonSuffix": "typed",
+   "fast-diff/diff.js::diff_halfMatch_": "dynamic",
+   "fast-diff/diff.js::diff_cleanupSemantic": "dynamic",
+   "fast-diff/diff.js::diff_cleanupSemanticLossless": "dynamic",
+   "fast-diff/diff.js::diff_cleanupMerge": "dynamic",
+   "fast-diff/diff.js::is_surrogate_pair_start": "typed",
+   "fast-diff/diff.js::is_surrogate_pair_end": "typed",
+   "fast-diff/diff.js::starts_with_pair_end": "typed",
+   "fast-diff/diff.js::ends_with_pair_start": "typed",
+   "fast-diff/diff.js::remove_empty_tuples": "dynamic",
+   "fast-diff/diff.js::make_edit_splice": "dynamic",
+   "fast-diff/diff.js::find_cursor_edit_diff": "dynamic",
+   "fast-diff/diff.js::diff": "dynamic"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 6,
+   "failed": 0,
+   "tail": "te_pair_start.rs (C:/Users/ilver/Desktop/AI/lp1/target0\\release\\deps\\t_diff_is_surrogate_pair_start-26377c6239264f66.exe)\n     Running tests\\t_diff_starts_with_pair_end.rs (C:/Users/ilver/Desktop/AI/lp1/target0\\release\\deps\\t_diff_starts_with_pair_end-559f440edf4acba1.exe)\n   Doc-tests fast_diff_rs\n"
+  },
+  "tests_written": "tests written 6, skipped 0",
+  "crate_name": "fast_diff_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/lp1/out/fast-diff/crate/",
+  "mods": {
+   "diff": [
+    "fast-diff/diff.js::diff_main",
+    "fast-diff/diff.js::diff_compute_",
+    "fast-diff/diff.js::diff_bisect_",
+    "fast-diff/diff.js::diff_bisectSplit_",
+    "fast-diff/diff.js::diff_commonPrefix",
+    "fast-diff/diff.js::diff_commonOverlap_",
+    "fast-diff/diff.js::diff_commonSuffix",
+    "fast-diff/diff.js::diff_halfMatch_",
+    "fast-diff/diff.js::diff_cleanupSemantic",
+    "fast-diff/diff.js::diff_cleanupSemanticLossless",
+    "fast-diff/diff.js::diff_cleanupMerge",
+    "fast-diff/diff.js::is_surrogate_pair_start",
+    "fast-diff/diff.js::is_surrogate_pair_end",
+    "fast-diff/diff.js::starts_with_pair_end",
+    "fast-diff/diff.js::ends_with_pair_start",
+    "fast-diff/diff.js::remove_empty_tuples",
+    "fast-diff/diff.js::make_edit_splice",
+    "fast-diff/diff.js::find_cursor_edit_diff",
+    "fast-diff/diff.js::diff"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/lp1/target0/release/fast_diff_rs_check.exe",
+  "clippy_dirty": {
+   "src/diff/is_surrogate_pair_start.rs": [
+    [
+     9,
+     "unused import: `rtlib::*`"
+    ],
+    [
+     12,
+     "manual `RangeInclusive::contains` implementation"
+    ]
+   ],
+   "src/diff/is_surrogate_pair_end.rs": [
+    [
+     9,
+     "unused import: `rtlib::*`"
+    ],
+    [
+     12,
+     "manual `RangeInclusive::contains` implementation"
+    ]
+   ],
+   "src/diff/diff_common_prefix.rs": [
+    [
+     12,
+     "this boolean expression can be simplified"
+    ],
+    [
+     12,
+     "this boolean expression can be simplified"
+    ],
+    [
+     12,
+     "this boolean expression can be simplified"
+    ],
+    [
+     12,
+     "this boolean expression can be simplified"
+    ],
+    [
+     49,
+     "manual `RangeInclusive::contains` implementation"
+    ]
+   ],
+   "src/diff/diff_common_suffix.rs": [
+    [
+     12,
+     "this boolean expression can be simplified"
+    ],
+    [
+     12,
+     "this boolean expression can be simplified"
+    ],
+    [
+     12,
+     "this boolean expression can be simplified"
+    ],
+    [
+     12,
+     "this boolean expression can be simplified"
+    ],
+    [
+     55,
+     "manual `RangeInclusive::contains` implementation"
+    ]
+   ],
+   "src/diff/starts_with_pair_end.rs": [
+    [
+     16,
+     "manual `RangeInclusive::contains` implementation"
+    ]
+   ],
+   "src/diff/ends_with_pair_start.rs": [
+    [
+     16,
+     "manual `RangeInclusive::contains` implementation"
+    ]
+   ],
+   "src/dynamic.rs": [
+    [
+     1376,
+     "unneeded `return` statement"
+    ],
+    [
+     1386,
+     "unneeded `return` statement"
+    ],
+    [
+     2521,
+     "this comparison involving the minimum or maximum element for this type contains a case that is alway"
+    ]
+   ]
+  },
+  "clippy_counts": {
+   "src/diff/is_surrogate_pair_start.rs": 2,
+   "src/diff/is_surrogate_pair_end.rs": 2,
+   "src/diff/diff_common_prefix.rs": 5,
+   "src/diff/diff_common_suffix.rs": 5,
+   "src/diff/starts_with_pair_end.rs": 1,
+   "src/diff/ends_with_pair_start.rs": 1,
+   "src/dynamic.rs": 3
+  },
+  "clippy_lines": {
+   "src/diff/is_surrogate_pair_start.rs": [
+    9,
+    12
+   ],
+   "src/diff/is_surrogate_pair_end.rs": [
+    9,
+    12
+   ],
+   "src/diff/diff_common_prefix.rs": [
+    12,
+    12,
+    12,
+    12,
+    49
+   ],
+   "src/diff/diff_common_suffix.rs": [
+    12,
+    12,
+    12,
+    12,
+    55
+   ],
+   "src/diff/starts_with_pair_end.rs": [
+    16
+   ],
+   "src/diff/ends_with_pair_start.rs": [
+    16
+   ],
+   "src/dynamic.rs": [
+    1376,
+    1386,
+    2521
+   ]
+  }
+ }
+}

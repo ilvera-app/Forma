@@ -1,0 +1,842 @@
+{
+ "lib": "ngeohash",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "encode",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "latitude",
+    "longitude",
+    "numberOfChars"
+   ],
+   "types": [
+    "str",
+    "str",
+    "num"
+   ],
+   "why": "latitude:str[.split() arith?]; longitude:str[.split() arith?]; numberOfChars:num[arith?]",
+   "nProbe": 449,
+   "nGood": 445,
+   "nThrow": 0,
+   "nHang": 4,
+   "hangEx": [
+    [
+     "a-b",
+     "ss",
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     "xe",
+     "s",
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     ".",
+     "xs",
+     {
+      "$num": "Infinity"
+     }
+    ]
+   ],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 79,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "encode_int",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "latitude",
+    "longitude",
+    "bitDepth"
+   ],
+   "types": [
+    "num",
+    "num",
+    "num"
+   ],
+   "why": "latitude:num[arith?]; longitude:num[arith?]; bitDepth:num[arith?]",
+   "nProbe": 500,
+   "nGood": 493,
+   "nThrow": 0,
+   "nHang": 7,
+   "hangEx": [
+    [
+     6,
+     {
+      "$num": "Infinity"
+     },
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     1,
+     52,
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     0,
+     {
+      "$num": "NaN"
+     },
+     {
+      "$num": "Infinity"
+     }
+    ]
+   ],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 253,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "decode_bbox",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "hash_string"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "hash_string:str[.length [i]]",
+   "nProbe": 35,
+   "nGood": 35,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 31,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "decode_bbox_int",
+   "public": false,
+   "calls": [
+    "get_bit"
+   ],
+   "deps": [],
+   "params": [
+    "hashInt",
+    "bitDepth"
+   ],
+   "types": [
+    "num",
+    "num"
+   ],
+   "why": "hashInt:num[callee get_bit callee get_bit]; bitDepth:num[arith arith arith arith]",
+   "nProbe": 296,
+   "nGood": 288,
+   "nThrow": 0,
+   "nHang": 8,
+   "hangEx": [
+    [
+     -2,
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     {
+      "$num": "Infinity"
+     },
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     1,
+     {
+      "$num": "Infinity"
+     }
+    ]
+   ],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 118,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "get_bit",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "bits",
+    "position"
+   ],
+   "types": [
+    "num",
+    "num"
+   ],
+   "why": "bits:num[arith?]; position:num[Math.pow]",
+   "nProbe": 275,
+   "nGood": 275,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 28,
+   "goodRows": 28,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "decode",
+   "public": false,
+   "calls": [
+    "decode_bbox"
+   ],
+   "deps": [],
+   "params": [
+    "hashString"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "hashString:str[callee decode_bbox]",
+   "nProbe": 35,
+   "nGood": 35,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 31,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "decode_int",
+   "public": false,
+   "calls": [
+    "decode_bbox_int"
+   ],
+   "deps": [],
+   "params": [
+    "hash_int",
+    "bitDepth"
+   ],
+   "types": [
+    "any",
+    "num"
+   ],
+   "why": "hash_int:any[]; bitDepth:num[callee decode_bbox_int]",
+   "nProbe": 351,
+   "nGood": 341,
+   "nThrow": 5,
+   "nHang": 5,
+   "hangEx": [
+    [
+     false,
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     7,
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     9,
+     {
+      "$num": "Infinity"
+     }
+    ]
+   ],
+   "nRows": 35,
+   "goodRows": 30,
+   "badRows": 5,
+   "goodShare": 0.86,
+   "distinctOut": 76,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "neighbor",
+   "public": false,
+   "calls": [
+    "decode",
+    "ensure_valid_lon",
+    "ensure_valid_lat",
+    "encode"
+   ],
+   "deps": [],
+   "params": [
+    "hashString",
+    "direction"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "hashString:str[.length]; direction:str[[i] [i]]",
+   "nProbe": 401,
+   "nGood": 401,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 91,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "neighbor_int",
+   "public": false,
+   "calls": [
+    "decode_int",
+    "ensure_valid_lon",
+    "ensure_valid_lat",
+    "encode_int"
+   ],
+   "deps": [],
+   "params": [
+    "hash_int",
+    "direction",
+    "bitDepth"
+   ],
+   "types": [
+    "any",
+    "str",
+    "num"
+   ],
+   "why": "hash_int:any[]; direction:str[[i] [i]]; bitDepth:num[callee encode_int]",
+   "nProbe": 453,
+   "nGood": 443,
+   "nThrow": 7,
+   "nHang": 3,
+   "hangEx": [
+    [
+     "aa",
+     "a1",
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     "a b",
+     "hello",
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     20,
+     "-007",
+     {
+      "$num": "Infinity"
+     }
+    ]
+   ],
+   "nRows": 37,
+   "goodRows": 30,
+   "badRows": 7,
+   "goodShare": 0.81,
+   "distinctOut": 21,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "neighbors",
+   "public": false,
+   "calls": [
+    "decode",
+    "ensure_valid_lon",
+    "ensure_valid_lat",
+    "encode"
+   ],
+   "deps": [],
+   "params": [
+    "hash_string"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "hash_string:str[.length]",
+   "nProbe": 35,
+   "nGood": 35,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 31,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "neighbors_int",
+   "public": false,
+   "calls": [
+    "decode_int",
+    "ensure_valid_lon",
+    "ensure_valid_lat",
+    "encode_int"
+   ],
+   "deps": [],
+   "params": [
+    "hash_int",
+    "bitDepth"
+   ],
+   "types": [
+    "any",
+    "num"
+   ],
+   "why": "hash_int:any[]; bitDepth:num[callee encode_int]",
+   "nProbe": 358,
+   "nGood": 350,
+   "nThrow": 4,
+   "nHang": 4,
+   "hangEx": [
+    [
+     {
+      "$set": []
+     },
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     10,
+     {
+      "$num": "Infinity"
+     }
+    ],
+    [
+     "bar",
+     {
+      "$num": "Infinity"
+     }
+    ]
+   ],
+   "nRows": 34,
+   "goodRows": 30,
+   "badRows": 4,
+   "goodShare": 0.88,
+   "distinctOut": 57,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "bboxes",
+   "public": false,
+   "calls": [
+    "encode",
+    "decode",
+    "decode_bbox",
+    "neighbor"
+   ],
+   "deps": [],
+   "params": [
+    "minLat",
+    "minLon",
+    "maxLat",
+    "maxLon",
+    "numberOfChars"
+   ],
+   "types": [
+    "str",
+    "str",
+    "str",
+    "str",
+    "num"
+   ],
+   "why": "minLat:str[callee encode]; minLon:str[callee encode]; maxLat:str[callee encode]; maxLon:str[callee encode]; numberOfChars:num[arith callee encode callee encode]",
+   "nProbe": 405,
+   "nGood": 253,
+   "nThrow": 105,
+   "nHang": 47,
+   "hangEx": [
+    [
+     "a-b",
+     "3.5",
+     "-007",
+     "mm",
+     1000
+    ],
+    [
+     "b",
+     "b",
+     "10",
+     "10",
+     5
+    ],
+    [
+     "ab",
+     "z",
+     "10",
+     "z",
+     10
+    ]
+   ],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 27,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "bboxes_int",
+   "public": false,
+   "calls": [
+    "encode_int",
+    "decode_int",
+    "decode_bbox_int",
+    "neighbor_int"
+   ],
+   "deps": [],
+   "params": [
+    "minLat",
+    "minLon",
+    "maxLat",
+    "maxLon",
+    "bitDepth"
+   ],
+   "types": [
+    "num",
+    "num",
+    "num",
+    "num",
+    "num"
+   ],
+   "why": "minLat:num[callee encode_int]; minLon:num[callee encode_int]; maxLat:num[callee encode_int]; maxLon:num[callee encode_int]; bitDepth:num[callee encode_int callee encode_int callee decode_bbox_int callee decode_bbox_int]",
+   "nProbe": 499,
+   "nGood": 439,
+   "nThrow": 1,
+   "nHang": 59,
+   "hangEx": [
+    [
+     3,
+     6,
+     8,
+     20,
+     1000
+    ],
+    [
+     8,
+     -2.5,
+     51,
+     255,
+     1000
+    ],
+    [
+     1,
+     -2.5,
+     20,
+     1,
+     0
+    ]
+   ],
+   "nRows": 31,
+   "goodRows": 30,
+   "badRows": 1,
+   "goodShare": 0.97,
+   "distinctOut": 70,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "ensure_valid_lon",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "lon"
+   ],
+   "types": [
+    "num"
+   ],
+   "why": "lon:num[arith? arith? arith? arith?]",
+   "nProbe": 23,
+   "nGood": 23,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 23,
+   "goodRows": 23,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 21,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "ngeohash",
+   "file": "main.js",
+   "name": "ensure_valid_lat",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "lat"
+   ],
+   "types": [
+    "num"
+   ],
+   "why": "lat:num[arith? arith?]",
+   "nProbe": 23,
+   "nGood": 23,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 23,
+   "goodRows": 23,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 20,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

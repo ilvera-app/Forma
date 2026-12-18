@@ -1,0 +1,78 @@
+{
+ "range-parser/format": {
+  "lib": "range-parser",
+  "fn": "dist/index.js::format",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "{type:str,ranges:Vec<{start:num,end:num}>}"
+  ],
+  "ret": "str",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/range-parser__format.exe",
+  "recorded": 452,
+  "lock": true,
+  "n": 21,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 431
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "range-parser/parse": {
+  "lib": "range-parser",
+  "fn": "dist/index.js::parse",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "str"
+  ],
+  "ret": "{code:num,type:str,ranges:Vec<{start:num,end:num}>}",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/range-parser__parse.exe",
+  "recorded": 862,
+  "lock": true,
+  "n": 563,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 299
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "range-parser/parsePos": {
+  "lib": "range-parser",
+  "fn": "dist/index.js::parsePos",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/range-parser__parsePos.exe",
+  "recorded": 955,
+  "lock": true,
+  "n": 133,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 822
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "range-parser/combineRanges": {
+  "lib": "range-parser",
+  "fn": "dist/index.js::combineRanges",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "assignment to a member",
+  "recorded": 544,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ }
+}

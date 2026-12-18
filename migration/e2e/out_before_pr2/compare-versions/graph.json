@@ -1,0 +1,1258 @@
+{
+ "compare-versions/lib/esm/utils.js::validateAndParse": {
+  "id": "compare-versions/lib/esm/utils.js::validateAndParse",
+  "lib": "compare-versions",
+  "kind": "fn",
+  "fn": "lib/esm/utils.js::validateAndParse",
+  "file": "lib/esm/utils.js",
+  "name": "validateAndParse",
+  "module": "utils",
+  "lifted": "ok",
+  "rec_n": 594,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "result holds a regex match array (it also carries index, input and groups)"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "validate_and_parse",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_compare_versions",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 594,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 34,
+     "cap": 83
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "compare-versions/lib/esm/utils.js::isWildcard": {
+  "id": "compare-versions/lib/esm/utils.js::isWildcard",
+  "lib": "compare-versions",
+  "kind": "fn",
+  "fn": "lib/esm/utils.js::isWildcard",
+  "file": "lib/esm/utils.js",
+  "name": "isWildcard",
+  "module": "utils",
+  "lifted": "ok",
+  "rec_n": 465,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__isWildcard.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__isWildcard.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "bool",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_wildcard",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_compare_versions",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 428,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 37,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 465,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 53
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "compare-versions/lib/esm/utils.js::tryParse": {
+  "id": "compare-versions/lib/esm/utils.js::tryParse",
+  "lib": "compare-versions",
+  "kind": "fn",
+  "fn": "lib/esm/utils.js::tryParse",
+  "file": "lib/esm/utils.js",
+  "name": "tryParse",
+  "module": "utils",
+  "lifted": "ok",
+  "rec_n": 528,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__tryParse.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__tryParse.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "Uni<num|str>",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "try_parse",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_compare_versions",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 339,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 189,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 521,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": "unsupported: type Uni<num|str>",
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 8,
+     "cap": 62
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "compare-versions/lib/esm/utils.js::forceType": {
+  "id": "compare-versions/lib/esm/utils.js::forceType",
+  "lib": "compare-versions",
+  "kind": "fn",
+  "fn": "lib/esm/utils.js::forceType",
+  "file": "lib/esm/utils.js",
+  "name": "forceType",
+  "module": "utils",
+  "lifted": "ok",
+  "rec_n": 947,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__forceType.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__forceType.exe",
+   "types": [
+    "str",
+    "str"
+   ],
+   "ret": "Vec<str>",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "force_type",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_compare_versions",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 69,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 878,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 919,
+   "bad": 4,
+   "state": "unresolved",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 7,
+     "cap": 53
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(12, 'this `if` has identical blocks')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(12, 'this `if` has identical blocks')]"
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "compare-versions/lib/esm/utils.js::compareStrings": {
+  "id": "compare-versions/lib/esm/utils.js::compareStrings",
+  "lib": "compare-versions",
+  "kind": "fn",
+  "fn": "lib/esm/utils.js::compareStrings",
+  "file": "lib/esm/utils.js",
+  "name": "compareStrings",
+  "module": "utils",
+  "lifted": "ok",
+  "rec_n": 969,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type clash str vs Uni<num|str>"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "compare_strings",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_compare_versions",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 941,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "2 mismatches of 941 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 29,
+     "cap": 80
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "compare-versions/lib/esm/utils.js::compareSegments": {
+  "id": "compare-versions/lib/esm/utils.js::compareSegments",
+  "lib": "compare-versions",
+  "kind": "fn",
+  "fn": "lib/esm/utils.js::compareSegments",
+  "file": "lib/esm/utils.js",
+  "name": "compareSegments",
+  "module": "utils",
+  "lifted": "ok",
+  "rec_n": 909,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type clash str vs Uni<num|str>"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "compare_segments",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_compare_versions",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 881,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 51,
+     "cap": 74
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "compare-versions/lib/esm/compare.js::compare": {
+  "id": "compare-versions/lib/esm/compare.js::compare",
+  "lib": "compare-versions",
+  "kind": "fn",
+  "fn": "lib/esm/compare.js::compare",
+  "file": "lib/esm/compare.js",
+  "name": "compare",
+  "module": "compare",
+  "lifted": "ok",
+  "rec_n": 1151,
+  "intent": {
+   "facts": 1,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "call of unknown function compareVersions"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "compare",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_compare_versions",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 1109,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 42,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 17,
+     "cap": 65
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "compare-versions/lib/esm/compare.js::assertValidOperator": {
+  "id": "compare-versions/lib/esm/compare.js::assertValidOperator",
+  "lib": "compare-versions",
+  "kind": "fn",
+  "fn": "lib/esm/compare.js::assertValidOperator",
+  "file": "lib/esm/compare.js",
+  "name": "assertValidOperator",
+  "module": "compare",
+  "lifted": "ok",
+  "rec_n": 456,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__assertValidOperator.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__assertValidOperator.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "void",
+   "throws": true,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "assert_valid_operator",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_compare_versions",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 289,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 167,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 456,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 23,
+     "cap": 74
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "compare-versions/lib/esm/validate.js::validate": {
+  "id": "compare-versions/lib/esm/validate.js::validate",
+  "lib": "compare-versions",
+  "kind": "fn",
+  "fn": "lib/esm/validate.js::validate",
+  "file": "lib/esm/validate.js",
+  "name": "validate",
+  "module": "validate",
+  "lifted": "ok",
+  "rec_n": 455,
+  "intent": {
+   "facts": 3,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "module value semver not a printable constant"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "validate",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_compare_versions",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 455,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 27,
+     "cap": 53
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "compare-versions/lib/esm/validate.js::validateStrict": {
+  "id": "compare-versions/lib/esm/validate.js::validateStrict",
+  "lib": "compare-versions",
+  "kind": "fn",
+  "fn": "lib/esm/validate.js::validateStrict",
+  "file": "lib/esm/validate.js",
+  "name": "validateStrict",
+  "module": "validate",
+  "lifted": "ok",
+  "rec_n": 453,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__validateStrict.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__validateStrict.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "bool",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "validate_strict",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_compare_versions",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 302,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 151,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 453,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 27,
+     "cap": 56
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "compare-versions/lib/esm/satisfies.js::satisfies": {
+  "id": "compare-versions/lib/esm/satisfies.js::satisfies",
+  "lib": "compare-versions",
+  "kind": "fn",
+  "fn": "lib/esm/satisfies.js::satisfies",
+  "file": "lib/esm/satisfies.js",
+  "name": "satisfies",
+  "module": "satisfies",
+  "lifted": "ok",
+  "rec_n": 977,
+  "intent": {
+   "facts": 4,
+   "violated": 2,
+   "bugs": 2
+  },
+  "bug_flags": [
+   {
+    "fact": "cv.sat_self",
+    "verdict": "REAL-INSIDE",
+    "input": "\"2.7.8\""
+   },
+   {
+    "fact": "cv.oracle_sat",
+    "verdict": "REAL-INSIDE",
+    "input": "[\"2.1.0\",\"*\"]"
+   }
+  ],
+  "typed": {
+   "status": "none",
+   "why": "string method split"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "satisfies",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_compare_versions",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 949,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "220 Rust lines > cap 170 (3 x 40 + 50)",
+     "rust_lines": 220,
+     "cap": 170
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "LIB:compare-versions": {
+  "id": "LIB:compare-versions",
+  "lib": "compare-versions",
+  "kind": "lib",
+  "assembled": 1,
+  "built": 1,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/compare-versions/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "compare-versions/lib/esm/utils.js::validateAndParse": "dynamic",
+   "compare-versions/lib/esm/utils.js::isWildcard": "typed",
+   "compare-versions/lib/esm/utils.js::tryParse": "typed",
+   "compare-versions/lib/esm/utils.js::forceType": "typed",
+   "compare-versions/lib/esm/utils.js::compareStrings": "dynamic",
+   "compare-versions/lib/esm/utils.js::compareSegments": "dynamic",
+   "compare-versions/lib/esm/compare.js::compare": "dynamic",
+   "compare-versions/lib/esm/compare.js::assertValidOperator": "typed",
+   "compare-versions/lib/esm/validate.js::validate": "dynamic",
+   "compare-versions/lib/esm/validate.js::validateStrict": "typed",
+   "compare-versions/lib/esm/satisfies.js::satisfies": "dynamic"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 2,
+   "failed": 0,
+   "tail": "s\\t_utils_is_wildcard.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_utils_is_wildcard-502d0f224b97c9d7.exe)\n     Running tests\\t_validate_validate_strict.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_validate_validate_strict-1718731edc6bd887.exe)\n   Doc-tests compare_versions_rs\n"
+  },
+  "tests_written": "tests written 2, skipped 3",
+  "crate_name": "compare_versions_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/compare-versions/crate/",
+  "mods": {
+   "utils": [
+    "compare-versions/lib/esm/utils.js::validateAndParse",
+    "compare-versions/lib/esm/utils.js::isWildcard",
+    "compare-versions/lib/esm/utils.js::tryParse",
+    "compare-versions/lib/esm/utils.js::forceType",
+    "compare-versions/lib/esm/utils.js::compareStrings",
+    "compare-versions/lib/esm/utils.js::compareSegments"
+   ],
+   "compare": [
+    "compare-versions/lib/esm/compare.js::compare",
+    "compare-versions/lib/esm/compare.js::assertValidOperator"
+   ],
+   "validate": [
+    "compare-versions/lib/esm/validate.js::validate",
+    "compare-versions/lib/esm/validate.js::validateStrict"
+   ],
+   "satisfies": [
+    "compare-versions/lib/esm/satisfies.js::satisfies"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/compare_versions_rs_check.exe",
+  "clippy_dirty": {
+   "src/utils/force_type.rs": [
+    [
+     12,
+     "this `if` has identical blocks"
+    ]
+   ]
+  },
+  "clippy_counts": {
+   "src/utils/force_type.rs": 1
+  },
+  "clippy_lines": {
+   "src/utils/force_type.rs": [
+    12
+   ]
+  }
+ }
+}

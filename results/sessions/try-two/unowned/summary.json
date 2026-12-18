@@ -1,0 +1,239 @@
+{
+  "artifacts": {
+    "recheck.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "timeline.json": "fa6b0aaf449cc7ff072e36aacc69b977fcad3cc17c4874420c1fee73fc088c90",
+    "world.json": "0846e83ed7dd41f1c892d9903510725b37e3716f19abc7547b26d56fdcb45600"
+  },
+  "attempts": [
+    {
+      "coverage": null,
+      "elapsed": 1000.0,
+      "learning": null,
+      "reasons": [
+        "Unparsed request assertions",
+        "Target inferred from failures"
+      ],
+      "signals": {
+        "concern": 0.5457182787120071,
+        "curiosity": 0.5636911560541803,
+        "delight": 0.02338385796518848,
+        "doubt": 0.8632155160836108,
+        "drive": 0.631140903848846,
+        "familiarity": 0.567651782524879,
+        "frustration": 0.3966260983348042,
+        "satisfaction": 0.05302720520353977,
+        "surprise": 0.30777354762990006
+      },
+      "stage": "first",
+      "status": "hold",
+      "verified": {
+        "artifacts": {
+          "world.json": "e332412e1c1f98a3ec7bedc131d8e2ce5b13e29b22cf1f8a216fab8ca209d36c"
+        },
+        "checkpoint": "201c8c8ca9f3e7b5de73b30ddd562495a9361bf3a648fa4c863e60e5cde37325",
+        "decision": "365c0af73cff0409e6ff52eecf2c73e05583edb2f735f509fc19e956966d88bc",
+        "episode": "f8df41c3d83915e009839f9478f2863a7fdcf881410ac57b967e1d81117b9782",
+        "project": "Dock",
+        "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932"
+      },
+      "work": {
+        "dreams": 2,
+        "evaluated": 840,
+        "files": 6,
+        "goals": 2,
+        "history": 4,
+        "joint": 1,
+        "latent_rows": 10208,
+        "observations": 0,
+        "opinions": 50,
+        "proposed": 10545,
+        "refutations": 0,
+        "world": 109
+      }
+    }
+  ],
+  "brief": "Fix both things.\nassert x(1+2) == 3",
+  "checkpoint": "109754e6f98c13b9a004065124723ade4530935b81135054f1f24f3c076ca8c2",
+  "conditions": [
+    [
+      "original project still current",
+      true
+    ],
+    [
+      "within time budget",
+      true
+    ],
+    [
+      "candidate accepted by the earlier checks",
+      false
+    ],
+    [
+      "all target roles independently mapped",
+      false
+    ],
+    [
+      "the same patch reconstitutes the checked snapshot",
+      false
+    ],
+    [
+      "fresh execution agrees on all mapped calls",
+      null
+    ],
+    [
+      "no regression in tracked callers or neighboring obligations",
+      null
+    ],
+    [
+      "no contradicting document found",
+      null
+    ],
+    [
+      "review complete",
+      false
+    ]
+  ],
+  "decision": {
+    "authorization": null,
+    "chosen": null,
+    "conflicts": [],
+    "directed": false,
+    "disagreement": false,
+    "earlier": null,
+    "expiry": "61c523abe1c9e6c8c049ca2e0e7e6fd6a06a154bbea0865b55fe97523923b43d",
+    "external_changes": 0,
+    "general_correctness": "unknown",
+    "prose": "unverified",
+    "reasons": [
+      "Unparsed request assertions",
+      "Target inferred from failures"
+    ],
+    "recommendation": null,
+    "status": "hold"
+  },
+  "documents": 0,
+  "episode": "61c523abe1c9e6c8c049ca2e0e7e6fd6a06a154bbea0865b55fe97523923b43d",
+  "forecast": {
+    "priority": [
+      {
+        "context": {
+          "assumptions": "ca6bb6d2242c1afae9a718402d8c55d9ef86a0127e6700414a7ca3eb94c189de",
+          "audience": "71bc77fa7ef258d8c2556bbc8870cf322e796ade91874b4d62482b7032580395",
+          "episode": "f8df41c3d83915e009839f9478f2863a7fdcf881410ac57b967e1d81117b9782",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "a3fb0d17d4d25242842d1a9976a52544bd7ebd61b10a00708b7842df36241d3a",
+          "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932",
+          "roles": [
+            "16d252ff4d3cdb8010c6ceae8405491c183bcb36433c0f4e422fff870d8fcf78",
+            "8cba1747bd2aef673b321aa86eadc9ff5de2f495bbc9cde527fa4cd64b6d0272"
+          ]
+        },
+        "cost": 1.0,
+        "id": "b3068d5b6322839b31e6f1af98d4b68c8c1c2253f0ec59555e539069406030a2",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.7203017286943048,
+        "question": "Which assumption blocked billable?",
+        "reason": "Unresolved behavior",
+        "source": "f8df41c3d83915e009839f9478f2863a7fdcf881410ac57b967e1d81117b9782",
+        "status": "active",
+        "surprise": 0.4,
+        "uncertainty": 1.0
+      },
+      {
+        "context": {
+          "assumptions": "ca6bb6d2242c1afae9a718402d8c55d9ef86a0127e6700414a7ca3eb94c189de",
+          "audience": "71bc77fa7ef258d8c2556bbc8870cf322e796ade91874b4d62482b7032580395",
+          "episode": "f8df41c3d83915e009839f9478f2863a7fdcf881410ac57b967e1d81117b9782",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "a3fb0d17d4d25242842d1a9976a52544bd7ebd61b10a00708b7842df36241d3a",
+          "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932",
+          "roles": [
+            "16d252ff4d3cdb8010c6ceae8405491c183bcb36433c0f4e422fff870d8fcf78",
+            "8cba1747bd2aef673b321aa86eadc9ff5de2f495bbc9cde527fa4cd64b6d0272"
+          ]
+        },
+        "cost": 1.0,
+        "id": "f98c9e781b3c82301d23af8c61b59e1279784a230eb6a7fdd7d2d05ba741d28f",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.7203017286943048,
+        "question": "Which assumption blocked charge?",
+        "reason": "Unresolved behavior",
+        "source": "f8df41c3d83915e009839f9478f2863a7fdcf881410ac57b967e1d81117b9782",
+        "status": "active",
+        "surprise": 0.4,
+        "uncertainty": 1.0
+      },
+      {
+        "context": {
+          "assumptions": "ca6bb6d2242c1afae9a718402d8c55d9ef86a0127e6700414a7ca3eb94c189de",
+          "audience": "71bc77fa7ef258d8c2556bbc8870cf322e796ade91874b4d62482b7032580395",
+          "episode": "f8df41c3d83915e009839f9478f2863a7fdcf881410ac57b967e1d81117b9782",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "a3fb0d17d4d25242842d1a9976a52544bd7ebd61b10a00708b7842df36241d3a",
+          "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932",
+          "roles": [
+            "16d252ff4d3cdb8010c6ceae8405491c183bcb36433c0f4e422fff870d8fcf78",
+            "8cba1747bd2aef673b321aa86eadc9ff5de2f495bbc9cde527fa4cd64b6d0272"
+          ]
+        },
+        "cost": 1.5,
+        "id": "0c0690c251c84d17a71ab47300c46b064aea498bc97d0453d168319e8312429d",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.4046198297771064,
+        "question": "What should billable return on [-1, 8]?",
+        "reason": "2 different predictions remain",
+        "source": "f8df41c3d83915e009839f9478f2863a7fdcf881410ac57b967e1d81117b9782",
+        "status": "active",
+        "surprise": 0.4,
+        "uncertainty": 0.9999990000000001
+      }
+    ]
+  },
+  "goals": 0,
+  "identity": "owner",
+  "learning": 0,
+  "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+  "observations": 0,
+  "original": "bbc5fcd1f13f01e169a072d869a37c356dba3b341462d983f09a9ac111f2c63e",
+  "review": {
+    "fresh": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "issues": null,
+    "trial": {
+      "artifacts": {
+        "world.json": "e332412e1c1f98a3ec7bedc131d8e2ce5b13e29b22cf1f8a216fab8ca209d36c"
+      },
+      "checkpoint": "201c8c8ca9f3e7b5de73b30ddd562495a9361bf3a648fa4c863e60e5cde37325",
+      "decision": "365c0af73cff0409e6ff52eecf2c73e05583edb2f735f509fc19e956966d88bc",
+      "episode": "f8df41c3d83915e009839f9478f2863a7fdcf881410ac57b967e1d81117b9782",
+      "project": "Dock",
+      "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932"
+    }
+  },
+  "route": {
+    "diagnose": false,
+    "patterns": "off",
+    "reason": "No usable additional observations",
+    "split": false,
+    "study": 0
+  },
+  "source": {
+    "coverage": "selected source files and statically identifiable references",
+    "files": 6,
+    "links": 5,
+    "omitted": 0,
+    "possible_links": 2,
+    "project": "Dock",
+    "revision": "a6ef7bf3dcb276b1bfd90a9a575728121054a2b8cbb1d5564f3e256cf7622932",
+    "status": {
+      "parsed": 5,
+      "text": 1
+    },
+    "symbols": 6
+  },
+  "study": "partner"
+}

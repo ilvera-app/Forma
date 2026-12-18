@@ -1,0 +1,116 @@
+{
+ "library": "percentile",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "p in [0,100], non-empty numeric list",
+  "p in [0,100]",
+  "valid",
+  "outside (empty list)",
+  "outside (non-number p)"
+ ],
+ "facts": [
+  {
+   "id": "pc.member",
+   "function": "percentile",
+   "fact": "result is a member of the list; p=0 gives min; p=100 gives max (numeric lists)",
+   "source": "README",
+   "confidence": "high",
+   "domain": "p in [0,100], non-empty numeric list",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "pc.monotone",
+   "function": "percentile",
+   "fact": "p1<=p2 => percentile(p1)<=percentile(p2)",
+   "source": "law",
+   "confidence": "high",
+   "domain": "p in [0,100]",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "pc.nearzero",
+   "function": "percentile",
+   "fact": "tiny positive p (0.0001) returns the minimum, same as p=0",
+   "source": "law (continuity at 0)",
+   "confidence": "high",
+   "domain": "p in [0,100]",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "pc.array",
+   "function": "percentile",
+   "fact": "percentile([p1,p2],l) == [percentile(p1,l),percentile(p2,l)]; input list not mutated",
+   "source": "JSDoc",
+   "confidence": "high",
+   "domain": "valid",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "pc.empty",
+   "function": "percentile",
+   "fact": "empty list does not return undefined silently",
+   "source": "law: valid-looking input",
+   "confidence": "low",
+   "domain": "outside (empty list)",
+   "trials": 1,
+   "violations": 1,
+   "status": "REAL-OUTSIDE"
+  },
+  {
+   "id": "pc.null_p",
+   "function": "percentile",
+   "fact": "p=null (Number(null)=0) treated like p=0; p=\"50\" works; p=\"\"",
+   "source": "source validateInput uses Number(p)",
+   "confidence": "medium",
+   "domain": "outside (non-number p)",
+   "trials": 6,
+   "violations": 5,
+   "status": "REAL-OUTSIDE"
+  },
+  {
+   "id": "pc.fn_nan",
+   "function": "percentile",
+   "fact": "with fn extractor and NaN values sorting is stable/no crash; strings sorted as strings",
+   "source": "JSDoc",
+   "confidence": "low",
+   "domain": "valid",
+   "trials": 1,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [
+  {
+   "fact": "pc.empty",
+   "verdict": "REAL-OUTSIDE",
+   "function": "percentile",
+   "input": "percentile(50,[])",
+   "original_output": "undefined",
+   "why_unintended": "percentile(50,[]) returns undefined with no error.",
+   "proposed_fix": "Throw or document.",
+   "reported_reason": "empty list gives undefined silently (no error)",
+   "inside_intended_domain": false
+  },
+  {
+   "fact": "pc.null_p",
+   "verdict": "REAL-OUTSIDE",
+   "function": "percentile",
+   "input": "null on [3,1,2]",
+   "original_output": "undefined",
+   "why_unintended": "validateInput accepts p=\"0\", null, false, \"\" (Number(p)==0) but getPsValue tests p===0 so they return undefined instead of the minimum.",
+   "proposed_fix": "Use Number(p) in getPsValue.",
+   "reported_reason": "validated as number 0..100 but result is undefined (expected 1)",
+   "inside_intended_domain": false
+  }
+ ],
+ "own_tests": null
+}

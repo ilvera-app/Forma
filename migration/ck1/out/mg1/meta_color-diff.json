@@ -1,0 +1,457 @@
+{
+ "lib": "color-diff",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "color-diff",
+   "file": "lib/diff.js",
+   "name": "ciede2000",
+   "public": false,
+   "calls": [
+    "hpF",
+    "dhpF",
+    "radians",
+    "aHpF"
+   ],
+   "deps": [
+    {
+     "local": "rgbaToLab",
+     "module": "./convert.js",
+     "kind": "local",
+     "member": "rgbaToLab"
+    }
+   ],
+   "params": [
+    "c1",
+    "c2",
+    "bc"
+   ],
+   "types": [
+    {
+     "rec": []
+    },
+    {
+     "rec": []
+    },
+    "any"
+   ],
+   "why": "c1:{\"rec\":[]}[.L .a .b]; c2:{\"rec\":[]}[.L .a .b]; bc:any[]",
+   "nProbe": 448,
+   "nGood": 42,
+   "nThrow": 406,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 10,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "color-diff",
+   "file": "lib/diff.js",
+   "name": "degrees",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "n"
+   ],
+   "types": [
+    "num"
+   ],
+   "why": "n:num[arith?]",
+   "nProbe": 26,
+   "nGood": 26,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 26,
+   "goodRows": 26,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 26,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "color-diff",
+   "file": "lib/diff.js",
+   "name": "radians",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "n"
+   ],
+   "types": [
+    "num"
+   ],
+   "why": "n:num[arith?]",
+   "nProbe": 26,
+   "nGood": 26,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 26,
+   "goodRows": 26,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 26,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "color-diff",
+   "file": "lib/diff.js",
+   "name": "hpF",
+   "public": false,
+   "calls": [
+    "degrees"
+   ],
+   "deps": [],
+   "params": [
+    "x",
+    "y"
+   ],
+   "types": [
+    "num",
+    "num"
+   ],
+   "why": "x:num[===num]; y:num[===num]",
+   "nProbe": 305,
+   "nGood": 305,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 190,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "color-diff",
+   "file": "lib/diff.js",
+   "name": "dhpF",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "C1",
+    "C2",
+    "h1p",
+    "h2p"
+   ],
+   "types": [
+    "num",
+    "num",
+    "num",
+    "num"
+   ],
+   "why": "C1:num[arith?]; C2:num[arith?]; h1p:num[arith? arith? arith? arith? arith? arith?]; h2p:num[arith? arith? arith? arith? arith? arith?]",
+   "nProbe": 500,
+   "nGood": 485,
+   "nThrow": 15,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 148,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "color-diff",
+   "file": "lib/diff.js",
+   "name": "aHpF",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "C1",
+    "C2",
+    "h1p",
+    "h2p"
+   ],
+   "types": [
+    "num",
+    "num",
+    "num",
+    "num"
+   ],
+   "why": "C1:num[arith?]; C2:num[arith?]; h1p:num[arith? arith? arith?]; h2p:num[arith? arith? arith?]",
+   "nProbe": 500,
+   "nGood": 485,
+   "nThrow": 15,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 173,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "color-diff",
+   "file": "lib/convert.js",
+   "name": "rgbaToLab",
+   "public": false,
+   "calls": [
+    "normalize",
+    "xyzToLab",
+    "rgbToXyz"
+   ],
+   "deps": [],
+   "params": [
+    "c",
+    "bc"
+   ],
+   "types": [
+    {
+     "rec": []
+    },
+    {
+     "rec": []
+    }
+   ],
+   "why": "c:{\"rec\":[]}[callee normalize .A .R .A .G .A]; bc:{\"rec\":[]}[.R .R .G .G .B .B]",
+   "nProbe": 454,
+   "nGood": 454,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 12,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "color-diff",
+   "file": "lib/convert.js",
+   "name": "rgbToXyz",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "c"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "c:{\"rec\":[]}[.R .G .B]",
+   "nProbe": 53,
+   "nGood": 53,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 19,
+   "goodRows": 19,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 6,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "color-diff",
+   "file": "lib/convert.js",
+   "name": "xyzToLab",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "c"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "c:{\"rec\":[]}[.Y .Z .X]",
+   "nProbe": 53,
+   "nGood": 53,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 21,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "color-diff",
+   "file": "lib/convert.js",
+   "name": "normalize",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "c"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "c:{\"rec\":[]}[.R .G .B .A .r .g]",
+   "nProbe": 53,
+   "nGood": 53,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 53,
+   "status": "read"
+  }
+ ],
+ "deps": [
+  {
+   "module": "./convert.js",
+   "member": "rgbaToLab",
+   "status": "not-a-function-or-missing",
+   "kind": "local"
+  }
+ ],
+ "missing": []
+}

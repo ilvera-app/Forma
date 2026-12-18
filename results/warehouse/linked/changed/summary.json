@@ -1,0 +1,183 @@
+{
+  "artifacts": {
+    "world.json": "0b6a6a9efe9d5c74e56a060d45ced80255b05a3b07626b6b85e260e638f1b464"
+  },
+  "before": "b4e399688769b65c69d535ff9908e7d2f2736d091b0a3956243ee9299f58afee",
+  "brief": "Create stock_days.\nassert stock_days([]) == 0\nassert stock_days([1]) == 1\nassert stock_days([2, 1]) == 5\nassert stock_days([3, -1, 4]) == 11\nassert stock_days([1, 1, 1, -1]) == 8\nassert stock_days([-1, 4]) == 3",
+  "checkpoint": "f80bd404acf75fe7f624d528840eec515c2fba04777a9e8b228e590389f2e632",
+  "decision": {
+    "chosen": null,
+    "competing_relations": [],
+    "counterexamples": [],
+    "disagreement": false,
+    "expiry": "7cdf36769e73a87be75d9a2b081791b63f82e8010673df312c11cfbece2eb08d",
+    "exploratory": [],
+    "general_correctness": "unknown",
+    "language_coverage": "open",
+    "pending": [],
+    "permission": null,
+    "reasons": [
+      "No matching expression for stock_days"
+    ],
+    "recommendation": null,
+    "requested": {},
+    "resource_comparisons": [],
+    "status": "hold"
+  },
+  "episode": "7cdf36769e73a87be75d9a2b081791b63f82e8010673df312c11cfbece2eb08d",
+  "forecast": {
+    "agenda": {
+      "archived": 0,
+      "context": {
+        "assumptions": "a98be2b6c7161c885e10e1f7b8c9567a737d6edeb0d704e683db030ccaacc4b2",
+        "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+        "episode": "7cdf36769e73a87be75d9a2b081791b63f82e8010673df312c11cfbece2eb08d",
+        "family": "code",
+        "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+        "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+        "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+        "roles": [
+          "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+        ]
+      },
+      "pending": 1,
+      "permission": null,
+      "shelved": 0,
+      "transitions": []
+    },
+    "diary": {
+      "executable preview": {
+        "bias": 0.5,
+        "brier": 0.25,
+        "n": 1,
+        "success": 0
+      }
+    },
+    "estimated": 0.5,
+    "new_questions": [
+      {
+        "cost": 1.0,
+        "id": "c954988ab7e38a217b9b2b67deb6710d59e58b0aeac96fb4904ca5b20611242d",
+        "impact": 1.0,
+        "permission": null,
+        "question": "Which assumption blocked stock_days?",
+        "reason": "Unresolved behavior",
+        "source": "7cdf36769e73a87be75d9a2b081791b63f82e8010673df312c11cfbece2eb08d",
+        "surprise": 0.5,
+        "uncertainty": 1.0
+      }
+    ],
+    "next_allocation": {
+      "attempts": 349,
+      "attention": 7,
+      "exploration": 0.5572947353524706,
+      "innovation": 0.2563723740639645,
+      "patience": 0.41130911547064175,
+      "reflection": 0.41052787664432,
+      "verify": 0.7040883632830233
+    },
+    "observed": 0,
+    "priority": [
+      {
+        "context": {
+          "assumptions": "a98be2b6c7161c885e10e1f7b8c9567a737d6edeb0d704e683db030ccaacc4b2",
+          "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+          "episode": "7cdf36769e73a87be75d9a2b081791b63f82e8010673df312c11cfbece2eb08d",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+          "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+          "roles": [
+            "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+          ]
+        },
+        "cost": 1.0,
+        "id": "c954988ab7e38a217b9b2b67deb6710d59e58b0aeac96fb4904ca5b20611242d",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.6166470369576538,
+        "question": "Which assumption blocked stock_days?",
+        "reason": "Unresolved behavior",
+        "source": "7cdf36769e73a87be75d9a2b081791b63f82e8010673df312c11cfbece2eb08d",
+        "status": "active",
+        "surprise": 0.5,
+        "uncertainty": 1.0
+      }
+    ],
+    "signals": {
+      "after": {
+        "concern": 0.4828505518113295,
+        "curiosity": 0.5043906148723638,
+        "delight": 0.025109798528310488,
+        "doubt": 0.8255634318024755,
+        "drive": 0.5127238251850094,
+        "familiarity": 0.5321937044020917,
+        "frustration": 0.22362589472055572,
+        "satisfaction": 0.046244125661839164,
+        "surprise": 0.36480261702568056
+      },
+      "before": {
+        "concern": 0.36691456243834575,
+        "curiosity": 0.3769791369576663,
+        "delight": 0.026553512908601914,
+        "doubt": 0.6733024840231862,
+        "drive": 0.2867041573207191,
+        "familiarity": 0.5744719356667634,
+        "frustration": 0.030894207985734633,
+        "satisfaction": 0.05314876188060469,
+        "surprise": 0.020665061117383064
+      },
+      "inputs": {
+        "chance_to_learn": 0.85,
+        "conflict": 0.0,
+        "estimate": 0.5,
+        "impact": 0.75,
+        "measured": 0,
+        "novelty": 0.0,
+        "obstruction": 1.0,
+        "preference": null,
+        "uncertainty": 1.0
+      },
+      "step": 6
+    },
+    "unstable": true
+  },
+  "identity": "owner",
+  "inquiries": {},
+  "limitations": [
+    "Source remains unchanged",
+    "Static dependencies may be incomplete",
+    "Only isolated generated functions ran",
+    "Additional prose and unseen inputs remain open"
+  ],
+  "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+  "practice": null,
+  "source": {
+    "coverage": "selected source files and statically identifiable references",
+    "files": 1,
+    "links": 0,
+    "omitted": 0,
+    "possible_links": 0,
+    "project": "warehouse",
+    "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+    "status": {
+      "parsed": 1
+    },
+    "symbols": 1
+  },
+  "targets": [],
+  "totals": {
+    "dreams": 1,
+    "evaluated": 420,
+    "files": 1,
+    "goals": 1,
+    "history": 3,
+    "joint": 0,
+    "latent_rows": 3267,
+    "observations": 0,
+    "opinions": 50,
+    "proposed": 3514,
+    "refutations": 0,
+    "world": 10
+  }
+}

@@ -1,0 +1,928 @@
+{
+  "direct_visible_source": 22,
+  "harness": "9c87ea8894eb21f151ebc4cc1baa24f53c5b82c2fc0d68172f0ae18a6ce842b1",
+  "inventory": {
+    "flask": {
+      "all_top_level_functions": 69,
+      "files": 23,
+      "signatures": 35
+    },
+    "micropython": {
+      "all_top_level_functions": 387,
+      "files": 185,
+      "signatures": 245
+    },
+    "pytest": {
+      "all_top_level_functions": 529,
+      "files": 90,
+      "signatures": 337
+    },
+    "requests": {
+      "all_top_level_functions": 69,
+      "files": 19,
+      "signatures": 40
+    },
+    "seaborn": {
+      "all_top_level_functions": 129,
+      "files": 47,
+      "signatures": 47
+    },
+    "stdlib": {
+      "admitted": 22,
+      "all_top_level_functions": 2689,
+      "domain_missing": 15,
+      "duplicate": 1,
+      "files": 488,
+      "projected": 38,
+      "signatures": 1533
+    }
+  },
+  "n": 22,
+  "scope": "selected compatible calls on extracted declarations, including simple operator primitives",
+  "sources": [
+    {
+      "checks": 58,
+      "file": "_pydatetime.py",
+      "id": "interface/0",
+      "line": 16,
+      "name": "_cmp",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "diverse": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "id": "410f79eff9d434321104fae8843d0f4450b5460796325244cef06d67e48afcfe",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "410f79eff9d434321104fae8843d0f4450b5460796325244cef06d67e48afcfe",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "_pydatetime.py",
+      "id": "interface/1",
+      "line": 53,
+      "name": "_days_before_year",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "diverse": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "offered": false,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "_pydatetime.py",
+      "id": "interface/2",
+      "line": 275,
+      "name": "_is_ascii_digit",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "1d37271b9971810caaea8739845c5b32c54e573c5c72eb1de019b11bd8209160",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "7a9ae814804cb5e6bb518316dd1786c5cd9ed0b217115664904c6aa932dba0d4",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "id": "7a9ae814804cb5e6bb518316dd1786c5cd9ed0b217115664904c6aa932dba0d4",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "80c5dc98d9e8d443949504a35ab5855b9b8ea14b811291cfb7a46b7d47e92e74",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "id": "80c5dc98d9e8d443949504a35ab5855b9b8ea14b811291cfb7a46b7d47e92e74",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "ctypes/__init__.py",
+      "id": "interface/3",
+      "line": 316,
+      "name": "ARRAY",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "8596374565dd8d910cce55ed57c4bc683d9196589253a38039cacb30625a0ea2",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "8596374565dd8d910cce55ed57c4bc683d9196589253a38039cacb30625a0ea2",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "none": {
+          "id": "8596374565dd8d910cce55ed57c4bc683d9196589253a38039cacb30625a0ea2",
+          "offered": true,
+          "passed": true,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "8596374565dd8d910cce55ed57c4bc683d9196589253a38039cacb30625a0ea2",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "random": {
+          "id": "8596374565dd8d910cce55ed57c4bc683d9196589253a38039cacb30625a0ea2",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "encodings/punycode.py",
+      "id": "interface/4",
+      "line": 70,
+      "name": "T",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "diverse": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "offered": false,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/5",
+      "line": 27,
+      "name": "lt",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "5bef8ca40807e26b9511c82534f538a459a19b161fcaa63799dbd7a0e95a8fd8",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "5bef8ca40807e26b9511c82534f538a459a19b161fcaa63799dbd7a0e95a8fd8",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "id": "143fa2cec68a1dea538de11c39dc4bcfd9666cf5d9d12e44a448c0da5d0ba6b6",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "7ceeb8787f32b900cd2e4368d787d2a5697feb8758730d192f57f795c10c25d2",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "id": "7ceeb8787f32b900cd2e4368d787d2a5697feb8758730d192f57f795c10c25d2",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/6",
+      "line": 31,
+      "name": "le",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "5bef8ca40807e26b9511c82534f538a459a19b161fcaa63799dbd7a0e95a8fd8",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "5bef8ca40807e26b9511c82534f538a459a19b161fcaa63799dbd7a0e95a8fd8",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "none": {
+          "id": "143fa2cec68a1dea538de11c39dc4bcfd9666cf5d9d12e44a448c0da5d0ba6b6",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "7ceeb8787f32b900cd2e4368d787d2a5697feb8758730d192f57f795c10c25d2",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "id": "143fa2cec68a1dea538de11c39dc4bcfd9666cf5d9d12e44a448c0da5d0ba6b6",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/7",
+      "line": 35,
+      "name": "eq",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "7ceeb8787f32b900cd2e4368d787d2a5697feb8758730d192f57f795c10c25d2",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "7ceeb8787f32b900cd2e4368d787d2a5697feb8758730d192f57f795c10c25d2",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "none": {
+          "id": "143fa2cec68a1dea538de11c39dc4bcfd9666cf5d9d12e44a448c0da5d0ba6b6",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "7ceeb8787f32b900cd2e4368d787d2a5697feb8758730d192f57f795c10c25d2",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "random": {
+          "id": "7ceeb8787f32b900cd2e4368d787d2a5697feb8758730d192f57f795c10c25d2",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/8",
+      "line": 39,
+      "name": "ne",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "85bb699fec69923f26cfe01cbb6887b5ecb6a6b117b20e7ac5f5b297bab85ef5",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "85bb699fec69923f26cfe01cbb6887b5ecb6a6b117b20e7ac5f5b297bab85ef5",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "id": "bf258e08beaf6c9d191f949149a4051cb064c115a2c263ccf1aa43d616851fd0",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "bf258e08beaf6c9d191f949149a4051cb064c115a2c263ccf1aa43d616851fd0",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "id": "85bb699fec69923f26cfe01cbb6887b5ecb6a6b117b20e7ac5f5b297bab85ef5",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/9",
+      "line": 43,
+      "name": "ge",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "bf258e08beaf6c9d191f949149a4051cb064c115a2c263ccf1aa43d616851fd0",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "bf258e08beaf6c9d191f949149a4051cb064c115a2c263ccf1aa43d616851fd0",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "none": {
+          "id": "bf258e08beaf6c9d191f949149a4051cb064c115a2c263ccf1aa43d616851fd0",
+          "offered": true,
+          "passed": true,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "bf258e08beaf6c9d191f949149a4051cb064c115a2c263ccf1aa43d616851fd0",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "random": {
+          "id": "bf258e08beaf6c9d191f949149a4051cb064c115a2c263ccf1aa43d616851fd0",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/10",
+      "line": 47,
+      "name": "gt",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "bf258e08beaf6c9d191f949149a4051cb064c115a2c263ccf1aa43d616851fd0",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "bf258e08beaf6c9d191f949149a4051cb064c115a2c263ccf1aa43d616851fd0",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "id": "bf258e08beaf6c9d191f949149a4051cb064c115a2c263ccf1aa43d616851fd0",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "bf258e08beaf6c9d191f949149a4051cb064c115a2c263ccf1aa43d616851fd0",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "id": "bf258e08beaf6c9d191f949149a4051cb064c115a2c263ccf1aa43d616851fd0",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/11",
+      "line": 75,
+      "name": "add",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "c098c1a867ef088649417af01a0720ee9c8968520beb44d81e9b8119f6ecf2b5",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "c098c1a867ef088649417af01a0720ee9c8968520beb44d81e9b8119f6ecf2b5",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "none": {
+          "id": "c098c1a867ef088649417af01a0720ee9c8968520beb44d81e9b8119f6ecf2b5",
+          "offered": true,
+          "passed": true,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "c098c1a867ef088649417af01a0720ee9c8968520beb44d81e9b8119f6ecf2b5",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "random": {
+          "id": "c098c1a867ef088649417af01a0720ee9c8968520beb44d81e9b8119f6ecf2b5",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/12",
+      "line": 83,
+      "name": "floordiv",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "diverse": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "id": "708b1da9fc9723b0c755bf1fa35297e28aa8cb8815c2f877a66b120f6f6ff3be",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/13",
+      "line": 100,
+      "name": "mod",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "diverse": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "id": "11f26a66f23005d7bbcb448bf6a9da038005d9064940d64f0c04eb0794f432fe",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/14",
+      "line": 112,
+      "name": "neg",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "diverse": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "offered": false,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/15",
+      "line": 132,
+      "name": "sub",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "7795082bb59dbb4fe93f6be82ebead9c8fe2bce90890ecb4530efc93e44fe421",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "7795082bb59dbb4fe93f6be82ebead9c8fe2bce90890ecb4530efc93e44fe421",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "none": {
+          "id": "b89de5cb1e1fc1255da4a2591e8ad1a3c649a570bf27fcee15bc57d344dc5c5c",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "b89de5cb1e1fc1255da4a2591e8ad1a3c649a570bf27fcee15bc57d344dc5c5c",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "id": "b89de5cb1e1fc1255da4a2591e8ad1a3c649a570bf27fcee15bc57d344dc5c5c",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/16",
+      "line": 136,
+      "name": "truediv",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "3cdeda702a191b325231ee8f91046189d51243f9a50c0b2aec725ef979aecd45",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "3cdeda702a191b325231ee8f91046189d51243f9a50c0b2aec725ef979aecd45",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "none": {
+          "id": "3cdeda702a191b325231ee8f91046189d51243f9a50c0b2aec725ef979aecd45",
+          "offered": true,
+          "passed": true,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "3cdeda702a191b325231ee8f91046189d51243f9a50c0b2aec725ef979aecd45",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "random": {
+          "id": "3cdeda702a191b325231ee8f91046189d51243f9a50c0b2aec725ef979aecd45",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "operator.py",
+      "id": "interface/17",
+      "line": 153,
+      "name": "contains",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "a99b4bd844e243dafd470b515c6b3ce8e4e3308ef1595b59b07eb987d67744a0",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "a99b4bd844e243dafd470b515c6b3ce8e4e3308ef1595b59b07eb987d67744a0",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "none": {
+          "id": "e711826aae85329889ce6f9717a084e0de3102caa645d06833ce30629e76961a",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "e711826aae85329889ce6f9717a084e0de3102caa645d06833ce30629e76961a",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "id": "e711826aae85329889ce6f9717a084e0de3102caa645d06833ce30629e76961a",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "platform.py",
+      "id": "interface/18",
+      "line": 838,
+      "name": "_unknown_as_blank",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "5e66bd48394ec7cb44eafe3ae2c2da7eee639b27467460a0d9dce35db9e33c84",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "57c8d1098c4b3052c65ee3694e17fd6e3f0009e1062ccc7616ce7643a38f46bf",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "id": "75351848ade074b84db7cdca4189bcca4d123a1e1ffa12eb57bd79bda2056ce7",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "5e66bd48394ec7cb44eafe3ae2c2da7eee639b27467460a0d9dce35db9e33c84",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "random": {
+          "id": "5e66bd48394ec7cb44eafe3ae2c2da7eee639b27467460a0d9dce35db9e33c84",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 51,
+      "file": "pstats.py",
+      "id": "interface/19",
+      "line": 549,
+      "name": "func_get_function_name",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "65f93a42460446fc964cd516cf4f70348df2693a38e8fa179873ed55b9440b39",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "65f93a42460446fc964cd516cf4f70348df2693a38e8fa179873ed55b9440b39",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "none": {
+          "id": "9568a8bf40e9dc6a523ad7e3e7737d8a00474267fa9e4491215549aa46adb3dd",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "9568a8bf40e9dc6a523ad7e3e7737d8a00474267fa9e4491215549aa46adb3dd",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "id": "65f93a42460446fc964cd516cf4f70348df2693a38e8fa179873ed55b9440b39",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "tokenize.py",
+      "id": "interface/20",
+      "line": 567,
+      "name": "_transform_msg",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "5e66bd48394ec7cb44eafe3ae2c2da7eee639b27467460a0d9dce35db9e33c84",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "57c8d1098c4b3052c65ee3694e17fd6e3f0009e1062ccc7616ce7643a38f46bf",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "id": "75351848ade074b84db7cdca4189bcca4d123a1e1ffa12eb57bd79bda2056ce7",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "id": "5e66bd48394ec7cb44eafe3ae2c2da7eee639b27467460a0d9dce35db9e33c84",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        },
+        "random": {
+          "id": "5e66bd48394ec7cb44eafe3ae2c2da7eee639b27467460a0d9dce35db9e33c84",
+          "offered": true,
+          "passed": true,
+          "queries": 2
+        }
+      }
+    },
+    {
+      "checks": 58,
+      "file": "zipimport.py",
+      "id": "interface/21",
+      "line": 567,
+      "name": "_eq_mtime",
+      "project": "stdlib",
+      "scores": {
+        "contrast": {
+          "id": "7ceeb8787f32b900cd2e4368d787d2a5697feb8758730d192f57f795c10c25d2",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "diverse": {
+          "id": "7ceeb8787f32b900cd2e4368d787d2a5697feb8758730d192f57f795c10c25d2",
+          "offered": true,
+          "passed": false,
+          "queries": 2
+        },
+        "none": {
+          "id": "143fa2cec68a1dea538de11c39dc4bcfd9666cf5d9d12e44a448c0da5d0ba6b6",
+          "offered": true,
+          "passed": false,
+          "queries": 0
+        },
+        "ordered": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        },
+        "random": {
+          "offered": false,
+          "passed": false,
+          "queries": 2
+        }
+      }
+    }
+  ],
+  "summary": {
+    "contrast": {
+      "miss": 4,
+      "probes": 44,
+      "proposed": 16,
+      "solved": 12
+    },
+    "diverse": {
+      "miss": 7,
+      "probes": 44,
+      "proposed": 16,
+      "solved": 9
+    },
+    "none": {
+      "miss": 15,
+      "probes": 0,
+      "proposed": 19,
+      "solved": 4
+    },
+    "ordered": {
+      "miss": 9,
+      "probes": 44,
+      "proposed": 16,
+      "solved": 7
+    },
+    "random": {
+      "miss": 7,
+      "probes": 44,
+      "proposed": 15,
+      "solved": 8
+    }
+  }
+}

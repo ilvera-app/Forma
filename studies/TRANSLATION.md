@@ -1,0 +1,11 @@
+# Is the emitted arithmetic the same?
+
+15 December 2026 · Engineering check registered before implementation
+
+Start with the exact two artifacts created for a proposed change, the UTF-8 Python unit and the bytes of a WebAssembly module. Passing a small grid alone cannot justify shipping a compiled version. The question is whether both implement the same mapping under a declared interface. This says nothing about whether that mapping is desired.
+
+Read the Python expression through its syntax tree. Decode the actual stack instructions and control flow of a single, pure exported function independently of the original concept. Reject a different signature, unsupported instructions, a type mismatch or a malformed body. Model signed 64-bit arithmetic including wraparound, canonical Boolean inputs and output, signed comparisons, branches and selection. Validate the module in the execution runtime. See the [WebAssembly instruction table](https://webassembly.github.io/spec/core/appendix/index-instructions.html) and [integer rules](https://webassembly.github.io/spec/core/exec/numerics.html).
+
+Try input boxes in order, signed 64, 32, 16, 8 bits for every integer argument. Booleans take both values. Preserve each attempt. A solver proof of unequal results being impossible can cover an entire box. A counterexample must reproduce against actual binary execution. Keep inconclusive results explicit. Export the binary as a scoped preview only where a proved input box covers the examples and grid. A concrete disagreement in those examples blocks it. Never authorize installation or generalize an output check to the project's behavior.
+
+Check at least 200 unique generated programs (seed 16540) over arithmetic, comparisons and both kinds of branches. Independently compare small cases with CPython in WASI and WebAssembly. Inject at least 100 valid wrong implementations with a known disagreement, including a change invisible to a small grid. Do not silently drop unsupported or inconclusive results. Recheck the two functions in Ferry, including the overflow of a billing amount and the full signed domain of the ceiling function. No human examples, model tuning or promotion based on these checks.

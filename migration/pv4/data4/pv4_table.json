@@ -1,0 +1,943 @@
+[
+ {
+  "lib": "word-wrap",
+  "name": "trimEnd",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (cvc5 confirmed 20/20 goals)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 5
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "word-wrap",
+  "name": "trimTabAndSpaces",
+  "verdict": "UNKNOWN",
+  "tier": "",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "UNKNOWN",
+  "why": "unsupported: string method split"
+ },
+ {
+  "lib": "word-wrap",
+  "name": "identity",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "compare-versions",
+  "name": "isWildcard",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "compare-versions",
+  "name": "forceType",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "PROVEN": 2
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "compare-versions",
+  "name": "assertValidOperator",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "UNKNOWN": 1,
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "compare-versions",
+  "name": "validateStrict",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "UNKNOWN": 1
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "content-type",
+  "name": "isTypeValid",
+  "verdict": "BOUNDED",
+  "tier": "",
+  "src": "f2s1",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "BOUNDED",
+  "why": ""
+ },
+ {
+  "lib": "content-type",
+  "name": "isTokenValid",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-1 (z3 only; no PV4 dump of this proof)",
+  "src": "f1s0",
+  "note": "",
+  "modelcheck": "",
+  "plants": {
+   "UNKNOWN": 2,
+   "BOUNDED": 1,
+   "REFUTED": 2
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "content-type",
+  "name": "isTokenCode",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 1,
+   "PROVEN": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "content-type",
+  "name": "parameterValue",
+  "verdict": "UNKNOWN",
+  "tier": "",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "UNKNOWN",
+  "why": "solver: timeout on 18 of 49 goals"
+ },
+ {
+  "lib": "content-type",
+  "name": "unescapeQuotedPairs",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-1 (z3 only; no PV4 dump of this proof)",
+  "src": "f1s0",
+  "note": "",
+  "modelcheck": "A 106/200  B 106/200",
+  "plants": {
+   "UNKNOWN": 4
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "range-parser",
+  "name": "parsePos",
+  "verdict": "UNKNOWN",
+  "tier": "",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "UNKNOWN",
+  "why": "solver: timeout on 17 of 17 goals"
+ },
+ {
+  "lib": "parse-link-header",
+  "name": "checkHeader",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (cvc5 confirmed 2/2 goals)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "PROVEN": 2,
+   "UNKNOWN": 2,
+   "REFUTED": 1
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "tinyduration",
+  "name": "r",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 1
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_commonPrefix",
+  "verdict": "UNKNOWN",
+  "tier": "",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "UNKNOWN",
+  "why": "solver: timeout on 3 of 5 goals"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_commonOverlap_",
+  "verdict": "UNKNOWN",
+  "tier": "",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "UNKNOWN",
+  "why": "unsupported: time limit"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_commonSuffix",
+  "verdict": "UNKNOWN",
+  "tier": "",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "UNKNOWN",
+  "why": "solver: timeout on 5 of 7 goals"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "is_surrogate_pair_start",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 2
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "fast-diff",
+  "name": "is_surrogate_pair_end",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 2
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "fast-diff",
+  "name": "starts_with_pair_end",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "PROVEN": 1,
+   "REFUTED": 1
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "fast-diff",
+  "name": "ends_with_pair_start",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "REFUTED": 2,
+   "UNKNOWN": 1
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "minimist",
+  "name": "isNumber",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "REFUTED": 2,
+   "PROVEN": 2
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "strip-json-comments",
+  "name": "stripWithoutWhitespace",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "jsesc",
+  "name": "fourHexEscape",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (cvc5 confirmed 1/1 goals)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "jsesc",
+  "name": "isString",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 1
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "jsesc",
+  "name": "isNumber",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 1
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "color-diff",
+  "name": "degrees",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "color-diff",
+  "name": "radians",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "color-diff",
+  "name": "hpF",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "REFUTED": 5
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "color-diff",
+  "name": "dhpF",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "PROVEN": 1,
+   "REFUTED": 4
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "color-diff",
+  "name": "aHpF",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 5
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "color-diff",
+  "name": "xyzToLab",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "",
+  "plants": {
+   "REFUTED": 5
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "markdown-table",
+  "name": "defaultStringLength",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "markdown-table",
+  "name": "serialize",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1",
+  "note": "",
+  "modelcheck": "A 8/200  B 8/200",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "ngeohash",
+  "name": "encode_int",
+  "verdict": "BOUNDED",
+  "tier": "",
+  "src": "f1s1",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "BOUNDED",
+  "why": ""
+ },
+ {
+  "lib": "ngeohash",
+  "name": "decode_bbox_int",
+  "verdict": "UNKNOWN",
+  "tier": "",
+  "src": "f1s1",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "UNKNOWN",
+  "why": "solver: timeout on 1 of 1 goals"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "get_bit",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "REFUTED": 1,
+   "PROVEN": 1
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "ngeohash",
+  "name": "decode_int",
+  "verdict": "UNKNOWN",
+  "tier": "",
+  "src": "f2s0",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "UNKNOWN",
+  "why": "solver: timeout on 1 of 1 goals"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "neighbor_int",
+  "verdict": "UNKNOWN",
+  "tier": "",
+  "src": "f1s0",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "UNKNOWN",
+  "why": "solver: timeout on 9 of 9 goals"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "bboxes_int",
+  "verdict": "UNKNOWN",
+  "tier": "",
+  "src": "f1s0",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "UNKNOWN",
+  "why": "unsupported: rust atom ["
+ },
+ {
+  "lib": "ngeohash",
+  "name": "ensure_valid_lon",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 3,
+   "UNKNOWN": 1
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "ngeohash",
+  "name": "ensure_valid_lat",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 2,
+   "PROVEN": 2
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "fromJulian",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "REFUTED": 5
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "toDays",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "REFUTED": 5
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "deltaT",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "UNKNOWN": 5
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "toDaysTT",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "REFUTED": 4,
+   "UNKNOWN": 1
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "azimuth",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "altitude",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "siderealTime",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "astroRefraction",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "UNKNOWN": 1,
+   "REFUTED": 2
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "sunCoords",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "getPosition",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "observerAngle",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "wrapPi",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "solarTransit",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "civilMidnight",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "nutationObliquity",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "moonCoords",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "getMoonPosition",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "getMoonIllumination",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "hoursLater",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "moonHeight",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "refineMoonCross",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "UNKNOWN",
+  "why": ""
+ },
+ {
+  "lib": "suncalc",
+  "name": "moonHourAngle",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 0/200  B 0/200",
+  "plants": {},
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "percentile",
+  "name": "lessThanZeroError",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (cvc5 confirmed 1/1 goals)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 7/200  B 7/200",
+  "plants": {
+   "REFUTED": 2
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "percentile",
+  "name": "greaterThanHundredError",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 2
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "percentile",
+  "name": "nanError",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 2
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ },
+ {
+  "lib": "percentile",
+  "name": "validateInput",
+  "verdict": "UNKNOWN",
+  "tier": "",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "",
+  "plants": {},
+  "pv3": "UNKNOWN",
+  "why": ""
+ },
+ {
+  "lib": "percentile",
+  "name": "getPsValue",
+  "verdict": "PROVEN",
+  "tier": "PROVEN-2 (no solver goal: same term on both sides)",
+  "src": "d1b",
+  "note": "",
+  "modelcheck": "A 200/200  B 200/200",
+  "plants": {
+   "REFUTED": 3
+  },
+  "pv3": "PROVEN",
+  "why": ""
+ }
+]

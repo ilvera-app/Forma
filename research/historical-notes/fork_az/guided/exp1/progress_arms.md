@@ -1,0 +1,7 @@
+ARM NET net_s0 BT=300000: solved 90/240 cost 4.06 nvar_med 1.0 nodes 201010 bad 0 methods {'engine': 90} stat {} (73s)
+ARM HANDMIX net_s0 BT=300000: solved 91/240 cost 2.82 nvar_med 1.0 nodes 203448 bad 0 methods {'engine': 91} stat {} (32s)
+ARM PLAIN net_s0 BT=300000: solved 73/240 cost 2.04 nvar_med 1.0 nodes 225881 bad 0 methods {'engine': 73} stat {} (31s)
+ARM PLAINEXP net_s0 BT=300000: solved 115/240 cost 3.75 nvar_med 9.0 nodes 246993 bad 0 methods {'engine': 53, 'mitm': 62} stat {'resyn': [1720, 31], 'law': [1296, 627], 'forms': [1421, 77], 'swap': [1440, 99], 'recomb': [1403, 49], 'mitm': [563, 62]} (78s)
+ARM COMB net_s0 BT=300000: solved 124/240 cost 5.55 nvar_med 10.0 nodes 218697 bad 0 methods {'engine': 79, 'mitm': 45} stat {'resyn': [1750, 35], 'law': [1361, 697], 'recomb': [1506, 88], 'swap': [1566, 117], 'forms': [1516, 74], 'mitm': [487, 45]} (87s)
+ARM NET net_s1 BT=300000: solved 97/240 cost 3.70 nvar_med 1.0 nodes 202192 bad 0 methods {'engine': 97} stat {} (69s)
+ARM COMB net_s1 BT=300000: solved 120/240 cost 5.26 nvar_med 9.0 nodes 223909 bad 0 methods {'engine': 74, 'mitm': 46} stat {'resyn': [1723, 32], 'law': [1315, 673], 'swap': [1447, 94], 'forms': [1441, 73], 'recomb': [1422, 54], 'mitm': [511, 46]} (94s)

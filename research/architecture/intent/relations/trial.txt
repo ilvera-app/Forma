@@ -1,0 +1,84 @@
+known|0|0test|Can you run the tests now?
+known|0|0speed|How fast is this thing?
+known|1|1design|What do you think of the layout?
+known|0|0!edit|Don't make any changes yet.
+known|0|0test 1speed|Test Willow and benchmark Copper.
+known|0|1test 0speed|Test Copper and benchmark Willow.
+known|1|1design 0test|Check Copper's design and run Willow's tests.
+known|1|0design 1test|Check Willow's design and run Copper's tests.
+known|0|0edit 1!edit|Update Willow but keep Copper untouched.
+known|0|1edit 0!edit|Update Copper but keep Willow untouched.
+known|1|1speed 1!edit|Profile this for me, no edits.
+known|0|0test 0!edit|Tell me if anything breaks without changing the code.
+known|0|0design 0speed|Is the interface attractive and does it load quickly?
+known|0|0test 0speed 0design|Please check for regressions, measure latency and review the layout.
+known|0|0test 1test|Run the suite for both Willow and Copper.
+known|1|0!edit 1!edit|Don't touch Willow or Copper.
+known|0|1speed 1design|For Copper, assess its speed and how it looks.
+known|0|1!test 0test|Skip tests for Copper but test Willow.
+known|1|0speed 1!speed|Measure runtime on Willow. Don't benchmark Copper.
+known|0|0!design 0test|Forget the visuals for now. Just test it.
+known|0|0!edit 0design|Review the colors, leave the code alone.
+known|1|1test 1!edit|Does it pass the unit tests? Don't change it.
+known|0|1edit 0design|Fix the bug in Copper and review the styling on Willow.
+known|1|0design 1speed|On Willow look at typography. On Copper look at performance.
+known|0|0!edit|This is strictly read-only.
+known|0|0!edit 1edit|Willow is off limits. Please patch Copper.
+known|1|1edit|Go ahead and apply that fix.
+known|0|0test|I'd like to know whether the behavior is correct.
+known|0|0speed|Can you tell me where time is going?
+known|1|1design|Can you assess the visual hierarchy?
+known|0|1test 1!edit|Only run the tests for Copper and keep it unchanged.
+known|1|1!edit 0speed|Hands off Copper. How slow is Willow?
+known|1|1!speed 1design|I don't need speed numbers. Review the appearance.
+known|0|0test 0!edit|The message says "change the code" but do not edit it. Check for bugs.
+known|0|1test|Someone said "test Willow". I actually want the tests on Copper.
+known|0|0test 1speed 0!edit|Run tests on Willow and time Copper, but don't modify Willow.
+known|0|0speed 1test 1design|Profile Willow. For Copper, run tests and check the spacing.
+known|0|1!edit|No one should modify Copper yet.
+known|1|0edit 1!edit|Patch Willow only. Keep Copper exactly as it is.
+known|1|1test 1speed 1design 1!edit|Check correctness, speed and design. Don't edit anything.
+new|0|0translate|Please translate it for me.
+new|1|1backup|Can you back this up?
+new|0|1translate 0backup|Translate Copper and back up Willow.
+new|0|0translate 1backup|Translate Willow and back up Copper.
+new|0|0backup 0edit|Make a backup before you modify it.
+new|1|1!translate|Don't translate this yet.
+new|0|0translate 1test|Localize Willow and run the test suite on Copper.
+new|1|1backup 1!edit|Create a snapshot and don't change anything.
+new|0|1translate|For Copper, prepare a translation of the menu.
+new|1|0backup|Keep a spare copy of Willow.
+new|1|0backup 1backup|Back up Willow and Copper.
+new|0|0translate|I'd like this in German.
+new|0|0!backup 1translate|No backup for Willow. Translate Copper.
+new|0|0backup 0!translate|Archive this, but don't localize it.
+new|1|1translate 1design|Translate the labels and inspect the new layout.
+new|1|0translate 1!translate|Translate Willow but leave Copper's language alone.
+three|0|0test 1speed 2design|Test Willow, benchmark Copper and review the layout on Flint.
+three|0|2test 1speed 0design|Test Flint, benchmark Copper and review the layout on Willow.
+three|2|0!edit 1edit 2!edit|Don't touch Willow or Flint. Modify Copper.
+three|2|2test|Run the tests please.
+three|1|1!edit 2design|Keep Copper read-only and assess the visuals for Flint.
+three|1|1speed 2speed|Compare the speed of Copper and Flint.
+three|0|0test 1test 2test|Test Willow, Copper and Flint.
+three|2|0edit 1!edit 2backup|Update Willow but don't edit Copper. Back up Flint.
+three|0|1translate 2test|Translate Copper and check Flint for bugs.
+three|2|0test 2speed|Test Willow and benchmark it here on Flint.
+three|1|0design 1speed 2!edit|Review Willow's layout. Profile Copper. Leave Flint unchanged.
+three|2|2!edit 2design|Look at the colors but leave the code unchanged.
+none|0||Thank you, that explains it.
+none|1||Yesterday I tested the change myself.
+none|0||The report says "update Willow". That is a quote.
+none|1||A customer mentioned that Copper used to be slow.
+none|0||No tasks for now.
+none|1||We're still thinking about what to do next.
+none|0||The last review covered speed and typography.
+none|0||Here is some context, I'll ask you later.
+focus|0|0test|Please run the tests for me.
+focus|1|1test|Please run the tests for me.
+focus|0|0speed|Can you measure the speed?
+focus|1|1speed|Can you measure the speed?
+focus|0|0!edit|Do not modify this.
+focus|1|1!edit|Do not modify this.
+focus|0|0design|Review the design please.
+focus|1|1design|Review the design please.

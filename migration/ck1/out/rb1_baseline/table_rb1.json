@@ -1,0 +1,5144 @@
+[
+ {
+  "lib": "word-wrap",
+  "file": "index.js",
+  "name": "trimEnd",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "prim",
+   "s_trimEnd",
+   [
+    "fold",
+    [
+     "list",
+     "R{data:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,paramsMap:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,paramsRegexp:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,route:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,suffix:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,variants:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,rank:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>}"
+    ],
+    [
+     "var",
+     "p0"
+    ],
+    "q138a",
+    "q138e",
+    [
+     "lit",
+     "] === "
+    ]
+   ]
+  ],
+  "tree": "P:s_trimEnd(fold:R{data:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,paramsMap:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,paramsRegexp:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,route:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,suffix:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,variants:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>,rank:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>}(LIST0,IN0,S:] === ))",
+  "src": "realise_b1.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "word-wrap",
+  "file": "index.js",
+  "name": "trimTabAndSpaces",
+  "public": false,
+  "calls": [
+   "trimEnd"
+  ],
+  "deps": [],
+  "features": {
+   "callbacks": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "closure/callbacks",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "word-wrap",
+  "file": "index.js",
+  "name": "identity",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "word-wrap",
+  "file": "index.js",
+  "name": "module.exports",
+  "public": true,
+  "calls": [
+   "trimTabAndSpaces"
+  ],
+  "deps": [],
+  "features": {
+   "callbacks": true,
+   "strbuild": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "closure/callbacks",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "compare-versions",
+  "file": "lib/esm/utils.js",
+  "name": "validateAndParse",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "strbuild": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.75,
+  "nHang": 0,
+  "nThrow": 108,
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "compare-versions",
+  "file": "lib/esm/utils.js",
+  "name": "isWildcard",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dnf",
+  "expr": [
+   "or",
+   [
+    "or",
+    [
+     "eq",
+     [
+      "var",
+      "p0"
+     ],
+     [
+      "lit",
+      "*"
+     ]
+    ],
+    [
+     "eq",
+     [
+      "var",
+      "p0"
+     ],
+     [
+      "lit",
+      "X"
+     ]
+    ]
+   ],
+   [
+    "eq",
+    [
+     "var",
+     "p0"
+    ],
+    [
+     "lit",
+     "x"
+    ]
+   ]
+  ],
+  "tree": null,
+  "src": "realise_b1.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "compare-versions",
+  "file": "lib/esm/utils.js",
+  "name": "tryParse",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "compare-versions",
+  "file": "lib/esm/utils.js",
+  "name": "forceType",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "compare-versions",
+  "file": "lib/esm/utils.js",
+  "name": "compareStrings",
+  "public": false,
+  "calls": [
+   "isWildcard",
+   "forceType",
+   "tryParse"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "compare-versions",
+  "file": "lib/esm/utils.js",
+  "name": "compareSegments",
+  "public": true,
+  "calls": [
+   "compareStrings"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "compare-versions",
+  "file": "lib/esm/compare.js",
+  "name": "compare",
+  "public": true,
+  "calls": [
+   "assertValidOperator"
+  ],
+  "deps": [
+   "./compareVersions.js"
+  ],
+  "features": {},
+  "read": false,
+  "types": [
+   "any",
+   "any",
+   "any"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 500,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 500 typed probes (throws 500, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "compare-versions",
+  "file": "lib/esm/compare.js",
+  "name": "assertValidOperator",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "strbuild": true,
+   "throws": true
+  },
+  "read": false,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 96,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 96 typed probes (throws 96, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "compare-versions",
+  "file": "lib/esm/validate.js",
+  "name": "validate",
+  "public": true,
+  "calls": [],
+  "deps": [
+   "./utils.js"
+  ],
+  "features": {
+   "regex": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "regex",
+  "why": "net + checker found no program (lost_after_cex); a candidate was REFUTED by the real function: {\"in\": [\"\"], \"want\": false, \"got\": true}",
+  "realiser": "lost_after_cex"
+ },
+ {
+  "lib": "compare-versions",
+  "file": "lib/esm/validate.js",
+  "name": "validateStrict",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "regex": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "prim",
+   "a_includes:s",
+   [
+    "case",
+    [
+     "var",
+     "p0"
+    ],
+    [
+     [
+      "L<num>",
+      "q24716c0",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "L<str>",
+      "q24716c1",
+      [
+       "var",
+       "q24716c1"
+      ]
+     ],
+     [
+      "R{a:num,b:str}",
+      "q24716c2",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "absent",
+      "q24716c3",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "big",
+      "q24716c4",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "bool",
+      "q24716c5",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "cls",
+      "q24716c6",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "fn",
+      "q24716c7",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "map",
+      "q24716c8",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "null",
+      "q24716c9",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "num",
+      "q24716c10",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "set",
+      "q24716c11",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "str",
+      "q24716c12",
+      [
+       "list",
+       "str"
+      ]
+     ]
+    ]
+   ],
+   [
+    "lit",
+    "m"
+   ]
+  ],
+  "tree": "P:a_includes:s(case:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>(IN0,LIST0,B0,LIST0,LIST0,LIST0,LIST0,LIST0,LIST0,LIST0,LIST0,LIST0,LIST0,LIST0),S:m)",
+  "src": "realise_b1.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "compare-versions",
+  "file": "lib/esm/satisfies.js",
+  "name": "satisfies",
+  "public": true,
+  "calls": [],
+  "deps": [
+   "./compare.js",
+   "./utils.js",
+   "./utils.js"
+  ],
+  "features": {
+   "recursion": true,
+   "regex": true,
+   "callbacks": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "str"
+  ],
+  "goodShare": 0.67,
+  "nHang": 0,
+  "nThrow": 418,
+  "status": "cant",
+  "code": "table-outside-language",
+  "why": "unsupported type or too few usable rows (scope [[\"p0\", \"any\"], [\"p1\", \"str\"]] -> out \"bool\")",
+  "realiser": "not-in-language"
+ },
+ {
+  "lib": "content-type",
+  "file": "dist/index.js",
+  "name": "isTypeValid",
+  "public": true,
+  "calls": [
+   "isTokenCode"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "any",
+   "num"
+  ],
+  "goodShare": 0.94,
+  "nHang": 0,
+  "nThrow": 2,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (refuted); a candidate was REFUTED by the real function: {\"in\": [\"ac-ab\", {\"$absent\": 1}, 0], \"want\": false, \"got\": {\"$fail\": \"throw\"}}",
+  "realiser": "refuted"
+ },
+ {
+  "lib": "content-type",
+  "file": "dist/index.js",
+  "name": "isTokenValid",
+  "public": true,
+  "calls": [
+   "isTokenCode"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "num",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (refuted); a candidate was REFUTED by the real function: {\"in\": [\"cbb0\", 0, 0.1], \"want\": true, \"got\": false}",
+  "realiser": "refuted"
+ },
+ {
+  "lib": "content-type",
+  "file": "dist/index.js",
+  "name": "isTokenCode",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (refuted); a candidate was REFUTED by the real function: {\"in\": [39.4398195669055], \"want\": false, \"got\": true}",
+  "realiser": "refuted"
+ },
+ {
+  "lib": "content-type",
+  "file": "dist/index.js",
+  "name": "parameterValue",
+  "public": false,
+  "calls": [
+   "isTokenCode"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 0.97,
+  "nHang": 0,
+  "nThrow": 1,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "content-type",
+  "file": "dist/index.js",
+  "name": "format",
+  "public": true,
+  "calls": [
+   "isTypeValid",
+   "isTokenValid",
+   "parameterValue"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true,
+   "throws": true
+  },
+  "read": false,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 77,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 77 typed probes (throws 77, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "content-type",
+  "file": "dist/index.js",
+  "name": "parse",
+  "public": true,
+  "calls": [
+   "parseParameters"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "content-type",
+  "file": "dist/index.js",
+  "name": "parseParameters",
+  "public": false,
+  "calls": [
+   "unescapeQuotedPairs"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "any",
+   "num",
+   "num",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 17,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "content-type",
+  "file": "dist/index.js",
+  "name": "unescapeQuotedPairs",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "any",
+   "num"
+  ],
+  "goodShare": 0.91,
+  "nHang": 6,
+  "nThrow": 3,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "range-parser",
+  "file": "dist/index.js",
+  "name": "format",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "regex": true,
+   "strbuild": true,
+   "throws": true
+  },
+  "read": false,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 68,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 68 typed probes (throws 68, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "range-parser",
+  "file": "dist/index.js",
+  "name": "parse",
+  "public": true,
+  "calls": [
+   "parsePos"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true,
+   "objects": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "num",
+   "str"
+  ],
+  "goodShare": 0.8,
+  "nHang": 0,
+  "nThrow": 92,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "range-parser",
+  "file": "dist/index.js",
+  "name": "parsePos",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "any",
+   "num"
+  ],
+  "goodShare": 0.91,
+  "nHang": 1,
+  "nThrow": 3,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "range-parser",
+  "file": "dist/index.js",
+  "name": "combineRanges",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "callbacks": true,
+   "objects": true
+  },
+  "read": false,
+  "types": [
+   {
+    "list": "any"
+   }
+  ],
+  "goodShare": 0.33,
+  "nHang": 0,
+  "nThrow": 2,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 23 typed probes (throws 2, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "parse-link-header",
+  "file": "index.js",
+  "name": "hasRel",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "obj",
+  "expr": [
+   "oget",
+   [
+    "var",
+    "p0"
+   ],
+   [
+    "lit",
+    "rel"
+   ]
+  ],
+  "tree": null,
+  "src": "realise_b1.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "parse-link-header",
+  "file": "index.js",
+  "name": "intoRels",
+  "public": false,
+  "calls": [],
+  "deps": [
+   "xtend"
+  ],
+  "features": {
+   "regex": true,
+   "objects": true
+  },
+  "read": false,
+  "types": [
+   "str",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 296,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 296 typed probes (throws 296, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "parse-link-header",
+  "file": "index.js",
+  "name": "createObjects",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "regex": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 0.83,
+  "nHang": 0,
+  "nThrow": 6,
+  "status": "cant",
+  "code": "regex",
+  "why": "net + checker found no program (refuted); a candidate was REFUTED by the real function: {\"in\": [\"next\", \"=\"], \"want\": \"next\", \"got\": {\"$fail\": \"throw\"}}",
+  "realiser": "refuted"
+ },
+ {
+  "lib": "parse-link-header",
+  "file": "index.js",
+  "name": "parseLink",
+  "public": false,
+  "calls": [],
+  "deps": [
+   "querystring",
+   "url",
+   "xtend"
+  ],
+  "features": {
+   "regex": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "regex",
+  "why": "net + checker found no program (refuted); a candidate was REFUTED by the real function: {\"in\": [\">\"], \"want\": {\"$rec\": {\"url\": \"\"}}, \"got\": {\"$null\": 1}}",
+  "realiser": "refuted"
+ },
+ {
+  "lib": "parse-link-header",
+  "file": "index.js",
+  "name": "checkHeader",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "not",
+   [
+    "prim",
+    "s_includes",
+    [
+     "prim",
+     "s_replaceAll",
+     [
+      "lit",
+      " "
+     ],
+     [
+      "var",
+      "p0"
+     ],
+     [
+      "lit",
+      "\n"
+     ]
+    ],
+    [
+     "var",
+     "p0"
+    ]
+   ]
+  ],
+  "tree": "not(P:s_includes(P:s_replaceAll(S: ,IN0,S:\n),IN0))",
+  "src": "realise_b1.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "parse-link-header",
+  "file": "index.js",
+  "name": "module.exports",
+  "public": true,
+  "calls": [
+   "checkHeader"
+  ],
+  "deps": [],
+  "features": {
+   "regex": true,
+   "objects": true
+  },
+  "read": false,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 44 typed probes (throws 0, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "querystringify",
+  "file": "index.js",
+  "name": "decode",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "regex": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "regex",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "querystringify",
+  "file": "index.js",
+  "name": "encode",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "querystringify",
+  "file": "index.js",
+  "name": "querystring",
+  "public": true,
+  "calls": [
+   "decode"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "regex": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "querystringify",
+  "file": "index.js",
+  "name": "querystringify",
+  "public": true,
+  "calls": [
+   "encode"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "tinyduration",
+  "file": "dist/index.js",
+  "name": "r",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "tinyduration",
+  "file": "dist/index.js",
+  "name": "parseNum",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "tinyduration",
+  "file": "dist/index.js",
+  "name": "parse",
+  "public": true,
+  "calls": [
+   "parseNum"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "objects": true,
+   "throws": true
+  },
+  "read": false,
+  "types": [
+   "any",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 303,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 303 typed probes (throws 303, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "tinyduration",
+  "file": "dist/index.js",
+  "name": "s",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "num",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "tinyduration",
+  "file": "dist/index.js",
+  "name": "serialize",
+  "public": true,
+  "calls": [
+   "s"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 14,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "diff_main",
+  "public": false,
+  "calls": [
+   "find_cursor_edit_diff",
+   "diff_commonPrefix",
+   "diff_commonSuffix",
+   "diff_compute_",
+   "diff_cleanupMerge",
+   "diff_cleanupSemantic"
+  ],
+  "deps": [],
+  "features": {},
+  "read": false,
+  "types": [
+   "str",
+   "str",
+   "any",
+   "any",
+   "any"
+  ],
+  "goodShare": 0.33,
+  "nHang": 0,
+  "nThrow": 174,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 500 typed probes (throws 174, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "diff_compute_",
+  "public": false,
+  "calls": [
+   "diff_halfMatch_",
+   "diff_main",
+   "diff_bisect_"
+  ],
+  "deps": [],
+  "features": {},
+  "read": false,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 401 typed probes (throws 0, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "diff_bisect_",
+  "public": false,
+  "calls": [
+   "diff_bisectSplit_"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": false,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 401 typed probes (throws 0, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "diff_bisectSplit_",
+  "public": false,
+  "calls": [
+   "diff_main"
+  ],
+  "deps": [],
+  "features": {},
+  "read": false,
+  "types": [
+   "str",
+   "str",
+   "any",
+   "any"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 17,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 500 typed probes (throws 17, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "diff_commonPrefix",
+  "public": false,
+  "calls": [
+   "is_surrogate_pair_start"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "diff_commonOverlap_",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "diff_commonSuffix",
+  "public": false,
+  "calls": [
+   "is_surrogate_pair_end"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "diff_halfMatch_",
+  "public": false,
+  "calls": [
+   "diff_commonPrefix",
+   "diff_commonSuffix"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "diff_cleanupSemantic",
+  "public": false,
+  "calls": [
+   "diff_cleanupMerge",
+   "diff_cleanupSemanticLossless",
+   "diff_commonOverlap_"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": false,
+  "types": [
+   {
+    "list": "any"
+   }
+  ],
+  "goodShare": 0.5,
+  "nHang": 0,
+  "nThrow": 21,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 23 typed probes (throws 21, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "diff_cleanupSemanticLossless",
+  "public": false,
+  "calls": [
+   "diff_commonSuffix"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   {
+    "list": "any"
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "constant-only",
+  "why": "the program is a constant after a guard (dec); a constant is not a rebuild",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "diff_cleanupMerge",
+  "public": false,
+  "calls": [
+   "ends_with_pair_start",
+   "starts_with_pair_end",
+   "diff_commonPrefix",
+   "diff_commonSuffix"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   {
+    "list": "any"
+   },
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 39,
+  "nThrow": 22,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "is_surrogate_pair_start",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (refuted); a candidate was REFUTED by the real function: {\"in\": [400], \"want\": false, \"got\": true}",
+  "realiser": "refuted"
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "is_surrogate_pair_end",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "eq",
+   [
+    "var",
+    "p0"
+   ],
+   [
+    "lit",
+    57
+   ]
+  ],
+  "tree": "eq:num(IN0,N:57)",
+  "src": "realise_b1.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "starts_with_pair_end",
+  "public": false,
+  "calls": [
+   "is_surrogate_pair_end"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "somec",
+   [
+    "var",
+    "p0"
+   ],
+   "q89723",
+   [
+    "eq",
+    [
+     "var",
+     "q89723"
+    ],
+    [
+     "lit",
+     "_"
+    ]
+   ]
+  ],
+  "tree": "somec(IN0,eq:str(B0,S:_))",
+  "src": "realise_b1.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "ends_with_pair_start",
+  "public": false,
+  "calls": [
+   "is_surrogate_pair_start"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (refuted); a candidate was REFUTED by the real function: {\"in\": [\"elengthrl.\"], \"want\": false, \"got\": true}",
+  "realiser": "refuted"
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "remove_empty_tuples",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": false,
+  "types": [
+   "str"
+  ],
+  "goodShare": 0.33,
+  "nHang": 0,
+  "nThrow": 34,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 35 typed probes (throws 34, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "make_edit_splice",
+  "public": false,
+  "calls": [
+   "ends_with_pair_start",
+   "starts_with_pair_end",
+   "remove_empty_tuples"
+  ],
+  "deps": [],
+  "features": {},
+  "read": false,
+  "types": [
+   "str",
+   "any",
+   "any",
+   "str"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 27,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 458 typed probes (throws 27, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "find_cursor_edit_diff",
+  "public": false,
+  "calls": [
+   "make_edit_splice"
+  ],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str",
+   "any"
+  ],
+  "goodShare": 0.78,
+  "nHang": 0,
+  "nThrow": 244,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (lost_after_cex); a candidate was REFUTED by the real function: {\"in\": [\"1AA\", \"\", 5e-324], \"want\": [[-1, \"1AA\"]], \"got\": {\"$null\": 1}}",
+  "realiser": "lost_after_cex"
+ },
+ {
+  "lib": "fast-diff",
+  "file": "diff.js",
+  "name": "diff",
+  "public": true,
+  "calls": [
+   "diff_main"
+  ],
+  "deps": [],
+  "features": {},
+  "read": false,
+  "types": [
+   "str",
+   "str",
+   "any",
+   "any"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 325,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 500 typed probes (throws 325, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "minimist",
+  "file": "index.js",
+  "name": "hasKey",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "callbacks": true,
+   "objects": true
+  },
+  "read": false,
+  "types": [
+   "any",
+   "str"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 416,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 416 typed probes (throws 416, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "minimist",
+  "file": "index.js",
+  "name": "isNumber",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "regex": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "regex",
+  "why": "net + checker found no program (lost_after_cex); a candidate was REFUTED by the real function: {\"in\": [[-2]], \"want\": true, \"got\": false}",
+  "realiser": "lost_after_cex"
+ },
+ {
+  "lib": "minimist",
+  "file": "index.js",
+  "name": "isConstructorOrProto",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dnf",
+  "expr": [
+   "not",
+   [
+    "and",
+    [
+     "not",
+     [
+      "eq",
+      [
+       "var",
+       "p1"
+      ],
+      [
+       "lit",
+       "__proto__"
+      ]
+     ]
+    ],
+    [
+     "not",
+     [
+      "eq",
+      [
+       "var",
+       "p1"
+      ],
+      [
+       "lit",
+       "constructor"
+      ]
+     ]
+    ]
+   ]
+  ],
+  "tree": null,
+  "src": "realise_b1.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "minimist",
+  "file": "index.js",
+  "name": "module.exports",
+  "public": true,
+  "calls": [
+   "isConstructorOrProto",
+   "isNumber",
+   "hasKey"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "regex": true,
+   "callbacks": true,
+   "strbuild": true,
+   "objects": true,
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 193,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "strip-json-comments",
+  "file": "index.js",
+  "name": "stripWithoutWhitespace",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": false,
+  "types": null,
+  "goodShare": null,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no-parameters",
+  "why": "the reader needs parameters to probe; this function has none (it reads other state)",
+  "realiser": null
+ },
+ {
+  "lib": "strip-json-comments",
+  "file": "index.js",
+  "name": "stripWithWhitespace",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "regex": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "any",
+   "any"
+  ],
+  "goodShare": 0.81,
+  "nHang": 0,
+  "nThrow": 7,
+  "status": "cant",
+  "code": "regex",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "strip-json-comments",
+  "file": "index.js",
+  "name": "isEscaped",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (refuted); a candidate was REFUTED by the real function: {\"in\": [\"\\\\\\\\\", 3], \"want\": false, \"got\": true}",
+  "realiser": "refuted"
+ },
+ {
+  "lib": "strip-json-comments",
+  "file": "index.js",
+  "name": "stripJsonComments",
+  "public": true,
+  "calls": [
+   "isEscaped"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true,
+   "objects": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 99,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (lost_after_cex); a candidate was REFUTED by the real function: {\"in\": [\"--\", {\"$null\": 1}], \"want\": {\"$fail\": \"TypeError: Cannot read properties of null (reading 'whitespac\"}, \"got\": \"--\"}",
+  "realiser": "lost_after_cex"
+ },
+ {
+  "lib": "shell-quote",
+  "file": "parse.js",
+  "name": "matchAll",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": false,
+  "types": [
+   "any",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 381,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 381 typed probes (throws 381, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "shell-quote",
+  "file": "parse.js",
+  "name": "getVar",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   "str"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 19,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "shell-quote",
+  "file": "parse.js",
+  "name": "expandAnsiCEscape",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "shell-quote",
+  "file": "parse.js",
+  "name": "expandAnsiC",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "shell-quote",
+  "file": "parse.js",
+  "name": "closesAnsiC",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": false,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 450,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 450 typed probes (throws 450, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "shell-quote",
+  "file": "parse.js",
+  "name": "parseInternal",
+  "public": false,
+  "calls": [
+   "matchAll",
+   "getVar",
+   "closesAnsiC",
+   "expandAnsiC"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "regex": true,
+   "callbacks": true,
+   "strbuild": true,
+   "objects": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "any",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "shell-quote",
+  "file": "parse.js",
+  "name": "module.exports",
+  "public": true,
+  "calls": [
+   "parseInternal"
+  ],
+  "deps": [],
+  "features": {
+   "callbacks": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "closure/callbacks",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "shell-quote",
+  "file": "quote.js",
+  "name": "module.exports",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "regex": true,
+   "callbacks": true,
+   "throws": true,
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   {
+    "list": "any"
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "closure/callbacks",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "forOwn",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   "fn"
+  ],
+  "goodShare": 0.78,
+  "nHang": 0,
+  "nThrow": 17,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "extend",
+  "public": false,
+  "calls": [
+   "forOwn"
+  ],
+  "deps": [],
+  "features": {
+   "callbacks": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 325,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "guard+dec",
+  "expr": [
+   "if",
+   [
+    "not",
+    [
+     "eq",
+     [
+      "olen",
+      [
+       "var",
+       "p1"
+      ]
+     ],
+     [
+      "lit",
+      0
+     ]
+    ]
+   ],
+   [
+    "throw"
+   ],
+   [
+    "var",
+    "p0"
+   ]
+  ],
+  "tree": null,
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "forEach",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "fn"
+  ],
+  "goodShare": 0.78,
+  "nHang": 0,
+  "nThrow": 16,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "fourHexEscape",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "hexadecimal",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "isBuffer",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "prim",
+   "a_includes:s",
+   [
+    "case",
+    [
+     "var",
+     "p0"
+    ],
+    [
+     [
+      "L<num>",
+      "q10063c0",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "L<str>",
+      "q10063c1",
+      [
+       "var",
+       "q10063c1"
+      ]
+     ],
+     [
+      "R{a:num,b:str}",
+      "q10063c2",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "absent",
+      "q10063c3",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "big",
+      "q10063c4",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "bool",
+      "q10063c5",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "cls",
+      "q10063c6",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "fn",
+      "q10063c7",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "map",
+      "q10063c8",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "null",
+      "q10063c9",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "num",
+      "q10063c10",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "set",
+      "q10063c11",
+      [
+       "list",
+       "str"
+      ]
+     ],
+     [
+      "str",
+      "q10063c12",
+      [
+       "list",
+       "str"
+      ]
+     ]
+    ]
+   ],
+   [
+    "lit",
+    "["
+   ]
+  ],
+  "tree": "P:a_includes:s(case:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>(IN0,LIST0,B0,LIST0,LIST0,LIST0,LIST0,LIST0,LIST0,LIST0,LIST0,LIST0,LIST0,LIST0),S:[)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "isObject",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "typeis",
+   "rec",
+   [
+    "var",
+    "p0"
+   ]
+  ],
+  "tree": "typeis:rec(IN0)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "isString",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "typeis",
+   "str",
+   [
+    "var",
+    "p0"
+   ]
+  ],
+  "tree": "typeis:str(IN0)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "isNumber",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "typeis",
+   "num",
+   [
+    "var",
+    "p0"
+   ]
+  ],
+  "tree": "typeis:num(IN0)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "isBigInt",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "typeis",
+   "big",
+   [
+    "get",
+    [
+     "rec",
+     [
+      [
+       "URI",
+       [
+        "var",
+        "p0"
+       ]
+      ]
+     ]
+    ],
+    "URI"
+   ]
+  ],
+  "tree": "typeis:big(get:R{URI:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>}.URI(REC:R{URI:U<L<num>|L<str>|R{a:num,b:str}|absent|big|bool|cls|fn|map|null|num|set|str>}(IN0)))",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "isFunction",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dnf",
+  "expr": [
+   "or",
+   [
+    "typeis",
+    "fn",
+    [
+     "var",
+     "p0"
+    ]
+   ],
+   [
+    "typeis",
+    "cls",
+    [
+     "var",
+     "p0"
+    ]
+   ]
+  ],
+  "tree": null,
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "isMap",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "typeis",
+   "map",
+   [
+    "var",
+    "p0"
+   ]
+  ],
+  "tree": "typeis:map(IN0)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "isSet",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "typeis",
+   "set",
+   [
+    "var",
+    "p0"
+   ]
+  ],
+  "tree": "typeis:set(IN0)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "jsesc",
+  "file": "jsesc.js",
+  "name": "jsesc",
+  "public": true,
+  "calls": [
+   "extend",
+   "isFunction",
+   "isString",
+   "isMap",
+   "isSet",
+   "isBuffer",
+   "forEach",
+   "isNumber",
+   "isBigInt",
+   "isObject",
+   "forOwn",
+   "hexadecimal",
+   "fourHexEscape"
+  ],
+  "deps": [],
+  "features": {
+   "recursion": true,
+   "regex": true,
+   "callbacks": true,
+   "objects": true,
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 32,
+  "status": "cant",
+  "code": "recursion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "color-diff",
+  "file": "lib/diff.js",
+  "name": "ciede2000",
+  "public": false,
+  "calls": [
+   "hpF",
+   "dhpF",
+   "radians",
+   "aHpF"
+  ],
+  "deps": [
+   "./convert.js"
+  ],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   {
+    "rec": []
+   },
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 406,
+  "status": "cant",
+  "code": "calls a dependency",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "color-diff",
+  "file": "lib/diff.js",
+  "name": "degrees",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "color-diff",
+  "file": "lib/diff.js",
+  "name": "radians",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "color-diff",
+  "file": "lib/diff.js",
+  "name": "hpF",
+  "public": false,
+  "calls": [
+   "degrees"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "color-diff",
+  "file": "lib/diff.js",
+  "name": "dhpF",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 15,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "color-diff",
+  "file": "lib/diff.js",
+  "name": "aHpF",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 15,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "color-diff",
+  "file": "lib/convert.js",
+  "name": "rgbaToLab",
+  "public": false,
+  "calls": [
+   "normalize",
+   "xyzToLab",
+   "rgbToXyz"
+  ],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "color-diff",
+  "file": "lib/convert.js",
+  "name": "rgbToXyz",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "color-diff",
+  "file": "lib/convert.js",
+  "name": "xyzToLab",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "color-diff",
+  "file": "lib/convert.js",
+  "name": "normalize",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "markdown-table",
+  "file": "index.js",
+  "name": "defaultStringLength",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "aff",
+  "expr": [
+   "slen",
+   [
+    "var",
+    "p0"
+   ]
+  ],
+  "tree": null,
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "markdown-table",
+  "file": "index.js",
+  "name": "markdownTable",
+  "public": true,
+  "calls": [
+   "serialize",
+   "toAlignment"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "regex": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "markdown-table",
+  "file": "index.js",
+  "name": "serialize",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "markdown-table",
+  "file": "index.js",
+  "name": "toAlignment",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "jsonpointer",
+  "file": "jsonpointer.js",
+  "name": "escapeReplacer",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "throws": true
+  },
+  "read": false,
+  "types": [
+   "str"
+  ],
+  "goodShare": 0.5,
+  "nHang": 0,
+  "nThrow": 65,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 67 typed probes (throws 65, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "jsonpointer",
+  "file": "jsonpointer.js",
+  "name": "untilde",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "foldc",
+   [
+    "var",
+    "p0"
+   ],
+   [
+    "lit",
+    ""
+   ],
+   "q51403a",
+   "q51403e",
+   [
+    "cat",
+    [
+     "var",
+     "q51403a"
+    ],
+    [
+     "if",
+     [
+      "eq",
+      [
+       "var",
+       "q51403e"
+      ],
+      [
+       "lit",
+       ":"
+      ]
+     ],
+     [
+      "lit",
+      " "
+     ],
+     [
+      "var",
+      "q51403e"
+     ]
+    ]
+   ]
+  ],
+  "tree": "foldc(IN0,S:,cat(B1,if(eq:str(B0,S::),S: ,B0)))",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "jsonpointer",
+  "file": "jsonpointer.js",
+  "name": "setter",
+  "public": false,
+  "calls": [
+   "untilde"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "str",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 83,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "jsonpointer",
+  "file": "jsonpointer.js",
+  "name": "compilePointer",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 109,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "jsonpointer",
+  "file": "jsonpointer.js",
+  "name": "get",
+  "public": true,
+  "calls": [
+   "compilePointer",
+   "untilde"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 261,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "jsonpointer",
+  "file": "jsonpointer.js",
+  "name": "set",
+  "public": true,
+  "calls": [
+   "compilePointer",
+   "setter"
+  ],
+  "deps": [],
+  "features": {
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   "any"
+  ],
+  "goodShare": 0.8,
+  "nHang": 0,
+  "nThrow": 317,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "jsonpointer",
+  "file": "jsonpointer.js",
+  "name": "compile",
+  "public": true,
+  "calls": [
+   "compilePointer",
+   "get",
+   "set"
+  ],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.78,
+  "nHang": 0,
+  "nThrow": 66,
+  "status": "cant",
+  "code": "constant-only",
+  "why": "the program is a constant after a guard (guard+const); a constant is not a rebuild",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "encode",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 4,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "encode_int",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "num",
+   "num",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 7,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "decode_bbox",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "decode_bbox_int",
+  "public": false,
+  "calls": [
+   "get_bit"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "num",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 8,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "get_bit",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (lost_after_cex); a candidate was REFUTED by the real function: {\"in\": [0, 0], \"want\": 0, \"got\": 1}",
+  "realiser": "lost_after_cex"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "decode",
+  "public": false,
+  "calls": [
+   "decode_bbox"
+  ],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "decode_int",
+  "public": false,
+  "calls": [
+   "decode_bbox_int"
+  ],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "num"
+  ],
+  "goodShare": 0.86,
+  "nHang": 5,
+  "nThrow": 5,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "neighbor",
+  "public": false,
+  "calls": [
+   "decode",
+   "ensure_valid_lon",
+   "ensure_valid_lat",
+   "encode"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "neighbor_int",
+  "public": false,
+  "calls": [
+   "decode_int",
+   "ensure_valid_lon",
+   "ensure_valid_lat",
+   "encode_int"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any",
+   "str",
+   "num"
+  ],
+  "goodShare": 0.81,
+  "nHang": 3,
+  "nThrow": 7,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "neighbors",
+  "public": false,
+  "calls": [
+   "decode",
+   "ensure_valid_lon",
+   "ensure_valid_lat",
+   "encode"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "neighbors_int",
+  "public": false,
+  "calls": [
+   "decode_int",
+   "ensure_valid_lon",
+   "ensure_valid_lat",
+   "encode_int"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any",
+   "num"
+  ],
+  "goodShare": 0.88,
+  "nHang": 4,
+  "nThrow": 4,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "bboxes",
+  "public": false,
+  "calls": [
+   "encode",
+   "decode",
+   "decode_bbox",
+   "neighbor"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "str",
+   "str",
+   "str",
+   "str",
+   "num"
+  ],
+  "goodShare": 0.79,
+  "nHang": 47,
+  "nThrow": 105,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "bboxes_int",
+  "public": false,
+  "calls": [
+   "encode_int",
+   "decode_int",
+   "decode_bbox_int",
+   "neighbor_int"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "num",
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "goodShare": 0.97,
+  "nHang": 59,
+  "nThrow": 1,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "ensure_valid_lon",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "ngeohash",
+  "file": "main.js",
+  "name": "ensure_valid_lat",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "fromJulian",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "toDays",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": false,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0.6,
+  "nHang": 0,
+  "nThrow": 29,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 32 typed probes (throws 29, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "deltaT",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "toDaysTT",
+  "public": false,
+  "calls": [
+   "deltaT"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "azimuth",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 17,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "altitude",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 18,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "siderealTime",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "astroRefraction",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "sunCoords",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "getPosition",
+  "public": true,
+  "calls": [
+   "toDays",
+   "sunCoords",
+   "toDaysTT",
+   "siderealTime",
+   "altitude",
+   "azimuth",
+   "astroRefraction"
+  ],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   "num",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "addTime",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "constant-only",
+  "why": "the program is a constant after a guard (dec); a constant is not a rebuild",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "observerAngle",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.97,
+  "nHang": 0,
+  "nThrow": 1,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "wrapPi",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "solarTransit",
+  "public": false,
+  "calls": [
+   "wrapPi",
+   "siderealTime",
+   "sunCoords",
+   "toDaysTT"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "num",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "getSetJ",
+  "public": false,
+  "calls": [
+   "sunCoords",
+   "toDaysTT",
+   "siderealTime"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": false,
+  "types": null,
+  "goodShare": null,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "cannot-load",
+  "why": "Cannot convert 1a to a BigInt",
+  "realiser": null
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "civilMidnight",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   "num"
+  ],
+  "goodShare": 0.78,
+  "nHang": 0,
+  "nThrow": 206,
+  "status": "cant",
+  "code": "constant-only",
+  "why": "the program is a constant after a guard (guard+const); a constant is not a rebuild",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "solarDayTransit",
+  "public": false,
+  "calls": [
+   "civilMidnight",
+   "solarTransit",
+   "toDays"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   "num",
+   "num"
+  ],
+  "goodShare": 0.78,
+  "nHang": 0,
+  "nThrow": 287,
+  "status": "cant",
+  "code": "constant-only",
+  "why": "the program is a constant after a guard (guard+const); a constant is not a rebuild",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "getTimes",
+  "public": true,
+  "calls": [
+   "observerAngle",
+   "solarDayTransit",
+   "sunCoords",
+   "toDaysTT",
+   "toDays",
+   "civilMidnight",
+   "solarTransit",
+   "fromJulian",
+   "getSetJ",
+   "altitude"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "objects": true
+  },
+  "read": false,
+  "types": [
+   {
+    "rec": []
+   },
+   "num",
+   "num",
+   "any",
+   "num"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 439,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 439 typed probes (throws 439, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "nutationObliquity",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "moonCoords",
+  "public": false,
+  "calls": [
+   "nutationObliquity"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "getMoonPosition",
+  "public": true,
+  "calls": [
+   "toDays",
+   "moonCoords",
+   "toDaysTT",
+   "siderealTime",
+   "altitude",
+   "azimuth",
+   "astroRefraction"
+  ],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   "num",
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "getMoonIllumination",
+  "public": true,
+  "calls": [
+   "toDaysTT",
+   "toDays",
+   "sunCoords",
+   "moonCoords"
+  ],
+  "deps": [],
+  "features": {
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "object-fields/throw",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "hoursLater",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   "num"
+  ],
+  "goodShare": 0.78,
+  "nHang": 0,
+  "nThrow": 206,
+  "status": "cant",
+  "code": "constant-only",
+  "why": "the program is a constant after a guard (guard+const); a constant is not a rebuild",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "moonHeight",
+  "public": false,
+  "calls": [
+   "getMoonPosition"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any",
+   "num",
+   "num"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 19,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "refineMoonCross",
+  "public": false,
+  "calls": [
+   "moonHeight"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "num",
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 11,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "moonHourAngle",
+  "public": false,
+  "calls": [
+   "toDays",
+   "siderealTime",
+   "moonCoords",
+   "toDaysTT"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   "num"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "mod",
+   [
+    "lit",
+    {
+     "$num": "-Infinity"
+    }
+   ],
+   [
+    "var",
+    "p1"
+   ]
+  ],
+  "tree": "mod(N:-Infinity,IN1)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "moonTransit",
+  "public": false,
+  "calls": [
+   "moonHourAngle",
+   "wrapPi"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   "num"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 25,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "suncalc",
+  "file": "index.js",
+  "name": "getMoonTimes",
+  "public": true,
+  "calls": [
+   "fromJulian",
+   "solarDayTransit",
+   "civilMidnight",
+   "moonHeight",
+   "hoursLater",
+   "refineMoonCross",
+   "moonTransit"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   "any",
+   "num",
+   "num"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 8,
+  "status": "cant",
+  "code": "constant-only",
+  "why": "the program is a constant after a guard (guard+const); a constant is not a rebuild",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "leb128",
+  "file": "unsigned.js",
+  "name": "read",
+  "public": true,
+  "calls": [
+   "readBn"
+  ],
+  "deps": [],
+  "features": {},
+  "read": false,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 44,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 44 typed probes (throws 44, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "leb128",
+  "file": "unsigned.js",
+  "name": "readBn",
+  "public": true,
+  "calls": [],
+  "deps": [
+   "bn.js"
+  ],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": false,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 13,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 13 typed probes (throws 13, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "leb128",
+  "file": "unsigned.js",
+  "name": "write",
+  "public": true,
+  "calls": [],
+  "deps": [
+   "bn.js"
+  ],
+  "features": {
+   "loops": true
+  },
+  "read": false,
+  "types": [
+   "any",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 314,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 314 typed probes (throws 314, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "leb128",
+  "file": "unsigned.js",
+  "name": "encode",
+  "public": true,
+  "calls": [
+   "write"
+  ],
+  "deps": [
+   "buffer-pipe"
+  ],
+  "features": {},
+  "read": false,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 77,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 77 typed probes (throws 77, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "leb128",
+  "file": "unsigned.js",
+  "name": "decode",
+  "public": true,
+  "calls": [
+   "read"
+  ],
+  "deps": [
+   "buffer-pipe"
+  ],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 34,
+  "status": "cant",
+  "code": "calls a dependency",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "leb128",
+  "file": "signed.js",
+  "name": "read",
+  "public": true,
+  "calls": [
+   "readBn"
+  ],
+  "deps": [],
+  "features": {},
+  "read": false,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 44,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 44 typed probes (throws 44, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "leb128",
+  "file": "signed.js",
+  "name": "readBn",
+  "public": true,
+  "calls": [],
+  "deps": [
+   "bn.js"
+  ],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": false,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 13,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 13 typed probes (throws 13, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "leb128",
+  "file": "signed.js",
+  "name": "write",
+  "public": true,
+  "calls": [],
+  "deps": [
+   "bn.js"
+  ],
+  "features": {
+   "loops": true
+  },
+  "read": false,
+  "types": [
+   "any",
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 312,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 312 typed probes (throws 312, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "leb128",
+  "file": "signed.js",
+  "name": "encode",
+  "public": true,
+  "calls": [
+   "write"
+  ],
+  "deps": [
+   "buffer-pipe"
+  ],
+  "features": {},
+  "read": false,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 77,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 77 typed probes (throws 77, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "leb128",
+  "file": "signed.js",
+  "name": "decode",
+  "public": true,
+  "calls": [
+   "read"
+  ],
+  "deps": [
+   "buffer-pipe"
+  ],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "nThrow": 34,
+  "status": "cant",
+  "code": "calls a dependency",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "kind-of",
+  "file": "index.js",
+  "name": "ctorName",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "kind-of",
+  "file": "index.js",
+  "name": "isArray",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "typeis",
+   "list",
+   [
+    "var",
+    "p0"
+   ]
+  ],
+  "tree": "typeis:list(IN0)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "kind-of",
+  "file": "index.js",
+  "name": "isError",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "kind-of",
+  "file": "index.js",
+  "name": "isDate",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "ohas",
+   [
+    "var",
+    "p0"
+   ],
+   [
+    "lit",
+    "<="
+   ]
+  ],
+  "tree": "ohas(IN0,S:<=)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "kind-of",
+  "file": "index.js",
+  "name": "isRegexp",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "ohas",
+   [
+    "var",
+    "p0"
+   ],
+   [
+    "lit",
+    "<="
+   ]
+  ],
+  "tree": "ohas(IN0,S:<=)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "kind-of",
+  "file": "index.js",
+  "name": "isGeneratorFn",
+  "public": false,
+  "calls": [
+   "ctorName"
+  ],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   },
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "ohas",
+   [
+    "var",
+    "p0"
+   ],
+   [
+    "lit",
+    "="
+   ]
+  ],
+  "tree": "ohas(IN0,S:=)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "kind-of",
+  "file": "index.js",
+  "name": "isGeneratorObj",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "ohas",
+   [
+    "var",
+    "p0"
+   ],
+   [
+    "lit",
+    "<="
+   ]
+  ],
+  "tree": "ohas(IN0,S:<=)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "kind-of",
+  "file": "index.js",
+  "name": "isArguments",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "ohas",
+   [
+    "var",
+    "p0"
+   ],
+   [
+    "lit",
+    "<="
+   ]
+  ],
+  "tree": "ohas(IN0,S:<=)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "kind-of",
+  "file": "index.js",
+  "name": "isBuffer",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   {
+    "rec": []
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dec",
+  "expr": [
+   "ohas",
+   [
+    "var",
+    "p0"
+   ],
+   [
+    "lit",
+    "<="
+   ]
+  ],
+  "tree": "ohas(IN0,S:<=)",
+  "src": "realise_b2.jsonl",
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "kind-of",
+  "file": "index.js",
+  "name": "module.exports",
+  "public": true,
+  "calls": [
+   "isGeneratorFn",
+   "isArray",
+   "isBuffer",
+   "isArguments",
+   "isDate",
+   "isError",
+   "isRegexp",
+   "ctorName",
+   "isGeneratorObj"
+  ],
+  "deps": [],
+  "features": {
+   "regex": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "regex",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "percentile",
+  "file": "lib/index.js",
+  "name": "lessThanZeroError",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "percentile",
+  "file": "lib/index.js",
+  "name": "greaterThanHundredError",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "percentile",
+  "file": "lib/index.js",
+  "name": "nanError",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "percentile",
+  "file": "lib/index.js",
+  "name": "validateInput",
+  "public": false,
+  "calls": [
+   "nanError",
+   "lessThanZeroError",
+   "greaterThanHundredError"
+  ],
+  "deps": [],
+  "features": {
+   "callbacks": true,
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   {
+    "list": "any"
+   }
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "closure/callbacks",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "percentile",
+  "file": "lib/index.js",
+  "name": "getPsValue",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "num",
+   "str"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "nThrow": 0,
+  "status": "cant",
+  "code": "no program found (too big/unknown ops)",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "percentile",
+  "file": "lib/index.js",
+  "name": "percentile",
+  "public": true,
+  "calls": [
+   "validateInput",
+   "getPsValue"
+  ],
+  "deps": [],
+  "features": {
+   "callbacks": true,
+   "throws": true
+  },
+  "read": false,
+  "types": [
+   "any",
+   "str",
+   "fn"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "nThrow": 387,
+  "status": "cant",
+  "code": "reader-no-good-rows",
+  "why": "fewer than 4 good rows after 387 typed probes (throws 387, hangs 0)",
+  "realiser": null
+ }
+]

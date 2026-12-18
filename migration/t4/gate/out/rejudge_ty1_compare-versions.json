@@ -1,0 +1,188 @@
+{
+ "compare-versions/validateAndParse": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::validateAndParse",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "result holds a regex match array (it also carries index, input and groups)",
+  "recorded": 594,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "compare-versions/isWildcard": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::isWildcard",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str"
+  ],
+  "ret": "bool",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__isWildcard.exe",
+  "recorded": 465,
+  "lock": true,
+  "n": 428,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 37
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/tryParse": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::tryParse",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str"
+  ],
+  "ret": "Uni<num|str>",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__tryParse.exe",
+  "recorded": 528,
+  "lock": true,
+  "n": 339,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 189
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/forceType": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::forceType",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str",
+   "str"
+  ],
+  "ret": "Vec<str>",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__forceType.exe",
+  "recorded": 947,
+  "lock": true,
+  "n": 69,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 878
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/compareStrings": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::compareStrings",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "type clash str vs Uni<num|str>",
+  "recorded": 969,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "compare-versions/compareSegments": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::compareSegments",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "type clash str vs Uni<num|str>",
+  "recorded": 909,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "compare-versions/compare": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/compare.js::compare",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "call of unknown function compareVersions",
+  "recorded": 1151,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "compare-versions/assertValidOperator": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/compare.js::assertValidOperator",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str"
+  ],
+  "ret": "void",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__assertValidOperator.exe",
+  "recorded": 456,
+  "lock": true,
+  "n": 289,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 167
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/validate": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/validate.js::validate",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str"
+  ],
+  "ret": "bool",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__validate.exe",
+  "recorded": 455,
+  "lock": true,
+  "n": 287,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 168
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/validateStrict": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/validate.js::validateStrict",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str"
+  ],
+  "ret": "bool",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/compare-versions__validateStrict.exe",
+  "recorded": 453,
+  "lock": true,
+  "n": 302,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 151
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/satisfies": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/satisfies.js::satisfies",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "string method split",
+  "recorded": 977,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ }
+}

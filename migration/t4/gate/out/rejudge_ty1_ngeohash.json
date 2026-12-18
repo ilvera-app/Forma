@@ -1,0 +1,321 @@
+{
+ "ngeohash/encode": {
+  "lib": "ngeohash",
+  "fn": "main.js::encode",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num",
+   "Option<num>"
+  ],
+  "ret": "str",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__encode.exe",
+  "recorded": 568,
+  "lock": true,
+  "n": 51,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 517
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/encode_int": {
+  "lib": "ngeohash",
+  "fn": "main.js::encode_int",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__encode_int.exe",
+  "recorded": 635,
+  "lock": true,
+  "n": 453,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 182
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/decode_bbox": {
+  "lib": "ngeohash",
+  "fn": "main.js::decode_bbox",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str"
+  ],
+  "ret": "Vec<num>",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__decode_bbox.exe",
+  "recorded": 542,
+  "lock": true,
+  "n": 364,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 178
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/decode_bbox_int": {
+  "lib": "ngeohash",
+  "fn": "main.js::decode_bbox_int",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num"
+  ],
+  "ret": "Vec<num>",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__decode_bbox_int.exe",
+  "recorded": 780,
+  "lock": true,
+  "n": 263,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 517
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/get_bit": {
+  "lib": "ngeohash",
+  "fn": "main.js::get_bit",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__get_bit.exe",
+  "recorded": 776,
+  "lock": true,
+  "n": 594,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 182
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/decode": {
+  "lib": "ngeohash",
+  "fn": "main.js::decode",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str"
+  ],
+  "ret": "{latitude:num,longitude:num,error:{latitude:num,longitude:num}}",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__decode.exe",
+  "recorded": 514,
+  "lock": true,
+  "n": 322,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 192
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/decode_int": {
+  "lib": "ngeohash",
+  "fn": "main.js::decode_int",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num"
+  ],
+  "ret": "{latitude:num,longitude:num,error:{latitude:num,longitude:num}}",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__decode_int.exe",
+  "recorded": 903,
+  "lock": true,
+  "n": 101,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 802
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/neighbor": {
+  "lib": "ngeohash",
+  "fn": "main.js::neighbor",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str",
+   "Vec<num>"
+  ],
+  "ret": "str",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__neighbor.exe",
+  "recorded": 862,
+  "lock": true,
+  "n": 75,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 787
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/neighbor_int": {
+  "lib": "ngeohash",
+  "fn": "main.js::neighbor_int",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "Vec<num>",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__neighbor_int.exe",
+  "recorded": 1049,
+  "lock": true,
+  "n": 23,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 1026
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/neighbors": {
+  "lib": "ngeohash",
+  "fn": "main.js::neighbors",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str"
+  ],
+  "ret": "Vec<str>",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__neighbors.exe",
+  "recorded": 518,
+  "lock": true,
+  "n": 376,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 142
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/neighbors_int": {
+  "lib": "ngeohash",
+  "fn": "main.js::neighbors_int",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num"
+  ],
+  "ret": "Vec<num>",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__neighbors_int.exe",
+  "recorded": 863,
+  "lock": true,
+  "n": 88,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 775
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/bboxes": {
+  "lib": "ngeohash",
+  "fn": "main.js::bboxes",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num",
+   "num",
+   "num",
+   "Option<num>"
+  ],
+  "ret": "Vec<str>",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__bboxes.exe",
+  "recorded": 85,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 85
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/bboxes_int": {
+  "lib": "ngeohash",
+  "fn": "main.js::bboxes_int",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "Vec<num>",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__bboxes_int.exe",
+  "recorded": 142,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 142
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/ensure_valid_lon": {
+  "lib": "ngeohash",
+  "fn": "main.js::ensure_valid_lon",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__ensure_valid_lon.exe",
+  "recorded": 441,
+  "lock": true,
+  "n": 406,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 35
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "ngeohash/ensure_valid_lat": {
+  "lib": "ngeohash",
+  "fn": "main.js::ensure_valid_lat",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/ngeohash__ensure_valid_lat.exe",
+  "recorded": 441,
+  "lock": true,
+  "n": 406,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 35
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ }
+}

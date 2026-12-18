@@ -1,0 +1,3446 @@
+[
+ {
+  "key": "word-wrap/trimEnd",
+  "lib": "word-wrap",
+  "name": "trimEnd",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 125,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 162,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "throws": false
+ },
+ {
+  "key": "word-wrap/trimTabAndSpaces",
+  "lib": "word-wrap",
+  "name": "trimTabAndSpaces",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 101,
+  "thrown": 0,
+  "skipped": 1,
+  "libCalls": 1,
+  "libCovered": 1,
+  "mismatches": [],
+  "nSrc": 1,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "throws": false
+ },
+ {
+  "key": "word-wrap/identity",
+  "lib": "word-wrap",
+  "name": "identity",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 235,
+  "ok": 235,
+  "values": 235,
+  "distinct": 140,
+  "thrown": 0,
+  "skipped": 5,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 150,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "throws": false
+ },
+ {
+  "key": "word-wrap/module.exports",
+  "lib": "word-wrap",
+  "name": "module.exports",
+  "status": "not-printable",
+  "reason": "function used as a value"
+ },
+ {
+  "key": "compare-versions/validateAndParse",
+  "lib": "compare-versions",
+  "name": "validateAndParse",
+  "status": "not-printable",
+  "reason": "result holds a regex match array (it also carries index, input and groups)"
+ },
+ {
+  "key": "compare-versions/isWildcard",
+  "lib": "compare-versions",
+  "name": "isWildcard",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 221,
+  "ok": 221,
+  "values": 221,
+  "distinct": 2,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 21,
+  "mismatches": [],
+  "nSrc": 824,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "bool",
+  "throws": false
+ },
+ {
+  "key": "compare-versions/tryParse",
+  "lib": "compare-versions",
+  "name": "tryParse",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "Uni<num|str>",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 221,
+  "ok": 221,
+  "values": 221,
+  "distinct": 131,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 21,
+  "mismatches": [],
+  "nSrc": 798,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "Uni<num|str>",
+  "throws": false
+ },
+ {
+  "key": "compare-versions/forceType",
+  "lib": "compare-versions",
+  "name": "forceType",
+  "how": "source+library calls",
+  "types": [
+   "str",
+   "str"
+  ],
+  "retType": "Vec<str>",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 209,
+  "ok": 209,
+  "values": 209,
+  "distinct": 204,
+  "thrown": 0,
+  "skipped": 1,
+  "libCalls": 40,
+  "libCovered": 10,
+  "mismatches": [],
+  "nSrc": 399,
+  "status": "typed-pass",
+  "params": [
+   "str",
+   "str"
+  ],
+  "ret": "Vec<str>",
+  "throws": false
+ },
+ {
+  "key": "compare-versions/compareStrings",
+  "lib": "compare-versions",
+  "name": "compareStrings",
+  "status": "not-printable",
+  "reason": "type clash str vs Uni<num|str>"
+ },
+ {
+  "key": "compare-versions/compareSegments",
+  "lib": "compare-versions",
+  "name": "compareSegments",
+  "status": "not-printable",
+  "reason": "type clash str vs Uni<num|str>"
+ },
+ {
+  "key": "compare-versions/compare",
+  "lib": "compare-versions",
+  "name": "compare",
+  "status": "not-printable",
+  "reason": "call of unknown function compareVersions"
+ },
+ {
+  "key": "compare-versions/assertValidOperator",
+  "lib": "compare-versions",
+  "name": "assertValidOperator",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "void",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 223,
+  "ok": 223,
+  "values": 51,
+  "distinct": 1,
+  "thrown": 172,
+  "skipped": 0,
+  "libCalls": 35,
+  "libCovered": 23,
+  "mismatches": [],
+  "nSrc": 267,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "void",
+  "throws": true
+ },
+ {
+  "key": "compare-versions/validate",
+  "lib": "compare-versions",
+  "name": "validate",
+  "status": "not-printable",
+  "reason": "module value semver not a printable constant"
+ },
+ {
+  "key": "compare-versions/validateStrict",
+  "lib": "compare-versions",
+  "name": "validateStrict",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 1,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 0,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 0,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "bool",
+  "throws": false
+ },
+ {
+  "key": "compare-versions/satisfies",
+  "lib": "compare-versions",
+  "name": "satisfies",
+  "kindTrial": {
+   "1": {
+    "str": 1,
+    "arr": 0
+   }
+  },
+  "status": "not-printable",
+  "reason": "string method split"
+ },
+ {
+  "key": "content-type/isTypeValid",
+  "lib": "content-type",
+  "name": "isTypeValid",
+  "how": "source+library calls",
+  "types": [
+   "str",
+   "Option<num>",
+   "Option<num>"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 204,
+  "ok": 204,
+  "values": 204,
+  "distinct": 2,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 4,
+  "libCovered": 4,
+  "mismatches": [],
+  "nSrc": 88,
+  "status": "typed-pass",
+  "params": [
+   "str",
+   "Option<num>",
+   "Option<num>"
+  ],
+  "ret": "bool",
+  "throws": false
+ },
+ {
+  "key": "content-type/isTokenValid",
+  "lib": "content-type",
+  "name": "isTokenValid",
+  "how": "source+library calls",
+  "types": [
+   "str",
+   "Option<num>",
+   "Option<num>"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 204,
+  "ok": 204,
+  "values": 204,
+  "distinct": 2,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 4,
+  "libCovered": 4,
+  "mismatches": [],
+  "nSrc": 48,
+  "status": "typed-pass",
+  "params": [
+   "str",
+   "Option<num>",
+   "Option<num>"
+  ],
+  "ret": "bool",
+  "throws": false
+ },
+ {
+  "key": "content-type/isTokenCode",
+  "lib": "content-type",
+  "name": "isTokenCode",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 2,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 1439,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "bool",
+  "throws": false
+ },
+ {
+  "key": "content-type/parameterValue",
+  "lib": "content-type",
+  "name": "parameterValue",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 203,
+  "ok": 203,
+  "values": 191,
+  "distinct": 85,
+  "thrown": 12,
+  "skipped": 0,
+  "libCalls": 3,
+  "libCovered": 3,
+  "mismatches": [],
+  "nSrc": 34,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "throws": true
+ },
+ {
+  "key": "content-type/format",
+  "lib": "content-type",
+  "name": "format",
+  "status": "not-printable",
+  "reason": "module value Object not a printable constant"
+ },
+ {
+  "key": "content-type/parse",
+  "lib": "content-type",
+  "name": "parse",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 0
+   }
+  },
+  "status": "not-printable",
+  "reason": "expression opt-chain"
+ },
+ {
+  "key": "content-type/parseParameters",
+  "lib": "content-type",
+  "name": "parseParameters",
+  "kindTrial": {
+   "0": {
+    "str": 35,
+    "arr": 15
+   }
+  },
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "content-type/unescapeQuotedPairs",
+  "lib": "content-type",
+  "name": "unescapeQuotedPairs",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 39
+   }
+  },
+  "how": "source+library calls",
+  "types": [
+   "str",
+   "num",
+   "num"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 184,
+  "ok": 184,
+  "values": 184,
+  "distinct": 37,
+  "thrown": 0,
+  "skipped": 16,
+  "libCalls": 0,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 0,
+  "status": "typed-pass",
+  "params": [
+   "str",
+   "num",
+   "num"
+  ],
+  "ret": "str",
+  "throws": false
+ },
+ {
+  "key": "range-parser/format",
+  "lib": "range-parser",
+  "name": "format",
+  "status": "not-printable",
+  "reason": ".length on an undetermined type"
+ },
+ {
+  "key": "range-parser/parse",
+  "lib": "range-parser",
+  "name": "parse",
+  "kindTrial": {
+   "1": {
+    "str": 21,
+    "arr": 20
+   }
+  },
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "str"
+  ],
+  "retType": "{code:num,type:str,ranges:Vec<{start:num,end:num}>}",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 123,
+  "distinct": 4,
+  "thrown": 77,
+  "skipped": 0,
+  "libCalls": 0,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 0,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "str"
+  ],
+  "ret": "{code:num,type:str,ranges:Vec<{start:num,end:num}>}",
+  "throws": true
+ },
+ {
+  "key": "range-parser/parsePos",
+  "lib": "range-parser",
+  "name": "parsePos",
+  "how": "source+library calls",
+  "types": [
+   "str",
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 186,
+  "ok": 186,
+  "values": 186,
+  "distinct": 2,
+  "thrown": 0,
+  "skipped": 14,
+  "libCalls": 0,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 0,
+  "status": "typed-pass",
+  "params": [
+   "str",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "range-parser/combineRanges",
+  "lib": "range-parser",
+  "name": "combineRanges",
+  "kindTrial": {
+   "0": {
+    "str": 6,
+    "arr": 36
+   }
+  },
+  "status": "not-printable",
+  "reason": "assignment to a member"
+ },
+ {
+  "key": "parse-link-header/hasRel",
+  "lib": "parse-link-header",
+  "name": "hasRel",
+  "status": "not-printable",
+  "reason": "recursive type"
+ },
+ {
+  "key": "parse-link-header/intoRels",
+  "lib": "parse-link-header",
+  "name": "intoRels",
+  "kindTrial": {
+   "0": {
+    "arr": 0,
+    "str": 0
+   }
+  },
+  "tieStr": true,
+  "status": "not-printable",
+  "reason": "assignment to a member"
+ },
+ {
+  "key": "parse-link-header/createObjects",
+  "lib": "parse-link-header",
+  "name": "createObjects",
+  "kindTrial": {
+   "0": {
+    "arr": 40,
+    "str": 40
+   }
+  },
+  "tieStr": true,
+  "status": "not-printable",
+  "reason": "assignment to a member"
+ },
+ {
+  "key": "parse-link-header/parseLink",
+  "lib": "parse-link-header",
+  "name": "parseLink",
+  "status": "not-printable",
+  "reason": "index of Option<Vec<Option<str>>>"
+ },
+ {
+  "key": "parse-link-header/checkHeader",
+  "lib": "parse-link-header",
+  "name": "checkHeader",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 2,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 150,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "bool",
+  "throws": true
+ },
+ {
+  "key": "parse-link-header/module.exports",
+  "lib": "parse-link-header",
+  "name": "module.exports",
+  "status": "not-printable",
+  "reason": "index of Option<Vec<Option<str>>>"
+ },
+ {
+  "key": "querystringify/decode",
+  "lib": "querystringify",
+  "name": "decode",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "Nul<str>",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 139,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 272,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "Nul<str>",
+  "throws": false
+ },
+ {
+  "key": "querystringify/encode",
+  "lib": "querystringify",
+  "name": "encode",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "Nul<str>",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 229,
+  "ok": 229,
+  "values": 229,
+  "distinct": 135,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 29,
+  "mismatches": [],
+  "nSrc": 836,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "Nul<str>",
+  "throws": false
+ },
+ {
+  "key": "querystringify/querystring",
+  "lib": "querystringify",
+  "name": "querystring",
+  "status": "not-printable",
+  "reason": "regex method exec (flags unknown)"
+ },
+ {
+  "key": "querystringify/querystringify",
+  "lib": "querystringify",
+  "name": "querystringify",
+  "kindTrial": {
+   "0": {
+    "arr": 40,
+    "str": 40
+   }
+  },
+  "tieStr": true,
+  "status": "not-printable",
+  "reason": "statement forin"
+ },
+ {
+  "key": "tinyduration/r",
+  "lib": "tinyduration",
+  "name": "r",
+  "how": "source+library calls",
+  "types": [
+   "str",
+   "str"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 207,
+  "ok": 207,
+  "values": 207,
+  "distinct": 204,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 7,
+  "libCovered": 7,
+  "mismatches": [],
+  "nSrc": 7,
+  "status": "typed-pass",
+  "params": [
+   "str",
+   "str"
+  ],
+  "ret": "str",
+  "throws": false
+ },
+ {
+  "key": "tinyduration/parseNum",
+  "lib": "tinyduration",
+  "name": "parseNum",
+  "status": "not-printable",
+  "reason": "string method replace"
+ },
+ {
+  "key": "tinyduration/parse",
+  "lib": "tinyduration",
+  "name": "parse",
+  "status": "not-printable",
+  "reason": "regex method exec (stateful regex)"
+ },
+ {
+  "key": "tinyduration/s",
+  "lib": "tinyduration",
+  "name": "s",
+  "status": "not-printable",
+  "reason": "method toString on an undetermined type"
+ },
+ {
+  "key": "tinyduration/serialize",
+  "lib": "tinyduration",
+  "name": "serialize",
+  "status": "not-printable",
+  "reason": "method toString on an undetermined type"
+ },
+ {
+  "key": "fast-diff/diff_main",
+  "lib": "fast-diff",
+  "name": "diff_main",
+  "kindTrial": {
+   "0": {
+    "str": 0,
+    "arr": 0
+   },
+   "1": {
+    "str": 1,
+    "arr": 0
+   }
+  },
+  "tieStr": true,
+  "status": "not-printable",
+  "reason": "recursive type"
+ },
+ {
+  "key": "fast-diff/diff_compute_",
+  "lib": "fast-diff",
+  "name": "diff_compute_",
+  "status": "not-printable",
+  "reason": ".length of num"
+ },
+ {
+  "key": "fast-diff/diff_bisect_",
+  "lib": "fast-diff",
+  "name": "diff_bisect_",
+  "kindTrial": {
+   "0": {
+    "str": 28,
+    "arr": 7
+   },
+   "1": {
+    "str": 24,
+    "arr": 6
+   }
+  },
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "fast-diff/diff_bisectSplit_",
+  "lib": "fast-diff",
+  "name": "diff_bisectSplit_",
+  "status": "not-printable",
+  "reason": "recursive type"
+ },
+ {
+  "key": "fast-diff/diff_commonPrefix",
+  "lib": "fast-diff",
+  "name": "diff_commonPrefix",
+  "kindTrial": {
+   "0": {
+    "str": 27,
+    "arr": 0
+   },
+   "1": {
+    "str": 23,
+    "arr": 0
+   }
+  },
+  "how": "source+library calls",
+  "types": [
+   "str",
+   "str"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 211,
+  "ok": 211,
+  "values": 211,
+  "distinct": 3,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 11,
+  "mismatches": [],
+  "nSrc": 491,
+  "status": "typed-pass",
+  "params": [
+   "str",
+   "str"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "fast-diff/diff_commonOverlap_",
+  "lib": "fast-diff",
+  "name": "diff_commonOverlap_",
+  "how": "source+library calls",
+  "types": [
+   "str",
+   "str"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 3,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 58,
+  "status": "typed-pass",
+  "params": [
+   "str",
+   "str"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "fast-diff/diff_commonSuffix",
+  "lib": "fast-diff",
+  "name": "diff_commonSuffix",
+  "how": "source+library calls",
+  "types": [
+   "str",
+   "str"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 3,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 437,
+  "status": "typed-pass",
+  "params": [
+   "str",
+   "str"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "fast-diff/diff_halfMatch_",
+  "lib": "fast-diff",
+  "name": "diff_halfMatch_",
+  "kindTrial": {
+   "0": {
+    "str": 39,
+    "arr": 29
+   },
+   "1": {
+    "str": 39,
+    "arr": 28
+   }
+  },
+  "status": "not-printable",
+  "reason": ".length on an undetermined type"
+ },
+ {
+  "key": "fast-diff/diff_cleanupSemantic",
+  "lib": "fast-diff",
+  "name": "diff_cleanupSemantic",
+  "kindTrial": {
+   "0": {
+    "str": 6,
+    "arr": 11
+   }
+  },
+  "status": "not-printable",
+  "reason": "index of Option<?>"
+ },
+ {
+  "key": "fast-diff/diff_cleanupSemanticLossless",
+  "lib": "fast-diff",
+  "name": "diff_cleanupSemanticLossless",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 38
+   }
+  },
+  "status": "not-printable",
+  "reason": ".length on an undetermined type"
+ },
+ {
+  "key": "fast-diff/diff_cleanupMerge",
+  "lib": "fast-diff",
+  "name": "diff_cleanupMerge",
+  "kindTrial": {
+   "0": {
+    "arr": 21,
+    "str": 0
+   }
+  },
+  "status": "not-printable",
+  "reason": "method splice"
+ },
+ {
+  "key": "fast-diff/is_surrogate_pair_start",
+  "lib": "fast-diff",
+  "name": "is_surrogate_pair_start",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 231,
+  "ok": 231,
+  "values": 231,
+  "distinct": 2,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 31,
+  "libCovered": 31,
+  "mismatches": [],
+  "nSrc": 210,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "bool",
+  "throws": false
+ },
+ {
+  "key": "fast-diff/is_surrogate_pair_end",
+  "lib": "fast-diff",
+  "name": "is_surrogate_pair_end",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 2,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 337,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "bool",
+  "throws": false
+ },
+ {
+  "key": "fast-diff/starts_with_pair_end",
+  "lib": "fast-diff",
+  "name": "starts_with_pair_end",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 220,
+  "ok": 220,
+  "values": 220,
+  "distinct": 2,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 30,
+  "libCovered": 20,
+  "mismatches": [],
+  "nSrc": 172,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "bool",
+  "throws": false
+ },
+ {
+  "key": "fast-diff/ends_with_pair_start",
+  "lib": "fast-diff",
+  "name": "ends_with_pair_start",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 0
+   }
+  },
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 222,
+  "ok": 222,
+  "values": 222,
+  "distinct": 2,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 22,
+  "mismatches": [],
+  "nSrc": 161,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "bool",
+  "throws": false
+ },
+ {
+  "key": "fast-diff/remove_empty_tuples",
+  "lib": "fast-diff",
+  "name": "remove_empty_tuples",
+  "kindTrial": {
+   "0": {
+    "str": 6,
+    "arr": 11
+   }
+  },
+  "domainHint": true,
+  "how": "source+library calls",
+  "types": [
+   "Vec<Tup<num,str>>"
+  ],
+  "retType": "Vec<Option<Tup<num,str>>>",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 239,
+  "ok": 239,
+  "values": 239,
+  "distinct": 203,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 39,
+  "mismatches": [],
+  "nSrc": 76,
+  "status": "typed-pass",
+  "params": [
+   "Vec<Tup<num,str>>"
+  ],
+  "ret": "Vec<Option<Tup<num,str>>>",
+  "throws": true
+ },
+ {
+  "key": "fast-diff/make_edit_splice",
+  "lib": "fast-diff",
+  "name": "make_edit_splice",
+  "how": "source+library calls",
+  "types": [
+   "str",
+   "str",
+   "str",
+   "str"
+  ],
+  "retType": "Nul<Vec<Option<Tup<num,str>>>>",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 204,
+  "ok": 204,
+  "values": 204,
+  "distinct": 171,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 4,
+  "libCovered": 4,
+  "mismatches": [],
+  "nSrc": 4,
+  "status": "typed-pass",
+  "params": [
+   "str",
+   "str",
+   "str",
+   "str"
+  ],
+  "ret": "Nul<Vec<Option<Tup<num,str>>>>",
+  "throws": true
+ },
+ {
+  "key": "fast-diff/find_cursor_edit_diff",
+  "lib": "fast-diff",
+  "name": "find_cursor_edit_diff",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 40
+   },
+   "1": {
+    "str": 40,
+    "arr": 40
+   }
+  },
+  "tieStr": true,
+  "status": "not-printable",
+  "reason": "recursive type"
+ },
+ {
+  "key": "fast-diff/diff",
+  "lib": "fast-diff",
+  "name": "diff",
+  "status": "not-printable",
+  "reason": "recursive type"
+ },
+ {
+  "key": "minimist/hasKey",
+  "lib": "minimist",
+  "name": "hasKey",
+  "kindTrial": {
+   "1": {
+    "str": 0,
+    "arr": 26
+   }
+  },
+  "status": "not-printable",
+  "reason": "number expected, found str"
+ },
+ {
+  "key": "minimist/isNumber",
+  "lib": "minimist",
+  "name": "isNumber",
+  "how": "source only (library-call evidence conflicted: type clash num vs str)",
+  "types": [
+   "str"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 228,
+  "ok": 228,
+  "values": 228,
+  "distinct": 2,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 28,
+  "mismatches": [],
+  "nSrc": 219,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "bool",
+  "throws": false
+ },
+ {
+  "key": "minimist/isConstructorOrProto",
+  "lib": "minimist",
+  "name": "isConstructorOrProto",
+  "kindTrial": {
+   "0": {
+    "arr": 40,
+    "str": 40
+   }
+  },
+  "tieStr": true,
+  "status": "not-printable",
+  "reason": "number expected, found str"
+ },
+ {
+  "key": "minimist/module.exports",
+  "lib": "minimist",
+  "name": "module.exports",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 33
+   },
+   "1": {
+    "arr": 37,
+    "str": 35
+   }
+  },
+  "status": "not-printable",
+  "reason": "method concat"
+ },
+ {
+  "key": "strip-json-comments/stripWithoutWhitespace",
+  "lib": "strip-json-comments",
+  "name": "stripWithoutWhitespace",
+  "how": "source+library calls",
+  "types": [],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 1,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 0,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 0,
+  "status": "typed-pass",
+  "params": [],
+  "ret": "str",
+  "throws": false
+ },
+ {
+  "key": "strip-json-comments/stripWithWhitespace",
+  "lib": "strip-json-comments",
+  "name": "stripWithWhitespace",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 0
+   }
+  },
+  "status": "not-printable",
+  "reason": "string method replaceAll with a regex"
+ },
+ {
+  "key": "strip-json-comments/isEscaped",
+  "lib": "strip-json-comments",
+  "name": "isEscaped",
+  "status": "not-printable",
+  "reason": "call of unknown function Boolean"
+ },
+ {
+  "key": "strip-json-comments/stripJsonComments",
+  "lib": "strip-json-comments",
+  "name": "stripJsonComments",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 0
+   }
+  },
+  "status": "not-printable",
+  "reason": "destructuring default"
+ },
+ {
+  "key": "shell-quote/matchAll",
+  "lib": "shell-quote",
+  "name": "matchAll",
+  "status": "not-printable",
+  "reason": "method exec"
+ },
+ {
+  "key": "shell-quote/getVar",
+  "lib": "shell-quote",
+  "name": "getVar",
+  "kindTrial": {
+   "0": {
+    "arr": 40,
+    "str": 40
+   }
+  },
+  "tieStr": true,
+  "status": "not-printable",
+  "reason": "call of a local value"
+ },
+ {
+  "key": "shell-quote/expandAnsiCEscape",
+  "lib": "shell-quote",
+  "name": "expandAnsiCEscape",
+  "status": "not-printable",
+  "reason": "module value String not a printable constant"
+ },
+ {
+  "key": "shell-quote/expandAnsiC",
+  "lib": "shell-quote",
+  "name": "expandAnsiC",
+  "status": "not-printable",
+  "reason": "replace callback with more parameters"
+ },
+ {
+  "key": "shell-quote/closesAnsiC",
+  "lib": "shell-quote",
+  "name": "closesAnsiC",
+  "status": "not-printable",
+  "reason": "field assignment on a temporary"
+ },
+ {
+  "key": "shell-quote/parseInternal",
+  "lib": "shell-quote",
+  "name": "parseInternal",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 40
+   }
+  },
+  "tieStr": true,
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "shell-quote/module.exports",
+  "lib": "shell-quote",
+  "name": "module.exports",
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "shell-quote/module.exports",
+  "lib": "shell-quote",
+  "name": "module.exports",
+  "status": "not-printable",
+  "reason": "throw inside a callback"
+ },
+ {
+  "key": "jsesc/forOwn",
+  "lib": "jsesc",
+  "name": "forOwn",
+  "kindTrial": {
+   "0": {
+    "arr": 6,
+    "str": 3
+   }
+  },
+  "status": "not-printable",
+  "reason": "statement forin"
+ },
+ {
+  "key": "jsesc/extend",
+  "lib": "jsesc",
+  "name": "extend",
+  "kindTrial": {
+   "0": {
+    "arr": 40,
+    "str": 5
+   }
+  },
+  "status": "not-printable",
+  "reason": "statement forin"
+ },
+ {
+  "key": "jsesc/forEach",
+  "lib": "jsesc",
+  "name": "forEach",
+  "kindTrial": {
+   "0": {
+    "str": 6,
+    "arr": 6
+   }
+  },
+  "tieStr": true,
+  "status": "not-printable",
+  "reason": "call of a local value"
+ },
+ {
+  "key": "jsesc/fourHexEscape",
+  "lib": "jsesc",
+  "name": "fourHexEscape",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 204,
+  "ok": 204,
+  "values": 204,
+  "distinct": 145,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 4,
+  "libCovered": 4,
+  "mismatches": [],
+  "nSrc": 4,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "throws": false
+ },
+ {
+  "key": "jsesc/hexadecimal",
+  "lib": "jsesc",
+  "name": "hexadecimal",
+  "status": "not-printable",
+  "reason": "method toString"
+ },
+ {
+  "key": "jsesc/isBuffer",
+  "lib": "jsesc",
+  "name": "isBuffer",
+  "status": "not-printable",
+  "reason": "module value Buffer not a printable constant"
+ },
+ {
+  "key": "jsesc/isObject",
+  "lib": "jsesc",
+  "name": "isObject",
+  "status": "not-printable",
+  "reason": "function used as a value"
+ },
+ {
+  "key": "jsesc/isString",
+  "lib": "jsesc",
+  "name": "isString",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 213,
+  "ok": 213,
+  "values": 213,
+  "distinct": 1,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 13,
+  "mismatches": [],
+  "nSrc": 371,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "bool",
+  "throws": false
+ },
+ {
+  "key": "jsesc/isNumber",
+  "lib": "jsesc",
+  "name": "isNumber",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "bool",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 225,
+  "ok": 225,
+  "values": 225,
+  "distinct": 1,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 25,
+  "mismatches": [],
+  "nSrc": 157,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "bool",
+  "throws": false
+ },
+ {
+  "key": "jsesc/isBigInt",
+  "lib": "jsesc",
+  "name": "isBigInt",
+  "status": "not-printable",
+  "reason": "type not determined"
+ },
+ {
+  "key": "jsesc/isFunction",
+  "lib": "jsesc",
+  "name": "isFunction",
+  "status": "not-printable",
+  "reason": "type not determined"
+ },
+ {
+  "key": "jsesc/isMap",
+  "lib": "jsesc",
+  "name": "isMap",
+  "status": "not-printable",
+  "reason": "function used as a value"
+ },
+ {
+  "key": "jsesc/isSet",
+  "lib": "jsesc",
+  "name": "isSet",
+  "status": "not-printable",
+  "reason": "function used as a value"
+ },
+ {
+  "key": "jsesc/jsesc",
+  "lib": "jsesc",
+  "name": "jsesc",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 40
+   }
+  },
+  "tieStr": true,
+  "status": "not-printable",
+  "reason": "assignment to outer variable oldIndent"
+ },
+ {
+  "key": "color-diff/ciede2000",
+  "lib": "color-diff",
+  "name": "ciede2000",
+  "status": "not-printable",
+  "reason": "call of unknown function rgbaToLab"
+ },
+ {
+  "key": "color-diff/degrees",
+  "lib": "color-diff",
+  "name": "degrees",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 168,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 400,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "color-diff/radians",
+  "lib": "color-diff",
+  "name": "radians",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 169,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 624,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "color-diff/hpF",
+  "lib": "color-diff",
+  "name": "hpF",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 235,
+  "ok": 235,
+  "values": 235,
+  "distinct": 213,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 35,
+  "mismatches": [],
+  "nSrc": 250,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "color-diff/dhpF",
+  "lib": "color-diff",
+  "name": "dhpF",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 233,
+  "distinct": 207,
+  "thrown": 7,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 125,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": true
+ },
+ {
+  "key": "color-diff/aHpF",
+  "lib": "color-diff",
+  "name": "aHpF",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 235,
+  "distinct": 219,
+  "thrown": 5,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 104,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": true
+ },
+ {
+  "key": "color-diff/rgbaToLab",
+  "lib": "color-diff",
+  "name": "rgbaToLab",
+  "domainHint": true,
+  "status": "not-printable",
+  "reason": "type clash OptIn<?> vs num"
+ },
+ {
+  "key": "color-diff/rgbToXyz",
+  "lib": "color-diff",
+  "name": "rgbToXyz",
+  "how": "source+library calls",
+  "types": [
+   "{R:num,G:num,B:num}"
+  ],
+  "retType": "{X:num,Y:num,Z:num}",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 238,
+  "values": 238,
+  "distinct": 210,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [
+   {
+    "in": "[{\"R\":\"401c000000000000\",\"G\":\"4044800000000000\",\"B\":\"4037000000000000\"}]",
+    "rust": "V {\"X\":\"3ff0903d8f1a0704\",\"Y\":\"3ffb1627bd85f030\",\"Z\":\"3ff15334745319eb\"}",
+    "node": "V {\"X\":\"3ff0903d8f1a0705\",\"Y\":\"3ffb1627bd85f031\",\"Z\":\"3ff15334745319ec\"}"
+   },
+   {
+    "in": "[{\"R\":\"4050c00000000000\",\"G\":\"404d800000000000\",\"B\":\"4044800000000000\"}]",
+    "rust": "V {\"X\":\"40111da305ebf902\",\"Y\":\"4011ecde3774374d\",\"Z\":\"4005e5f1a1fc131e\"}",
+    "node": "V {\"X\":\"40111da305ebf902\",\"Y\":\"4011ecde3774374d\",\"Z\":\"4005e5f1a1fc131f\"}"
+   }
+  ],
+  "nSrc": 262,
+  "status": "TYPED-MISMATCH",
+  "params": [
+   "{R:num,G:num,B:num}"
+  ],
+  "ret": "{X:num,Y:num,Z:num}",
+  "throws": false
+ },
+ {
+  "key": "color-diff/xyzToLab",
+  "lib": "color-diff",
+  "name": "xyzToLab",
+  "how": "source+library calls",
+  "types": [
+   "{X:num,Y:num,Z:num}"
+  ],
+  "retType": "{L:num,a:num,b:num}",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 239,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 262,
+  "status": "typed-pass",
+  "params": [
+   "{X:num,Y:num,Z:num}"
+  ],
+  "ret": "{L:num,a:num,b:num}",
+  "throws": false
+ },
+ {
+  "key": "color-diff/normalize",
+  "lib": "color-diff",
+  "name": "normalize",
+  "domainHint": true,
+  "how": "source+library calls",
+  "types": [
+   "{R:OptIn<num>,G:Option<num>,B:Option<num>,A:Option<num>,r:OptIn<num>,g:Option<num>,b:Option<num>,a:Option<num>}"
+  ],
+  "retType": "{R:OptIn<num>,G:Option<num>,B:Option<num>,A:Option<num>}",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 234,
+  "ok": 234,
+  "values": 234,
+  "distinct": 234,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 34,
+  "mismatches": [],
+  "nSrc": 549,
+  "status": "typed-pass",
+  "params": [
+   "{R:OptIn<num>,G:Option<num>,B:Option<num>,A:Option<num>,r:OptIn<num>,g:Option<num>,b:Option<num>,a:Option<num>}"
+  ],
+  "ret": "{R:OptIn<num>,G:Option<num>,B:Option<num>,A:Option<num>}",
+  "throws": false
+ },
+ {
+  "key": "markdown-table/defaultStringLength",
+  "lib": "markdown-table",
+  "name": "defaultStringLength",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 15,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 430,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "markdown-table/markdownTable",
+  "lib": "markdown-table",
+  "name": "markdownTable",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 37
+   }
+  },
+  "status": "not-printable",
+  "reason": "method concat"
+ },
+ {
+  "key": "markdown-table/serialize",
+  "lib": "markdown-table",
+  "name": "serialize",
+  "how": "source + library calls; union number|text params taken as number (intended domain)",
+  "types": [
+   "num"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 201,
+  "ok": 201,
+  "values": 201,
+  "distinct": 124,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 1,
+  "mismatches": [],
+  "nSrc": 430,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "str",
+  "throws": false
+ },
+ {
+  "key": "markdown-table/toAlignment",
+  "lib": "markdown-table",
+  "name": "toAlignment",
+  "status": "not-printable",
+  "reason": "method codePointAt on an undetermined type"
+ },
+ {
+  "key": "jsonpointer/escapeReplacer",
+  "lib": "jsonpointer",
+  "name": "escapeReplacer",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 213,
+  "ok": 213,
+  "values": 48,
+  "distinct": 2,
+  "thrown": 165,
+  "skipped": 0,
+  "libCalls": 13,
+  "libCovered": 13,
+  "mismatches": [],
+  "nSrc": 22,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "throws": true
+ },
+ {
+  "key": "jsonpointer/untilde",
+  "lib": "jsonpointer",
+  "name": "untilde",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 231,
+  "ok": 231,
+  "values": 231,
+  "distinct": 140,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 31,
+  "mismatches": [],
+  "nSrc": 403,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "throws": true
+ },
+ {
+  "key": "jsonpointer/setter",
+  "lib": "jsonpointer",
+  "name": "setter",
+  "kindTrial": {
+   "0": {
+    "arr": 38,
+    "str": 17
+   },
+   "1": {
+    "str": 26,
+    "arr": 24
+   }
+  },
+  "status": "not-printable",
+  "reason": "type clash str vs Option<str>"
+ },
+ {
+  "key": "jsonpointer/compilePointer",
+  "lib": "jsonpointer",
+  "name": "compilePointer",
+  "kindTrial": {
+   "0": {
+    "str": 8,
+    "arr": 33
+   }
+  },
+  "status": "not-printable",
+  "reason": "type clash str vs Vec<str>"
+ },
+ {
+  "key": "jsonpointer/get",
+  "lib": "jsonpointer",
+  "name": "get",
+  "kindTrial": {
+   "0": {
+    "arr": 24,
+    "str": 0
+   },
+   "1": {
+    "str": 1,
+    "arr": 19
+   }
+  },
+  "status": "not-printable",
+  "reason": "type clash str vs Vec<str>"
+ },
+ {
+  "key": "jsonpointer/set",
+  "lib": "jsonpointer",
+  "name": "set",
+  "kindTrial": {
+   "1": {
+    "str": 0,
+    "arr": 0
+   }
+  },
+  "tieStr": true,
+  "status": "not-printable",
+  "reason": "type clash str vs Vec<str>"
+ },
+ {
+  "key": "jsonpointer/compile",
+  "lib": "jsonpointer",
+  "name": "compile",
+  "status": "not-printable",
+  "reason": "type clash str vs Vec<str>"
+ },
+ {
+  "key": "ngeohash/encode",
+  "lib": "ngeohash",
+  "name": "encode",
+  "kindTrial": {
+   "0": {
+    "str": 38,
+    "num": 36
+   },
+   "1": {
+    "str": 38,
+    "num": 36
+   }
+  },
+  "status": "not-printable",
+  "reason": "type clash str vs Option<num>"
+ },
+ {
+  "key": "ngeohash/encode_int",
+  "lib": "ngeohash",
+  "name": "encode_int",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 207,
+  "ok": 207,
+  "values": 207,
+  "distinct": 117,
+  "thrown": 0,
+  "skipped": 13,
+  "libCalls": 40,
+  "libCovered": 20,
+  "mismatches": [],
+  "nSrc": 6476,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "ngeohash/decode_bbox",
+  "lib": "ngeohash",
+  "name": "decode_bbox",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 18
+   }
+  },
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "Vec<num>",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 220,
+  "ok": 220,
+  "values": 220,
+  "distinct": 116,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 20,
+  "mismatches": [],
+  "nSrc": 16024,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "Vec<num>",
+  "throws": true
+ },
+ {
+  "key": "ngeohash/decode_bbox_int",
+  "lib": "ngeohash",
+  "name": "decode_bbox_int",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num"
+  ],
+  "retType": "Vec<num>",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 194,
+  "ok": 194,
+  "values": 194,
+  "distinct": 76,
+  "thrown": 0,
+  "skipped": 15,
+  "libCalls": 40,
+  "libCovered": 9,
+  "mismatches": [],
+  "nSrc": 5754,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num"
+  ],
+  "ret": "Vec<num>",
+  "throws": false
+ },
+ {
+  "key": "ngeohash/get_bit",
+  "lib": "ngeohash",
+  "name": "get_bit",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 2,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 3430383,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "ngeohash/decode",
+  "lib": "ngeohash",
+  "name": "decode",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "{latitude:num,longitude:num,error:{latitude:num,longitude:num}}",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 223,
+  "ok": 223,
+  "values": 223,
+  "distinct": 120,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 23,
+  "mismatches": [],
+  "nSrc": 15700,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "{latitude:num,longitude:num,error:{latitude:num,longitude:num}}",
+  "throws": true
+ },
+ {
+  "key": "ngeohash/decode_int",
+  "lib": "ngeohash",
+  "name": "decode_int",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num"
+  ],
+  "retType": "{latitude:num,longitude:num,error:{latitude:num,longitude:num}}",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 193,
+  "ok": 193,
+  "values": 193,
+  "distinct": 77,
+  "thrown": 0,
+  "skipped": 16,
+  "libCalls": 40,
+  "libCovered": 9,
+  "mismatches": [],
+  "nSrc": 5316,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num"
+  ],
+  "ret": "{latitude:num,longitude:num,error:{latitude:num,longitude:num}}",
+  "throws": false
+ },
+ {
+  "key": "ngeohash/neighbor",
+  "lib": "ngeohash",
+  "name": "neighbor",
+  "status": "not-printable",
+  "reason": "type not determined"
+ },
+ {
+  "key": "ngeohash/neighbor_int",
+  "lib": "ngeohash",
+  "name": "neighbor_int",
+  "kindTrial": {
+   "1": {
+    "arr": 40,
+    "str": 40
+   }
+  },
+  "tieStr": true,
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "Vec<num>",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 203,
+  "ok": 203,
+  "values": 203,
+  "distinct": 55,
+  "thrown": 0,
+  "skipped": 16,
+  "libCalls": 40,
+  "libCovered": 19,
+  "mismatches": [],
+  "nSrc": 4873,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "Vec<num>",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "ngeohash/neighbors",
+  "lib": "ngeohash",
+  "name": "neighbors",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 18
+   }
+  },
+  "status": "not-printable",
+  "reason": "call of unknown function encodeNeighbor"
+ },
+ {
+  "key": "ngeohash/neighbors_int",
+  "lib": "ngeohash",
+  "name": "neighbors_int",
+  "status": "not-printable",
+  "reason": "call of unknown function encodeNeighbor_int"
+ },
+ {
+  "key": "ngeohash/bboxes",
+  "lib": "ngeohash",
+  "name": "bboxes",
+  "status": "not-printable",
+  "reason": "type clash str vs Option<num>"
+ },
+ {
+  "key": "ngeohash/bboxes_int",
+  "lib": "ngeohash",
+  "name": "bboxes_int",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "retType": "Vec<num>",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 153,
+  "ok": 153,
+  "values": 153,
+  "distinct": 22,
+  "thrown": 0,
+  "skipped": 47,
+  "libCalls": 0,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 0,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "Vec<num>",
+  "throws": false
+ },
+ {
+  "key": "ngeohash/ensure_valid_lon",
+  "lib": "ngeohash",
+  "name": "ensure_valid_lon",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 143,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 22521,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "ngeohash/ensure_valid_lat",
+  "lib": "ngeohash",
+  "name": "ensure_valid_lat",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 65,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 22520,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/fromJulian",
+  "lib": "suncalc",
+  "name": "fromJulian",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "date",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 181,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 2313,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "date",
+  "throws": false
+ },
+ {
+  "key": "suncalc/toDays",
+  "lib": "suncalc",
+  "name": "toDays",
+  "how": "source+library calls",
+  "types": [
+   "date"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 151,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 7212,
+  "status": "typed-pass",
+  "params": [
+   "date"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/deltaT",
+  "lib": "suncalc",
+  "name": "deltaT",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 221,
+  "ok": 221,
+  "values": 221,
+  "distinct": 162,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 21,
+  "mismatches": [],
+  "nSrc": 718661,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/toDaysTT",
+  "lib": "suncalc",
+  "name": "toDaysTT",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 188,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 718517,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/azimuth",
+  "lib": "suncalc",
+  "name": "azimuth",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 202,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 5228,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/altitude",
+  "lib": "suncalc",
+  "name": "altitude",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 206,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 5365,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/siderealTime",
+  "lib": "suncalc",
+  "name": "siderealTime",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 239,
+  "ok": 239,
+  "values": 239,
+  "distinct": 214,
+  "thrown": 0,
+  "skipped": 1,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 717746,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/astroRefraction",
+  "lib": "suncalc",
+  "name": "astroRefraction",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 131,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 5228,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/sunCoords",
+  "lib": "suncalc",
+  "name": "sunCoords",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "{ra:num,dec:num,lon:num}",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 186,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 711926,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "{ra:num,dec:num,lon:num}",
+  "throws": false
+ },
+ {
+  "key": "suncalc/getPosition",
+  "lib": "suncalc",
+  "name": "getPosition",
+  "how": "source+library calls",
+  "types": [
+   "date",
+   "num",
+   "num"
+  ],
+  "retType": "{azimuth:num,altitude:num}",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 164,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 0,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 0,
+  "status": "typed-pass",
+  "params": [
+   "date",
+   "num",
+   "num"
+  ],
+  "ret": "{azimuth:num,altitude:num}",
+  "throws": false
+ },
+ {
+  "key": "suncalc/addTime",
+  "lib": "suncalc",
+  "name": "addTime",
+  "status": "not-printable",
+  "reason": "push on a temporary"
+ },
+ {
+  "key": "suncalc/observerAngle",
+  "lib": "suncalc",
+  "name": "observerAngle",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 223,
+  "ok": 223,
+  "values": 223,
+  "distinct": 121,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 23,
+  "mismatches": [],
+  "nSrc": 150,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/wrapPi",
+  "lib": "suncalc",
+  "name": "wrapPi",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 185,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 2013,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/solarTransit",
+  "lib": "suncalc",
+  "name": "solarTransit",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 189,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 221,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/getSetJ",
+  "lib": "suncalc",
+  "name": "getSetJ",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "error: this function has too many arguments (9/7)",
+  "n": 235,
+  "ok": 235,
+  "values": 235,
+  "distinct": 71,
+  "thrown": 0,
+  "skipped": 5,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 51824,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/civilMidnight",
+  "lib": "suncalc",
+  "name": "civilMidnight",
+  "how": "source+library calls",
+  "types": [
+   "date",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 154,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 600,
+  "status": "typed-pass",
+  "params": [
+   "date",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/solarDayTransit",
+  "lib": "suncalc",
+  "name": "solarDayTransit",
+  "status": "not-printable",
+  "reason": "type clash date vs num"
+ },
+ {
+  "key": "suncalc/getTimes",
+  "lib": "suncalc",
+  "name": "getTimes",
+  "status": "not-printable",
+  "reason": "type clash date vs num"
+ },
+ {
+  "key": "suncalc/nutationObliquity",
+  "lib": "suncalc",
+  "name": "nutationObliquity",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "{dpsi:num,eps:num}",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 184,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 6878,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "{dpsi:num,eps:num}",
+  "throws": false
+ },
+ {
+  "key": "suncalc/moonCoords",
+  "lib": "suncalc",
+  "name": "moonCoords",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "{ra:num,dec:num,dist:num,lon:num}",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 186,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 6728,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "{ra:num,dec:num,dist:num,lon:num}",
+  "throws": false
+ },
+ {
+  "key": "suncalc/getMoonPosition",
+  "lib": "suncalc",
+  "name": "getMoonPosition",
+  "how": "source+library calls",
+  "types": [
+   "date",
+   "num",
+   "num"
+  ],
+  "retType": "{azimuth:num,altitude:num,distance:num,parallacticAngle:num}",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 176,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 4928,
+  "status": "typed-pass",
+  "params": [
+   "date",
+   "num",
+   "num"
+  ],
+  "ret": "{azimuth:num,altitude:num,distance:num,parallacticAngle:num}",
+  "throws": false
+ },
+ {
+  "key": "suncalc/getMoonIllumination",
+  "lib": "suncalc",
+  "name": "getMoonIllumination",
+  "how": "source+library calls",
+  "types": [
+   "Option<date>"
+  ],
+  "retType": "{fraction:num,phase:num,angle:num,waxing:bool}",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 124,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 0,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 0,
+  "status": "typed-pass",
+  "params": [
+   "Option<date>"
+  ],
+  "ret": "{fraction:num,phase:num,angle:num,waxing:bool}",
+  "throws": false
+ },
+ {
+  "key": "suncalc/hoursLater",
+  "lib": "suncalc",
+  "name": "hoursLater",
+  "how": "source+library calls",
+  "types": [
+   "date",
+   "num"
+  ],
+  "retType": "date",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 157,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 3523,
+  "status": "typed-pass",
+  "params": [
+   "date",
+   "num"
+  ],
+  "ret": "date",
+  "throws": false
+ },
+ {
+  "key": "suncalc/moonHeight",
+  "lib": "suncalc",
+  "name": "moonHeight",
+  "how": "source+library calls",
+  "types": [
+   "date",
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 164,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 4778,
+  "status": "typed-pass",
+  "params": [
+   "date",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/refineMoonCross",
+  "lib": "suncalc",
+  "name": "refineMoonCross",
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "num",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 234,
+  "ok": 234,
+  "values": 234,
+  "distinct": 215,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 34,
+  "mismatches": [],
+  "nSrc": 41,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/moonHourAngle",
+  "lib": "suncalc",
+  "name": "moonHourAngle",
+  "how": "source+library calls",
+  "types": [
+   "date",
+   "num"
+  ],
+  "retType": "num",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 165,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 1350,
+  "status": "typed-pass",
+  "params": [
+   "date",
+   "num"
+  ],
+  "ret": "num",
+  "throws": false
+ },
+ {
+  "key": "suncalc/moonTransit",
+  "lib": "suncalc",
+  "name": "moonTransit",
+  "status": "not-printable",
+  "reason": "number expected, found date"
+ },
+ {
+  "key": "suncalc/getMoonTimes",
+  "lib": "suncalc",
+  "name": "getMoonTimes",
+  "status": "not-printable",
+  "reason": "type clash date vs num"
+ },
+ {
+  "key": "leb128/read@unsigned.js",
+  "lib": "leb128",
+  "name": "read",
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "leb128/readBn@unsigned.js",
+  "lib": "leb128",
+  "name": "readBn",
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "leb128/write@unsigned.js",
+  "lib": "leb128",
+  "name": "write",
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "leb128/encode@unsigned.js",
+  "lib": "leb128",
+  "name": "encode",
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "leb128/decode@unsigned.js",
+  "lib": "leb128",
+  "name": "decode",
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "leb128/read@signed.js",
+  "lib": "leb128",
+  "name": "read",
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "leb128/readBn@signed.js",
+  "lib": "leb128",
+  "name": "readBn",
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "leb128/write@signed.js",
+  "lib": "leb128",
+  "name": "write",
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "leb128/encode@signed.js",
+  "lib": "leb128",
+  "name": "encode",
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "leb128/decode@signed.js",
+  "lib": "leb128",
+  "name": "decode",
+  "status": "not-printable",
+  "reason": "expression new"
+ },
+ {
+  "key": "kind-of/ctorName",
+  "lib": "kind-of",
+  "name": "ctorName",
+  "status": "not-printable",
+  "reason": "type not determined"
+ },
+ {
+  "key": "kind-of/isArray",
+  "lib": "kind-of",
+  "name": "isArray",
+  "status": "not-printable",
+  "reason": "module value Array not a printable constant"
+ },
+ {
+  "key": "kind-of/isError",
+  "lib": "kind-of",
+  "name": "isError",
+  "status": "not-printable",
+  "reason": "module value Error not a printable constant"
+ },
+ {
+  "key": "kind-of/isDate",
+  "lib": "kind-of",
+  "name": "isDate",
+  "status": "not-printable",
+  "reason": "module value Date not a printable constant"
+ },
+ {
+  "key": "kind-of/isRegexp",
+  "lib": "kind-of",
+  "name": "isRegexp",
+  "status": "not-printable",
+  "reason": "module value RegExp not a printable constant"
+ },
+ {
+  "key": "kind-of/isGeneratorFn",
+  "lib": "kind-of",
+  "name": "isGeneratorFn",
+  "status": "not-printable",
+  "reason": "type not determined"
+ },
+ {
+  "key": "kind-of/isGeneratorObj",
+  "lib": "kind-of",
+  "name": "isGeneratorObj",
+  "status": "not-printable",
+  "reason": "type not determined"
+ },
+ {
+  "key": "kind-of/isArguments",
+  "lib": "kind-of",
+  "name": "isArguments",
+  "kindTrial": {
+   "0": {
+    "str": 40,
+    "arr": 40
+   }
+  },
+  "tieStr": true,
+  "status": "not-printable",
+  "reason": "type clash str vs {callee:?}"
+ },
+ {
+  "key": "kind-of/isBuffer",
+  "lib": "kind-of",
+  "name": "isBuffer",
+  "status": "not-printable",
+  "reason": "type clash {isBuffer:?} vs bool"
+ },
+ {
+  "key": "kind-of/module.exports",
+  "lib": "kind-of",
+  "name": "module.exports",
+  "status": "not-printable",
+  "reason": "void"
+ },
+ {
+  "key": "percentile/lessThanZeroError",
+  "lib": "percentile",
+  "name": "lessThanZeroError",
+  "how": "source+library calls",
+  "types": [
+   "num"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 240,
+  "ok": 240,
+  "values": 240,
+  "distinct": 144,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 40,
+  "mismatches": [],
+  "nSrc": 56,
+  "status": "typed-pass",
+  "params": [
+   "num"
+  ],
+  "ret": "str",
+  "throws": false
+ },
+ {
+  "key": "percentile/greaterThanHundredError",
+  "lib": "percentile",
+  "name": "greaterThanHundredError",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 93,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 67,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "throws": false
+ },
+ {
+  "key": "percentile/nanError",
+  "lib": "percentile",
+  "name": "nanError",
+  "how": "source+library calls",
+  "types": [
+   "str"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 234,
+  "ok": 234,
+  "values": 234,
+  "distinct": 115,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 34,
+  "mismatches": [],
+  "nSrc": 251,
+  "status": "typed-pass",
+  "params": [
+   "str"
+  ],
+  "ret": "str",
+  "throws": false
+ },
+ {
+  "key": "percentile/validateInput",
+  "lib": "percentile",
+  "name": "validateInput",
+  "how": "source only (library-call evidence conflicted: type clash str vs num)",
+  "types": [
+   "Vec<num>"
+  ],
+  "retType": "Vec<str>",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 221,
+  "ok": 221,
+  "values": 221,
+  "distinct": 154,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 40,
+  "libCovered": 21,
+  "mismatches": [],
+  "nSrc": 150,
+  "status": "typed-pass",
+  "params": [
+   "Vec<num>"
+  ],
+  "ret": "Vec<str>",
+  "throws": false
+ },
+ {
+  "key": "percentile/getPsValue",
+  "lib": "percentile",
+  "name": "getPsValue",
+  "kindTrial": {
+   "1": {
+    "arr": 40,
+    "str": 40
+   }
+  },
+  "tieStr": true,
+  "how": "source+library calls",
+  "types": [
+   "num",
+   "str"
+  ],
+  "retType": "Option<str>",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 200,
+  "distinct": 29,
+  "thrown": 0,
+  "skipped": 0,
+  "libCalls": 20,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 20,
+  "status": "typed-pass",
+  "params": [
+   "num",
+   "str"
+  ],
+  "ret": "Option<str>",
+  "throws": false
+ },
+ {
+  "key": "percentile/percentile",
+  "lib": "percentile",
+  "name": "percentile",
+  "kindTrial": {
+   "1": {
+    "str": 0,
+    "arr": 2
+   }
+  },
+  "status": "not-printable",
+  "reason": "module value Array not a printable constant"
+ }
+]

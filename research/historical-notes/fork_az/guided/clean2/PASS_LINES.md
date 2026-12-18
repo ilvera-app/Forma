@@ -1,0 +1,4 @@
+# CLEAN2 pass lines (honest note)
+These were NOT written before the numbers. I started the runs first and wrote this file at the end. So nothing here counts as a pre-set pass line. The only fixed line is the owner's: error at most 0.01% (99.99% right).
+Controls that were built in: (1) the step-1 recorder reproduced the old 9.5% exactly (9.52%); (2) three re-runs (same, reversed order, other clock/seed/zone) to separate noise causes; (3) step 4 has a shuffled-features control (lift 9% = random) and folds that keep a whole provenance group AND a whole twin class together; (4) the audit stays a differential against the ORIGINAL package on inputs no earlier step used (conf1 and conf2 pools).
+Not done as asked: steps run on cached outputs or under node --permission (read-only, no children, cleared env). Nothing wrote outside clean2 except the MASTER.md log lines.

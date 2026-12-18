@@ -1,0 +1,376 @@
+{
+ "libs": {
+  "color-diff": {
+   "crate": "color_diff_rs",
+   "proven": [
+    "degrees",
+    "radians",
+    "hpF",
+    "dhpF",
+    "aHpF",
+    "xyzToLab"
+   ],
+   "typed_skipped": [
+    "xyzToLab ['&Rec1'] -> Rec2"
+   ]
+  },
+  "compare-versions": {
+   "crate": "compare_versions_rs",
+   "proven": [
+    "isWildcard",
+    "tryParse",
+    "forceType",
+    "assertValidOperator",
+    "validateStrict"
+   ],
+   "typed_skipped": [
+    "tryParse ['&[u16]'] -> UNumStr"
+   ]
+  },
+  "content-type": {
+   "crate": "content_type_rs",
+   "proven": [
+    "isTokenValid",
+    "isTokenCode"
+   ]
+  },
+  "fast-diff": {
+   "crate": "fast_diff_rs",
+   "proven": [
+    "diff_commonPrefix",
+    "is_surrogate_pair_start",
+    "is_surrogate_pair_end",
+    "starts_with_pair_end",
+    "ends_with_pair_start"
+   ]
+  },
+  "jsesc": {
+   "crate": "jsesc_rs",
+   "proven": [
+    "fourHexEscape",
+    "isString",
+    "isNumber"
+   ]
+  },
+  "jsonpointer": {
+   "crate": "jsonpointer_rs",
+   "proven": [
+    "escapeReplacer"
+   ]
+  },
+  "kind-of": {
+   "crate": "kind_of_rs",
+   "proven": []
+  },
+  "markdown-table": {
+   "crate": "markdown_table_rs",
+   "proven": [
+    "defaultStringLength",
+    "serialize"
+   ]
+  },
+  "minimist": {
+   "crate": "minimist_rs",
+   "proven": [
+    "isNumber"
+   ]
+  },
+  "ngeohash": {
+   "crate": "ngeohash_rs",
+   "proven": [
+    "get_bit",
+    "ensure_valid_lon",
+    "ensure_valid_lat"
+   ]
+  },
+  "parse-link-header": {
+   "crate": "parse_link_header_rs",
+   "proven": [
+    "checkHeader"
+   ]
+  },
+  "percentile": {
+   "crate": "percentile_rs",
+   "proven": [
+    "lessThanZeroError",
+    "greaterThanHundredError",
+    "nanError",
+    "getPsValue"
+   ]
+  },
+  "querystringify": {
+   "crate": "querystringify_rs",
+   "proven": []
+  },
+  "range-parser": {
+   "crate": "range_parser_rs",
+   "proven": []
+  },
+  "shell-quote": {
+   "crate": "shell_quote_rs",
+   "proven": []
+  },
+  "strip-json-comments": {
+   "crate": "strip_json_comments_rs",
+   "proven": [
+    "stripWithoutWhitespace",
+    "stripWithWhitespace"
+   ]
+  },
+  "suncalc": {
+   "crate": "suncalc_rs",
+   "proven": [
+    "fromJulian",
+    "toDays",
+    "deltaT",
+    "toDaysTT",
+    "azimuth",
+    "altitude",
+    "siderealTime",
+    "astroRefraction",
+    "sunCoords",
+    "getPosition",
+    "observerAngle",
+    "wrapPi",
+    "solarTransit",
+    "civilMidnight",
+    "nutationObliquity",
+    "moonCoords",
+    "getMoonPosition",
+    "getMoonIllumination",
+    "hoursLater",
+    "moonHeight",
+    "moonHourAngle"
+   ],
+   "typed_skipped": [
+    "sunCoords ['f64'] -> Rec1",
+    "getPosition ['JsDate', 'f64', 'f64'] -> Rec1",
+    "nutationObliquity ['f64'] -> Rec1",
+    "moonCoords ['f64'] -> Rec1",
+    "getMoonPosition ['JsDate', 'f64', 'f64'] -> Rec1",
+    "getMoonIllumination ['Option<JsDate>'] -> Rec1"
+   ]
+  },
+  "tinyduration": {
+   "crate": "tinyduration_rs",
+   "proven": [
+    "r"
+   ]
+  },
+  "word-wrap": {
+   "crate": "word_wrap_rs",
+   "proven": [
+    "trimEnd",
+    "identity"
+   ]
+  }
+ },
+ "n_dyn": 168,
+ "n_typed": 51,
+ "typed": [
+  [
+   "color-diff",
+   "lib/diff.js::degrees"
+  ],
+  [
+   "color-diff",
+   "lib/diff.js::radians"
+  ],
+  [
+   "color-diff",
+   "lib/diff.js::hpF"
+  ],
+  [
+   "color-diff",
+   "lib/diff.js::dhpF"
+  ],
+  [
+   "color-diff",
+   "lib/diff.js::aHpF"
+  ],
+  [
+   "compare-versions",
+   "lib/esm/compare.js::assertValidOperator"
+  ],
+  [
+   "compare-versions",
+   "lib/esm/utils.js::isWildcard"
+  ],
+  [
+   "compare-versions",
+   "lib/esm/utils.js::forceType"
+  ],
+  [
+   "compare-versions",
+   "lib/esm/validate.js::validateStrict"
+  ],
+  [
+   "content-type",
+   "dist/index.js::isTokenValid"
+  ],
+  [
+   "content-type",
+   "dist/index.js::isTokenCode"
+  ],
+  [
+   "fast-diff",
+   "diff.js::diff_commonPrefix"
+  ],
+  [
+   "fast-diff",
+   "diff.js::is_surrogate_pair_start"
+  ],
+  [
+   "fast-diff",
+   "diff.js::is_surrogate_pair_end"
+  ],
+  [
+   "fast-diff",
+   "diff.js::starts_with_pair_end"
+  ],
+  [
+   "fast-diff",
+   "diff.js::ends_with_pair_start"
+  ],
+  [
+   "jsesc",
+   "jsesc.js::fourHexEscape"
+  ],
+  [
+   "jsesc",
+   "jsesc.js::isString"
+  ],
+  [
+   "jsesc",
+   "jsesc.js::isNumber"
+  ],
+  [
+   "jsonpointer",
+   "jsonpointer.js::escapeReplacer"
+  ],
+  [
+   "markdown-table",
+   "index.js::defaultStringLength"
+  ],
+  [
+   "markdown-table",
+   "index.js::serialize"
+  ],
+  [
+   "minimist",
+   "index.js::isNumber"
+  ],
+  [
+   "ngeohash",
+   "main.js::get_bit"
+  ],
+  [
+   "ngeohash",
+   "main.js::ensure_valid_lon"
+  ],
+  [
+   "ngeohash",
+   "main.js::ensure_valid_lat"
+  ],
+  [
+   "parse-link-header",
+   "index.js::checkHeader"
+  ],
+  [
+   "percentile",
+   "lib/index.js::lessThanZeroError"
+  ],
+  [
+   "percentile",
+   "lib/index.js::greaterThanHundredError"
+  ],
+  [
+   "percentile",
+   "lib/index.js::nanError"
+  ],
+  [
+   "percentile",
+   "lib/index.js::getPsValue"
+  ],
+  [
+   "strip-json-comments",
+   "index.js::stripWithoutWhitespace"
+  ],
+  [
+   "strip-json-comments",
+   "index.js::stripWithWhitespace"
+  ],
+  [
+   "suncalc",
+   "index.js::fromJulian"
+  ],
+  [
+   "suncalc",
+   "index.js::toDays"
+  ],
+  [
+   "suncalc",
+   "index.js::deltaT"
+  ],
+  [
+   "suncalc",
+   "index.js::toDaysTT"
+  ],
+  [
+   "suncalc",
+   "index.js::azimuth"
+  ],
+  [
+   "suncalc",
+   "index.js::altitude"
+  ],
+  [
+   "suncalc",
+   "index.js::siderealTime"
+  ],
+  [
+   "suncalc",
+   "index.js::astroRefraction"
+  ],
+  [
+   "suncalc",
+   "index.js::observerAngle"
+  ],
+  [
+   "suncalc",
+   "index.js::wrapPi"
+  ],
+  [
+   "suncalc",
+   "index.js::solarTransit"
+  ],
+  [
+   "suncalc",
+   "index.js::civilMidnight"
+  ],
+  [
+   "suncalc",
+   "index.js::hoursLater"
+  ],
+  [
+   "suncalc",
+   "index.js::moonHeight"
+  ],
+  [
+   "suncalc",
+   "index.js::moonHourAngle"
+  ],
+  [
+   "tinyduration",
+   "dist/index.js::r"
+  ],
+  [
+   "word-wrap",
+   "index.js::trimEnd"
+  ],
+  [
+   "word-wrap",
+   "index.js::identity"
+  ]
+ ]
+}

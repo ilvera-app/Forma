@@ -1,0 +1,572 @@
+{
+ "tinyduration/dist/index.js::r": {
+  "id": "tinyduration/dist/index.js::r",
+  "lib": "tinyduration",
+  "kind": "fn",
+  "fn": "dist/index.js::r",
+  "file": "dist/index.js",
+  "name": "r",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 924,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/tinyduration__r.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/tinyduration__r.exe",
+   "types": [
+    "str",
+    "str"
+   ],
+   "ret": "str",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "r",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_tinyduration",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 64,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 860,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 896,
+   "bad": 4,
+   "state": "unresolved",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 9,
+     "cap": 53
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "tinyduration/dist/index.js::parseNum": {
+  "id": "tinyduration/dist/index.js::parseNum",
+  "lib": "tinyduration",
+  "kind": "fn",
+  "fn": "dist/index.js::parseNum",
+  "file": "dist/index.js",
+  "name": "parseNum",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 455,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "string method replace"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "parse_num",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_tinyduration",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 455,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 27,
+     "cap": 68
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "tinyduration/dist/index.js::parse": {
+  "id": "tinyduration/dist/index.js::parse",
+  "lib": "tinyduration",
+  "kind": "fn",
+  "fn": "dist/index.js::parse",
+  "file": "dist/index.js",
+  "name": "parse",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 573,
+  "intent": {
+   "facts": 3,
+   "violated": 2,
+   "bugs": 2
+  },
+  "bug_flags": [
+   {
+    "fact": "td.roundtrip",
+    "verdict": "FALSE-ALARM",
+    "input": "{\"years\":0,\"negative\":true}"
+   },
+   {
+    "fact": "td.reject_invalid",
+    "verdict": "REAL-INSIDE",
+    "input": "P1Dxyz"
+   }
+  ],
+  "typed": {
+   "status": "none",
+   "why": "regex method exec (stateful regex)"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "parse",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_tinyduration",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 552,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 21,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 111,
+     "cap": 137
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "tinyduration/dist/index.js::s": {
+  "id": "tinyduration/dist/index.js::s",
+  "lib": "tinyduration",
+  "kind": "fn",
+  "fn": "dist/index.js::s",
+  "file": "dist/index.js",
+  "name": "s",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 855,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "method toString on an undetermined type"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "s",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_tinyduration",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 827,
+   "bad": 2,
+   "state": "unresolved",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "2 mismatches of 827 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 52,
+     "cap": 86
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "tinyduration/dist/index.js::serialize": {
+  "id": "tinyduration/dist/index.js::serialize",
+  "lib": "tinyduration",
+  "kind": "fn",
+  "fn": "dist/index.js::serialize",
+  "file": "dist/index.js",
+  "name": "serialize",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 549,
+  "intent": {
+   "facts": 2,
+   "violated": 1,
+   "bugs": 1
+  },
+  "bug_flags": [
+   {
+    "fact": "td.roundtrip",
+    "verdict": "FALSE-ALARM",
+    "input": "{\"years\":0,\"negative\":true}"
+   }
+  ],
+  "typed": {
+   "status": "none",
+   "why": "method toString on an undetermined type"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "serialize",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_tinyduration",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 542,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 99,
+     "cap": 125
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "LIB:tinyduration": {
+  "id": "LIB:tinyduration",
+  "lib": "tinyduration",
+  "kind": "lib",
+  "assembled": 1,
+  "built": 1,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/tinyduration/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "tinyduration/dist/index.js::r": "typed",
+   "tinyduration/dist/index.js::parseNum": "dynamic",
+   "tinyduration/dist/index.js::parse": "dynamic",
+   "tinyduration/dist/index.js::s": "dynamic",
+   "tinyduration/dist/index.js::serialize": "dynamic"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 1,
+   "failed": 0,
+   "tail": "_rs-43b4d202a19d067d.exe)\n     Running unittests src\\main.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\tinyduration_rs_check-2ebddafca3474c52.exe)\n     Running tests\\t_index_r.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_index_r-6972944d39176127.exe)\n   Doc-tests tinyduration_rs\n"
+  },
+  "tests_written": "tests written 1, skipped 0",
+  "crate_name": "tinyduration_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/tinyduration/crate/",
+  "mods": {
+   "index": [
+    "tinyduration/dist/index.js::r",
+    "tinyduration/dist/index.js::parseNum",
+    "tinyduration/dist/index.js::parse",
+    "tinyduration/dist/index.js::s",
+    "tinyduration/dist/index.js::serialize"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/tinyduration_rs_check.exe",
+  "clippy_dirty": {},
+  "clippy_counts": {},
+  "clippy_lines": {}
+ }
+}

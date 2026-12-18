@@ -1,0 +1,82 @@
+{
+ "library": "tinyduration",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "valid durations",
+  "strings",
+  "edge",
+  "invalid inputs must be rejected"
+ ],
+ "facts": [
+  {
+   "id": "td.roundtrip",
+   "function": "parse/serialize",
+   "fact": "parse(serialize(d)) == d for non-empty durations with non-negative integer parts",
+   "source": "cross-function inverse; README",
+   "confidence": "high",
+   "domain": "valid durations",
+   "trials": 1500,
+   "violations": 3,
+   "status": "FALSE-ALARM"
+  },
+  {
+   "id": "td.nothrow",
+   "function": "parse",
+   "fact": "parse returns object or throws InvalidDurationError/MultipleFractionsError only; values finite >=0",
+   "source": "law: error type",
+   "confidence": "medium",
+   "domain": "strings",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "td.zero",
+   "function": "serialize",
+   "fact": "serialize of all-zero/empty duration is a parseable duration string",
+   "source": "law",
+   "confidence": "high",
+   "domain": "edge",
+   "trials": 4,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "td.reject_invalid",
+   "function": "parse",
+   "fact": "invalid ISO-8601 strings (trailing junk, repeated/out-of-order units, stray signs) throw \"Invalid duration\"",
+   "source": "README: Throws InvalidDurationError if an invalid duration string is supplied",
+   "confidence": "high",
+   "domain": "invalid inputs must be rejected",
+   "trials": 13,
+   "violations": 13,
+   "status": "REAL-INSIDE"
+  }
+ ],
+ "bugs": [
+  {
+   "fact": "td.roundtrip",
+   "verdict": "FALSE-ALARM",
+   "function": "parse/serialize",
+   "input": "{\"years\":0,\"negative\":true}",
+   "original_output": "{\"seconds\":0} via PT0S",
+   "why_unintended": "{years:0,negative:true} serialises to PT0S: negative zero has no meaning. Harmless.",
+   "proposed_fix": "",
+   "reported_reason": "round trip differs",
+   "inside_intended_domain": false
+  },
+  {
+   "fact": "td.reject_invalid",
+   "verdict": "REAL-INSIDE",
+   "function": "parse",
+   "input": "P1Dxyz",
+   "original_output": "{\"days\":1}",
+   "why_unintended": "Regex in tinyduration dist/index.js has no ^ or $ anchors, so junk before/after and repeated or out-of-order units are ignored. README: throws InvalidDurationError for invalid strings.",
+   "proposed_fix": "Anchor the regex (^...$) and reject duplicate/out-of-order units.",
+   "reported_reason": "invalid duration accepted (silently drops/ignores part of the text)",
+   "inside_intended_domain": true
+  }
+ ],
+ "own_tests": null
+}

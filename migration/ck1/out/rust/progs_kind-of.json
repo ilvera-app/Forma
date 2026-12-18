@@ -1,0 +1,26 @@
+{
+ "progs": [
+  {
+   "name": "isArray",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "typeis",
+    "list",
+    [
+     "var",
+     "p0"
+    ]
+   ],
+   "id": "mg1/kind-of/index.js::isArray|f0@0",
+   "how": "dec",
+   "lib": "kind-of"
+  }
+ ]
+}

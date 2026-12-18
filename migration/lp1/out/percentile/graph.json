@@ -1,0 +1,755 @@
+{
+ "percentile/lib/index.js::lessThanZeroError": {
+  "id": "percentile/lib/index.js::lessThanZeroError",
+  "lib": "percentile",
+  "kind": "fn",
+  "fn": "lib/index.js::lessThanZeroError",
+  "file": "lib/index.js",
+  "name": "lessThanZeroError",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 440,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/percentile__lessThanZeroError.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/percentile__lessThanZeroError.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "str",
+   "throws": false,
+   "clippy_claim": "error: useless use of `vec!`",
+   "engine": "t2"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "less_than_zero_error",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_percentile",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 47,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 393,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 440,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "p2"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 24,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(32, 'useless use of `vec!`')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(32, 'useless use of `vec!`')]"
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "percentile/lib/index.js::greaterThanHundredError": {
+  "id": "percentile/lib/index.js::greaterThanHundredError",
+  "lib": "percentile",
+  "kind": "fn",
+  "fn": "lib/index.js::greaterThanHundredError",
+  "file": "lib/index.js",
+  "name": "greaterThanHundredError",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 435,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/percentile__greaterThanHundredError.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/percentile__greaterThanHundredError.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "str",
+   "throws": false,
+   "clippy_claim": "error: useless use of `vec!`",
+   "engine": "t2"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "greater_than_hundred_error",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_percentile",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 369,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 66,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 435,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "p2"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 24,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(32, 'useless use of `vec!`')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(32, 'useless use of `vec!`')]"
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "percentile/lib/index.js::nanError": {
+  "id": "percentile/lib/index.js::nanError",
+  "lib": "percentile",
+  "kind": "fn",
+  "fn": "lib/index.js::nanError",
+  "file": "lib/index.js",
+  "name": "nanError",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 424,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/percentile__nanError.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/percentile__nanError.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "str",
+   "throws": false,
+   "clippy_claim": "error: useless use of `vec!`",
+   "engine": "t2"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "nan_error",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_percentile",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 403,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 21,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 424,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "p2"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 24,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(32, 'useless use of `vec!`')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(32, 'useless use of `vec!`')]"
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "percentile/lib/index.js::validateInput": {
+  "id": "percentile/lib/index.js::validateInput",
+  "lib": "percentile",
+  "kind": "fn",
+  "fn": "lib/index.js::validateInput",
+  "file": "lib/index.js",
+  "name": "validateInput",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 584,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "expression fn"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "validate_input",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_percentile",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 577,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 48,
+     "cap": 86
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "percentile/lib/index.js::getPsValue": {
+  "id": "percentile/lib/index.js::getPsValue",
+  "lib": "percentile",
+  "kind": "fn",
+  "fn": "lib/index.js::getPsValue",
+  "file": "lib/index.js",
+  "name": "getPsValue",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 797,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/percentile__getPsValue.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t2/ty1/out/rust/percentile__getPsValue.exe",
+   "types": [
+    "num",
+    "str"
+   ],
+   "ret": "Option<str>",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t2"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "get_ps_value",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_percentile",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 420,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 377,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 783,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 14,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "SKIPPED",
+   "why": "policy skipped proving",
+   "bounds": null,
+   "cx": null
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 7,
+     "cap": 65
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "percentile/lib/index.js::percentile": {
+  "id": "percentile/lib/index.js::percentile",
+  "lib": "percentile",
+  "kind": "fn",
+  "fn": "lib/index.js::percentile",
+  "file": "lib/index.js",
+  "name": "percentile",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 845,
+  "intent": {
+   "facts": 7,
+   "violated": 2,
+   "bugs": 2
+  },
+  "bug_flags": [
+   {
+    "fact": "pc.empty",
+    "verdict": "REAL-OUTSIDE",
+    "input": "percentile(50,[])"
+   },
+   {
+    "fact": "pc.null_p",
+    "verdict": "REAL-OUTSIDE",
+    "input": "null on [3,1,2]"
+   }
+  ],
+  "typed": {
+   "status": "none",
+   "why": "module value Array not a printable constant"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "percentile",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_percentile",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 817,
+   "bad": 13,
+   "state": "unresolved",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "13 mismatches of 817 replayed"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 84,
+     "cap": 122
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "REFUTED",
+   "reward": 0.0
+  },
+  "level": "UNRESOLVED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "LIB:percentile": {
+  "id": "LIB:percentile",
+  "lib": "percentile",
+  "kind": "lib",
+  "assembled": 1,
+  "built": 1,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/lp1/out/percentile/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "percentile/lib/index.js::lessThanZeroError": "typed",
+   "percentile/lib/index.js::greaterThanHundredError": "typed",
+   "percentile/lib/index.js::nanError": "typed",
+   "percentile/lib/index.js::validateInput": "dynamic",
+   "percentile/lib/index.js::getPsValue": "typed",
+   "percentile/lib/index.js::percentile": "dynamic"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 3,
+   "failed": 0,
+   "tail": "tests\\t_index_less_than_zero_error.rs (C:/Users/ilver/Desktop/AI/lp1/target0\\release\\deps\\t_index_less_than_zero_error-84da857969139497.exe)\n     Running tests\\t_index_nan_error.rs (C:/Users/ilver/Desktop/AI/lp1/target0\\release\\deps\\t_index_nan_error-02ae231365403a7a.exe)\n   Doc-tests percentile_rs\n"
+  },
+  "tests_written": "tests written 3, skipped 1",
+  "crate_name": "percentile_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/lp1/out/percentile/crate/",
+  "mods": {
+   "index": [
+    "percentile/lib/index.js::lessThanZeroError",
+    "percentile/lib/index.js::greaterThanHundredError",
+    "percentile/lib/index.js::nanError",
+    "percentile/lib/index.js::validateInput",
+    "percentile/lib/index.js::getPsValue",
+    "percentile/lib/index.js::percentile"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/lp1/target0/release/percentile_rs_check.exe",
+  "clippy_dirty": {
+   "src/index/less_than_zero_error.rs": [
+    [
+     32,
+     "useless use of `vec!`"
+    ]
+   ],
+   "src/index/greater_than_hundred_error.rs": [
+    [
+     32,
+     "useless use of `vec!`"
+    ]
+   ],
+   "src/index/nan_error.rs": [
+    [
+     32,
+     "useless use of `vec!`"
+    ]
+   ]
+  },
+  "clippy_counts": {
+   "src/index/less_than_zero_error.rs": 1,
+   "src/index/greater_than_hundred_error.rs": 1,
+   "src/index/nan_error.rs": 1
+  },
+  "clippy_lines": {
+   "src/index/less_than_zero_error.rs": [
+    32
+   ],
+   "src/index/greater_than_hundred_error.rs": [
+    32
+   ],
+   "src/index/nan_error.rs": [
+    32
+   ]
+  }
+ }
+}

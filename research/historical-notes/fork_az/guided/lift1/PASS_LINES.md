@@ -1,0 +1,13 @@
+# LIFT1 pass lines (written 2026-12-10 BEFORE any result)
+Idea: do not guess code from examples. READ (lift) the real JS source into our own program form (IR), run the IR with our own evaluator, and let the solver work on the IR.
+
+Data: pred1/data.pkl, 10,109 verified JS functions, 480 stored inputs (all strings). "Usable units" = the 1,802 of LOOP2 (loop2/real/scan.pkl fold+mp).
+Fresh check: 200 new strings (own seed, generator written before results), real function run under node --permission (no writes, no children, network blocked, cleared env); IR run by our evaluator (IR is data; the evaluator never evals unit text).
+
+L1 (main): lifted AND exact (all 480 stored + all 200 fresh, equal serialised output incl. thrown = X) for >= 50% of the 1,802 usable units (synthesis baseline 48 = 2.7%). Also report the same on all 10,109.
+L1b: zero "exact on 480 but wrong on fresh" is NOT required, but the count is reported.
+N1 (normalise/improve): every rewrite rule is checked on an exhaustive small domain (all strings up to length 3 over a 6-8 char alphabet incl. a non-ASCII char and a surrogate pair) + >= 2,000 random larger strings; evidence stored per rule. Report how many lifted-exact functions get a strictly cheaper verified version (IR node count and op-cost), checked on 480 + 200 fresh. Pass line: >= 10% of lifted-exact functions get a verified cheaper form. (No baseline; number reported as is.)
+T1 (twins by derivation): functions with equal normal form are twins. Pass line: zero derivation-twin pairs that differ on any stored or fresh input (soundness), and report how many sampled twins (equal on 480+200) are also derivation twins. False twins: on the CONF2/CLEAN2 false-twin data where available, report whether derivation separates them (it must never merge a known false twin pair).
+G1 (growth): Ruler-style rounds (enumerate terms by size, group by behaviour, propose + verify rules, prune next size with rules). Report per round: rules, % of lifted functions whose normal form changes / reaches a fixed point, twin classes, CPU time; fit linear / log / exponential (AIC). Pass line: the number of derivation-twin classes merged keeps rising for >= 3 rounds AND enumeration per round is cut >= 2x by the learned rules vs no rules at the same size. Growth shape reported honestly (no pass for "compounding" unless exp fits best).
+P1 (project test, if time): one package with >= 10 lifted functions; change one helper; derived set of changed callers must equal the set found by running all (exact equality).
+Hand-written parts are named and counted (lifter rules, op list, rule grammar). Every missed line is FAIL. No rounding.

@@ -1,0 +1,514 @@
+[
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 2,
+  "kind": "strlit",
+  "desc": "'friend' -> \"frien\"",
+  "caught": true,
+  "by": [
+   "greet=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 4,
+  "kind": "bool",
+  "desc": "false -> true",
+  "caught": true,
+  "by": [
+   "greet=118"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 5,
+  "kind": "logic",
+  "desc": "&& -> ||",
+  "caught": true,
+  "by": [
+   "greet=12"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 5,
+  "kind": "strmethod",
+  "desc": "trim -> trimStart",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 5,
+  "kind": "strmethod",
+  "desc": "trim -> trimEnd",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 5,
+  "kind": "strmethod",
+  "desc": "trim -> trimStart",
+  "caught": true,
+  "by": [
+   "greet=47"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 5,
+  "kind": "strmethod",
+  "desc": "trim -> trimEnd",
+  "caught": true,
+  "by": [
+   "greet=22"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 6,
+  "kind": "strlit",
+  "desc": "'!' -> \"\"",
+  "caught": true,
+  "by": [
+   "greet=71"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 6,
+  "kind": "strlit",
+  "desc": "'.' -> \"\"",
+  "caught": true,
+  "by": [
+   "greet=189"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 10,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "plural=621"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 10,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "plural=99"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 10,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "plural=98"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 10,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "plural=58"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 10,
+  "kind": "strlit",
+  "desc": "'s' -> \"\"",
+  "caught": true,
+  "by": [
+   "plural=563"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 13,
+  "kind": "strlit",
+  "desc": "'and' -> \"an\"",
+  "caught": true,
+  "by": [
+   "joinList=86"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 14,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "joinList=726"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 14,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "joinList=308"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 14,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "joinList=37"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 14,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "joinList=37"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 15,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "joinList=707"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 15,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "joinList=378"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 15,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "joinList=289"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 15,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "joinList=289"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 15,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "joinList=289"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 16,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "joinList=418"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "2 -> 3",
+  "caught": true,
+  "by": [
+   "joinList=174"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "2 -> 1",
+  "caught": true,
+  "by": [
+   "joinList=89"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "joinList=81"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "joinList=89"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "joinList=88"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "joinList=81"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 17,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "joinList=329"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 17,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "joinList=329"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 17,
+  "kind": "strmethod",
+  "desc": "slice -> substring",
+  "caught": true,
+  "by": [
+   "joinList=329"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 17,
+  "kind": "strmethod",
+  "desc": "slice -> substr",
+  "caught": true,
+  "by": [
+   "joinList=329"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "joinList=329"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "joinList=329"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "joinList=329"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "joinList=329"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 17,
+  "kind": "strlit",
+  "desc": "', ' -> \",\"",
+  "caught": true,
+  "by": [
+   "joinList=329"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 17,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "joinList=329"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "joinList=299"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t18_template.ts",
+  "file": "t18_template.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "joinList=329"
+  ],
+  "err": null
+ }
+]

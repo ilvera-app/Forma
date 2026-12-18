@@ -1,0 +1,35 @@
+{
+ "progs": [
+  {
+   "name": "moonHourAngle",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "obj"
+    ],
+    [
+     "p1",
+     "num"
+    ]
+   ],
+   "out": "num",
+   "expr": [
+    "mod",
+    [
+     "lit",
+     {
+      "$num": "-Infinity"
+     }
+    ],
+    [
+     "var",
+     "p1"
+    ]
+   ],
+   "id": "mg1/suncalc/index.js::moonHourAngle|f0@0",
+   "how": "dec",
+   "lib": "suncalc"
+  }
+ ]
+}

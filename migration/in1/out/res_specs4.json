@@ -1,0 +1,186 @@
+[
+ {
+  "lib": "jsesc",
+  "fn": "jsesc",
+  "id": "js.minimal",
+  "text": "minimal:true output still evals back to s (U+2028/2029, quotes, backslash, control chars escaped)",
+  "source": "README minimal option",
+  "conf": "high",
+  "domain": "well-formed strings",
+  "trials": 600,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsesc",
+  "fn": "jsesc",
+  "id": "js.opts_combo",
+  "text": "every option combination (es6, lowercaseHex, numbers, escapeEverything, compact) round-trips strings/numbers by eval",
+  "source": "README options",
+  "conf": "high",
+  "domain": "strings, numbers",
+  "trials": 600,
+  "nViol": 3,
+  "viol": [
+   {
+    "input": "{\"v\":289165.4116101563,\"o\":{\"es6\":false,\"lowercaseHex\":true,\"escapeEverything\":true,\"compact\":true,\"quotes\":\"double\",\"numbers\":\"binary\"}}",
+    "why": "option combo breaks value",
+    "output": "{\"es6\":false,\"lowercaseHex\":true,\"escapeEverything\":true,\"compact\":true,\"quotes\":\"double\",\"numbers\":\"binary\"} 0b1000110100110001101.0110100101011111010010001 -> \"__undef__\""
+   },
+   {
+    "input": "{\"v\":-0.5,\"o\":{\"es6\":false,\"lowercaseHex\":false,\"escapeEverything\":true,\"compact\":true,\"quotes\":\"single\",\"numbers\":\"binary\"}}",
+    "why": "option combo breaks value",
+    "output": "{\"es6\":false,\"lowercaseHex\":false,\"escapeEverything\":true,\"compact\":true,\"quotes\":\"single\",\"numbers\":\"binary\"} 0b-0.1 -> \"__undef__\""
+   },
+   {
+    "input": "{\"v\":764073.3195003122,\"o\":{\"es6\":false,\"lowercaseHex\":true,\"escapeEverything\":false,\"compact\":false,\"quotes\":\"backtick\",\"numbers\":\"octal\"}}",
+    "why": "option combo breaks value",
+    "output": "{\"es6\":false,\"lowercaseHex\":true,\"escapeEverything\":false,\"compact\":false,\"quotes\":\"backtick\",\"numbers\":\"octal\"} 0o2724251.243453056 -> \"__undef__\""
+   }
+  ]
+ },
+ {
+  "lib": "jsesc",
+  "fn": "jsesc",
+  "id": "js.indent_nested",
+  "text": "nested arrays/objects with indent/indentLevel/compact:false eval back equal",
+  "source": "README",
+  "conf": "high",
+  "domain": "JSON-like",
+  "trials": 600,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "strip-json-comments",
+  "fn": "stripJsonComments",
+  "id": "sj.nowhitespace",
+  "text": "whitespace:false: JSON.parse(strip(commented json)) equals original",
+  "source": "README whitespace option",
+  "conf": "high",
+  "domain": "valid JSON + comments",
+  "trials": 600,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "strip-json-comments",
+  "fn": "stripJsonComments",
+  "id": "sj.crlf",
+  "text": "CRLF line comments end at the line break (next line kept)",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid",
+  "trials": 2,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "markdown-table",
+  "fn": "markdownTable",
+  "id": "mt.opts",
+  "text": "padding:false and alignDelimiters:false keep shape: rows+1 lines and same column count",
+  "source": "README options",
+  "conf": "high",
+  "domain": "string cells",
+  "trials": 600,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "markdown-table",
+  "fn": "markdownTable",
+  "id": "mt.stringlength",
+  "text": "custom stringLength used for padding: all lines equal custom width",
+  "source": "README stringLength",
+  "conf": "high",
+  "domain": "valid",
+  "trials": 600,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "word-wrap",
+  "fn": "module.exports",
+  "id": "ww.opts",
+  "text": "indent/newline/escape/trim options: lines = original text split at spaces only; escape called per line; trim removes trailing spaces",
+  "source": "README options",
+  "conf": "high",
+  "domain": "valid",
+  "trials": 600,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "word-wrap",
+  "fn": "module.exports",
+  "id": "ww.zero_width_default",
+  "text": "width:0 or undefined falls back to 50 (documented default)",
+  "source": "README",
+  "conf": "medium",
+  "domain": "edge",
+  "trials": 1,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "color-diff",
+  "fn": "closest/furthest/map_palette",
+  "id": "cd.palette",
+  "text": "furthest is a palette member with maximal diff; map_palette maps each colour to a palette colour",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid rgb",
+  "trials": 600,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "color-diff",
+  "fn": "rgbaToLab",
+  "id": "cd.alpha",
+  "text": "rgba_to_lab with alpha 255 equals rgb_to_lab; alpha 0 blends to background (white by default per README?)",
+  "source": "README",
+  "conf": "low",
+  "domain": "valid",
+  "trials": 600,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "fast-diff",
+  "fn": "diff",
+  "id": "fd.cursor_edit",
+  "text": "with cursor_pos result is a valid diff of (a,b) whose edit contains the cursor (cursor not inside an EQUAL segment past edits is allowed); check reconstruct only",
+  "source": "README cursor_pos",
+  "conf": "medium",
+  "domain": "well-formed",
+  "trials": 1200,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "decode_bbox",
+  "id": "gh.decode_invalid",
+  "text": "decode/decode_bbox of a string with invalid geohash characters (a,i,l,o) throws or returns NaN-free value",
+  "source": "law: no silent garbage",
+  "conf": "low",
+  "domain": "outside (invalid chars)",
+  "trials": 5,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "kind-of",
+  "fn": "kindOf",
+  "id": "ko.subclass",
+  "text": "subclasses of Map/Set/Array/Error/Date/RegExp/Promise report their base kind",
+  "source": "README (type of value)",
+  "conf": "medium",
+  "domain": "valid",
+  "trials": 8,
+  "nViol": 0,
+  "viol": []
+ }
+]

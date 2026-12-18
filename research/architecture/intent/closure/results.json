@@ -1,0 +1,84 @@
+{
+  "gates": {
+    "A": "scoped pass",
+    "B": "failed transfer",
+    "C": "controlled pass",
+    "D": "missing human evidence",
+    "E": "controlled ablations",
+    "F": "incomplete"
+  },
+  "replayed": 758,
+  "identical": true,
+  "receipts": {
+    "git": {
+      "exact": 57,
+      "ambiguous": 20,
+      "possible": 120,
+      "correct": 113,
+      "false": 0
+    },
+    "publication": {
+      "exact": 58,
+      "ambiguous": 19,
+      "possible": 120,
+      "correct": 117,
+      "false": 3
+    },
+    "archive": {
+      "exact": 53,
+      "ambiguous": 19,
+      "possible": 120,
+      "correct": 110,
+      "false": 4
+    }
+  },
+  "controlled_cases": 24,
+  "signals": {
+    "counts": {
+      "full": {
+        "correct": 114,
+        "unresolved": 6,
+        "wrong": 0,
+        "calls": 368
+      },
+      "without curiosity": {
+        "correct": 52,
+        "unresolved": 68,
+        "wrong": 0,
+        "calls": 424
+      },
+      "without doubt": {
+        "correct": 113,
+        "unresolved": 7,
+        "wrong": 0,
+        "calls": 371
+      },
+      "without satisfaction": {
+        "correct": 114,
+        "unresolved": 6,
+        "wrong": 0,
+        "calls": 480
+      },
+      "random": {
+        "correct": 49,
+        "unresolved": 71,
+        "wrong": 0,
+        "calls": 428
+      },
+      "greedy": {
+        "correct": 113,
+        "unresolved": 7,
+        "wrong": 0,
+        "calls": 371
+      }
+    },
+    "keep": {
+      "curiosity": true,
+      "doubt": false,
+      "satisfaction": true
+    }
+  },
+  "p95_checkpoint_ms": 11.089,
+  "peak_process_mib": 32.7109375,
+  "within_replay_budget": true
+}

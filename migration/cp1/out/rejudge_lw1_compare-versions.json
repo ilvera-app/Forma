@@ -1,0 +1,251 @@
+{
+ "compare-versions/lib/esm/utils.js::validateAndParse": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::validateAndParse",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 594,
+  "lock": true,
+  "n": 594,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/utils.js::isWildcard": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::isWildcard",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 465,
+  "lock": true,
+  "n": 465,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/utils.js::tryParse": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::tryParse",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 528,
+  "lock": true,
+  "n": 528,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/utils.js::forceType": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::forceType",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 474,
+  "lock": true,
+  "n": 474,
+  "bad": 3,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "f88def76ae",
+    "sig": "734f822c",
+    "id": "5d46ff3daa79",
+    "fn": "lib/esm/utils.js::forceType",
+    "path": "out[0]",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     {
+      "$u": 1
+     }
+    ],
+    "want": {
+     "ok": [
+      "() => 1",
+      "undefined"
+     ]
+    },
+    "got": {
+     "ok": [
+      "function () { return undefined; }",
+      "undefined"
+     ]
+    }
+   },
+   {
+    "mid": "2bf5f5391d",
+    "sig": "734f822c",
+    "id": "46cdbac14811",
+    "fn": "lib/esm/utils.js::forceType",
+    "path": "out[0]",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     180
+    ],
+    "want": {
+     "ok": [
+      "() => 1",
+      "180"
+     ]
+    },
+    "got": {
+     "ok": [
+      "function () { return undefined; }",
+      "180"
+     ]
+    }
+   },
+   {
+    "mid": "f9581abbdd",
+    "sig": "734f822c",
+    "id": "55eb57233475",
+    "fn": "lib/esm/utils.js::forceType",
+    "path": "out[1]",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     true,
+     {
+      "$f": ""
+     }
+    ],
+    "want": {
+     "ok": [
+      "true",
+      "() => 1"
+     ]
+    },
+    "got": {
+     "ok": [
+      "true",
+      "function () { return undefined; }"
+     ]
+    }
+   }
+  ],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/utils.js::compareStrings": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::compareStrings",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 485,
+  "lock": true,
+  "n": 485,
+  "bad": 1,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "4f14e4f46c",
+    "sig": "b7980974",
+    "id": "01149f0d404e",
+    "fn": "lib/esm/utils.js::compareStrings",
+    "path": "out",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     180
+    ],
+    "want": {
+     "ok": -1
+    },
+    "got": {
+     "ok": 1
+    }
+   }
+  ],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/utils.js::compareSegments": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/utils.js::compareSegments",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 455,
+  "lock": true,
+  "n": 455,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/compare.js::compare": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/compare.js::compare",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 576,
+  "lock": true,
+  "n": 576,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/compare.js::assertValidOperator": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/compare.js::assertValidOperator",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 456,
+  "lock": true,
+  "n": 456,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/validate.js::validate": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/validate.js::validate",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 455,
+  "lock": true,
+  "n": 455,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/validate.js::validateStrict": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/validate.js::validateStrict",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 453,
+  "lock": true,
+  "n": 453,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "compare-versions/lib/esm/satisfies.js::satisfies": {
+  "lib": "compare-versions",
+  "fn": "lib/esm/satisfies.js::satisfies",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 489,
+  "lock": true,
+  "n": 489,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ }
+}

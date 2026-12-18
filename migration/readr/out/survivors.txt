@@ -1,0 +1,127 @@
+tests\m16_cart cart.ts:9 [neg0] 0 -> (0) + 0
+tests\m16_cart cart.ts:15 [method] find -> findLast
+tests\m16_cart cart.ts:22 [surrogate] cart.items -> (cart.items as any).split?.('') ?? cart.
+tests\m16_cart cart.ts:23 [neg0] withTax(applyCoupon(sum, cart.coupon)) -> (withTax(applyCoupon(sum, cart.coupon)))
+tests\m16_cart money.ts:12 [neg0] fromCents(cents(x * (1 + TAX_RATE))) -> (fromCents(cents(x * (1 + TAX_RATE)))) +
+tests\m17_text stats.ts:4 [neg0] tokenize(s).length -> (tokenize(s).length) + 0
+tests\m17_text stats.ts:9 [surrogate] contentWords(s) -> (contentWords(s) as any).split?.('') ?? 
+tests\m17_text stats.ts:9 [nullish] || -> ??
+tests\m17_text stats.ts:9 [offby1] 0 -> 1
+tests\m17_text stats.ts:9 [offby1] 1 -> 2
+tests\m17_text stats.ts:10 [offby1] 0 -> -1
+tests\m17_text stats.ts:11 [surrogate] counts -> (counts as any).split?.('') ?? counts
+tests\m17_text stats.ts:11 [offby1] < -> <=
+tests\m17_text stats.ts:17 [surrogate] tokenize(s) -> (tokenize(s) as any).split?.('') ?? toke
+tests\t01_strutil.ts t01_strutil.ts:12 [surrogate] s.toLowerCase() -> (s.toLowerCase() as any).split?.('') ?? 
+tests\t01_strutil.ts t01_strutil.ts:20 [offby1] 0 -> -1
+tests\t01_strutil.ts t01_strutil.ts:21 [strmethod] charAt -> at
+tests\t01_strutil.ts t01_strutil.ts:21 [strmethod] slice -> substring
+tests\t01_strutil.ts t01_strutil.ts:21 [strmethod] slice -> substr
+tests\t01_strutil.ts t01_strutil.ts:30 [offby1] < -> <=
+tests\t01_strutil.ts t01_strutil.ts:30 [offby1] 3 -> 4
+tests\t01_strutil.ts t01_strutil.ts:31 [strmethod] slice -> substring
+tests\t01_strutil.ts t01_strutil.ts:31 [strmethod] slice -> substr
+tests\t02_listutil.ts t02_listutil.ts:4 [method] floor -> trunc
+tests\t02_listutil.ts t02_listutil.ts:13 [surrogate] arr -> (arr as any).split?.('') ?? arr
+tests\t02_listutil.ts t02_listutil.ts:23 [surrogate] arr -> (arr as any).split?.('') ?? arr
+tests\t02_listutil.ts t02_listutil.ts:24 [neg0] s -> (s) + 0
+tests\t03_record.ts t03_record.ts:6 [strmethod] replace -> replaceAll
+tests\t03_record.ts t03_record.ts:29 [neg0] users.filter(u => u.active).length -> (users.filter(u => u.active).length) + 0
+tests\t04_numeric.ts t04_numeric.ts:17 [offby1] > -> >=
+tests\t04_numeric.ts t04_numeric.ts:17 [offby1] 1e7 -> 10000001
+tests\t04_numeric.ts t04_numeric.ts:17 [offby1] 1e7 -> 9999999
+tests\t04_numeric.ts t04_numeric.ts:24 [method] isFinite -> isInteger
+tests\t04_numeric.ts t04_numeric.ts:24 [method] isFinite -> isInteger
+tests\t04_numeric.ts t04_numeric.ts:24 [neg0] NaN -> (NaN) + 0
+tests\t04_numeric.ts t04_numeric.ts:25 [offby1] 0 -> 1
+tests\t04_numeric.ts t04_numeric.ts:25 [offby1] 0 -> -1
+tests\t04_numeric.ts t04_numeric.ts:26 [offby1] < -> <=
+tests\t04_numeric.ts t04_numeric.ts:26 [offby1] 2000 -> 2001
+tests\t04_numeric.ts t04_numeric.ts:26 [offby1] 2000 -> 1999
+tests\t04_numeric.ts t04_numeric.ts:27 [neg0] a -> (a) + 0
+tests\t05_stats.ts t05_stats.ts:5 [offby1] 0 -> -1
+tests\t05_stats.ts t05_stats.ts:5 [neg0] NaN -> (NaN) + 0
+tests\t05_stats.ts t05_stats.ts:7 [surrogate] a -> (a as any).split?.('') ?? a
+tests\t05_stats.ts t05_stats.ts:8 [neg0] s / a.length -> (s / a.length) + 0
+tests\t05_stats.ts t05_stats.ts:13 [neg0] NaN -> (NaN) + 0
+tests\t05_stats.ts t05_stats.ts:14 [arith] >> -> >>>
+tests\t05_stats.ts t05_stats.ts:20 [neg0] mean(a.map(x => (x - m) ** 2)) -> (mean(a.map(x => (x - m) ** 2))) + 0
+tests\t05_stats.ts t05_stats.ts:24 [neg0] Math.sqrt(variance(a)) -> (Math.sqrt(variance(a))) + 0
+tests\t05_stats.ts t05_stats.ts:28 [neg0] Math.sqrt(x * x + y * y) -> (Math.sqrt(x * x + y * y)) + 0
+tests\t07_case.ts t07_case.ts:7 [surrogate] s -> (s as any).split?.('') ?? s
+tests\t07_case.ts t07_case.ts:19 [strmethod] charAt -> at
+tests\t07_case.ts t07_case.ts:19 [strmethod] slice -> substring
+tests\t07_case.ts t07_case.ts:19 [strmethod] slice -> substr
+tests\t08_unicode.ts t08_unicode.ts:4 [neg0] [...s].length -> ([...s].length) + 0
+tests\t08_unicode.ts t08_unicode.ts:5 [nullish] ?? -> ||
+tests\t08_unicode.ts t08_unicode.ts:6 [neg0] s.charCodeAt(i) -> (s.charCodeAt(i)) + 0
+tests\t08_unicode.ts t08_unicode.ts:7 [neg0] c === undefined ? -1 : c -> (c === undefined ? -1 : c) + 0
+tests\t09_validate.ts t09_validate.ts:16 [neg0] score -> (score) + 0
+tests\t09_validate.ts t09_validate.ts:19 [strmethod] trim -> trimStart
+tests\t09_validate.ts t09_validate.ts:19 [strmethod] trim -> trimEnd
+tests\t10_mutate.ts t10_mutate.ts:3 [surrogate] items -> (items as any).split?.('') ?? items
+tests\t10_mutate.ts t10_mutate.ts:4 [neg0] arr.length -> (arr.length) + 0
+tests\t10_mutate.ts t10_mutate.ts:16 [nullish] || -> ??
+tests\t10_mutate.ts t10_mutate.ts:16 [offby1] >= -> >
+tests\t10_mutate.ts t10_mutate.ts:21 [offby1] 0 -> -1
+tests\t10_mutate.ts t10_mutate.ts:21 [offby1] < -> <=
+tests\t11_errors.ts t11_errors.ts:15 [neg0] n -> (n) + 0
+tests\t12_format.ts t12_format.ts:17 [method] floor -> trunc
+tests\t12_format.ts t12_format.ts:18 [method] floor -> trunc
+tests\t12_format.ts t12_format.ts:19 [method] floor -> trunc
+tests\t12_format.ts t12_format.ts:21 [offby1] 0 -> 1
+tests\t13_tuple.ts t13_tuple.ts:4 [surrogate] a -> (a as any).split?.('') ?? a
+tests\t13_tuple.ts t13_tuple.ts:13 [strmethod] slice -> substr
+tests\t13_tuple.ts t13_tuple.ts:18 [surrogate] a -> (a as any).split?.('') ?? a
+tests\t14_literals.ts t14_literals.ts:6 [strmethod] indexOf -> lastIndexOf
+tests\t14_literals.ts t14_literals.ts:15 [offby1] 0 -> -1
+tests\t14_literals.ts t14_literals.ts:15 [offby1] 3 -> 4
+tests\t15_search.ts t15_search.ts:5 [arith] >>> -> >>
+tests\t15_search.ts t15_search.ts:6 [neg0] mid -> (mid) + 0
+tests\t15_search.ts t15_search.ts:7 [offby1] < -> <=
+tests\t15_search.ts t15_search.ts:9 [neg0] -1 -> (-1) + 0
+tests\t15_search.ts t15_search.ts:13 [neg0] 0 -> (0) + 0
+tests\t15_search.ts t15_search.ts:14 [offby1] 0 -> -1
+tests\t15_search.ts t15_search.ts:16 [neg0] n -> (n) + 0
+tests\t15_search.ts t15_search.ts:20 [offby1] 0 -> -1
+tests\t15_search.ts t15_search.ts:20 [neg0] i -> (i) + 0
+tests\t15_search.ts t15_search.ts:21 [neg0] -1 -> (-1) + 0
+tests\t18_template.ts t18_template.ts:5 [strmethod] trim -> trimStart
+tests\t18_template.ts t18_template.ts:5 [strmethod] trim -> trimEnd
+tests\t20_bits.ts t20_bits.ts:2 [neg0] x >>> 0 -> (x >>> 0) + 0
+tests\t20_bits.ts t20_bits.ts:3 [neg0] x | 0 -> (x | 0) + 0
+tests\t20_bits.ts t20_bits.ts:3 [arith] | -> ^
+tests\t20_bits.ts t20_bits.ts:6 [arith] >>> -> >>
+tests\t20_bits.ts t20_bits.ts:8 [neg0] c -> (c) + 0
+tests\t20_bits.ts t20_bits.ts:12 [arith] | -> ^
+tests\t20_bits.ts t20_bits.ts:18 [neg0] ((x << s) | (x >>> (32 - s))) >>> 0 -> (((x << s) | (x >>> (32 - s))) >>> 0) + 
+tests\t22_matrix.ts t22_matrix.ts:14 [neg0] s -> (s) + 0
+tests\t23_memo.ts t23_memo.ts:5 [offby1] < -> <=
+tests\t23_memo.ts t23_memo.ts:5 [compare] < -> >
+tests\t23_memo.ts t23_memo.ts:5 [offby1] 2 -> 3
+tests\t23_memo.ts t23_memo.ts:5 [offby1] 2 -> 1
+tests\t23_memo.ts t23_memo.ts:5 [neg0] n -> (n) + 0
+tests\t23_memo.ts t23_memo.ts:6 [neg0] fib(n - 1) + fib(n - 2) -> (fib(n - 1) + fib(n - 2)) + 0
+tests\t23_memo.ts t23_memo.ts:6 [arith] + -> -
+tests\t23_memo.ts t23_memo.ts:6 [arith] - -> +
+tests\t23_memo.ts t23_memo.ts:6 [offby1] 1 -> 2
+tests\t23_memo.ts t23_memo.ts:6 [offby1] 1 -> 0
+tests\t23_memo.ts t23_memo.ts:6 [arith] - -> +
+tests\t23_memo.ts t23_memo.ts:6 [offby1] 2 -> 3
+tests\t23_memo.ts t23_memo.ts:6 [offby1] 2 -> 1
+tests\t23_memo.ts t23_memo.ts:10 [logic] || -> &&
+tests\t23_memo.ts t23_memo.ts:10 [logic] || -> &&
+tests\t23_memo.ts t23_memo.ts:10 [logic] !Number.isInteger(n) -> Number.isInteger(n)
+tests\t23_memo.ts t23_memo.ts:10 [method] isInteger -> isFinite
+tests\t23_memo.ts t23_memo.ts:10 [offby1] < -> <=
+tests\t23_memo.ts t23_memo.ts:10 [compare] < -> >
+tests\t23_memo.ts t23_memo.ts:10 [offby1] 0 -> 1
+tests\t23_memo.ts t23_memo.ts:10 [offby1] 0 -> -1
+tests\t23_memo.ts t23_memo.ts:10 [offby1] > -> >=
+tests\t23_memo.ts t23_memo.ts:10 [compare] > -> <
+tests\t23_memo.ts t23_memo.ts:10 [offby1] 90 -> 91
+tests\t23_memo.ts t23_memo.ts:10 [offby1] 90 -> 89
+tests\t23_memo.ts t23_memo.ts:10 [neg0] NaN -> (NaN) + 0
+tests\t23_memo.ts t23_memo.ts:12 [compare] !== -> ===
+tests\t23_memo.ts t23_memo.ts:12 [neg0] hit -> (hit) + 0
+tests\t23_memo.ts t23_memo.ts:15 [neg0] v -> (v) + 0

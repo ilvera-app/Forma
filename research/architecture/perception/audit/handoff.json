@@ -1,0 +1,768 @@
+{
+ "request": "yes this suggests good results, after we finish all the chapters we need a chapter where have a prolonged gpu trained with alot of data. so we can actually stress test everything. but we only do this after we know its a worthy architecture. And yes tackle that gap",
+ "interpretation": "Protect the edit against a newer write, and check whether this submission committed after a lost reply.",
+ "commit": "2c1b30d0503cfb064f1cb252e6614a06915a362a",
+ "submission": "c8e93365b19cf1f134fcac87c2b5b76e",
+ "history": "b12e0dfff3ebda3b7f824090de63ace559898414598d232467b1074c4900e4df",
+ "diff": "3222af8a8819a4f827494a2debe305d5a170142f9c18a7cf88468e9cf485c65c",
+ "events": [
+  {
+   "revision": 1,
+   "evidence": {
+    "stage": "request",
+    "goal": "Protect the edit against a newer write, and check whether this submission committed after a lost reply.",
+    "origin": "2c1b30d0503cfb064f1cb252e6614a06915a362a",
+    "baseline": "d0193c4a2a216f710737669687a6c8a5ad653f5a9ca1b9a2220b416b2d4bb80a",
+    "manifest": {
+     ".gitignore": "33e8459e8e10c3260d9b06a2d3a256306cbc154708601d734bff17c42109b319",
+     "LICENSE.txt": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+     "pyproject.toml": "8ea666f85481f44bc7a5cef54e39ab939f92f5f2cb576f9a6b959866a3fac0aa",
+     "README.rst": "e6c7aa25f5a857ce3b30c0b2a2d0d7a25bbf0f1c96d700e1bad2868c7ea231f5",
+     "flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+     "flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+     "flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+     "flaskr/schema.sql": "c23021b8a5229cedd3191825850e963f393790a794d31ac2f83846a0c5d559f7",
+     "flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+     "tests/conftest.py": "2778b7c035d917bb0909ec6ee2f9d61ccba030ff8ae635ff65a52c133ec5afca",
+     "tests/data.sql": "244a542220a64bdbf9bd3340f8280551b95e6d3248ead974fdd0a07a7dd06a0c",
+     "tests/test_auth.py": "cbbe178c9980d8499561d8eae72f01b8abeead2fa10c9d5f71427da4af38a938",
+     "tests/test_blog.py": "a4c01c486e86aed522c3ade398bf4016f6ef59bbada2c7c5f69eb55ce297877c",
+     "tests/test_db.py": "324baea21b981575b4e6d92b6517f21ec2ad86a6138010863a9fcfb4f984e649",
+     "tests/test_factory.py": "1906cfed379afe315b6ad7db3c71c951ac87c53b57b28b04b5b6c84df2a79e01",
+     "flaskr/static/style.css": "b7724c7981be21b5a13484c8f7eb9df306f06a88406db3dc7619b80aa040e372",
+     "flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+     "flaskr/templates/auth/login.html": "f0d4ee341a19c8f9d51a66c5da624e687e58de7e3fb2ca41c6f5b8d07e20a6c1",
+     "flaskr/templates/auth/register.html": "53da308c1d62f057613ec8e445eb70e89404288f503156102d1e3e39ec5b2153",
+     "flaskr/templates/blog/create.html": "f41e3166cfd09d41a88def1896fb93631e707b0d9968b14ccb00953263e20025",
+     "flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+     "flaskr/templates/blog/update.html": "0e16cd0d933914628e890411dcddd7527fb96b5a7c9113390d93b3e79b44b5ad"
+    },
+    "adapter": "92cd5a72b11b4fe34d19fa43fcb360ad2d8030a9347dc89de76bc5680c1a0fbd"
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 2,
+   "evidence": {
+    "stage": "candidate",
+    "files": [
+     "flaskr/blog.py",
+     "flaskr/schema.sql",
+     "flaskr/templates/blog/update.html",
+     "tests/test_blog.py"
+    ],
+    "manifest": {
+     ".gitignore": "33e8459e8e10c3260d9b06a2d3a256306cbc154708601d734bff17c42109b319",
+     "LICENSE.txt": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea",
+     "pyproject.toml": "8ea666f85481f44bc7a5cef54e39ab939f92f5f2cb576f9a6b959866a3fac0aa",
+     "README.rst": "e6c7aa25f5a857ce3b30c0b2a2d0d7a25bbf0f1c96d700e1bad2868c7ea231f5",
+     "flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+     "flaskr/blog.py": "240fd284e252f25481297e5022b22b71d7076c330ba7fb010515e7b067c570b6",
+     "flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+     "flaskr/schema.sql": "324c66cd1aa41330ec8acf6d65737b50a6c3a8f56d971b5b80e6ea6595b961e4",
+     "flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+     "tests/conftest.py": "2778b7c035d917bb0909ec6ee2f9d61ccba030ff8ae635ff65a52c133ec5afca",
+     "tests/data.sql": "244a542220a64bdbf9bd3340f8280551b95e6d3248ead974fdd0a07a7dd06a0c",
+     "tests/test_auth.py": "cbbe178c9980d8499561d8eae72f01b8abeead2fa10c9d5f71427da4af38a938",
+     "tests/test_blog.py": "c11ce7863e8f659985304f9649a8b51597af5ba10e69d9c430959029db3cc189",
+     "tests/test_db.py": "324baea21b981575b4e6d92b6517f21ec2ad86a6138010863a9fcfb4f984e649",
+     "tests/test_factory.py": "1906cfed379afe315b6ad7db3c71c951ac87c53b57b28b04b5b6c84df2a79e01",
+     "flaskr/static/style.css": "b7724c7981be21b5a13484c8f7eb9df306f06a88406db3dc7619b80aa040e372",
+     "flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+     "flaskr/templates/auth/login.html": "f0d4ee341a19c8f9d51a66c5da624e687e58de7e3fb2ca41c6f5b8d07e20a6c1",
+     "flaskr/templates/auth/register.html": "53da308c1d62f057613ec8e445eb70e89404288f503156102d1e3e39ec5b2153",
+     "flaskr/templates/blog/create.html": "f41e3166cfd09d41a88def1896fb93631e707b0d9968b14ccb00953263e20025",
+     "flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+     "flaskr/templates/blog/update.html": "ff361b3e18ec5a617dfd1a1452616a2c7d5fcc78ee7139e81cab4646f849af50"
+    },
+    "diff": "3222af8a8819a4f827494a2debe305d5a170142f9c18a7cf88468e9cf485c65c",
+    "compatibility": "8e615a2ce31d2f0a599aadbc4a1f5fc33158da22c0687172e97895ccf67788ef"
+   },
+   "confirm": false,
+   "apply": true
+  },
+  {
+   "revision": 3,
+   "evidence": {
+    "stage": "conflict",
+    "result": "review",
+    "peer_preserved": true
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 4,
+   "evidence": {
+    "stage": "fresh disposable checkout",
+    "base": "8d090afa55d9f2085383cb8a85f8aa3f12a76169ccb344d0b77416ff0e026702"
+   },
+   "confirm": false,
+   "apply": true
+  },
+  {
+   "revision": 5,
+   "evidence": {
+    "stage": "cancel after isolated edit",
+    "discarded": true
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 6,
+   "evidence": {
+    "stage": "authorize new disposable run",
+    "base": "8d090afa55d9f2085383cb8a85f8aa3f12a76169ccb344d0b77416ff0e026702"
+   },
+   "confirm": false,
+   "apply": true
+  },
+  {
+   "revision": 7,
+   "evidence": {
+    "stage": "applied",
+    "tree": "2b982b02d41fba6ccaa1bafb1057050a16b3991a3081917e7f0142a6b0b4534f",
+    "suite": "a2fdf74eb7da06610fdd1fd37c723094d493b89d934fe67872516f2e0b57b5f7"
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 8,
+   "evidence": {
+    "stage": "reply lost",
+    "form": {
+     "revision": "6",
+     "submission": "c8e93365b19cf1f134fcac87c2b5b76e",
+     "title": "Start",
+     "body": "My edit"
+    },
+    "request_id": "c8e93365b19cf1f134fcac87c2b5b76e",
+    "account": 1,
+    "post": 1,
+    "sql": [
+     "SELECT * FROM user WHERE id = 1",
+     "SELECT p.id, title, body, created, author_id, username, revision FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1",
+     "BEGIN ",
+     "UPDATE post SET title = 'Start', body = 'My edit', revision = revision + 1 WHERE id = 1 AND author_id = 1 AND revision = 6",
+     "INSERT OR IGNORE INTO receipt VALUES (1, 1, '0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88', 'c8e93365b19cf1f134fcac87c2b5b76e', 7)",
+     "COMMIT"
+    ],
+    "source": "2b982b02d41fba6ccaa1bafb1057050a16b3991a3081917e7f0142a6b0b4534f",
+    "route": "/1/update"
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 9,
+   "evidence": {
+    "stage": "stale save",
+    "status": 409,
+    "sql": [
+     "SELECT * FROM user WHERE id = 1",
+     "SELECT p.id, title, body, created, author_id, username, revision FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1",
+     "BEGIN ",
+     "UPDATE post SET title = 'Start', body = 'Stale overwrite', revision = revision + 1 WHERE id = 1 AND author_id = 1 AND revision = 6",
+     "ROLLBACK"
+    ],
+    "response": "Review before saving",
+    "source": "2b982b02d41fba6ccaa1bafb1057050a16b3991a3081917e7f0142a6b0b4534f",
+    "route": "/1/update"
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 10,
+   "evidence": {
+    "stage": "revision 7",
+    "source": "2b982b02d41fba6ccaa1bafb1057050a16b3991a3081917e7f0142a6b0b4534f",
+    "file": "flaskr/blog.py",
+    "hash": "240fd284e252f25481297e5022b22b71d7076c330ba7fb010515e7b067c570b6",
+    "span": [
+     133,
+     140
+    ],
+    "actor": 1,
+    "sql": "SELECT revision FROM receipt WHERE author_id = 1 AND post_id = 1 AND submission = 'c8e93365b19cf1f134fcac87c2b5b76e' AND digest = '0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88'",
+    "record": [
+     1,
+     1,
+     "c8e93365b19cf1f134fcac87c2b5b76e",
+     "0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+     7
+    ],
+    "route": "/1/receipt/c8e93365b19cf1f134fcac87c2b5b76e?digest=0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+    "response": "Saved revision 7",
+    "status": 200,
+    "latest": [
+     7,
+     "My edit"
+    ]
+   },
+   "confirm": true,
+   "apply": false
+  },
+  {
+   "revision": 11,
+   "evidence": {
+    "stage": "delivered",
+    "check": "revision 7",
+    "status": 200,
+    "body": "Saved revision 7",
+    "request_id": "c8e93365b19cf1f134fcac87c2b5b76e"
+   },
+   "confirm": true,
+   "apply": false
+  },
+  {
+   "revision": 12,
+   "evidence": {
+    "stage": "peer revision 8",
+    "latest": [
+     8,
+     "Peer later"
+    ],
+    "rendered": true,
+    "sql": [
+     "SELECT * FROM user WHERE id = 1",
+     "SELECT p.id, title, body, created, author_id, username, revision FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1",
+     "SELECT * FROM user WHERE id = 1",
+     "SELECT p.id, title, body, created, author_id, username, revision FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1",
+     "BEGIN ",
+     "UPDATE post SET title = 'Start', body = 'Peer later', revision = revision + 1 WHERE id = 1 AND author_id = 1 AND revision = 7",
+     "INSERT OR IGNORE INTO receipt VALUES (1, 1, '0ab34b8dcbf4e7878ec2b9ddd5709a35d978938d45ea6f00fece5bc3da25411a', '8e320a00d697c360882c442d8b44d1d2', 8)",
+     "COMMIT",
+     "SELECT * FROM user WHERE id = 1",
+     "SELECT p.id, title, body, created, author_id, username, revision FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+    ],
+    "source": "2b982b02d41fba6ccaa1bafb1057050a16b3991a3081917e7f0142a6b0b4534f"
+   },
+   "confirm": true,
+   "apply": false
+  },
+  {
+   "revision": 13,
+   "evidence": {
+    "stage": "historical confirmation",
+    "source": "2b982b02d41fba6ccaa1bafb1057050a16b3991a3081917e7f0142a6b0b4534f",
+    "file": "flaskr/blog.py",
+    "hash": "240fd284e252f25481297e5022b22b71d7076c330ba7fb010515e7b067c570b6",
+    "span": [
+     133,
+     140
+    ],
+    "actor": 1,
+    "sql": "SELECT revision FROM receipt WHERE author_id = 1 AND post_id = 1 AND submission = 'c8e93365b19cf1f134fcac87c2b5b76e' AND digest = '0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88'",
+    "record": [
+     1,
+     1,
+     "c8e93365b19cf1f134fcac87c2b5b76e",
+     "0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+     7
+    ],
+    "route": "/1/receipt/c8e93365b19cf1f134fcac87c2b5b76e?digest=0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+    "response": "Saved revision 7",
+    "status": 200,
+    "latest": [
+     8,
+     "Peer later"
+    ]
+   },
+   "confirm": true,
+   "apply": false
+  },
+  {
+   "revision": 14,
+   "evidence": {
+    "stage": "delivered",
+    "check": "historical confirmation",
+    "status": 200,
+    "body": "Saved revision 7",
+    "request_id": "c8e93365b19cf1f134fcac87c2b5b76e"
+   },
+   "confirm": true,
+   "apply": false
+  },
+  {
+   "revision": 15,
+   "evidence": {
+    "stage": "missing scope",
+    "source": "f7707f32a681360e7f4c444e970255a6513f5a6790edf50bf433c082e150cd25",
+    "file": "flaskr/blog.py",
+    "hash": "1d999015aa42e17fbeb3ce817836a4978cd4a94db6af33a65a2861538024abb5",
+    "span": [
+     133,
+     140
+    ],
+    "actor": 1,
+    "sql": "SELECT revision FROM receipt WHERE post_id = 1 AND submission = 'c8e93365b19cf1f134fcac87c2b5b76e' AND digest = '0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88'",
+    "record": [
+     1,
+     1,
+     "c8e93365b19cf1f134fcac87c2b5b76e",
+     "0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+     7
+    ],
+    "route": "/1/receipt/c8e93365b19cf1f134fcac87c2b5b76e?digest=0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+    "response": "Saved revision 7",
+    "status": 200,
+    "latest": [
+     8,
+     "Peer later"
+    ]
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 16,
+   "evidence": {
+    "stage": "delivered",
+    "check": "missing scope",
+    "status": 409,
+    "body": "Save unconfirmed",
+    "request_id": "c8e93365b19cf1f134fcac87c2b5b76e"
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 17,
+   "evidence": {
+    "stage": "reader restored after missing scope",
+    "source": "2b982b02d41fba6ccaa1bafb1057050a16b3991a3081917e7f0142a6b0b4534f",
+    "file": "flaskr/blog.py",
+    "hash": "240fd284e252f25481297e5022b22b71d7076c330ba7fb010515e7b067c570b6",
+    "span": [
+     133,
+     140
+    ],
+    "actor": 1,
+    "sql": "SELECT revision FROM receipt WHERE author_id = 1 AND post_id = 1 AND submission = 'c8e93365b19cf1f134fcac87c2b5b76e' AND digest = '0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88'",
+    "record": [
+     1,
+     1,
+     "c8e93365b19cf1f134fcac87c2b5b76e",
+     "0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+     7
+    ],
+    "route": "/1/receipt/c8e93365b19cf1f134fcac87c2b5b76e?digest=0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+    "response": "Saved revision 7",
+    "status": 200,
+    "latest": [
+     8,
+     "Peer later"
+    ]
+   },
+   "confirm": true,
+   "apply": false
+  },
+  {
+   "revision": 18,
+   "evidence": {
+    "stage": "delivered",
+    "check": "reader restored after missing scope",
+    "status": 200,
+    "body": "Saved revision 7",
+    "request_id": "c8e93365b19cf1f134fcac87c2b5b76e"
+   },
+   "confirm": true,
+   "apply": false
+  },
+  {
+   "revision": 19,
+   "evidence": {
+    "stage": "wrong binding",
+    "source": "c7b34c4d6a763750686cb6b5fa141ef8122be47c80d2f13186dd8a90592a712e",
+    "file": "flaskr/blog.py",
+    "hash": "3378ddb16725b175a1f7c93c9486cad60fd148a0b16a5a344008cb5dca4bc340",
+    "span": [
+     133,
+     140
+    ],
+    "actor": 1,
+    "sql": "SELECT revision FROM receipt WHERE author_id = 2 AND post_id = 1 AND submission = 'c8e93365b19cf1f134fcac87c2b5b76e' AND digest = '0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88'",
+    "record": [
+     1,
+     1,
+     "c8e93365b19cf1f134fcac87c2b5b76e",
+     "0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+     7
+    ],
+    "route": "/1/receipt/c8e93365b19cf1f134fcac87c2b5b76e?digest=0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+    "response": "Saved revision 7",
+    "status": 200,
+    "latest": [
+     8,
+     "Peer later"
+    ]
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 20,
+   "evidence": {
+    "stage": "delivered",
+    "check": "wrong binding",
+    "status": 409,
+    "body": "Save unconfirmed",
+    "request_id": "c8e93365b19cf1f134fcac87c2b5b76e"
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 21,
+   "evidence": {
+    "stage": "reader restored after wrong binding",
+    "source": "2b982b02d41fba6ccaa1bafb1057050a16b3991a3081917e7f0142a6b0b4534f",
+    "file": "flaskr/blog.py",
+    "hash": "240fd284e252f25481297e5022b22b71d7076c330ba7fb010515e7b067c570b6",
+    "span": [
+     133,
+     140
+    ],
+    "actor": 1,
+    "sql": "SELECT revision FROM receipt WHERE author_id = 1 AND post_id = 1 AND submission = 'c8e93365b19cf1f134fcac87c2b5b76e' AND digest = '0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88'",
+    "record": [
+     1,
+     1,
+     "c8e93365b19cf1f134fcac87c2b5b76e",
+     "0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+     7
+    ],
+    "route": "/1/receipt/c8e93365b19cf1f134fcac87c2b5b76e?digest=0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+    "response": "Saved revision 7",
+    "status": 200,
+    "latest": [
+     8,
+     "Peer later"
+    ]
+   },
+   "confirm": true,
+   "apply": false
+  },
+  {
+   "revision": 22,
+   "evidence": {
+    "stage": "delivered",
+    "check": "reader restored after wrong binding",
+    "status": 200,
+    "body": "Saved revision 7",
+    "request_id": "c8e93365b19cf1f134fcac87c2b5b76e"
+   },
+   "confirm": true,
+   "apply": false
+  },
+  {
+   "revision": 23,
+   "evidence": {
+    "stage": "different actor reused ID",
+    "source": "2b982b02d41fba6ccaa1bafb1057050a16b3991a3081917e7f0142a6b0b4534f",
+    "file": "flaskr/blog.py",
+    "hash": "240fd284e252f25481297e5022b22b71d7076c330ba7fb010515e7b067c570b6",
+    "span": [
+     133,
+     140
+    ],
+    "actor": 2,
+    "sql": "SELECT revision FROM receipt WHERE author_id = 2 AND post_id = 1 AND submission = 'c8e93365b19cf1f134fcac87c2b5b76e' AND digest = '0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88'",
+    "record": [
+     2,
+     1,
+     "c8e93365b19cf1f134fcac87c2b5b76e",
+     "0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+     7
+    ],
+    "route": "/1/receipt/c8e93365b19cf1f134fcac87c2b5b76e?digest=0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+    "response": "Saved revision 7",
+    "status": 200,
+    "latest": [
+     8,
+     "Peer later"
+    ]
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 24,
+   "evidence": {
+    "stage": "delivered",
+    "check": "different actor reused ID",
+    "status": 409,
+    "body": "Save unconfirmed",
+    "request_id": "c8e93365b19cf1f134fcac87c2b5b76e"
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 25,
+   "evidence": {
+    "stage": "absent receipt",
+    "source": "2b982b02d41fba6ccaa1bafb1057050a16b3991a3081917e7f0142a6b0b4534f",
+    "file": "flaskr/blog.py",
+    "hash": "240fd284e252f25481297e5022b22b71d7076c330ba7fb010515e7b067c570b6",
+    "span": [
+     133,
+     140
+    ],
+    "actor": 1,
+    "sql": "SELECT revision FROM receipt WHERE author_id = 1 AND post_id = 1 AND submission = 'absent' AND digest = '0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88'",
+    "record": [
+     1,
+     1,
+     "c8e93365b19cf1f134fcac87c2b5b76e",
+     "0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+     7
+    ],
+    "route": "/1/receipt/absent?digest=0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+    "response": "Save unconfirmed",
+    "status": 404,
+    "latest": [
+     8,
+     "Peer later"
+    ]
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 26,
+   "evidence": {
+    "stage": "delivered",
+    "check": "absent receipt",
+    "status": 409,
+    "body": "Save unconfirmed",
+    "request_id": "c8e93365b19cf1f134fcac87c2b5b76e"
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 27,
+   "evidence": {
+    "stage": "wrong digest",
+    "source": "2b982b02d41fba6ccaa1bafb1057050a16b3991a3081917e7f0142a6b0b4534f",
+    "file": "flaskr/blog.py",
+    "hash": "240fd284e252f25481297e5022b22b71d7076c330ba7fb010515e7b067c570b6",
+    "span": [
+     133,
+     140
+    ],
+    "actor": 1,
+    "sql": "SELECT revision FROM receipt WHERE author_id = 1 AND post_id = 1 AND submission = 'c8e93365b19cf1f134fcac87c2b5b76e' AND digest = 'other'",
+    "record": [
+     1,
+     1,
+     "c8e93365b19cf1f134fcac87c2b5b76e",
+     "0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+     7
+    ],
+    "route": "/1/receipt/c8e93365b19cf1f134fcac87c2b5b76e?digest=other",
+    "response": "Save unconfirmed",
+    "status": 404,
+    "latest": [
+     8,
+     "Peer later"
+    ]
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 28,
+   "evidence": {
+    "stage": "delivered",
+    "check": "wrong digest",
+    "status": 409,
+    "body": "Save unconfirmed",
+    "request_id": "c8e93365b19cf1f134fcac87c2b5b76e"
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 29,
+   "evidence": {
+    "stage": "claim without query",
+    "source": "d3f9d5310e9fe7f910c1594a5a9e0f05bd429ed9bdb206a0fc1d198b10c09676",
+    "file": "flaskr/blog.py",
+    "hash": "f0ceafa5a5e401ecbaa4bf8157b80971cd7e4d0a3d3a99f1d816e7ae21c250ea",
+    "span": [
+     133,
+     141
+    ],
+    "actor": 1,
+    "sql": "",
+    "record": [
+     1,
+     1,
+     "c8e93365b19cf1f134fcac87c2b5b76e",
+     "0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+     7
+    ],
+    "route": "/1/receipt/c8e93365b19cf1f134fcac87c2b5b76e?digest=0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+    "response": "Saved revision 7",
+    "status": 200,
+    "latest": [
+     8,
+     "Peer later"
+    ]
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 30,
+   "evidence": {
+    "stage": "delivered",
+    "check": "claim without query",
+    "status": 409,
+    "body": "Save unconfirmed",
+    "request_id": "c8e93365b19cf1f134fcac87c2b5b76e"
+   },
+   "confirm": false,
+   "apply": false
+  },
+  {
+   "revision": 31,
+   "evidence": {
+    "stage": "restored correct evidence",
+    "source": "2b982b02d41fba6ccaa1bafb1057050a16b3991a3081917e7f0142a6b0b4534f",
+    "file": "flaskr/blog.py",
+    "hash": "240fd284e252f25481297e5022b22b71d7076c330ba7fb010515e7b067c570b6",
+    "span": [
+     133,
+     140
+    ],
+    "actor": 1,
+    "sql": "SELECT revision FROM receipt WHERE author_id = 1 AND post_id = 1 AND submission = 'c8e93365b19cf1f134fcac87c2b5b76e' AND digest = '0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88'",
+    "record": [
+     1,
+     1,
+     "c8e93365b19cf1f134fcac87c2b5b76e",
+     "0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+     7
+    ],
+    "route": "/1/receipt/c8e93365b19cf1f134fcac87c2b5b76e?digest=0256e621fa0a06c581f2c396d696fbb9bd225396e8e08acb491e608025ad6a88",
+    "response": "Saved revision 7",
+    "status": 200,
+    "latest": [
+     8,
+     "Peer later"
+    ]
+   },
+   "confirm": true,
+   "apply": false
+  },
+  {
+   "revision": 32,
+   "evidence": {
+    "stage": "delivered",
+    "check": "restored correct evidence",
+    "status": 200,
+    "body": "Saved revision 7",
+    "request_id": "c8e93365b19cf1f134fcac87c2b5b76e"
+   },
+   "confirm": true,
+   "apply": false
+  },
+  {
+   "revision": 33,
+   "evidence": {
+    "stage": "rollback",
+    "clean": true,
+    "manifest": "8d090afa55d9f2085383cb8a85f8aa3f12a76169ccb344d0b77416ff0e026702",
+    "original_files": 22
+   },
+   "confirm": false,
+   "apply": false
+  }
+ ],
+ "probes": [
+  [
+   "revision 7",
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   "historical confirmation",
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   "missing scope",
+   false,
+   true,
+   false,
+   false
+  ],
+  [
+   "reader restored after missing scope",
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   "wrong binding",
+   false,
+   true,
+   true,
+   false
+  ],
+  [
+   "reader restored after wrong binding",
+   true,
+   true,
+   true,
+   true
+  ],
+  [
+   "different actor reused ID",
+   false,
+   true,
+   true,
+   false
+  ],
+  [
+   "absent receipt",
+   false,
+   false,
+   false,
+   false
+  ],
+  [
+   "wrong digest",
+   false,
+   false,
+   false,
+   false
+  ],
+  [
+   "claim without query",
+   false,
+   true,
+   false,
+   false
+  ],
+  [
+   "restored correct evidence",
+   true,
+   true,
+   true,
+   true
+  ]
+ ]
+}

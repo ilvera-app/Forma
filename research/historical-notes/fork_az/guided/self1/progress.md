@@ -1,0 +1,17 @@
+# SELF1 progress
+- 17:44 built: grammar.py, search.py (cost-ordered bottom-up, Probe-style), abstract.py (Stitch-lite MDL, >=3 tasks), guide.py (property signatures + MLP; FREQ, KNN), loop.py. Plain gen-0 = 30/86 at 50k. PASS_LINES.md written. Launched full (2 workers), noabs, noguide, nocur (1 worker each), 12 gens, seed 0.
+- 17:56 v1 runs at gen 2-3: full 30,33,31,33; noabs 30,33,34; nocur 30,31,35; noguide 30,30,27. Guide beats FREQ/KNN on val loglik each gen so far. Blocks are shallow ((add x $0) etc.). Control F 500k running. Prepared loop2.py (v2, post-hoc: learnability-weighted (source,size) curriculum up to size 16, fix task/hind label bug); not launched yet.
+- 18:04 launched v2 (learnability curriculum + label fix + Probe reweighting) full + 4 ablations. Probe on self-made tasks: 54 -> 64 of 150.
+- 18:08 v1: full 30,33,31,33,33,34,31; noabs 30,33,34,32; nocur 30,31,35,37; noguide 30,30,27,25. Guide beats FREQ+KNN on val every gen. Work on gen-0-solved tasks falls 5x at gen 1 then flat (one-time jump, not compounding). v2 gen0 = 35 (probe). Control F 500k ~half done.
+- 18:29 Control F (plain, 500k = 10x budget): 36/86. v1 full 30..34 (last 31). v2 falling 35,33,31. Diag (diag_shift_full_s0.txt): guide beats FREQ/KNN on self-made val (-4.43 vs -4.51 knn), but on held-out gen-0 solutions it is WORSE than KNN (-5.56 vs -5.08); distribution shift.
+- 18:44 v1 FULL done (12 gens): 30 33 31 33 33 34 31 32 32 31 32 28. Slope -0.15 [-0.60,0.30]: no rise. Audit: 14,859 stored programs 0 wrong, 0 leaks, 380 held-out solutions 0 wrong. Work on gen-0-solved tasks 951 -> 177 at gen 1, then flat 216-351 (one-time drop). Launched v1 full seed 1.
+- 18:50 post-hoc: final v1 system (66 blocks + guide) on 150 self-made base tasks: 62 solved vs plain 54 (probe alone 64); mean work 3.2k vs 7.7k. Small gain even in its own distribution.
+- 19:12 waiting: v1 ablations near gen 9-10, v2 ablations ~gen 4-5, v1 full seed1 ~gen 5.
+- 19:37 still running; v1 ablations at gen 10-11.
+- 19:45 v3 (real-like train pool, 52 tasks, CodeIt-style mutation) launched: real + realnoabs. v2 ablations stopped at gen 6. v2 full final: 35..32 (falls).
+- 19:54 v1 all done (12 gens): full s0 30->28, full s1 30->30, noabs 30->34, nocur 30->34 (max 37), noguide 30->20. v3real 30,34,38; v3realnoabs 30,34,37 (early).
+- 19:57 launched v3 real seed 1 (replication).
+- 20:01 v3real 30,34,38,38,37,39; realnoabs 30,34,37,36,36; realnoguide 30,30,27.
+- 20:13 v3real 30,34,38,38,37,39,35,36,37 (jump in 2 gens, then plateau); realnoabs 30..38 similar; realnoguide 30->26; v3real seed1 30,33,37,35. Control F 2M running.
+- 20:43 audit: 14 runs, ~170k stored programs, 0 row mismatches, 0 scalar-judge fails, 0 held-out leaks; 4,795 held-out solutions over all gens, 0 rejected. v3real final 34 (peak 39 at gen 5); v3realnoabs 37.
+- 20:52 DONE. All runs finished; nothing running. Correction: held-out solutions over all gens = 4,395 (not 4,795); stored programs 163,563, 0 wrong. Final report in hand-back message (Write refused REPORT.md).

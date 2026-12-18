@@ -1,0 +1,9 @@
+# Which evidence changes a real decision?
+
+[First behavior trial](behavior.md) · [Initial outcomes](behavior-results.json) · [Compatibility replay](compatible-results.json)
+
+After inspecting the first failed imports I found the coding preference benchmark often requests a function named after the problem title. Some LBPP tests import the name used in the original problem signature. For pairs whose two functions both have that explicit requested title and the import is missing, expose that function under the alternative name in the isolated runtime. No edit to the solution body, call arguments, expected behavior or assertion. Require every original reference case to pass as before. This is post-trial repair of the interface. Preserve the first run.
+
+The complete case matrix is already available. Use a retrospective cross-check to avoid crediting discovery of a failure on the same example used to choose a candidate. For each of the 49 fully observed pairs, show only one test to the decision mechanism. Check both candidates on that same example. A demonstrated failure blocks that candidate. Retain the frozen prior when both pass. If both fail, select neither. Score the choice on all remaining tests, never on the visible example. Rotate the visible example through every possible position and weight every task equally. Use the same retained positions when comparing with the original choice, human vote, length and choosing uniformly at random. Publish abstentions and outcomes on all positions too. Repeat with the first two in the earlier frozen priority order. Report a counterexample to overconfidence if one survives.
+
+This is reanalysis of an existing test matrix. It gives no fresh qualification, no guarantee about other inputs and no credit for a preference model improving from test votes.

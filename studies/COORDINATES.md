@@ -1,0 +1,5 @@
+# Representation test after the recoding failure
+
+Freeze three methods before grading. Original adaptive Student, the shared separate/joint policy on supplied bits, and that policy with inferred coordinates. Inferred coordinates pay for every prefix through length three. All policies are capped at 384 reset observations AND 2,000 button presses per device. Unspent work gets no extra credit. The two switching policies reconstruct from their evidence at cutoff and may use either complete explanation. The original keeps its latest model with the same contradiction gate.
+
+Use seed 767633, 36 new devices, half independently evolving and half interacting. Test every device twice with identical trajectories and goals, first in its natural coordinates and then under a randomized permutation of its four public symbols. These are paired presentations. Include all scores. Grade exact prediction by product traversal, 128 unseen traces and four new goal conjunctions each. Grade only after sealing all records. No other change to the coding engine. No claim to arbitrary representation invention.

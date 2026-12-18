@@ -1,0 +1,3 @@
+# Targeted repair after the transfer failure
+
+Use the other 48 base systems from historical memory. Sixteen with new permutations, sixteen with a single changed transition, sixteen with two changes, plus 16 fresh devices. Seed 49283123. Changes originate at deep reachable states on distinct original edges. Same 384-reset, 2,000-press cap per policy, fresh evaluation goals and trajectories. Compare guarded cold inference, relabeling with rejection and a learned-graph repair searching all single-edge explanations of the first contradiction. A two-change case can defeat the one-edge assumption. No change count, previous device label, target transition or grade crosses the interface. This is a separate reuse diagnostic. No combining it with cold generalization scores.

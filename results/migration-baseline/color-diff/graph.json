@@ -1,0 +1,1264 @@
+{
+ "color-diff/lib/diff.js::ciede2000": {
+  "id": "color-diff/lib/diff.js::ciede2000",
+  "lib": "color-diff",
+  "kind": "fn",
+  "fn": "lib/diff.js::ciede2000",
+  "file": "lib/diff.js",
+  "name": "ciede2000",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 866,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "call of unknown function rgbaToLab"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "ciede2000",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_color_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 824,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 42,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "343 Rust lines > cap 194 (3 x 48 + 50)",
+     "rust_lines": 343,
+     "cap": 194
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "color-diff/lib/diff.js::degrees": {
+  "id": "color-diff/lib/diff.js::degrees",
+  "lib": "color-diff",
+  "kind": "fn",
+  "fn": "lib/diff.js::degrees",
+  "file": "lib/diff.js",
+  "name": "degrees",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 454,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__degrees.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__degrees.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "degrees",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_color_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 429,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 25,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 454,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(9, 'unused import: `rtlib::*`')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(9, 'unused import: `rtlib::*`')]"
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "color-diff/lib/diff.js::radians": {
+  "id": "color-diff/lib/diff.js::radians",
+  "lib": "color-diff",
+  "kind": "fn",
+  "fn": "lib/diff.js::radians",
+  "file": "lib/diff.js",
+  "name": "radians",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 454,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__radians.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__radians.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "radians",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_color_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 430,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 24,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 454,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(9, 'unused import: `rtlib::*`')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(9, 'unused import: `rtlib::*`')]"
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "color-diff/lib/diff.js::hpF": {
+  "id": "color-diff/lib/diff.js::hpF",
+  "lib": "color-diff",
+  "kind": "fn",
+  "fn": "lib/diff.js::hpF",
+  "file": "lib/diff.js",
+  "name": "hpF",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 779,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__hpF.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__hpF.exe",
+   "types": [
+    "num",
+    "num"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "hp_f",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_color_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 594,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 185,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 779,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 14,
+     "cap": 74
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "color-diff/lib/diff.js::dhpF": {
+  "id": "color-diff/lib/diff.js::dhpF",
+  "lib": "color-diff",
+  "kind": "fn",
+  "fn": "lib/diff.js::dhpF",
+  "file": "lib/diff.js",
+  "name": "dhpF",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 915,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__dhpF.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__dhpF.exe",
+   "types": [
+    "num",
+    "num",
+    "num",
+    "num"
+   ],
+   "ret": "num",
+   "throws": true,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "dhp_f",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_color_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 647,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 268,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 915,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 22,
+     "cap": 71
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "color-diff/lib/diff.js::aHpF": {
+  "id": "color-diff/lib/diff.js::aHpF",
+  "lib": "color-diff",
+  "kind": "fn",
+  "fn": "lib/diff.js::aHpF",
+  "file": "lib/diff.js",
+  "name": "aHpF",
+  "module": "diff",
+  "lifted": "ok",
+  "rec_n": 915,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__aHpF.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__aHpF.exe",
+   "types": [
+    "num",
+    "num",
+    "num",
+    "num"
+   ],
+   "ret": "num",
+   "throws": true,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "a_hp_f",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_color_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 649,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 266,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 915,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 22,
+     "cap": 71
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "color-diff/lib/convert.js::rgbaToLab": {
+  "id": "color-diff/lib/convert.js::rgbaToLab",
+  "lib": "color-diff",
+  "kind": "fn",
+  "fn": "lib/convert.js::rgbaToLab",
+  "file": "lib/convert.js",
+  "name": "rgbaToLab",
+  "module": "convert",
+  "lifted": "ok",
+  "rec_n": 759,
+  "intent": {
+   "facts": 1,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type clash OptIn<?> vs num"
+  },
+  "dyn": {
+   "status": "refuted",
+   "why": null,
+   "unit": "u0",
+   "rname": "rgba_to_lab",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_color_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 731,
+   "bad": 1,
+   "state": "refuted",
+   "skipped": 28,
+   "rows": [
+    {
+     "input": [
+      {
+       "$o": [
+        [
+         "R",
+         7
+        ],
+        [
+         "G",
+         41
+        ],
+        [
+         "B",
+         23
+        ]
+       ]
+      },
+      {
+       "$o": [
+        [
+         "r",
+         0
+        ],
+        [
+         "g",
+         0
+        ],
+        [
+         "b",
+         0
+        ]
+       ]
+      }
+     ],
+     "expected": "{\"L\":n13.785337574855316,\"a\":n-17.55251203773017,\"b\":n8.344844965504977}",
+     "got": "{\"L\":n13.785337574855316,\"a\":n-17.552512037730185,\"b\":n8.344844965504977}",
+     "where": "out|after",
+     "id": "f3c269e33b"
+    }
+   ],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": null,
+  "form": "none",
+  "gate": {
+   "passed": false,
+   "why": "no candidate: typed: type clash OptIn<?> vs num; translator: refuted; translator replay refuted (1 of 731 differ)",
+   "rules": {}
+  },
+  "level": "REFUTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "color-diff/lib/convert.js::rgbToXyz": {
+  "id": "color-diff/lib/convert.js::rgbToXyz",
+  "lib": "color-diff",
+  "kind": "fn",
+  "fn": "lib/convert.js::rgbToXyz",
+  "file": "lib/convert.js",
+  "name": "rgbToXyz",
+  "module": "convert",
+  "lifted": "ok",
+  "rec_n": 562,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "TYPED-MISMATCH"
+  },
+  "dyn": {
+   "status": "refuted",
+   "why": null,
+   "unit": "u0",
+   "rname": "rgb_to_xyz",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_color_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 555,
+   "bad": 2,
+   "state": "refuted",
+   "skipped": 7,
+   "rows": [
+    {
+     "input": [
+      {
+       "$o": [
+        [
+         "R",
+         7
+        ],
+        [
+         "G",
+         41
+        ],
+        [
+         "B",
+         23
+        ]
+       ]
+      }
+     ],
+     "expected": "{\"X\":n1.0352149572285623,\"Y\":n1.6929089930772643,\"Z\":n1.0828136962824102}",
+     "got": "{\"X\":n1.035214957228562,\"Y\":n1.692908993077264,\"Z\":n1.08281369628241}",
+     "where": "out|after",
+     "id": "13461b06ff"
+    },
+    {
+     "input": [
+      {
+       "$o": [
+        [
+         "R",
+         67
+        ],
+        [
+         "G",
+         59
+        ],
+        [
+         "B",
+         41
+        ]
+       ]
+      }
+     ],
+     "expected": "{\"X\":n4.278942196395521,\"Y\":n4.481316439121497,\"Z\":n2.737277284150323}",
+     "got": "{\"X\":n4.278942196395521,\"Y\":n4.481316439121497,\"Z\":n2.7372772841503226}",
+     "where": "out|after",
+     "id": "f059079dba"
+    }
+   ],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": null,
+  "form": "none",
+  "gate": {
+   "passed": false,
+   "why": "no candidate: typed: TYPED-MISMATCH; translator: refuted; translator replay refuted (2 of 555 differ)",
+   "rules": {}
+  },
+  "level": "REFUTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "color-diff/lib/convert.js::xyzToLab": {
+  "id": "color-diff/lib/convert.js::xyzToLab",
+  "lib": "color-diff",
+  "kind": "fn",
+  "fn": "lib/convert.js::xyzToLab",
+  "file": "lib/convert.js",
+  "name": "xyzToLab",
+  "module": "convert",
+  "lifted": "ok",
+  "rec_n": 561,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__xyzToLab.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__xyzToLab.exe",
+   "types": [
+    "{X:num,Y:num,Z:num}"
+   ],
+   "ret": "{L:num,a:num,b:num}",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "xyz_to_lab",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_color_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 40,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 521,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 554,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 27,
+     "cap": 104
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "color-diff/lib/convert.js::normalize": {
+  "id": "color-diff/lib/convert.js::normalize",
+  "lib": "color-diff",
+  "kind": "fn",
+  "fn": "lib/convert.js::normalize",
+  "file": "lib/convert.js",
+  "name": "normalize",
+  "module": "convert",
+  "lifted": "ok",
+  "rec_n": 571,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__normalize.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/color-diff__normalize.exe",
+   "types": [
+    "{R:OptIn<num>,G:Option<num>,B:Option<num>,A:Option<num>,r:OptIn<num>,g:Option<num>,b:Option<num>,a:Option<num>}"
+   ],
+   "ret": "{R:OptIn<num>,G:Option<num>,B:Option<num>,A:Option<num>}",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "normalize",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_color_diff",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 66,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 505,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 564,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "UNKNOWN",
+   "bounds": null,
+   "why": "unsupported: type {R:OptIn<num>,G:Option<num>,B:Option<num>,A:Option<num>,r:OptIn<num>,g:Option<num>,b:Option<num>,a:Option<num>}",
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": false,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 34,
+     "cap": 101
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": false,
+     "why": "clippy: [(9, 'unused import: `rtlib::*`')]",
+     "detail": {
+      "fmt": true,
+      "clippy": false,
+      "compile": true,
+      "why": "clippy: [(9, 'unused import: `rtlib::*`')]"
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "LIB:color-diff": {
+  "id": "LIB:color-diff",
+  "lib": "color-diff",
+  "kind": "lib",
+  "assembled": 2,
+  "built": 2,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/color-diff/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "color-diff/lib/diff.js::ciede2000": "dynamic",
+   "color-diff/lib/diff.js::degrees": "typed",
+   "color-diff/lib/diff.js::radians": "typed",
+   "color-diff/lib/diff.js::hpF": "typed",
+   "color-diff/lib/diff.js::dhpF": "typed",
+   "color-diff/lib/diff.js::aHpF": "typed",
+   "color-diff/lib/convert.js::rgbaToLab": "none",
+   "color-diff/lib/convert.js::rgbToXyz": "none",
+   "color-diff/lib/convert.js::xyzToLab": "typed",
+   "color-diff/lib/convert.js::normalize": "typed"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 3,
+   "failed": 0,
+   "tail": "egrees-ab461807d0af0211.exe)\n     Running tests\\t_diff_hp_f.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_diff_hp_f-571a9306bbd703d3.exe)\n     Running tests\\t_diff_radians.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_diff_radians-c76ce4737d91de10.exe)\n   Doc-tests color_diff_rs\n"
+  },
+  "tests_written": "tests written 3, skipped 4",
+  "crate_name": "color_diff_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/color-diff/crate/",
+  "mods": {
+   "diff": [
+    "color-diff/lib/diff.js::ciede2000",
+    "color-diff/lib/diff.js::degrees",
+    "color-diff/lib/diff.js::radians",
+    "color-diff/lib/diff.js::hpF",
+    "color-diff/lib/diff.js::dhpF",
+    "color-diff/lib/diff.js::aHpF"
+   ],
+   "convert": [
+    "color-diff/lib/convert.js::rgbaToLab",
+    "color-diff/lib/convert.js::rgbToXyz",
+    "color-diff/lib/convert.js::xyzToLab",
+    "color-diff/lib/convert.js::normalize"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/color_diff_rs_check.exe",
+  "clippy_dirty": {
+   "src/convert/normalize.rs": [
+    [
+     9,
+     "unused import: `rtlib::*`"
+    ]
+   ],
+   "src/diff/degrees.rs": [
+    [
+     9,
+     "unused import: `rtlib::*`"
+    ]
+   ],
+   "src/diff/radians.rs": [
+    [
+     9,
+     "unused import: `rtlib::*`"
+    ]
+   ],
+   "src/dynamic.rs": [
+    [
+     399,
+     "unneeded `return` statement"
+    ],
+    [
+     405,
+     "unneeded `return` statement"
+    ],
+    [
+     407,
+     "unneeded `return` statement"
+    ],
+    [
+     423,
+     "unneeded `return` statement"
+    ],
+    [
+     429,
+     "unneeded `return` statement"
+    ]
+   ]
+  },
+  "clippy_counts": {
+   "src/convert/normalize.rs": 1,
+   "src/diff/degrees.rs": 1,
+   "src/diff/radians.rs": 1,
+   "src/dynamic.rs": 13
+  },
+  "clippy_lines": {
+   "src/convert/normalize.rs": [
+    9
+   ],
+   "src/diff/degrees.rs": [
+    9
+   ],
+   "src/diff/radians.rs": [
+    9
+   ],
+   "src/dynamic.rs": [
+    399,
+    405,
+    407,
+    423,
+    429,
+    435,
+    444,
+    449,
+    466,
+    472,
+    491,
+    513,
+    521
+   ]
+  }
+ }
+}

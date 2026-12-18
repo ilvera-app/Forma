@@ -1,0 +1,45 @@
+{
+ "library": "kind-of",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "valid"
+ ],
+ "facts": [
+  {
+   "id": "ko.table",
+   "function": "kindOf",
+   "fact": "kindOf returns README names for standard values",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid",
+   "trials": 33,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "ko.tag",
+   "function": "kindOf",
+   "fact": "kindOf of any value equals lowercased Object.prototype.toString tag for non-special values (plain consistency)",
+   "source": "law (naming rule)",
+   "confidence": "low",
+   "domain": "valid",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "ko.subclass",
+   "function": "kindOf",
+   "fact": "subclasses of Map/Set/Array/Error/Date/RegExp/Promise report their base kind",
+   "source": "README (type of value)",
+   "confidence": "medium",
+   "domain": "valid",
+   "trials": 8,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [],
+ "own_tests": null
+}

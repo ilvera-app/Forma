@@ -1,0 +1,206 @@
+{
+ "library": "ngeohash",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "lat[-90,90], lon[-180,180]",
+  "valid lat/lon",
+  "valid lat/lon, bits<=52",
+  "lat in (-80,80)",
+  "valid small boxes",
+  "valid",
+  "outside (invalid lat/lon)",
+  "n up to 20",
+  "valid hashes in polar row",
+  "valid hashes at +-180",
+  "valid, |lat|<80",
+  "bitDepth odd",
+  "outside (invalid chars)"
+ ],
+ "facts": [
+  {
+   "id": "gh.contains",
+   "function": "encode/decode_bbox",
+   "fact": "the bbox of encode(lat,lon,n) contains (lat,lon)",
+   "source": "geohash definition",
+   "confidence": "high",
+   "domain": "lat[-90,90], lon[-180,180]",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "gh.prefix",
+   "function": "encode/decode",
+   "fact": "encode(...,n) is a prefix of encode(...,n+k); decode error < cell size",
+   "source": "geohash definition",
+   "confidence": "high",
+   "domain": "valid lat/lon",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "gh.int",
+   "function": "encode_int/decode_int",
+   "fact": "decode_int(encode_int(lat,lon,bits),bits) within error; encode_int at 5k bits equals base32 hash value",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid lat/lon, bits<=52",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "gh.neigh_inv",
+   "function": "neighbor",
+   "fact": "neighbor(neighbor(h,[a,b]),[-a,-b]) == h away from poles",
+   "source": "geohash definition",
+   "confidence": "high",
+   "domain": "lat in (-80,80)",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "gh.neighs8",
+   "function": "neighbors",
+   "fact": "neighbors(h) returns 8 distinct hashes different from h, same length",
+   "source": "README",
+   "confidence": "high",
+   "domain": "lat in (-80,80)",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "gh.bboxes",
+   "function": "bboxes",
+   "fact": "bboxes(box,n) hashes cover the box: encode of any point inside is in the list",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid small boxes",
+   "trials": 500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "gh.ownexpect",
+   "function": "encode",
+   "fact": "own-test expected values: encode(37.8324,112.5584)=ww8p1r4t8, encode(32,117,3)=wte, encode_int(...,52)=4064984913515641, auto precision",
+   "source": "library own tests",
+   "confidence": "high",
+   "domain": "valid",
+   "trials": 5,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "gh.badinput",
+   "function": "encode",
+   "fact": "encode with lat/lon outside valid range or NaN either throws or clamps; must not return a hash that decodes elsewhere silently",
+   "source": "source ensure_valid_lat/lon + law",
+   "confidence": "medium",
+   "domain": "outside (invalid lat/lon)",
+   "trials": 7,
+   "violations": 7,
+   "status": "REAL-OUTSIDE"
+  },
+  {
+   "id": "gh.len_big",
+   "function": "encode",
+   "fact": "encode(...,n) for n>12 is still length n and deterministic (hash_value shifts overflow?)",
+   "source": "law",
+   "confidence": "medium",
+   "domain": "n up to 20",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "gh.pole_neighbors",
+   "function": "neighbors",
+   "fact": "at the top/bottom row, a cell has no north/south neighbour: neighbors must not return the cell itself as its own neighbour",
+   "source": "geohash definition + README",
+   "confidence": "medium",
+   "domain": "valid hashes in polar row",
+   "trials": 3,
+   "violations": 1,
+   "status": "REAL-INSIDE"
+  },
+  {
+   "id": "gh.antimeridian",
+   "function": "neighbor",
+   "fact": "east neighbour of a cell touching lon=180 wraps to lon=-180 side; invertible",
+   "source": "geohash definition (neighbor wraps longitude)",
+   "confidence": "high",
+   "domain": "valid hashes at +-180",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "gh.int_neigh",
+   "function": "neighbor_int/bboxes_int",
+   "fact": "neighbor_int agrees with string neighbor (same cell) for bitDepth=5*len",
+   "source": "cross-function rule",
+   "confidence": "high",
+   "domain": "valid, |lat|<80",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "gh.odd_bits",
+   "function": "decode_bbox_int",
+   "fact": "decode_bbox_int for ODD bit depths has lat height = half of lon width... (cell shape law: lon bits = ceil(b/2), lat bits = floor(b/2))",
+   "source": "source comment + geohash definition",
+   "confidence": "high",
+   "domain": "bitDepth odd",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "gh.decode_invalid",
+   "function": "decode_bbox",
+   "fact": "decode/decode_bbox of a string with invalid geohash characters (a,i,l,o) throws or returns NaN-free value",
+   "source": "law: no silent garbage",
+   "confidence": "low",
+   "domain": "outside (invalid chars)",
+   "trials": 5,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [
+  {
+   "fact": "gh.badinput",
+   "verdict": "REAL-OUTSIDE",
+   "function": "encode",
+   "input": "[\"100\",\"0\"]",
+   "original_output": "gzzzzz",
+   "why_unintended": "encode never validates: lat 100, lon 200, NaN return a hash silently.",
+   "proposed_fix": "Throw or clamp explicitly; reject NaN.",
+   "reported_reason": "silently returns hash gzzzzz (decodes to 90.00,-0.01)",
+   "inside_intended_domain": false
+  },
+  {
+   "fact": "gh.pole_neighbors",
+   "verdict": "REAL-INSIDE",
+   "function": "neighbors",
+   "input": "hash czbzu (lat 89.99)",
+   "original_output": "neighbors=czbzu,czbzv,czbzv,czbzt,czbzs,czbze,czbzg,czbzg ; north/south neighbour=czbzu",
+   "why_unintended": "neighbor() clamps latitude to +-90 so the north neighbour of a top-row cell encodes back to the SAME cell; neighbors() then lists the cell itself and duplicates.",
+   "proposed_fix": "Drop or mark non-existent polar neighbours (return null) instead of the cell itself.",
+   "reported_reason": "polar cell returned as its own neighbour (lat clamped, duplicates in neighbors list)",
+   "inside_intended_domain": true
+  }
+ ],
+ "own_tests": {
+  "lib": "ngeohash",
+  "files": 1,
+  "assertions": 609,
+  "failed": []
+ }
+}

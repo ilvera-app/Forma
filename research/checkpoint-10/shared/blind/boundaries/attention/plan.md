@@ -1,0 +1,7 @@
+# Learn where to look · before fitting
+
+Two hidden sources of 32 calls each. A query reveals how many calls of a chosen pattern belong to source A. Charge all source labels of that pattern. Keep every allocation consistent with evidence and source sizes. Stop only when every remaining allocation gives the same answer to every requested edit. No family constraints. The learned model orders queries only.
+
+Train on random disjoint pairs of development shapes at thresholds 8, 16 and 24. A hindsight teacher with access to the labels solves the cheapest sufficient set of queries over all subsets. Use its costs to supervise an attention model using visible features only. Compare small and full data sizes, the previous unrestricted heuristic, cheapest first, querying the smaller side of uncertain edits, a cost-aware version and a random order. Report actual label reads, correctness and time, including neural or statistical overhead. The hindsight bound is unattainable in general.
+
+Reproduce the previous 938 overlapping pairs. Primary test is a new disjoint set of 600 pairs of generated signatures with 8 to 16 keyword-only parameters and no exact shape overlap with earlier packages or generated streams. Use a changed call style for one source in each pair. Primary metric is total reads at threshold 16 against each baseline. Paired bootstrap over pairs. Also test thresholds 8 and 24, and previously unseen composite questions at 16. Freeze before testing. Report any losses. Entire test remains within the earlier simulated binding task.

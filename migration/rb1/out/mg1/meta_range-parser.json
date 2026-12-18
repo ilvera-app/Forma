@@ -1,0 +1,182 @@
+{
+ "lib": "range-parser",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "range-parser",
+   "file": "dist/index.js",
+   "name": "format",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "obj"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 68 typed probes (throws 68, hangs 0)",
+   "nProbe": 68,
+   "nGood": 0,
+   "nThrow": 68,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": true,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "range-parser",
+   "file": "dist/index.js",
+   "name": "parse",
+   "public": true,
+   "calls": [
+    "parsePos"
+   ],
+   "deps": [],
+   "params": [
+    "size",
+    "str"
+   ],
+   "types": [
+    "num",
+    "str"
+   ],
+   "why": "size:num[arith ===num arith? arith arith arith]; str:str[.indexOf() .slice() .length .indexOf() .charCodeAt() .charCodeAt()]",
+   "nProbe": 324,
+   "nGood": 232,
+   "nThrow": 92,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 24,
+   "badRows": 6,
+   "goodShare": 0.8,
+   "distinctOut": 3,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "range-parser",
+   "file": "dist/index.js",
+   "name": "parsePos",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "str",
+    "start",
+    "end"
+   ],
+   "types": [
+    "str",
+    "any",
+    "num"
+   ],
+   "why": "str:str[.charCodeAt()]; start:any[]; end:num[arith?]",
+   "nProbe": 470,
+   "nGood": 466,
+   "nThrow": 3,
+   "nHang": 1,
+   "hangEx": [
+    [
+     "a-b",
+     11,
+     {
+      "$num": "Infinity"
+     }
+    ]
+   ],
+   "nRows": 33,
+   "goodRows": 30,
+   "badRows": 3,
+   "goodShare": 0.91,
+   "distinctOut": 3,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "range-parser",
+   "file": "dist/index.js",
+   "name": "combineRanges",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "ranges"
+   ],
+   "types": [
+    {
+     "list": "any"
+    }
+   ],
+   "why": "fewer than 4 good rows after 23 typed probes (throws 2, hangs 0)",
+   "nProbe": 23,
+   "nGood": 21,
+   "nThrow": 2,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 3,
+   "goodRows": 1,
+   "badRows": 2,
+   "goodShare": 0.33,
+   "distinctOut": 1,
+   "status": "poor-table"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

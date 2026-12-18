@@ -1,0 +1,1212 @@
+{
+  "evidence": "a0d08732ed99373ae113f1a480d0c66efa6daeb8cc97e97b0a04143a9920899f",
+  "groups": {
+    "earlier": {
+      "covered": 1,
+      "errors": 0,
+      "full": {
+        "additional": 0,
+        "exact": 0,
+        "suggested": 0
+      },
+      "learned_trace": {
+        "additional": 0,
+        "exact": 0,
+        "suggested": 1
+      },
+      "probes": 26,
+      "random": {
+        "additional": 0,
+        "exact": 0,
+        "suggested": 1
+      },
+      "structural": {
+        "additional": 1,
+        "exact": 1,
+        "suggested": 1
+      },
+      "structural_trace": {
+        "additional": 1,
+        "exact": 1,
+        "suggested": 1
+      },
+      "tasks": 1,
+      "unmodified": {
+        "additional": 0,
+        "exact": 0,
+        "suggested": 1
+      }
+    },
+    "generated": {
+      "covered": 7,
+      "errors": 0,
+      "full": {
+        "additional": 1,
+        "exact": 1,
+        "suggested": 2
+      },
+      "learned_trace": {
+        "additional": 0,
+        "exact": 0,
+        "suggested": 1
+      },
+      "probes": 120,
+      "random": {
+        "additional": 0,
+        "exact": 0,
+        "suggested": 1
+      },
+      "structural": {
+        "additional": 1,
+        "exact": 1,
+        "suggested": 2
+      },
+      "structural_trace": {
+        "additional": 1,
+        "exact": 1,
+        "suggested": 2
+      },
+      "tasks": 7,
+      "unmodified": {
+        "additional": 0,
+        "exact": 0,
+        "suggested": 7
+      }
+    },
+    "later": {
+      "covered": 7,
+      "errors": 0,
+      "full": {
+        "additional": 0,
+        "exact": 0,
+        "suggested": 0
+      },
+      "learned_trace": {
+        "additional": 0,
+        "exact": 0,
+        "suggested": 0
+      },
+      "probes": 147,
+      "random": {
+        "additional": 0,
+        "exact": 0,
+        "suggested": 1
+      },
+      "structural": {
+        "additional": 0,
+        "exact": 0,
+        "suggested": 0
+      },
+      "structural_trace": {
+        "additional": 1,
+        "exact": 0,
+        "suggested": 1
+      },
+      "tasks": 7,
+      "unmodified": {
+        "additional": 0,
+        "exact": 0,
+        "suggested": 7
+      }
+    }
+  },
+  "references": [
+    {
+      "cases": 5,
+      "commit": "2d68bb50e5f12532b5a0d616305c4f805d2b8ff9",
+      "context": {},
+      "cost": {
+        "count": 32,
+        "disputed": 0,
+        "probes": 32
+      },
+      "date": "2024-12-29T12:56:36+01:00",
+      "error": null,
+      "group": "later",
+      "id": "0a8f9065131d83bbe10201a50716a993a5a6f1c56d2aff173c6720fae6f765fd",
+      "observed": "055c643dce49dab34d6018b6113ec28347317ce1a6074370d5d89cf42d357f61",
+      "parent": "2b58ab040295fbbf2e463ba8cd77ad935d942968",
+      "path": "strings/split.py",
+      "positive": "6b319e7a86b44afcc671449b132faa640948d49f59baeafb14cf69f29a2c3b51",
+      "program": "split",
+      "project": "algorithms",
+      "provenance": "fab6ca2f69c10abb4c12b3b48aeed52eeaf9730d77485698bbb952c079ce63fe",
+      "results": {
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 28,
+            "issue": {
+              "arguments": [
+                ";c;;bbba;",
+                ";"
+              ],
+              "expected": [
+                "",
+                "c",
+                "",
+                "bbba",
+                ""
+              ],
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": [
+                  "",
+                  "c",
+                  "",
+                  "bbba"
+                ]
+              }
+            },
+            "observed": 32,
+            "tag": "724634b2dad8751776074d46d3f21c3823c733814689e89aaa5d66586cfc3eef"
+          },
+          "matched": false,
+          "program": "cfeb0730e2adc6b8c584b6d75d50c20f291d82bb1285a33aaf018ed046926fc9"
+        }
+      },
+      "time": 18.25
+    },
+    {
+      "cases": 2,
+      "commit": "3a275caf0122474e42f9ac68e57618607bde3b96",
+      "context": {},
+      "cost": {
+        "count": 14,
+        "disputed": 0,
+        "probes": 14
+      },
+      "date": "2020-09-24T19:14:52+08:00",
+      "error": null,
+      "group": "later",
+      "id": "2cc49f3686fb8562d4d73f60ba1d937e482c6d53e04e6257523fd44d267b4b8e",
+      "observed": "eb308582e629d3445f86b314002fc8828ce3ea8ef5c861c8eb36680dc68e2587",
+      "parent": "902fe1c9070fa5b1e29d33e3742e3a871f07170a",
+      "path": "strings/remove_duplicate.py",
+      "positive": "8d57da3ae215e4399cdfbdf9c3064a377bb58084e8f8a41cd607eab077bcc40a",
+      "program": "remove_duplicates",
+      "project": "algorithms",
+      "provenance": "880acb079d51ffa3979b0b861fbb1fef8e4111ad4180f51515b8abec6e002741",
+      "results": {
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 7,
+            "issue": {
+              "arguments": [
+                "taerg osla si avaJ dna taerg      si   nohtyP"
+              ],
+              "expected": "avaJ dna nohtyP osla si taerg",
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": " avaJ dna nohtyP osla si taerg"
+              }
+            },
+            "observed": 14,
+            "tag": "10906b0a27725032bbe627c8afeff87ebec13c03a62e5dc265c008bfa1a2a30f"
+          },
+          "matched": false,
+          "program": "33625e4664b719fcb8668c7211c442806f4935eba2a860a185fcdfcda10c0345"
+        }
+      },
+      "time": 7.453
+    },
+    {
+      "cases": 3,
+      "commit": "34294b564144d94530ff1be8b0f6e61465db3480",
+      "context": {},
+      "cost": {
+        "count": 13,
+        "disputed": 0,
+        "probes": 13
+      },
+      "date": "2020-08-17T02:31:06+08:00",
+      "error": null,
+      "group": "later",
+      "id": "35cc6cbc79a56a1b980deb297272b50f776d1aa70eda669072f791ac9c9c9438",
+      "observed": "dbff2c9e3a2dd824c3f7b04d62d4512e462be57039736cefebf517d9d678f072",
+      "parent": "7e4176ccaf9b03ca334a281ad0c99196827338eb",
+      "path": "maths/sum_of_digits.py",
+      "positive": "0b165155abf67fe16eff1a2c1d02546e8194e81301981374de3411260d0aedc9",
+      "program": "sum_of_digits",
+      "project": "algorithms",
+      "provenance": "bbe1eeebd3923575ecf87e90c7e863cf245c95395f8ee64b76f388ea195f5175",
+      "results": {
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 8,
+            "issue": {
+              "arguments": [
+                -1
+              ],
+              "expected": 1,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": 0
+              }
+            },
+            "observed": 13,
+            "tag": "4cac64067cc6f446e75eeb1d6fdd4f2e369e4cc97c7be0493c8fd1772842e39e"
+          },
+          "matched": false,
+          "program": "4e079d255d333256218f92c024d58b65d9f0010b93f101f874d1798dac9a470b"
+        }
+      },
+      "time": 13.672
+    },
+    {
+      "cases": 3,
+      "commit": "183fa06f40e80c6e86ceda6e7c7d23eaf91507ac",
+      "context": {},
+      "cost": {
+        "count": 32,
+        "disputed": 0,
+        "probes": 33
+      },
+      "date": "2025-02-22T16:16:29+08:00",
+      "error": null,
+      "group": "later",
+      "id": "92c562de000329f3f8c411927a5c4a0a4906fb54b31249a85f51fe347ed0f37f",
+      "observed": "5aa578f404022827e83a7fe313eced1afc8b2bb880f2daa74412e77b587ac301",
+      "parent": "a5aed92b4c20fd3e99c6e7a9202afcc9cf502883",
+      "path": "backtracking/n_queens.py",
+      "positive": "a353c59065728520d687fce47c7c8c4a000bd0a6f161698c0f40cacd4ed262f7",
+      "program": "is_safe",
+      "project": "algorithms",
+      "provenance": "e4304f39f8d4cec1a2c190ca69f0982e404a3991e9dc97e5a2ded7b08ef963cb",
+      "results": {
+        "random": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 22,
+            "issue": {
+              "arguments": [
+                [
+                  [
+                    0,
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                1,
+                1
+              ],
+              "expected": false,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": true
+              }
+            },
+            "observed": 32,
+            "tag": "e00e9c1c07827a1399bafcce6178209b520530af16de1b6d4985a803a9c235b2"
+          },
+          "matched": false,
+          "program": "d289e09907afbdb38b93dfab69e6b94833d7e4350fe8ec800b4d2e6fe79fa11e"
+        },
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 21,
+            "issue": {
+              "arguments": [
+                [
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                1,
+                0
+              ],
+              "expected": false,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": true
+              }
+            },
+            "observed": 32,
+            "tag": "8ab6eb562d4414abc11d64a706ab31b8452dfcf47766cfacaa801240d6ca2849"
+          },
+          "matched": false,
+          "program": "710038cea6e7ab9eada4070a0c03d3b30cb21f4badfda898ac70fea94ac4cff4"
+        }
+      },
+      "time": 17.141
+    },
+    {
+      "cases": 5,
+      "commit": "4c92de5e03310811a376058e110db8d615769087",
+      "context": {},
+      "cost": {
+        "count": 33,
+        "disputed": 0,
+        "probes": 33
+      },
+      "date": "2025-01-13T05:05:22+05:30",
+      "error": null,
+      "group": "later",
+      "id": "a360acaa9e0905e4e648d954d8ef011921ca43565b1f5e5ee93e85d07dd69081",
+      "observed": "99626855145974ca71ed6a1eda44b8e8974a70fa173304ece4ff50eafe2e0f8e",
+      "parent": "b653aee627a95de423f1cad97f283de904271ff7",
+      "path": "dynamic_programming/longest_increasing_subsequence.py",
+      "positive": "9a698d47d01227aa64e6c373bf2b704cdf42e8570c5e7496dd380d3f39ec463d",
+      "program": "longest_subsequence",
+      "project": "algorithms",
+      "provenance": "3c664854b2e304dba0841d17dc064572fad41a0d7229b53e3fe42b75b2eda737",
+      "results": {
+        "structural_trace": {
+          "exact": false,
+          "extra": {
+            "agrees": true,
+            "hits": 33,
+            "issue": null,
+            "observed": 33,
+            "tag": "f580887f9dead4b6aa543fcb9b3ac21d147ae301093c781d95b2279aba4d94f5"
+          },
+          "matched": true,
+          "program": "c05f1e5dc7504a0d2fd792c6670168260a935bb6518c755b8d594b1e84cb7751"
+        },
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 16,
+            "issue": {
+              "arguments": [
+                [
+                  9,
+                  8,
+                  7,
+                  6,
+                  5,
+                  7
+                ]
+              ],
+              "expected": [
+                5,
+                7
+              ],
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": [
+                  8
+                ]
+              }
+            },
+            "observed": 33,
+            "tag": "5f02c49ed3a145abe78f0c59b10057865348effe34fd980c0b82d821ebd8adcf"
+          },
+          "matched": false,
+          "program": "dcf3908f86296dd2396b2a493069cb4915cc133052ed2367cc7718ee041435fb"
+        }
+      },
+      "time": 19.015
+    },
+    {
+      "cases": 1,
+      "commit": "067a9b513628c8aa91fb1c74f44dfa5ee3ef6c1d",
+      "context": {},
+      "cost": {
+        "count": 8,
+        "disputed": 0,
+        "probes": 8
+      },
+      "date": "2019-10-06T15:55:55-03:00",
+      "error": null,
+      "group": "later",
+      "id": "cffade8a50f833931a83569b48e2b2a68767a6c649a1c0afd431d61453cf356a",
+      "observed": "6eef74c9f58f203181a2a55353b2c561d943ff55ede9b2857704453d21f62bf4",
+      "parent": "9cc9f67d646d427eb6b8296767aea50dd139969f",
+      "path": "sorts/stooge_sort.py",
+      "positive": "bc1d0cd2c2d0c99bbd5ab384c1dc09b2a008af31ef8f40f85304907db8ca506e",
+      "program": "stooge_sort",
+      "project": "algorithms",
+      "provenance": "a79841e184edc3a913097229d1cdcd3da112317676e5288980aaa1aac78d23d3",
+      "results": {
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 0,
+            "issue": {
+              "arguments": [
+                []
+              ],
+              "expected": [],
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": null
+              }
+            },
+            "observed": 8,
+            "tag": "dc5014b61f29111aaea41d727478ae8f020907a5423f63ca4e6685f65f37ea65"
+          },
+          "matched": false,
+          "program": "6c8a328494e6336da03a924f4d2ad418e1283e954844bca3940c8b7740c66e7a"
+        }
+      },
+      "time": 11.469
+    },
+    {
+      "cases": 1,
+      "commit": "902fe1c9070fa5b1e29d33e3742e3a871f07170a",
+      "context": {},
+      "cost": {
+        "count": 15,
+        "disputed": 0,
+        "probes": 15
+      },
+      "date": "2020-09-24T19:12:52+08:00",
+      "error": null,
+      "group": "later",
+      "id": "d3ff1d8c8474130fd4c5e0146f50cdec8999ead98b7d9b67da9f2489a18dc830",
+      "observed": "7d275229cbdb694f8374d17c30188fe809960fe354899365d987f03dc71f22d3",
+      "parent": "4a3b8d682e2e296761d2fb866418e57fe5ff4b42",
+      "path": "strings/reverse_words.py",
+      "positive": "3319ce17103ce90b3ab41c9769a675b3ecc749ef299a9cc75d32729f4b606f14",
+      "program": "reverse_words",
+      "project": "algorithms",
+      "provenance": "f8cc1d876f74443a27fbb2c5a91795ea01fe280c9fd7ab2f8d5d1b9e487de690",
+      "results": {
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 7,
+            "issue": {
+              "arguments": [
+                "nohtyP          evoL     I"
+              ],
+              "expected": "I evoL nohtyP",
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": "I     evoL          nohtyP"
+              }
+            },
+            "observed": 15,
+            "tag": "bc9cd6e5b83311e1c0cd09822340ca66c376c585c42f5eca2a545d8e7b944958"
+          },
+          "matched": false,
+          "program": "2cb7c78bbc7f1d43339a86184793ea878c0887964819f56a258da2ee34a4bd33"
+        }
+      },
+      "time": 8.641
+    },
+    {
+      "cases": 5,
+      "commit": "d728f5a96bce1cb748d903de2f7dff2e2a2b54eb",
+      "context": {},
+      "cost": {
+        "count": 19,
+        "disputed": 0,
+        "probes": 31
+      },
+      "date": "2022-10-16T06:28:10-07:00",
+      "error": null,
+      "group": "generated",
+      "id": "096f369b060a2d92abcec4a47d4bc3de4e5fbe38c8ddf315e2d93931bc8a982f",
+      "observed": "3e5b6503ab23002a1e6a002a5833fbd041c692deaed7744fde5bc28094868fb3",
+      "parent": "c6582b35bf8b8aba622c63096e3ab2f01aa36854",
+      "path": "maths/volume.py",
+      "positive": "905aab7de7b54809da7a370effe93107905bdc154b54c0bc4060f16ea53d5da4",
+      "program": "vol_circular_cylinder",
+      "project": "algorithms",
+      "provenance": "a83e595d7b024495846c1191051e51955ed740baa1ad4afa97610f36b0b92f7a",
+      "results": {
+        "full": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 18,
+            "issue": {
+              "arguments": [
+                2.1,
+                1.6
+              ],
+              "expected": 22.167077763729583,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": 22.16707776372958
+              }
+            },
+            "observed": 19,
+            "tag": "6bc1cf7456f43d94e8781abcf4c34d3e12d4509f3ada2f7f7244408307d8a1d5"
+          },
+          "matched": false,
+          "program": "e4f02a44fe6601b7fa4722874f9af348225ccfc03e260d14563ccdc63a2b3f52"
+        },
+        "learned_trace": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 18,
+            "issue": {
+              "arguments": [
+                2.1,
+                1.6
+              ],
+              "expected": 22.167077763729583,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": 22.16707776372958
+              }
+            },
+            "observed": 19,
+            "tag": "6bc1cf7456f43d94e8781abcf4c34d3e12d4509f3ada2f7f7244408307d8a1d5"
+          },
+          "matched": false,
+          "program": "e4f02a44fe6601b7fa4722874f9af348225ccfc03e260d14563ccdc63a2b3f52"
+        },
+        "random": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 18,
+            "issue": {
+              "arguments": [
+                2.1,
+                1.6
+              ],
+              "expected": 22.167077763729583,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": 22.16707776372958
+              }
+            },
+            "observed": 19,
+            "tag": "6bc1cf7456f43d94e8781abcf4c34d3e12d4509f3ada2f7f7244408307d8a1d5"
+          },
+          "matched": false,
+          "program": "e4f02a44fe6601b7fa4722874f9af348225ccfc03e260d14563ccdc63a2b3f52"
+        },
+        "structural": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 18,
+            "issue": {
+              "arguments": [
+                2.1,
+                1.6
+              ],
+              "expected": 22.167077763729583,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": 22.16707776372958
+              }
+            },
+            "observed": 19,
+            "tag": "6bc1cf7456f43d94e8781abcf4c34d3e12d4509f3ada2f7f7244408307d8a1d5"
+          },
+          "matched": false,
+          "program": "e4f02a44fe6601b7fa4722874f9af348225ccfc03e260d14563ccdc63a2b3f52"
+        },
+        "structural_trace": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 18,
+            "issue": {
+              "arguments": [
+                2.1,
+                1.6
+              ],
+              "expected": 22.167077763729583,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": 22.16707776372958
+              }
+            },
+            "observed": 19,
+            "tag": "6bc1cf7456f43d94e8781abcf4c34d3e12d4509f3ada2f7f7244408307d8a1d5"
+          },
+          "matched": false,
+          "program": "e4f02a44fe6601b7fa4722874f9af348225ccfc03e260d14563ccdc63a2b3f52"
+        },
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 17,
+            "issue": {
+              "arguments": [
+                2.1,
+                1.6
+              ],
+              "expected": 22.167077763729583,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": 22.16707776372958
+              }
+            },
+            "observed": 19,
+            "tag": "85b169b4a853c3548e244835b2f98d2d547268d269e8e68bca00cca56031d5bf"
+          },
+          "matched": false,
+          "program": "0d12534c464fedb810185f333a4d231ceb0c6b520bcb9caa6fcf67dcf7d6f1cb"
+        }
+      },
+      "time": 7.796
+    },
+    {
+      "cases": 6,
+      "commit": "a4726ca248b3cf0470e5453ac1d9878eded38d27",
+      "context": {},
+      "cost": {
+        "count": 31,
+        "disputed": 0,
+        "probes": 31
+      },
+      "date": "2021-02-23T09:02:30Z",
+      "error": null,
+      "group": "generated",
+      "id": "441cefbf645169e37cec229dc1c4df2a183135bb58ac699ed286df0bda0b5f7a",
+      "observed": "15e4561317078be96668fbdec99d208d3d7fc2f9643ae07006945567d16fa6b2",
+      "parent": "02d9bc66c16a9cc851200f149fabbb07df611525",
+      "path": "sorts/cocktail_shaker_sort.py",
+      "positive": "c6dbb50fc0cd93e519d94ca88a3c4caabf24250e3e35a6c110770e26ab5fe294",
+      "program": "cocktail_shaker_sort",
+      "project": "algorithms",
+      "provenance": "6fbca713a6d86ea856fdac88c9a590f2591fa25d085295bdb3e097bc8330fd6f",
+      "results": {
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 27,
+            "issue": {
+              "arguments": [
+                [
+                  4
+                ]
+              ],
+              "expected": [
+                4
+              ],
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": null
+              }
+            },
+            "observed": 31,
+            "tag": "7e37478c4ce44ed184a4bfe20667063c502cc0c7e82a8db6a0f1fac0edca3c7a"
+          },
+          "matched": false,
+          "program": "ac1b9ba78217f29f87fb49f3f762f3e4ac2157ea94f51217ef5522f1ef97a198"
+        }
+      },
+      "time": 13.063
+    },
+    {
+      "cases": 2,
+      "commit": "daa1c7529ac6491338adb81622d5041a4ba1f446",
+      "context": {},
+      "cost": {
+        "count": 14,
+        "disputed": 0,
+        "probes": 26
+      },
+      "date": "2022-11-06T14:54:44Z",
+      "error": null,
+      "group": "generated",
+      "id": "642b0097b1a4d26d8decc079a5adcecc7b96232b1305cd100039c0a6437b6888",
+      "observed": "72e650c2957e9deb2699f4bf943a112fa84704a654feb4ee9e1a60451f4e3db7",
+      "parent": "51708530b6a46a5e53d12e750521a11c6bf5c986",
+      "path": "boolean_algebra/quine_mc_cluskey.py",
+      "positive": "5b7b805f22739876b98e4d7d9226a0d316c03e357ce74f1cb1b1446e17e9c47a",
+      "program": "compare_string",
+      "project": "algorithms",
+      "provenance": "f1c4eb4ee4faee6c95627799335fc44de6d6e44ee61a3f717e2d468b69cb7539",
+      "results": {
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 10,
+            "issue": {
+              "arguments": [
+                "0110",
+                "1101"
+              ],
+              "expected": false,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": "X"
+              }
+            },
+            "observed": 14,
+            "tag": "d02d7ff7b6e5237a6c691016330050c4c05816f1d3522d6ccc5d9d3c540df3d7"
+          },
+          "matched": false,
+          "program": "1fb65573a7ece6642273e9909daf9ab382b1f491a5b902c3be2d5054271588ec"
+        }
+      },
+      "time": 11.328
+    },
+    {
+      "cases": 5,
+      "commit": "5f629b60499cfb3ac27f6520bf947764b5b45c28",
+      "context": {},
+      "cost": {
+        "count": 7,
+        "disputed": 0,
+        "probes": 7
+      },
+      "date": "2023-10-17T04:47:49+05:30",
+      "error": null,
+      "group": "generated",
+      "id": "707e4a4446b880564a55246891c0b2532e19b75209edf998010ae71f2a2974fd",
+      "observed": "4fabaabb06d11ab768211314644291a439440eef2cccb7239612f3d74557e2f8",
+      "parent": "fcea18c9f0b68e2ba35c8f91bf0702d7c727c4df",
+      "path": "boolean_algebra/and_gate.py",
+      "positive": "3eb376177317bc28699998758e0cd78d79a684f16c9fad3aa46c091efffe81fb",
+      "program": "and_gate",
+      "project": "algorithms",
+      "provenance": "d0947ea8c1037157fabc0366473b0412b4067f046115e7ceac31a701adc81b37",
+      "results": {
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 6,
+            "issue": {
+              "arguments": [
+                1,
+                2
+              ],
+              "expected": 2,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": 1
+              }
+            },
+            "observed": 7,
+            "tag": "17fa5950439b0467a7097367f6430350431e9deabb0d7b91ad16f7560312f283"
+          },
+          "matched": false,
+          "program": "476c8fd405a68ada3c8b43704b54e82498f16bff79d5225044f6468a6dd0f0f6"
+        }
+      },
+      "time": 6.984
+    },
+    {
+      "cases": 2,
+      "commit": "97b6ca2b19a3ef92016e586569aa514e53f01067",
+      "context": {},
+      "cost": {
+        "count": 14,
+        "disputed": 0,
+        "probes": 26
+      },
+      "date": "2021-02-04T22:28:29+05:30",
+      "error": null,
+      "group": "generated",
+      "id": "7cf6263b267300a02861213e9fb3a22ebb9aa2f17fbe72dba475a23f19fd1034",
+      "observed": "dbabdc55269185cd965466ecf4d1deed558c0fdf1a032aeb699f2d0c46fd1fd5",
+      "parent": "3f1e376bbc41fc3855bb9562e3e7797342304035",
+      "path": "boolean_algebra/quine_mc_cluskey.py",
+      "positive": "bf1952f271e5c80a46c388fee90fa5b2eef5f93cea80fa0019c69c10f7f0b779",
+      "program": "compare_string",
+      "project": "algorithms",
+      "provenance": "4853dfa742939e832fd14fd9a3f8a9cd73c9e742d2f3d6c537f806398bc5b84e",
+      "results": {
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 10,
+            "issue": {
+              "arguments": [
+                "0110",
+                "1101"
+              ],
+              "expected": "X",
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": -1
+              }
+            },
+            "observed": 14,
+            "tag": "f58ca7546596b0fc8c0018884f163596426c107a458bbafd380dc0e72f5f27bc"
+          },
+          "matched": false,
+          "program": "c3f41a4f59d557315521b342a34a3380cabd35216a4a02499510e87cfbb26099"
+        }
+      },
+      "time": 9.516
+    },
+    {
+      "cases": 4,
+      "commit": "d728f5a96bce1cb748d903de2f7dff2e2a2b54eb",
+      "context": {},
+      "cost": {
+        "count": 8,
+        "disputed": 0,
+        "probes": 12
+      },
+      "date": "2022-10-16T06:28:10-07:00",
+      "error": null,
+      "group": "generated",
+      "id": "7e059bfeceb5e7ca21f8c69e57a27c68eed4496594bd4f0a5c134cfe0e44d40d",
+      "observed": "3f9c2ce125daee12f863dd95b68e415deda9473b72dd71701422541e2c76a534",
+      "parent": "c6582b35bf8b8aba622c63096e3ab2f01aa36854",
+      "path": "maths/volume.py",
+      "positive": "52271ac96b5f2b51b02ef6fa4c2b8e5474289017068b03d5d044b9c154b29874",
+      "program": "vol_hemisphere",
+      "project": "algorithms",
+      "provenance": "8101a72c86cfc92a1c21a30ffd6a9e77672f91b31fba78259ee383cfeda65429",
+      "results": {
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 6,
+            "issue": {
+              "arguments": [
+                7
+              ],
+              "expected": 718.377520120866,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": 718.3775201208659
+              }
+            },
+            "observed": 8,
+            "tag": "45ccf2583ff652422c839688c10a896bbf7f4941003a6db13083be384a816eb8"
+          },
+          "matched": false,
+          "program": "3456b3308fbb44a72d168220ad0ad0b2035f937aa6740fd6e4f9ebcb82bbae8d"
+        }
+      },
+      "time": 7.391
+    },
+    {
+      "cases": 1,
+      "commit": "ee41441312b25e9ec999106c70337a6beeddf932",
+      "context": {
+        "attempts": 7,
+        "choice": "hold",
+        "detected": true,
+        "files": 420,
+        "findings": 8,
+        "provided_targets": 0,
+        "time": {
+          "confirm": 38781.0,
+          "investigate": 69875.0,
+          "locate": 437.0,
+          "observe": 73813.0,
+          "remember": 157.0,
+          "total": 183063.0
+        }
+      },
+      "cost": {
+        "count": 26,
+        "disputed": 0,
+        "probes": 29
+      },
+      "date": "2026-07-30T13:19:21-05:00",
+      "error": null,
+      "group": "earlier",
+      "id": "9d9dd5b241f95dfb95c063e5ac52811666e141e5eb6cbf884d51eeb71f4f99ab",
+      "observed": "f7aed3db6524d2304a8b684afaf83ea3627f01c4890800cf3bb549ec2a402725",
+      "parent": "f9896169928237b9772371656d878215a43cd57f",
+      "path": "algorithms/searching/search_rotate.py",
+      "positive": "da548ecd863f37cc9298228dca80a8110d23f7f18be85f03c167523a0137c96d",
+      "program": "search_rotate_recur",
+      "project": "keon",
+      "provenance": "74fc40a047c84dfa09eef807a9b7250b84b0e10da1639e91bec825a490ee9f22",
+      "results": {
+        "learned_trace": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 15,
+            "issue": {
+              "arguments": [
+                [
+                  1
+                ],
+                0,
+                0,
+                1
+              ],
+              "expected": 0,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": -1
+              }
+            },
+            "observed": 26,
+            "tag": "b3e02076516ac7a20c3c5ee82384304bd1e25b4ed14d7a152fcb42e189db28ca"
+          },
+          "matched": false,
+          "program": "113b39c82bf08ce18b9a1fee127f957e186eb280874173cd3e13fc2ec6c25477"
+        },
+        "random": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 22,
+            "issue": {
+              "arguments": [
+                [
+                  1
+                ],
+                0,
+                0,
+                1
+              ],
+              "expected": 0,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": -1
+              }
+            },
+            "observed": 26,
+            "tag": "f480757ff60cb82584d7e10728eaa33fa703bbaf83436734edc85fca4806c513"
+          },
+          "matched": false,
+          "program": "6c8895d7dbbd456acd86c6c171acb135f77c68bdf9325b0a06c4189732a4eef0"
+        },
+        "structural": {
+          "exact": true,
+          "extra": {
+            "agrees": true,
+            "hits": 26,
+            "issue": null,
+            "observed": 26,
+            "tag": "11f8b0a399b999a1cd7474de933aa593d321df4cc6a60243b45b89e529556de9"
+          },
+          "matched": true,
+          "program": "f22e51f650b4b247b6876f382121410a6a0c45dbaa8c354e5254d257b380c19c"
+        },
+        "structural_trace": {
+          "exact": true,
+          "extra": {
+            "agrees": true,
+            "hits": 26,
+            "issue": null,
+            "observed": 26,
+            "tag": "11f8b0a399b999a1cd7474de933aa593d321df4cc6a60243b45b89e529556de9"
+          },
+          "matched": true,
+          "program": "f22e51f650b4b247b6876f382121410a6a0c45dbaa8c354e5254d257b380c19c"
+        },
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 20,
+            "issue": {
+              "arguments": [
+                [
+                  1
+                ],
+                0,
+                0,
+                1
+              ],
+              "expected": 0,
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": -1
+              }
+            },
+            "observed": 26,
+            "tag": "4596863d2c65b919e6bfe9aed72fe8106b08b4bebefef98404dfa06b8d39ccdc"
+          },
+          "matched": false,
+          "program": "4ad4ef0e3d1c3bbfd64029af3d7e80f854ee1e761a194637d63d49bda8b27916"
+        }
+      },
+      "time": 186.578
+    },
+    {
+      "cases": 2,
+      "commit": "ee41441312b25e9ec999106c70337a6beeddf932",
+      "context": {},
+      "cost": {
+        "count": 27,
+        "disputed": 0,
+        "probes": 27
+      },
+      "date": "2026-07-30T13:19:21-05:00",
+      "error": null,
+      "group": "generated",
+      "id": "28f538499f5d286474a2914b3b9b9bd12db8e4a6373a1f63ae09ed81cbec1cf3",
+      "observed": "d863170feb452ae4c485538559a3e0f455bfe19f10e560920b0bb4398e6a8652",
+      "parent": "f9896169928237b9772371656d878215a43cd57f",
+      "path": "algorithms/math/extended_gcd.py",
+      "positive": "99391f7bbec99e439d433ce6c31ecfcd55748b60abe113abba433dd0163314b3",
+      "program": "extended_gcd",
+      "project": "keon",
+      "provenance": "0318e2ead3b413106f5af55d24ad1b0cc34fd5eda4293ad35d2f257a8b831707",
+      "results": {
+        "full": {
+          "exact": true,
+          "extra": {
+            "agrees": true,
+            "hits": 27,
+            "issue": null,
+            "observed": 27,
+            "tag": "ec802e7e576a9fdf519474f1047fafdcb1da413319e2965a8edf536029d71d11"
+          },
+          "matched": true,
+          "program": "fb9cf911e51a664558dc9ffbe903c0c14be57e9597466a1d19f1f9998bc49e56"
+        },
+        "structural": {
+          "exact": true,
+          "extra": {
+            "agrees": true,
+            "hits": 27,
+            "issue": null,
+            "observed": 27,
+            "tag": "0ad3a3fb61a273f285638de043d12d1105d65aa9f2a7be1dd0ae9b2bce30076e"
+          },
+          "matched": true,
+          "program": "7ea325b3be1f8ce36cd8a980050fcfb3dadef187fcda6e1ea146f8362f938fb7"
+        },
+        "structural_trace": {
+          "exact": true,
+          "extra": {
+            "agrees": true,
+            "hits": 27,
+            "issue": null,
+            "observed": 27,
+            "tag": "0ad3a3fb61a273f285638de043d12d1105d65aa9f2a7be1dd0ae9b2bce30076e"
+          },
+          "matched": true,
+          "program": "7ea325b3be1f8ce36cd8a980050fcfb3dadef187fcda6e1ea146f8362f938fb7"
+        },
+        "unmodified": {
+          "exact": false,
+          "extra": {
+            "agrees": false,
+            "hits": 12,
+            "issue": {
+              "arguments": [
+                13,
+                17
+              ],
+              "expected": [
+                4,
+                -3,
+                1
+              ],
+              "response": {
+                "effort": 0,
+                "error": null,
+                "lines": {},
+                "ran": true,
+                "value": [
+                  0,
+                  1,
+                  17
+                ]
+              }
+            },
+            "observed": 27,
+            "tag": "19a2fc16b50c7da3b801ac94fff499c93a9630e160211f6c7ba178667ac7a643"
+          },
+          "matched": false,
+          "program": "04991a96b055a7ee4c4ed25d4ea6c93106d0b12c702851907a682864fcc5a2cd"
+        }
+      },
+      "time": 59.375
+    }
+  ],
+  "seconds": 44.875
+}

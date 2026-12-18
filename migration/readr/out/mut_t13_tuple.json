@@ -1,0 +1,224 @@
+[
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 4,
+  "kind": "surrogate",
+  "desc": "a -> (a as any).split?.('') ?? a",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 4,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "minMax=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 4,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "minMax=343"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 4,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": true,
+  "by": [
+   "minMax=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 4,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": true,
+  "by": [
+   "minMax=343"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "swap=322"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "swap=322"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "swap=322"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "swap=322"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 13,
+  "kind": "strmethod",
+  "desc": "slice -> substring",
+  "caught": true,
+  "by": [
+   "splitAt=44"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 13,
+  "kind": "strmethod",
+  "desc": "slice -> substr",
+  "caught": true,
+  "by": [
+   "splitAt=44"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "splitAt=317"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "splitAt=283"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 13,
+  "kind": "strmethod",
+  "desc": "slice -> substring",
+  "caught": true,
+  "by": [
+   "splitAt=44"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 13,
+  "kind": "strmethod",
+  "desc": "slice -> substr",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 18,
+  "kind": "surrogate",
+  "desc": "a -> (a as any).split?.('') ?? a",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 18,
+  "kind": "method",
+  "desc": "push -> unshift",
+  "caught": true,
+  "by": [
+   "partition=390"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "partition=77"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t13_tuple.ts",
+  "file": "t13_tuple.ts",
+  "line": 18,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "partition=575"
+  ],
+  "err": null
+ }
+]

@@ -1,0 +1,1185 @@
+[
+  {
+    "assets": [
+      "dae713f85c94b9240af01b0c46c8eb88f079c14e90ec7ddc6da0b606b2cff868"
+    ],
+    "before": "927cb27bcb504b1bef7029d40ff2b03d535b34c759437de42c09d65244af980d",
+    "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+    "head": "2440696928324bd139d9201921851d35dfcc9ac8afd8de9fe5471dd469952c84",
+    "origin": "session",
+    "payload": {
+      "budget": {
+        "alternatives": 6,
+        "assembly": 24,
+        "budget": 420,
+        "deadline_ms": null,
+        "discover": false,
+        "documents": [],
+        "dream_steps": 2,
+        "experimental_signals": false,
+        "extended": true,
+        "forbid_ops": [],
+        "inquiries": 3,
+        "inquiry_mode": "contrast",
+        "language": "full",
+        "learn_changes": false,
+        "method": "shared",
+        "mute": [],
+        "new": true,
+        "parallel": 3,
+        "practice": null,
+        "radius": 4,
+        "require_ops": [],
+        "revisit": true
+      },
+      "request": "Create stock_days.\nassert stock_days([]) == 0\nassert stock_days([1]) == 1\nassert stock_days([2, 1]) == 5\nassert stock_days([3, -1, 4]) == 11\nassert stock_days([1, 1, 1, -1]) == 8\nassert stock_days([-1, 4]) == 3"
+    },
+    "permission": null,
+    "phase": "start",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "2440696928324bd139d9201921851d35dfcc9ac8afd8de9fe5471dd469952c84",
+    "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+    "head": "74ddc7ef644d1dc30b09a21da4fca368c09dcbe5118c29a50f7f85608368798e",
+    "origin": "observed",
+    "payload": {
+      "change": {
+        "affected": [],
+        "changed": [],
+        "exclusions_changed": false,
+        "prior": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+      },
+      "index": "56a1b0928a8d554daad96b6d5438fa30ebd678a7ff33057a5dddc88e3d22d4f7",
+      "invalidated": 0,
+      "map": {
+        "coverage": "selected source files and statically identifiable references",
+        "files": 1,
+        "links": 0,
+        "omitted": 0,
+        "possible_links": 0,
+        "project": "warehouse",
+        "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+        "status": {
+          "parsed": 1
+        },
+        "symbols": 1
+      },
+      "retained": 0
+    },
+    "permission": null,
+    "phase": "observe",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "74ddc7ef644d1dc30b09a21da4fca368c09dcbe5118c29a50f7f85608368798e",
+    "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+    "head": "34bbed10bbd509a3d19cac6c1af4c4d330f1895d2c04dc6dabc9017009fbc8c1",
+    "origin": "proposed",
+    "payload": {
+      "allocation": {
+        "attempts": 420,
+        "attention": 6,
+        "experimental_search": false,
+        "exploration": 0.5,
+        "innovation": 0.5,
+        "patience": 0.5111272769474351,
+        "reflection": 0.1557304385927214,
+        "revisit": true,
+        "verify": 0.5
+      },
+      "assessment": {
+        "estimated": 0.5,
+        "exposure": "local measurements only",
+        "observed": 0,
+        "previous_error": null,
+        "prior": 0.5
+      },
+      "reading": {
+        "evidence": {
+          "common": [],
+          "conflicts": [
+            "0!test"
+          ],
+          "disagreements": [
+            "0!test",
+            "0build",
+            "0test"
+          ],
+          "evidence": "request wording only",
+          "open": true,
+          "permission": null,
+          "possible": [
+            "0!test",
+            "0build",
+            "0test"
+          ],
+          "proposed_vetoes": [
+            "0!test"
+          ],
+          "views": {
+            "combined": {
+              "anchors": [
+                {
+                  "operation": "build",
+                  "source": 66,
+                  "targets": [
+                    1
+                  ]
+                }
+              ],
+              "edges": [
+                "0build"
+              ]
+            },
+            "prior": {
+              "anchors": [
+                {
+                  "operation": "test",
+                  "source": 3,
+                  "targets": [
+                    1
+                  ]
+                },
+                {
+                  "operation": "test",
+                  "source": 12,
+                  "targets": [
+                    2
+                  ]
+                },
+                {
+                  "operation": "test",
+                  "source": 22,
+                  "targets": [
+                    0
+                  ]
+                },
+                {
+                  "operation": "test",
+                  "source": 34,
+                  "targets": [
+                    0
+                  ]
+                },
+                {
+                  "operation": "test",
+                  "source": 49,
+                  "targets": [
+                    0
+                  ]
+                },
+                {
+                  "operation": "test",
+                  "source": 66,
+                  "targets": [
+                    1
+                  ]
+                }
+              ],
+              "edges": [
+                "0!test",
+                "0test"
+              ]
+            },
+            "scope": {
+              "anchors": [
+                {
+                  "operation": "build",
+                  "source": 0,
+                  "targets": [
+                    1
+                  ]
+                }
+              ],
+              "edges": [
+                "0build"
+              ]
+            }
+          }
+        },
+        "focus": 0,
+        "implementation_checks": [],
+        "implementation_readings": [],
+        "participants": [
+          "project"
+        ],
+        "permission": null,
+        "proposals": [
+          {
+            "agreement": false,
+            "contested": false,
+            "desired": false,
+            "predicate": "test",
+            "subject": "project"
+          },
+          {
+            "agreement": false,
+            "contested": false,
+            "desired": true,
+            "predicate": "build",
+            "subject": "project"
+          },
+          {
+            "agreement": false,
+            "contested": false,
+            "desired": true,
+            "predicate": "test",
+            "subject": "project"
+          }
+        ],
+        "reader": "full",
+        "request": "4b2dbed45485b83c077be836c4e7f397c6fd28dbd9ae46f779d185e752340fd0",
+        "resolved": false,
+        "role_overflow": [],
+        "role_source": "unspecified",
+        "source": "request wording",
+        "unknown": [
+          "Competing interpretations",
+          "Positive and negative readings coexist",
+          "Coverage of prose is unverified"
+        ]
+      },
+      "signals": {
+        "after": {
+          "concern": 0.36691456243834575,
+          "curiosity": 0.3769791369576663,
+          "delight": 0.026553512908601914,
+          "doubt": 0.6733024840231862,
+          "drive": 0.2867041573207191,
+          "familiarity": 0.5744719356667634,
+          "frustration": 0.030894207985734633,
+          "satisfaction": 0.05314876188060469,
+          "surprise": 0.020665061117383064
+        },
+        "before": {
+          "concern": 0.37553116457090446,
+          "curiosity": 0.36824770838866366,
+          "delight": 0.029405356936723137,
+          "doubt": 0.19891019418924138,
+          "drive": 0.2748330785041131,
+          "familiarity": 0.45205711888455835,
+          "frustration": 0.036206943175695866,
+          "satisfaction": 0.06342774680074133,
+          "surprise": 0.020975547667114285
+        },
+        "inputs": {
+          "chance_to_learn": 0.5,
+          "conflict": 1.0,
+          "estimate": 0.5,
+          "impact": 0.35,
+          "measured": null,
+          "novelty": 0.0,
+          "obstruction": 0.0,
+          "preference": null,
+          "uncertainty": 0.5
+        },
+        "step": 5
+      }
+    },
+    "permission": null,
+    "phase": "interpret",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "34bbed10bbd509a3d19cac6c1af4c4d330f1895d2c04dc6dabc9017009fbc8c1",
+    "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+    "head": "2087cc03f6fad7518d1bdac0a858697a11cf84c5334119675bceb44fa03451be",
+    "origin": "proposed",
+    "payload": {
+      "constraints": {
+        "all": [],
+        "conservative": [],
+        "explicit": []
+      },
+      "paths": [
+        {
+          "affected": [
+            "stock.py"
+          ],
+          "depends_on": [],
+          "path": "stock.py",
+          "probability": 0.05019354447722435,
+          "query_score": 1.0178245306015015,
+          "source": "f038e0606900fbe2ce7063adb2c40b42702794db54f1627f79e3b0ed73245d6f",
+          "spans": [
+            [
+              "storage_charge",
+              4,
+              10
+            ]
+          ]
+        }
+      ],
+      "read_only": [],
+      "similar": [
+        {
+          "outcome": "inspection only",
+          "similarity": 0.185639,
+          "source": "57818255f0a39ca7ca3f3c8bef2eecd6dba214f6e5dafb3834671dcb33ea42af",
+          "use": "suggestion"
+        },
+        {
+          "outcome": "inspection only",
+          "similarity": 0.185639,
+          "source": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+          "use": "suggestion"
+        }
+      ],
+      "suggestions": [],
+      "unresolved": [],
+      "unverified": [],
+      "working": [
+        {
+          "assisted": false,
+          "calls": 6,
+          "created": true,
+          "examples": [
+            [
+              [
+                []
+              ],
+              0
+            ],
+            [
+              [
+                [
+                  1
+                ]
+              ],
+              1
+            ],
+            [
+              [
+                [
+                  2,
+                  1
+                ]
+              ],
+              5
+            ],
+            [
+              [
+                [
+                  3,
+                  -1,
+                  4
+                ]
+              ],
+              11
+            ],
+            [
+              [
+                [
+                  1,
+                  1,
+                  1,
+                  -1
+                ]
+              ],
+              8
+            ],
+            [
+              [
+                [
+                  -1,
+                  4
+                ]
+              ],
+              3
+            ]
+          ],
+          "name": "stock_days",
+          "origins": [
+            {
+              "kind": "brief",
+              "line": 2,
+              "source": "4b2dbed45485b83c077be836c4e7f397c6fd28dbd9ae46f779d185e752340fd0"
+            },
+            {
+              "kind": "brief",
+              "line": 3,
+              "source": "4b2dbed45485b83c077be836c4e7f397c6fd28dbd9ae46f779d185e752340fd0"
+            },
+            {
+              "kind": "brief",
+              "line": 4,
+              "source": "4b2dbed45485b83c077be836c4e7f397c6fd28dbd9ae46f779d185e752340fd0"
+            },
+            {
+              "kind": "brief",
+              "line": 5,
+              "source": "4b2dbed45485b83c077be836c4e7f397c6fd28dbd9ae46f779d185e752340fd0"
+            },
+            {
+              "kind": "brief",
+              "line": 6,
+              "source": "4b2dbed45485b83c077be836c4e7f397c6fd28dbd9ae46f779d185e752340fd0"
+            },
+            {
+              "kind": "brief",
+              "line": 7,
+              "source": "4b2dbed45485b83c077be836c4e7f397c6fd28dbd9ae46f779d185e752340fd0"
+            }
+          ],
+          "parameters": [
+            "x0"
+          ],
+          "path": "proposed/stock_days.py",
+          "previous": null,
+          "source": null
+        }
+      ]
+    },
+    "permission": null,
+    "phase": "focus",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "2087cc03f6fad7518d1bdac0a858697a11cf84c5334119675bceb44fa03451be",
+    "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+    "head": "55f695ae98e3579d148bdf7e1cd43680c3798473ce8d9b39f0ebcb0136d34f19",
+    "origin": "imagined",
+    "payload": {
+      "budget_reached": false,
+      "order": [
+        "stock_days"
+      ],
+      "plans": [
+        {
+          "alternatives": [],
+          "attitude": {},
+          "calls": 6,
+          "goal": "stock_days",
+          "imagined_checks": [],
+          "origin": "413950e084169bda6412b1d32992977f68d993871c74088e864ba079519d42cd",
+          "recalled": [
+            {
+              "plan": "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+              "prior": "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.8994272484249539,
+              "source": "mbpp/fit/105",
+              "verified_here": false
+            },
+            {
+              "plan": "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a",
+              "prior": "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a",
+              "roles": [
+                0
+              ],
+              "scope": "episodic",
+              "score": 0.7201666666666666,
+              "source": "7f3304d0ab992f2aabe772e7fbc6a883d02243463fd19a9716e5fafec635981b",
+              "verified_here": false
+            },
+            {
+              "plan": "6e436da9bbdf40183543e21e7d09acac948845df34a445aaabb9fc56f791ff89",
+              "prior": "6e436da9bbdf40183543e21e7d09acac948845df34a445aaabb9fc56f791ff89",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.6730265817112393,
+              "source": "mbpp/fit/947",
+              "verified_here": false
+            },
+            {
+              "plan": "02a53e2d1f5f3552b6838c3f4e2a81067387c998a90dfd669dee0acdf363d0e6",
+              "prior": "02a53e2d1f5f3552b6838c3f4e2a81067387c998a90dfd669dee0acdf363d0e6",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.6589317091306051,
+              "source": "mbpp/fit/476",
+              "verified_here": false
+            },
+            {
+              "plan": "d53504abd1b2b9f6cc1cb8675e3fad7228eb5474487ab913d40ad717b5c6ad1b",
+              "prior": "d53504abd1b2b9f6cc1cb8675e3fad7228eb5474487ab913d40ad717b5c6ad1b",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.6154907711346944,
+              "source": "mbpp/fit/588",
+              "verified_here": false
+            },
+            {
+              "plan": "f81114e7f8e65a7954cc1c8e32390a2514fb4d9f9671bbb4e0a843516c3bdf47",
+              "prior": "f81114e7f8e65a7954cc1c8e32390a2514fb4d9f9671bbb4e0a843516c3bdf47",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.6073980133268568,
+              "source": "mbpp/fit/517",
+              "verified_here": false
+            },
+            {
+              "plan": "92901a2e73243a80e6d8f4b61291ff49add513250ce0050717e183ea1c2058b8",
+              "prior": "92901a2e73243a80e6d8f4b61291ff49add513250ce0050717e183ea1c2058b8",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.08652198992835153,
+              "source": "mbpp/fit/362",
+              "verified_here": false
+            },
+            {
+              "plan": "ee9b56712a59406eb8f034b09649a1608d6101fe7279453ccb082cd8a737b858",
+              "prior": "ee9b56712a59406eb8f034b09649a1608d6101fe7279453ccb082cd8a737b858",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.08367090760336982,
+              "source": "mbpp/fit/443",
+              "verified_here": false
+            },
+            {
+              "plan": "2988931df6581e26a3f6ce54ff802fa4da6b2091363e9f781cf2e5578d5ecbc9",
+              "prior": "2988931df6581e26a3f6ce54ff802fa4da6b2091363e9f781cf2e5578d5ecbc9",
+              "roles": [
+                0
+              ],
+              "scope": "general",
+              "score": 0.08251595173941718,
+              "source": "mbpp/fit/658",
+              "verified_here": false
+            }
+          ],
+          "search": {
+            "concepts": 141,
+            "evaluated": 420,
+            "offered": 3514,
+            "rounds": [
+              {
+                "changed": false,
+                "mode": "compare earlier explanations",
+                "offered": 1,
+                "step": 0,
+                "used": 1
+              },
+              {
+                "mode": "test new readout of measured dynamics",
+                "offered": 1,
+                "options": 0,
+                "step": 0,
+                "used": 1
+              },
+              {
+                "distinct": 41,
+                "examples": [
+                  {
+                    "forecast": 0.996678352355957,
+                    "matched": false,
+                    "operation": "difference",
+                    "uses": [
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+                      "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a"
+                    ]
+                  },
+                  {
+                    "forecast": 0.995477020740509,
+                    "matched": false,
+                    "operation": "product",
+                    "uses": [
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+                      "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9950651526451111,
+                    "matched": null,
+                    "operation": "quotient",
+                    "uses": [
+                      "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a",
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c"
+                    ]
+                  }
+                ],
+                "matched": 0,
+                "mode": "composition",
+                "offered": 331,
+                "step": 1,
+                "used": 68
+              },
+              {
+                "distinct": 76,
+                "examples": [
+                  {
+                    "forecast": 0.999215841293335,
+                    "matched": false,
+                    "operation": "difference",
+                    "uses": [
+                      "2ac12969d00d546b49137fd8e166c290481d1ec9065b296eaa6fae6c110ffcd7",
+                      "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9989593029022217,
+                    "matched": false,
+                    "operation": "difference",
+                    "uses": [
+                      "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a",
+                      "2ac12969d00d546b49137fd8e166c290481d1ec9065b296eaa6fae6c110ffcd7"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9989014863967896,
+                    "matched": false,
+                    "operation": "difference",
+                    "uses": [
+                      "b6dc3b470a8fabcd053fc73ce8ca484a5b2aa5c468f7ba1f9f81942b14e789c6",
+                      "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a"
+                    ]
+                  }
+                ],
+                "matched": 0,
+                "mode": "composition",
+                "offered": 1710,
+                "step": 2,
+                "used": 68
+              },
+              {
+                "distinct": 111,
+                "examples": [
+                  {
+                    "forecast": 0.996947705745697,
+                    "matched": false,
+                    "operation": "difference",
+                    "uses": [
+                      "b6dc3b470a8fabcd053fc73ce8ca484a5b2aa5c468f7ba1f9f81942b14e789c6",
+                      "60e9c034a511ee8025f86c36a38eebf91f1813aa352691c4c40952b158df7e4c"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9964575171470642,
+                    "matched": null,
+                    "operation": "quotient",
+                    "uses": [
+                      "a23b1d180eed322866117948f6b470741bc4a5ec9e74396aeb61c8228b3dbb0b",
+                      "c37b2bc690e464f74c0eb33dde0eb3532f1b6a96d122da3f643cb4256027efbf"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9963248372077942,
+                    "matched": false,
+                    "operation": "difference",
+                    "uses": [
+                      "a23b1d180eed322866117948f6b470741bc4a5ec9e74396aeb61c8228b3dbb0b",
+                      "c37b2bc690e464f74c0eb33dde0eb3532f1b6a96d122da3f643cb4256027efbf"
+                    ]
+                  }
+                ],
+                "matched": 0,
+                "mode": "composition",
+                "offered": 880,
+                "step": 3,
+                "used": 67
+              },
+              {
+                "distinct": 141,
+                "examples": [
+                  {
+                    "forecast": 0.9990205764770508,
+                    "matched": false,
+                    "operation": "product",
+                    "uses": [
+                      "b6dc3b470a8fabcd053fc73ce8ca484a5b2aa5c468f7ba1f9f81942b14e789c6",
+                      "f423bcfd1b54b6f9f7f9ed2db7e1efbacb582a57076781eee6a293f186d0bf82"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9976619482040405,
+                    "matched": false,
+                    "operation": "product",
+                    "uses": [
+                      "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+                      "f423bcfd1b54b6f9f7f9ed2db7e1efbacb582a57076781eee6a293f186d0bf82"
+                    ]
+                  },
+                  {
+                    "forecast": 0.9975730776786804,
+                    "matched": false,
+                    "operation": "product",
+                    "uses": [
+                      "c62cec2961946aed404cd95bb86237a8689ed0d370a37294fa949698a86f985d",
+                      "f423bcfd1b54b6f9f7f9ed2db7e1efbacb582a57076781eee6a293f186d0bf82"
+                    ]
+                  }
+                ],
+                "matched": 0,
+                "mode": "composition",
+                "offered": 344,
+                "step": 4,
+                "used": 67
+              },
+              {
+                "matched": 0,
+                "mode": "higher order",
+                "offered": 238,
+                "step": 5,
+                "used": 139
+              }
+            ],
+            "stop": "budget"
+          },
+          "skipped": [],
+          "source": "2b2a22f121297d9f2788eadd3d7ea0e98138271411736088f202f50a7f845623",
+          "useful_near_misses": [
+            {
+              "concept": [
+                "larger",
+                [
+                  "total",
+                  [
+                    "input",
+                    0
+                  ]
+                ],
+                [
+                  "remainder",
+                  [
+                    "difference",
+                    [
+                      "product",
+                      [
+                        "total",
+                        [
+                          "input",
+                          0
+                        ]
+                      ],
+                      [
+                        "total",
+                        [
+                          "input",
+                          0
+                        ]
+                      ]
+                    ],
+                    [
+                      "quotient",
+                      [
+                        "total",
+                        [
+                          "input",
+                          0
+                        ]
+                      ],
+                      [
+                        "literal",
+                        2
+                      ]
+                    ]
+                  ],
+                  [
+                    "combine",
+                    [
+                      "total",
+                      [
+                        "input",
+                        0
+                      ]
+                    ],
+                    [
+                      "literal",
+                      2
+                    ]
+                  ]
+                ]
+              ],
+              "depth": 6,
+              "effect": "65617a88800259b5b1f30eb773009a6c80bb47d787d1ee9aad25387c0f9984d5",
+              "exact_on_support": false,
+              "forecast": 0.9910311698913574,
+              "fraction": 0.5,
+              "id": "5581c9380fda833780ddf8c87f10f9b06ed23a952cc0c6e7fe46b625412759b0",
+              "roles": [
+                0
+              ],
+              "route": "composition",
+              "size": 18
+            },
+            {
+              "concept": [
+                "total",
+                [
+                  "input",
+                  0
+                ]
+              ],
+              "depth": 2,
+              "effect": "5f616d523bb083e5a587a2555bdc5862c0b61d96d681ff17535328557e2c3876",
+              "exact_on_support": false,
+              "forecast": 0.5,
+              "fraction": 0.5,
+              "id": "a06ffc2c6124a38c984d04253cc1ca0d139b4ca3c04701fe29e868db64eff66c",
+              "roles": [
+                0
+              ],
+              "route": "recalled relation",
+              "size": 2
+            }
+          ]
+        }
+      ]
+    },
+    "permission": null,
+    "phase": "imagine",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "55f695ae98e3579d148bdf7e1cd43680c3798473ce8d9b39f0ebcb0136d34f19",
+    "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+    "head": "7b8a7ffd5c03dd1fe1426fe28f43315dc920b0612214cd5c3e13af3be3c680f9",
+    "origin": "measured",
+    "payload": {
+      "current": true,
+      "guest": {
+        "state": "no executable proposals"
+      },
+      "trials": [],
+      "units": {}
+    },
+    "permission": null,
+    "phase": "check",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "7b8a7ffd5c03dd1fe1426fe28f43315dc920b0612214cd5c3e13af3be3c680f9",
+    "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+    "head": "979a8453aa39236b2277de9ba916fda09b8225856c5abd5a06af97757f255330",
+    "origin": "recommendation",
+    "payload": {
+      "chosen": null,
+      "competing_relations": [],
+      "counterexamples": [],
+      "disagreement": false,
+      "expiry": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+      "exploratory": [],
+      "general_correctness": "unknown",
+      "language_coverage": "open",
+      "pending": [],
+      "permission": null,
+      "reasons": [
+        "No matching expression for stock_days"
+      ],
+      "recommendation": null,
+      "requested": {},
+      "status": "hold"
+    },
+    "permission": null,
+    "phase": "decide",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "979a8453aa39236b2277de9ba916fda09b8225856c5abd5a06af97757f255330",
+    "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+    "head": "89d8ff522a03141167a0705f84f82158ead9957d7a76e8ea5b544b46c5615f13",
+    "origin": "memory",
+    "payload": {
+      "alternative": null,
+      "episode": {
+        "changes": null,
+        "context": {
+          "assumptions": "a98be2b6c7161c885e10e1f7b8c9567a737d6edeb0d704e683db030ccaacc4b2",
+          "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+          "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+          "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+          "roles": [
+            "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+          ]
+        },
+        "decision": "32d3da573b5947870bf7bc85ffae0400f70394abdddfe2b6a7ac4a30271d4bf6",
+        "latent": [
+          0.45032647252082825,
+          0.9939234852790833,
+          -0.8684335350990295,
+          -0.8622278571128845,
+          -0.4234277307987213,
+          0.7499105334281921,
+          0.9653877019882202,
+          0.060998864471912384,
+          -0.46714267134666443,
+          0.25937914848327637,
+          0.7283065319061279,
+          -0.5558199286460876,
+          0.6880006194114685,
+          0.9963212609291077,
+          -0.9471257925033569,
+          0.6943267583847046,
+          0.9635650515556335,
+          0.8850279450416565,
+          0.3296821713447571,
+          0.88253253698349,
+          0.9763543009757996,
+          0.40814414620399475,
+          0.4400756061077118,
+          -0.9603859782218933,
+          -0.4128050208091736,
+          0.9467759728431702,
+          -0.9322801232337952,
+          -0.6820738911628723,
+          0.7613590955734253,
+          -0.7200543880462646,
+          -0.9877063035964966,
+          -0.8493253588676453,
+          -0.9001525044441223,
+          0.0456199124455452,
+          -0.9883524775505066,
+          -0.9444493651390076,
+          0.906923770904541,
+          -0.9655159115791321,
+          0.13194522261619568,
+          -0.975245475769043,
+          0.8219099640846252,
+          -0.342225044965744,
+          -0.9891760945320129,
+          -0.7947786450386047,
+          -0.9307008385658264,
+          0.9912235736846924,
+          0.28982001543045044,
+          0.94512939453125
+        ],
+        "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+        "outcome": "hold",
+        "request": "4b2dbed45485b83c077be836c4e7f397c6fd28dbd9ae46f779d185e752340fd0",
+        "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+        "source": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445"
+      },
+      "recorded_concepts": 1,
+      "state": {
+        "disposition": {
+          "concern": 0.3643330257402957,
+          "curiosity": 0.604721559538287,
+          "delight": 0.13131914145921794,
+          "doubt": 0.4349246063898658,
+          "drive": 0.5524055280484315,
+          "familiarity": 0.1617006073607374,
+          "frustration": 0.07965305049549538,
+          "satisfaction": 0.18040695728248424,
+          "surprise": 0.1168461406984794
+        },
+        "steps": 6,
+        "values": {
+          "concern": 0.4828505518113295,
+          "curiosity": 0.5043906148723638,
+          "delight": 0.025109798528310488,
+          "doubt": 0.8255634318024755,
+          "drive": 0.5127238251850094,
+          "familiarity": 0.5321937044020917,
+          "frustration": 0.22362589472055572,
+          "satisfaction": 0.046244125661839164,
+          "surprise": 0.36480261702568056
+        }
+      }
+    },
+    "permission": null,
+    "phase": "remember",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "89d8ff522a03141167a0705f84f82158ead9957d7a76e8ea5b544b46c5615f13",
+    "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+    "head": "78b1fc615b233f580ca14019ba262a3f03e080d8ffd9704790a0792597e63ad4",
+    "origin": "inferred",
+    "payload": {
+      "agenda": {
+        "archived": 0,
+        "context": {
+          "assumptions": "a98be2b6c7161c885e10e1f7b8c9567a737d6edeb0d704e683db030ccaacc4b2",
+          "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+          "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+          "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+          "roles": [
+            "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+          ]
+        },
+        "pending": 1,
+        "permission": null,
+        "shelved": 0,
+        "transitions": []
+      },
+      "diary": {
+        "executable preview": {
+          "bias": 0.5,
+          "brier": 0.25,
+          "n": 1,
+          "success": 0
+        }
+      },
+      "estimated": 0.5,
+      "new_questions": [
+        {
+          "cost": 1.0,
+          "id": "dc75cc8fd674fa683d982705cd186bd8c51fe8fccbaf508a89eafbe87d03c7f4",
+          "impact": 1.0,
+          "permission": null,
+          "question": "Which assumption blocked stock_days?",
+          "reason": "Unresolved behavior",
+          "source": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+          "surprise": 0.5,
+          "uncertainty": 1.0
+        }
+      ],
+      "next_allocation": {
+        "attempts": 349,
+        "attention": 7,
+        "exploration": 0.5572947353524706,
+        "innovation": 0.2563723740639645,
+        "patience": 0.41130911547064175,
+        "reflection": 0.41052787664432,
+        "verify": 0.7040883632830233
+      },
+      "observed": 0,
+      "priority": [
+        {
+          "context": {
+            "assumptions": "a98be2b6c7161c885e10e1f7b8c9567a737d6edeb0d704e683db030ccaacc4b2",
+            "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+            "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+            "family": "code",
+            "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+            "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+            "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+            "roles": [
+              "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+            ]
+          },
+          "cost": 1.0,
+          "id": "dc75cc8fd674fa683d982705cd186bd8c51fe8fccbaf508a89eafbe87d03c7f4",
+          "impact": 1.0,
+          "permission": null,
+          "priority": 1.6166470369576538,
+          "question": "Which assumption blocked stock_days?",
+          "reason": "Unresolved behavior",
+          "source": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+          "status": "active",
+          "surprise": 0.5,
+          "uncertainty": 1.0
+        }
+      ],
+      "signals": {
+        "after": {
+          "concern": 0.4828505518113295,
+          "curiosity": 0.5043906148723638,
+          "delight": 0.025109798528310488,
+          "doubt": 0.8255634318024755,
+          "drive": 0.5127238251850094,
+          "familiarity": 0.5321937044020917,
+          "frustration": 0.22362589472055572,
+          "satisfaction": 0.046244125661839164,
+          "surprise": 0.36480261702568056
+        },
+        "before": {
+          "concern": 0.36691456243834575,
+          "curiosity": 0.3769791369576663,
+          "delight": 0.026553512908601914,
+          "doubt": 0.6733024840231862,
+          "drive": 0.2867041573207191,
+          "familiarity": 0.5744719356667634,
+          "frustration": 0.030894207985734633,
+          "satisfaction": 0.05314876188060469,
+          "surprise": 0.020665061117383064
+        },
+        "inputs": {
+          "chance_to_learn": 0.85,
+          "conflict": 0.0,
+          "estimate": 0.5,
+          "impact": 0.75,
+          "measured": 0,
+          "novelty": 0.0,
+          "obstruction": 1.0,
+          "preference": null,
+          "uncertainty": 1.0
+        },
+        "step": 6
+      },
+      "unstable": true
+    },
+    "permission": null,
+    "phase": "reflect",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [],
+    "before": "78b1fc615b233f580ca14019ba262a3f03e080d8ffd9704790a0792597e63ad4",
+    "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+    "head": "f81610c67c92b3c5789e3df695795ca1ae2f89b6cb51e8860c8e05cb60f6ee55",
+    "origin": "imagined",
+    "payload": {
+      "alternative": [
+        "lower",
+        [
+          "input",
+          0
+        ]
+      ],
+      "intervention": null,
+      "measured": null,
+      "origin": "imagined",
+      "outcomes": null,
+      "parent": "e83df7c78d0847e3c0f21bcbf150a66a3a7c13783db7d4be88d8c0f696796d7a",
+      "permission": null
+    },
+    "permission": null,
+    "phase": "dream",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  },
+  {
+    "assets": [
+      "58aee42540082c27982d9e386199a07556bfb9595dfedd5805b0dcb1f17d92da"
+    ],
+    "before": "f81610c67c92b3c5789e3df695795ca1ae2f89b6cb51e8860c8e05cb60f6ee55",
+    "episode": "02a2b479028d55c4e8d9cb9856ffcdb32993b18d5abf71e42f7e4503f1ca3445",
+    "head": "daaca403f3c2e47e8021dd09c51eb0a82309011834005289c37977a20c49e21f",
+    "origin": "session",
+    "payload": {
+      "artifacts": {
+        "world.json": "58aee42540082c27982d9e386199a07556bfb9595dfedd5805b0dcb1f17d92da"
+      },
+      "counts": {
+        "dreams": 1,
+        "evaluated": 420,
+        "files": 1,
+        "goals": 1,
+        "history": 3,
+        "joint": 0,
+        "latent_rows": 3267,
+        "observations": 0,
+        "opinions": 50,
+        "proposed": 3514,
+        "refutations": 0,
+        "world": 10
+      },
+      "external_changes": 0,
+      "knowledge": "32d3da573b5947870bf7bc85ffae0400f70394abdddfe2b6a7ac4a30271d4bf6",
+      "status": "hold"
+    },
+    "permission": null,
+    "phase": "finish",
+    "source": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53"
+  }
+]

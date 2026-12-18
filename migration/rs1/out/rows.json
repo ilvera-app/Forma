@@ -1,0 +1,5251 @@
+[
+ {
+  "lib": "word-wrap",
+  "name": "trimEnd",
+  "before": {
+   "nodes": 35,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 32,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 167,
+   "bothThrow": 333,
+   "distinct": 75,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "word-wrap",
+  "name": "trimTabAndSpaces",
+  "before": {
+   "nodes": 17,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 17,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 457,
+   "bothThrow": 43,
+   "distinct": 183,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "word-wrap",
+  "name": "identity",
+  "before": {
+   "nodes": 2,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 2,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 204,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "word-wrap",
+  "name": "module.exports",
+  "before": {
+   "nodes": 132,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 4,
+   "ifs": 4,
+   "lets": 8
+  },
+  "after": {
+   "nodes": 128,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 4,
+   "ifs": 4,
+   "lets": 8
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 477,
+   "bothThrow": 23,
+   "distinct": 194,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "compare-versions",
+  "name": "validateAndParse",
+  "before": {
+   "nodes": 30,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 2,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 28,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 2,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 336,
+   "bothThrow": 164,
+   "distinct": 326,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "compare-versions",
+  "name": "isWildcard",
+  "before": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "compare-versions",
+  "name": "tryParse",
+  "before": {
+   "nodes": 13,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 13,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 199,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "compare-versions",
+  "name": "forceType",
+  "before": {
+   "nodes": 16,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 16,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 398,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "compare-versions",
+  "name": "compareStrings",
+  "before": {
+   "nodes": 36,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 3,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 35,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 2,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 3,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "compare-versions",
+  "name": "compareSegments",
+  "before": {
+   "nodes": 39,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 1,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 39,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 1,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 445,
+   "bothThrow": 55,
+   "distinct": 3,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "compare-versions",
+  "name": "compare",
+  "before": {
+   "nodes": 16,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 16,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 274,
+   "bothThrow": 226,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "compare-versions",
+  "name": "assertValidOperator",
+  "before": {
+   "nodes": 28,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 2,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 26,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 2,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 122,
+   "bothThrow": 378,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "compare-versions",
+  "name": "validate",
+  "before": {
+   "nodes": 12,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 12,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "compare-versions",
+  "name": "validateStrict",
+  "before": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "compare-versions",
+  "name": "satisfies",
+  "before": {
+   "nodes": 222,
+   "loops": 0,
+   "hof": 3,
+   "mutable": 1,
+   "ifs": 10,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 214,
+   "loops": 0,
+   "hof": 3,
+   "mutable": 1,
+   "ifs": 8,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 316,
+   "bothThrow": 184,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "content-type",
+  "name": "isTypeValid",
+  "before": {
+   "nodes": 51,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 3,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 50,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 3,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 482,
+   "bothThrow": 18,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "content-type",
+  "name": "isTokenValid",
+  "before": {
+   "nodes": 27,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 2,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 26,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 2,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 477,
+   "bothThrow": 23,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "content-type",
+  "name": "isTokenCode",
+  "before": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "content-type",
+  "name": "parameterValue",
+  "before": {
+   "nodes": 104,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 4,
+   "lets": 3
+  },
+  "after": {
+   "nodes": 101,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 4,
+   "lets": 3
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 247,
+   "bothThrow": 253,
+   "distinct": 87,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "content-type",
+  "name": "format",
+  "before": {
+   "nodes": 59,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 3,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 56,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 3,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 177,
+   "bothThrow": 323,
+   "distinct": 9,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "content-type",
+  "name": "parse",
+  "before": {
+   "nodes": 174,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 5,
+   "ifs": 4,
+   "lets": 5
+  },
+  "after": {
+   "nodes": 170,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 5,
+   "ifs": 4,
+   "lets": 5
+  },
+  "cmp": {
+   "n": 497,
+   "ok": 497,
+   "bothValue": 238,
+   "bothThrow": 259,
+   "distinct": 123,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "content-type",
+  "name": "parseParameters",
+  "before": {
+   "nodes": 370,
+   "loops": 7,
+   "hof": 0,
+   "mutable": 6,
+   "ifs": 16,
+   "lets": 6
+  },
+  "after": {
+   "nodes": 363,
+   "loops": 7,
+   "hof": 0,
+   "mutable": 6,
+   "ifs": 16,
+   "lets": 6
+  },
+  "cmp": {
+   "n": 483,
+   "ok": 483,
+   "bothValue": 377,
+   "bothThrow": 106,
+   "distinct": 353,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "content-type",
+  "name": "unescapeQuotedPairs",
+  "before": {
+   "nodes": 39,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 1,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 38,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 1,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 495,
+   "ok": 495,
+   "bothValue": 393,
+   "bothThrow": 102,
+   "distinct": 146,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "range-parser",
+  "name": "format",
+  "before": {
+   "nodes": 94,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 3,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 91,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 3,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 95,
+   "bothThrow": 405,
+   "distinct": 4,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "range-parser",
+  "name": "parse",
+  "before": {
+   "nodes": 340,
+   "loops": 3,
+   "hof": 0,
+   "mutable": 8,
+   "ifs": 15,
+   "lets": 8
+  },
+  "after": {
+   "nodes": 336,
+   "loops": 3,
+   "hof": 0,
+   "mutable": 8,
+   "ifs": 14,
+   "lets": 8
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 270,
+   "bothThrow": 230,
+   "distinct": 5,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "range-parser",
+  "name": "parsePos",
+  "before": {
+   "nodes": 40,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 1,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 40,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 1,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 494,
+   "ok": 494,
+   "bothValue": 481,
+   "bothThrow": 13,
+   "distinct": 3,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "range-parser",
+  "name": "combineRanges",
+  "before": {
+   "nodes": 125,
+   "loops": 1,
+   "hof": 1,
+   "mutable": 2,
+   "ifs": 2,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 124,
+   "loops": 1,
+   "hof": 1,
+   "mutable": 2,
+   "ifs": 2,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 241,
+   "bothThrow": 259,
+   "distinct": 3,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "parse-link-header",
+  "name": "hasRel",
+  "before": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 144,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "parse-link-header",
+  "name": "intoRels",
+  "before": {
+   "nodes": 23,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 23,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 62,
+   "bothThrow": 438,
+   "distinct": 57,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "parse-link-header",
+  "name": "createObjects",
+  "before": {
+   "nodes": 19,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 19,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 446,
+   "bothThrow": 54,
+   "distinct": 306,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "parse-link-header",
+  "name": "parseLink",
+  "before": {
+   "nodes": 57,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 1,
+   "ifs": 0,
+   "lets": 6
+  },
+  "after": {
+   "nodes": 57,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 1,
+   "ifs": 0,
+   "lets": 6
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 9,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "parse-link-header",
+  "name": "checkHeader",
+  "before": {
+   "nodes": 28,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 3,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 26,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 3,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "parse-link-header",
+  "name": "module.exports",
+  "before": {
+   "nodes": 18,
+   "loops": 0,
+   "hof": 3,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 17,
+   "loops": 0,
+   "hof": 3,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 489,
+   "bothThrow": 11,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "querystringify",
+  "name": "decode",
+  "before": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 202,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "querystringify",
+  "name": "encode",
+  "before": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 160,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "querystringify",
+  "name": "querystring",
+  "before": {
+   "nodes": 50,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 1,
+   "lets": 5
+  },
+  "after": {
+   "nodes": 50,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 1,
+   "lets": 5
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 150,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "querystringify",
+  "name": "querystringify",
+  "before": {
+   "nodes": 98,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 4,
+   "lets": 3
+  },
+  "after": {
+   "nodes": 96,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 4,
+   "lets": 3
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 342,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "tinyduration",
+  "name": "r",
+  "before": {
+   "nodes": 4,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 4,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 382,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "tinyduration",
+  "name": "parseNum",
+  "before": {
+   "nodes": 22,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 15,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 480,
+   "bothThrow": 20,
+   "distinct": 5,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "tinyduration",
+  "name": "parse",
+  "before": {
+   "nodes": 106,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 6,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 101,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 6,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 299,
+   "bothThrow": 201,
+   "distinct": 13,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "tinyduration",
+  "name": "s",
+  "before": {
+   "nodes": 44,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 2,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 43,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 2,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 30,
+   "bothThrow": 470,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "tinyduration",
+  "name": "serialize",
+  "before": {
+   "nodes": 105,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 104,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 382,
+   "bothThrow": 118,
+   "distinct": 137,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_main",
+  "before": {
+   "nodes": 132,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 7,
+   "lets": 5
+  },
+  "after": {
+   "nodes": 125,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 6,
+   "lets": 5
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 55,
+   "bothThrow": 445,
+   "distinct": 55,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_compute_",
+  "before": {
+   "nodes": 175,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 6,
+   "lets": 12
+  },
+  "after": {
+   "nodes": 171,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 6,
+   "lets": 12
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 365,
+   "bothThrow": 135,
+   "distinct": 338,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_bisect_",
+  "before": {
+   "nodes": 457,
+   "loops": 6,
+   "hof": 0,
+   "mutable": 12,
+   "ifs": 12,
+   "lets": 28
+  },
+  "after": {
+   "nodes": 441,
+   "loops": 6,
+   "hof": 0,
+   "mutable": 12,
+   "ifs": 10,
+   "lets": 28
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 179,
+   "bothThrow": 321,
+   "distinct": 174,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_bisectSplit_",
+  "before": {
+   "nodes": 38,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 6
+  },
+  "after": {
+   "nodes": 38,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 6
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 407,
+   "bothThrow": 93,
+   "distinct": 385,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_commonPrefix",
+  "before": {
+   "nodes": 91,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 3,
+   "lets": 4
+  },
+  "after": {
+   "nodes": 88,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 3,
+   "lets": 4
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 186,
+   "bothThrow": 314,
+   "distinct": 3,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_commonOverlap_",
+  "before": {
+   "nodes": 114,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 6,
+   "lets": 7
+  },
+  "after": {
+   "nodes": 109,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 6,
+   "lets": 7
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 229,
+   "bothThrow": 271,
+   "distinct": 3,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_commonSuffix",
+  "before": {
+   "nodes": 109,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 3,
+   "lets": 4
+  },
+  "after": {
+   "nodes": 106,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 3,
+   "lets": 4
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 491,
+   "bothThrow": 9,
+   "distinct": 3,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_halfMatch_",
+  "before": {
+   "nodes": 335,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 11,
+   "ifs": 7,
+   "lets": 19
+  },
+  "after": {
+   "nodes": 321,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 11,
+   "ifs": 4,
+   "lets": 19
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 385,
+   "bothThrow": 115,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_cleanupSemantic",
+  "before": {
+   "nodes": 419,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 8,
+   "ifs": 8,
+   "lets": 13
+  },
+  "after": {
+   "nodes": 414,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 8,
+   "ifs": 8,
+   "lets": 13
+  },
+  "cmp": {
+   "n": 499,
+   "ok": 499,
+   "bothValue": 214,
+   "bothThrow": 285,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_cleanupSemanticLossless",
+  "before": {
+   "nodes": 375,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 8,
+   "ifs": 12,
+   "lets": 21
+  },
+  "after": {
+   "nodes": 366,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 8,
+   "ifs": 11,
+   "lets": 21
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 468,
+   "bothThrow": 32,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff_cleanupMerge",
+  "before": {
+   "nodes": 844,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 9,
+   "ifs": 22,
+   "lets": 12
+  },
+  "after": {
+   "nodes": 837,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 9,
+   "ifs": 22,
+   "lets": 12
+  },
+  "cmp": {
+   "n": 454,
+   "ok": 454,
+   "bothValue": 97,
+   "bothThrow": 357,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "is_surrogate_pair_start",
+  "before": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "is_surrogate_pair_end",
+  "before": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "starts_with_pair_end",
+  "before": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 457,
+   "bothThrow": 43,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "ends_with_pair_start",
+  "before": {
+   "nodes": 10,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 10,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 215,
+   "bothThrow": 285,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "remove_empty_tuples",
+  "before": {
+   "nodes": 34,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 1,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 32,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 1,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 214,
+   "bothThrow": 286,
+   "distinct": 11,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "make_edit_splice",
+  "before": {
+   "nodes": 27,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 26,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 362,
+   "bothThrow": 138,
+   "distinct": 221,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "find_cursor_edit_diff",
+  "before": {
+   "nodes": 361,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 11,
+   "lets": 32
+  },
+  "after": {
+   "nodes": 351,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 11,
+   "lets": 32
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 271,
+   "bothThrow": 229,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "fast-diff",
+  "name": "diff",
+  "before": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 32,
+   "bothThrow": 468,
+   "distinct": 7,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "minimist",
+  "name": "hasKey",
+  "before": {
+   "nodes": 31,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 1,
+   "ifs": 0,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 31,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 1,
+   "ifs": 0,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 89,
+   "bothThrow": 411,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "minimist",
+  "name": "isNumber",
+  "before": {
+   "nodes": 19,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 2,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 16,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "minimist",
+  "name": "isConstructorOrProto",
+  "before": {
+   "nodes": 15,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 15,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "minimist",
+  "name": "module.exports",
+  "before": {
+   "nodes": 1076,
+   "loops": 3,
+   "hof": 14,
+   "mutable": 10,
+   "ifs": 34,
+   "lets": 19
+  },
+  "after": {
+   "nodes": 1051,
+   "loops": 3,
+   "hof": 14,
+   "mutable": 10,
+   "ifs": 34,
+   "lets": 19
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 269,
+   "bothThrow": 231,
+   "distinct": 202,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "strip-json-comments",
+  "name": "stripWithoutWhitespace",
+  "before": {
+   "nodes": 1,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 1,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "strip-json-comments",
+  "name": "stripWithWhitespace",
+  "before": {
+   "nodes": 7,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 7,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 231,
+   "bothThrow": 269,
+   "distinct": 22,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "strip-json-comments",
+  "name": "isEscaped",
+  "before": {
+   "nodes": 29,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 29,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 468,
+   "bothThrow": 32,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "strip-json-comments",
+  "name": "stripJsonComments",
+  "before": {
+   "nodes": 320,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 7,
+   "ifs": 12,
+   "lets": 7
+  },
+  "after": {
+   "nodes": 302,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 7,
+   "ifs": 12,
+   "lets": 7
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 174,
+   "bothThrow": 326,
+   "distinct": 97,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "shell-quote",
+  "name": "matchAll",
+  "before": {
+   "nodes": 48,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 1,
+   "lets": 3
+  },
+  "after": {
+   "nodes": 47,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 1,
+   "lets": 3
+  },
+  "cmp": {
+   "n": 436,
+   "ok": 436,
+   "bothValue": 171,
+   "bothThrow": 265,
+   "distinct": 14,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "shell-quote",
+  "name": "getVar",
+  "before": {
+   "nodes": 57,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 3,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 53,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 2,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 470,
+   "bothThrow": 30,
+   "distinct": 219,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "shell-quote",
+  "name": "expandAnsiCEscape",
+  "before": {
+   "nodes": 111,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 4,
+   "lets": 4
+  },
+  "after": {
+   "nodes": 104,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 4,
+   "lets": 4
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 219,
+   "bothThrow": 281,
+   "distinct": 138,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "shell-quote",
+  "name": "expandAnsiC",
+  "before": {
+   "nodes": 9,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 9,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 457,
+   "bothThrow": 43,
+   "distinct": 282,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "shell-quote",
+  "name": "closesAnsiC",
+  "before": {
+   "nodes": 14,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 14,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 66,
+   "bothThrow": 434,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "shell-quote",
+  "name": "parseInternal",
+  "before": {
+   "nodes": 872,
+   "loops": 5,
+   "hof": 3,
+   "mutable": 17,
+   "ifs": 39,
+   "lets": 28
+  },
+  "after": {
+   "nodes": 826,
+   "loops": 5,
+   "hof": 3,
+   "mutable": 17,
+   "ifs": 38,
+   "lets": 28
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 490,
+   "bothThrow": 10,
+   "distinct": 334,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "shell-quote",
+  "name": "module.exports",
+  "before": {
+   "nodes": 98,
+   "loops": 0,
+   "hof": 3,
+   "mutable": 0,
+   "ifs": 3,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 97,
+   "loops": 0,
+   "hof": 3,
+   "mutable": 0,
+   "ifs": 3,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 146,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "shell-quote",
+  "name": "module.exports",
+  "before": {
+   "nodes": 220,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 1,
+   "ifs": 14,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 208,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 1,
+   "ifs": 12,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 415,
+   "bothThrow": 85,
+   "distinct": 335,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "forOwn",
+  "before": {
+   "nodes": 17,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 15,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 460,
+   "bothThrow": 40,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "extend",
+  "before": {
+   "nodes": 19,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 18,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 424,
+   "bothThrow": 76,
+   "distinct": 340,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "forEach",
+  "before": {
+   "nodes": 20,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 0,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 19,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 0,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 450,
+   "bothThrow": 50,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "fourHexEscape",
+  "before": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 272,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "hexadecimal",
+  "before": {
+   "nodes": 12,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 115,
+   "bothThrow": 385,
+   "distinct": 7,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "isBuffer",
+  "before": {
+   "nodes": 9,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 9,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "isObject",
+  "before": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "isString",
+  "before": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "isNumber",
+  "before": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "isBigInt",
+  "before": {
+   "nodes": 5,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 5,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "isFunction",
+  "before": {
+   "nodes": 5,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 5,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "isMap",
+  "before": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "isSet",
+  "before": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsesc",
+  "name": "jsesc",
+  "before": {
+   "nodes": 841,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 7,
+   "ifs": 43,
+   "lets": 6
+  },
+  "after": {
+   "nodes": 801,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 7,
+   "ifs": 36,
+   "lets": 6
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 465,
+   "bothThrow": 35,
+   "distinct": 336,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "color-diff",
+  "name": "ciede2000",
+  "before": {
+   "nodes": 413,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 2,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 411,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 2,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 356,
+   "bothThrow": 144,
+   "distinct": 356,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "color-diff",
+  "name": "degrees",
+  "before": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 216,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "color-diff",
+  "name": "radians",
+  "before": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 216,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "color-diff",
+  "name": "hpF",
+  "before": {
+   "nodes": 29,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 2,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 28,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 342,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "color-diff",
+  "name": "dhpF",
+  "before": {
+   "nodes": 47,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 4,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 47,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 4,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 430,
+   "bothThrow": 70,
+   "distinct": 329,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "color-diff",
+  "name": "aHpF",
+  "before": {
+   "nodes": 71,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 4,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 71,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 4,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 430,
+   "bothThrow": 70,
+   "distinct": 372,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "color-diff",
+  "name": "rgbaToLab",
+  "before": {
+   "nodes": 94,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 1,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 93,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 1,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 452,
+   "bothThrow": 48,
+   "distinct": 3,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "color-diff",
+  "name": "rgbToXyz",
+  "before": {
+   "nodes": 146,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 3,
+   "lets": 3
+  },
+  "after": {
+   "nodes": 137,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 0,
+   "lets": 3
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 473,
+   "bothThrow": 27,
+   "distinct": 5,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "color-diff",
+  "name": "xyzToLab",
+  "before": {
+   "nodes": 131,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 3,
+   "lets": 3
+  },
+  "after": {
+   "nodes": 110,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 0,
+   "lets": 3
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 473,
+   "bothThrow": 27,
+   "distinct": 61,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "color-diff",
+  "name": "normalize",
+  "before": {
+   "nodes": 86,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 2,
+   "lets": 4
+  },
+  "after": {
+   "nodes": 86,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 2,
+   "lets": 4
+  },
+  "cmp": {
+   "n": 498,
+   "ok": 498,
+   "bothValue": 454,
+   "bothThrow": 44,
+   "distinct": 182,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "markdown-table",
+  "name": "defaultStringLength",
+  "before": {
+   "nodes": 4,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 4,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 469,
+   "bothThrow": 31,
+   "distinct": 15,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "markdown-table",
+  "name": "markdownTable",
+  "before": {
+   "nodes": 613,
+   "loops": 7,
+   "hof": 0,
+   "mutable": 6,
+   "ifs": 19,
+   "lets": 9
+  },
+  "after": {
+   "nodes": 596,
+   "loops": 7,
+   "hof": 0,
+   "mutable": 6,
+   "ifs": 19,
+   "lets": 9
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 455,
+   "bothThrow": 45,
+   "distinct": 122,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "markdown-table",
+  "name": "serialize",
+  "before": {
+   "nodes": 13,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 9,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 165,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "markdown-table",
+  "name": "toAlignment",
+  "before": {
+   "nodes": 40,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 34,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 3,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsonpointer",
+  "name": "escapeReplacer",
+  "before": {
+   "nodes": 14,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 14,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 118,
+   "bothThrow": 382,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsonpointer",
+  "name": "untilde",
+  "before": {
+   "nodes": 12,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 227,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsonpointer",
+  "name": "setter",
+  "before": {
+   "nodes": 141,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 7,
+   "lets": 5
+  },
+  "after": {
+   "nodes": 130,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 7,
+   "lets": 5
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 375,
+   "bothThrow": 125,
+   "distinct": 10,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsonpointer",
+  "name": "compilePointer",
+  "before": {
+   "nodes": 54,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 4,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 50,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 4,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 136,
+   "bothThrow": 364,
+   "distinct": 96,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsonpointer",
+  "name": "get",
+  "before": {
+   "nodes": 62,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 4,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 62,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 4,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 92,
+   "bothThrow": 408,
+   "distinct": 27,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsonpointer",
+  "name": "set",
+  "before": {
+   "nodes": 31,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 2,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 31,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 2,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 162,
+   "bothThrow": 338,
+   "distinct": 4,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "jsonpointer",
+  "name": "compile",
+  "before": {
+   "nodes": 24,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 24,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 60,
+   "bothThrow": 440,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "encode",
+  "before": {
+   "nodes": 208,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 9,
+   "ifs": 7,
+   "lets": 13
+  },
+  "after": {
+   "nodes": 198,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 9,
+   "ifs": 7,
+   "lets": 13
+  },
+  "cmp": {
+   "n": 476,
+   "ok": 476,
+   "bothValue": 476,
+   "bothThrow": 0,
+   "distinct": 267,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "encode_int",
+  "before": {
+   "nodes": 100,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 8,
+   "ifs": 3,
+   "lets": 7
+  },
+  "after": {
+   "nodes": 98,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 8,
+   "ifs": 3,
+   "lets": 7
+  },
+  "cmp": {
+   "n": 475,
+   "ok": 475,
+   "bothValue": 475,
+   "bothThrow": 0,
+   "distinct": 270,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "decode_bbox",
+  "before": {
+   "nodes": 124,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 9,
+   "ifs": 3,
+   "lets": 12
+  },
+  "after": {
+   "nodes": 120,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 9,
+   "ifs": 3,
+   "lets": 12
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 397,
+   "bothThrow": 103,
+   "distinct": 88,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "decode_bbox_int",
+  "before": {
+   "nodes": 126,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 7,
+   "ifs": 2,
+   "lets": 10
+  },
+  "after": {
+   "nodes": 122,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 7,
+   "ifs": 2,
+   "lets": 10
+  },
+  "cmp": {
+   "n": 472,
+   "ok": 472,
+   "bothValue": 472,
+   "bothThrow": 0,
+   "distinct": 91,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "get_bit",
+  "before": {
+   "nodes": 9,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 9,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "decode",
+  "before": {
+   "nodes": 58,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 5
+  },
+  "after": {
+   "nodes": 58,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 5
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 349,
+   "bothThrow": 151,
+   "distinct": 69,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "decode_int",
+  "before": {
+   "nodes": 59,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 5
+  },
+  "after": {
+   "nodes": 59,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 5
+  },
+  "cmp": {
+   "n": 497,
+   "ok": 497,
+   "bothValue": 497,
+   "bothThrow": 0,
+   "distinct": 61,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "neighbor",
+  "before": {
+   "nodes": 59,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 3
+  },
+  "after": {
+   "nodes": 59,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 3
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 334,
+   "bothThrow": 166,
+   "distinct": 86,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "neighbor_int",
+  "before": {
+   "nodes": 64,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 0,
+   "lets": 3
+  },
+  "after": {
+   "nodes": 64,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 0,
+   "lets": 3
+  },
+  "cmp": {
+   "n": 492,
+   "ok": 492,
+   "bothValue": 468,
+   "bothThrow": 24,
+   "distinct": 32,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "neighbors",
+  "before": {
+   "nodes": 114,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 9
+  },
+  "after": {
+   "nodes": 114,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 9
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 343,
+   "bothThrow": 157,
+   "distinct": 119,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "neighbors_int",
+  "before": {
+   "nodes": 116,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 0,
+   "lets": 8
+  },
+  "after": {
+   "nodes": 116,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 0,
+   "lets": 8
+  },
+  "cmp": {
+   "n": 497,
+   "ok": 497,
+   "bothValue": 497,
+   "bothThrow": 0,
+   "distinct": 58,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "bboxes",
+  "before": {
+   "nodes": 122,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 1,
+   "lets": 12
+  },
+  "after": {
+   "nodes": 119,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 1,
+   "lets": 12
+  },
+  "cmp": {
+   "n": 358,
+   "ok": 358,
+   "bothValue": 227,
+   "bothThrow": 131,
+   "distinct": 34,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "bboxes_int",
+  "before": {
+   "nodes": 117,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 0,
+   "lets": 12
+  },
+  "after": {
+   "nodes": 115,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 3,
+   "ifs": 0,
+   "lets": 12
+  },
+  "cmp": {
+   "n": 401,
+   "ok": 401,
+   "bothValue": 401,
+   "bothThrow": 0,
+   "distinct": 19,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "ensure_valid_lon",
+  "before": {
+   "nodes": 22,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 2,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 21,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 193,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "ngeohash",
+  "name": "ensure_valid_lat",
+  "before": {
+   "nodes": 14,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 2,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 13,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 76,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "fromJulian",
+  "before": {
+   "nodes": 10,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 10,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 247,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "toDays",
+  "before": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 119,
+   "bothThrow": 381,
+   "distinct": 3,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "deltaT",
+  "before": {
+   "nodes": 193,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 6,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 189,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 6,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 255,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "toDaysTT",
+  "before": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 177,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "azimuth",
+  "before": {
+   "nodes": 27,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 27,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 27,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "altitude",
+  "before": {
+   "nodes": 22,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 22,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 44,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "siderealTime",
+  "before": {
+   "nodes": 10,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 10,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 401,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "astroRefraction",
+  "before": {
+   "nodes": 20,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 20,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 1,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 181,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "sunCoords",
+  "before": {
+   "nodes": 159,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 159,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 253,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "getPosition",
+  "before": {
+   "nodes": 62,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 62,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 364,
+   "bothThrow": 136,
+   "distinct": 146,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "addTime",
+  "before": {
+   "nodes": 7,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 7,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "observerAngle",
+  "before": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 8,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 65,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "wrapPi",
+  "before": {
+   "nodes": 14,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 14,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 252,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "solarTransit",
+  "before": {
+   "nodes": 36,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 36,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 65,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "getSetJ",
+  "before": {
+   "nodes": 213,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 5,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 213,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 5,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 421,
+   "ok": 421,
+   "bothValue": 421,
+   "bothThrow": 0,
+   "distinct": 16,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "civilMidnight",
+  "before": {
+   "nodes": 18,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 18,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 129,
+   "bothThrow": 371,
+   "distinct": 18,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "solarDayTransit",
+  "before": {
+   "nodes": 38,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 38,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 124,
+   "bothThrow": 376,
+   "distinct": 5,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "getTimes",
+  "before": {
+   "nodes": 350,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 3,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 350,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 3,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 499,
+   "ok": 499,
+   "bothValue": 365,
+   "bothThrow": 134,
+   "distinct": 89,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "nutationObliquity",
+  "before": {
+   "nodes": 120,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 120,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 253,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "moonCoords",
+  "before": {
+   "nodes": 513,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 0,
+   "lets": 5
+  },
+  "after": {
+   "nodes": 497,
+   "loops": 2,
+   "hof": 0,
+   "mutable": 4,
+   "ifs": 0,
+   "lets": 5
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 253,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "getMoonPosition",
+  "before": {
+   "nodes": 113,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 113,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 364,
+   "bothThrow": 136,
+   "distinct": 156,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "getMoonIllumination",
+  "before": {
+   "nodes": 173,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 173,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 440,
+   "bothThrow": 60,
+   "distinct": 76,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "hoursLater",
+  "before": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 129,
+   "bothThrow": 371,
+   "distinct": 8,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "moonHeight",
+  "before": {
+   "nodes": 25,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 25,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 366,
+   "bothThrow": 134,
+   "distinct": 38,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "refineMoonCross",
+  "before": {
+   "nodes": 50,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 50,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 93,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "moonHourAngle",
+  "before": {
+   "nodes": 18,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 18,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 378,
+   "bothThrow": 122,
+   "distinct": 54,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "moonTransit",
+  "before": {
+   "nodes": 67,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 67,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 0,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 379,
+   "bothThrow": 121,
+   "distinct": 74,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "suncalc",
+  "name": "getMoonTimes",
+  "before": {
+   "nodes": 366,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 8,
+   "ifs": 13,
+   "lets": 8
+  },
+  "after": {
+   "nodes": 365,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 8,
+   "ifs": 13,
+   "lets": 8
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 376,
+   "bothThrow": 124,
+   "distinct": 86,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "leb128",
+  "name": "read",
+  "before": {
+   "nodes": 5,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 5,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 363,
+   "bothThrow": 137,
+   "distinct": 196,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "leb128",
+  "name": "readBn",
+  "before": {
+   "nodes": 46,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 1,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 44,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 1,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 350,
+   "bothThrow": 150,
+   "distinct": 202,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "leb128",
+  "name": "write",
+  "before": {
+   "nodes": 36,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 35,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 223,
+   "bothThrow": 277,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "leb128",
+  "name": "encode",
+  "before": {
+   "nodes": 13,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 13,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 240,
+   "bothThrow": 260,
+   "distinct": 55,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "leb128",
+  "name": "decode",
+  "before": {
+   "nodes": 9,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 9,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 233,
+   "bothThrow": 267,
+   "distinct": 13,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "leb128",
+  "name": "read",
+  "before": {
+   "nodes": 5,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 5,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 363,
+   "bothThrow": 137,
+   "distinct": 205,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "leb128",
+  "name": "readBn",
+  "before": {
+   "nodes": 56,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 2,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 54,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 2,
+   "ifs": 2,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 350,
+   "bothThrow": 150,
+   "distinct": 213,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "leb128",
+  "name": "write",
+  "before": {
+   "nodes": 79,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 2,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 77,
+   "loops": 1,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 2,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 339,
+   "bothThrow": 161,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "leb128",
+  "name": "encode",
+  "before": {
+   "nodes": 13,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 13,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 277,
+   "bothThrow": 223,
+   "distinct": 71,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "leb128",
+  "name": "decode",
+  "before": {
+   "nodes": 9,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 9,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 233,
+   "bothThrow": 267,
+   "distinct": 14,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "kind-of",
+  "name": "ctorName",
+  "before": {
+   "nodes": 14,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 14,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 473,
+   "bothThrow": 27,
+   "distinct": 6,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "kind-of",
+  "name": "isArray",
+  "before": {
+   "nodes": 12,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 2,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "kind-of",
+  "name": "isError",
+  "before": {
+   "nodes": 24,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 24,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 473,
+   "bothThrow": 27,
+   "distinct": 4,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "kind-of",
+  "name": "isDate",
+  "before": {
+   "nodes": 27,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 27,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 473,
+   "bothThrow": 27,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "kind-of",
+  "name": "isRegexp",
+  "before": {
+   "nodes": 34,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 34,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 473,
+   "bothThrow": 27,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "kind-of",
+  "name": "isGeneratorFn",
+  "before": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 6,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 378,
+   "bothThrow": 122,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "kind-of",
+  "name": "isGeneratorObj",
+  "before": {
+   "nodes": 21,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 21,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 473,
+   "bothThrow": 27,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "kind-of",
+  "name": "isArguments",
+  "before": {
+   "nodes": 32,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 2,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 30,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 2,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "kind-of",
+  "name": "isBuffer",
+  "before": {
+   "nodes": 22,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 20,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 473,
+   "bothThrow": 27,
+   "distinct": 1,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "kind-of",
+  "name": "module.exports",
+  "before": {
+   "nodes": 177,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 14,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 175,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 1,
+   "ifs": 14,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 499,
+   "ok": 499,
+   "bothValue": 499,
+   "bothThrow": 0,
+   "distinct": 7,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "percentile",
+  "name": "lessThanZeroError",
+  "before": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 174,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "percentile",
+  "name": "greaterThanHundredError",
+  "before": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 174,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "percentile",
+  "name": "nanError",
+  "before": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 11,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 0,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 500,
+   "bothThrow": 0,
+   "distinct": 174,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "percentile",
+  "name": "validateInput",
+  "before": {
+   "nodes": 42,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 0,
+   "ifs": 3,
+   "lets": 0
+  },
+  "after": {
+   "nodes": 39,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 0,
+   "ifs": 3,
+   "lets": 0
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 450,
+   "bothThrow": 50,
+   "distinct": 304,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "percentile",
+  "name": "getPsValue",
+  "before": {
+   "nodes": 25,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 1
+  },
+  "after": {
+   "nodes": 25,
+   "loops": 0,
+   "hof": 0,
+   "mutable": 0,
+   "ifs": 1,
+   "lets": 1
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 468,
+   "bothThrow": 32,
+   "distinct": 56,
+   "mism": []
+  },
+  "status": "pass"
+ },
+ {
+  "lib": "percentile",
+  "name": "percentile",
+  "before": {
+   "nodes": 106,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 3,
+   "ifs": 5,
+   "lets": 2
+  },
+  "after": {
+   "nodes": 102,
+   "loops": 0,
+   "hof": 1,
+   "mutable": 3,
+   "ifs": 3,
+   "lets": 2
+  },
+  "cmp": {
+   "n": 500,
+   "ok": 500,
+   "bothValue": 100,
+   "bothThrow": 400,
+   "distinct": 32,
+   "mism": []
+  },
+  "status": "pass"
+ }
+]

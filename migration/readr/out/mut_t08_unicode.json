@@ -1,0 +1,318 @@
+[
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 2,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "reverseUnits=209"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 2,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "reverseUnits=214"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 3,
+  "kind": "surrogate",
+  "desc": "Array.from(s) -> (s).split('')",
+  "caught": true,
+  "by": [
+   "reverseCodePoints=65"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 3,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "reverseCodePoints=214"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 4,
+  "kind": "neg0",
+  "desc": "[...s].length -> ([...s].length) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 4,
+  "kind": "surrogate",
+  "desc": "[...s] -> (s as any).split('')",
+  "caught": true,
+  "by": [
+   "countCodePoints=84"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 5,
+  "kind": "nullish",
+  "desc": "?? -> ||",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 5,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "firstUnit=219"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 5,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "firstUnit=230"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 5,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "firstUnit=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 6,
+  "kind": "neg0",
+  "desc": "s.charCodeAt(i) -> (s.charCodeAt(i)) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 6,
+  "kind": "surrogate",
+  "desc": "charCodeAt -> codePointAt",
+  "caught": true,
+  "by": [
+   "codeAt=380"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 7,
+  "kind": "surrogate",
+  "desc": "codePointAt -> charCodeAt",
+  "caught": true,
+  "by": [
+   "codePointAtSafe=325"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 7,
+  "kind": "neg0",
+  "desc": "c === undefined ? -1 : c -> (c === undefined ? -1 : c) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 7,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "codePointAtSafe=573"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "codePointAtSafe=315"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "codePointAtSafe=315"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 9,
+  "kind": "strmethod",
+  "desc": "toUpperCase -> toLowerCase",
+  "caught": true,
+  "by": [
+   "initials=146"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": true,
+  "by": [
+   "initials=43"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 9,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": true,
+  "by": [
+   "initials=229"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "initials=57"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "initials=43"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 9,
+  "kind": "surrogate",
+  "desc": "fromCodePoint -> fromCharCode",
+  "caught": true,
+  "by": [
+   "initials=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 9,
+  "kind": "surrogate",
+  "desc": "codePointAt -> charCodeAt",
+  "caught": true,
+  "by": [
+   "initials=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "initials=223"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "initials=229"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t08_unicode.ts",
+  "file": "t08_unicode.ts",
+  "line": 9,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "initials=64"
+  ],
+  "err": null
+ }
+]

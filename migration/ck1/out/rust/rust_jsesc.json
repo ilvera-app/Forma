@@ -1,0 +1,18 @@
+{
+ "skipped": [],
+ "lib": "jsesc",
+ "nProgs": 2,
+ "printed": [
+  "isFunction"
+ ],
+ "cant": [
+  {
+   "name": "isBigInt",
+   "why": "record field name URI"
+  }
+ ],
+ "compileOk": false,
+ "compileErrors": 2,
+ "log": "     Locking 1 package to latest compatible version\n   Compiling jsrt v0.1.0 (C:\\Users\\ilver\\Desktop\\AI\\model\\innov\\e104\\jsrt)\n   Compiling jsesc v0.1.0 (C:\\Users\\ilver\\Desktop\\AI\\ck1\\crates\\jsesc)\nerror[E0425]: cannot find type `Any` in this scope\n --> src\\main.rs:7:73\n  |\n7 | ...   \"isFunction\" => { let a0 = { let mut p = Parser::new(args[0]); <Any as Dec>::dec(&mut p) }; let r = gen8::jsesc::is_function(a0...\n  |                                                                       ^^^ not found in this scope\n  |\nhelp: consider importing this trait\n  |\n1 + use std::any::Any;\n  |\n\nFor more information about this error, try `rustc --explain E0425`.\nerror: could not compile `jsesc` (bin \"harness\") due to 1 previous error\n",
+ "tree": "crate gen8\n  types.rs  (record structs: 1)\n  jsesc.rs  (1 fn: 1 pub, 0 private)\n"
+}

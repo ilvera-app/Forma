@@ -1,0 +1,217 @@
+{
+ "lib": "tinyduration",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "tinyduration",
+   "file": "dist/index.js",
+   "name": "r",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "name",
+    "unit"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "name:any[]; unit:any[]",
+   "nProbe": 482,
+   "nGood": 482,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 429,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "tinyduration",
+   "file": "dist/index.js",
+   "name": "parseNum",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "s"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "s:str[===str .replace()]",
+   "nProbe": 42,
+   "nGood": 42,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 26,
+   "goodRows": 26,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 12,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "tinyduration",
+   "file": "dist/index.js",
+   "name": "parse",
+   "public": true,
+   "calls": [
+    "parseNum"
+   ],
+   "deps": [],
+   "params": [
+    "durationStr",
+    "config"
+   ],
+   "types": [
+    "any",
+    {
+     "rec": []
+    }
+   ],
+   "why": "fewer than 4 good rows after 303 typed probes (throws 303, hangs 0)",
+   "nProbe": 303,
+   "nGood": 0,
+   "nThrow": 303,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "tinyduration",
+   "file": "dist/index.js",
+   "name": "s",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "number",
+    "component"
+   ],
+   "types": [
+    "num",
+    "any"
+   ],
+   "why": "number:num[]; component:any[]",
+   "nProbe": 383,
+   "nGood": 383,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 326,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "tinyduration",
+   "file": "dist/index.js",
+   "name": "serialize",
+   "public": true,
+   "calls": [
+    "s"
+   ],
+   "deps": [],
+   "params": [
+    "duration"
+   ],
+   "types": [
+    {
+     "rec": []
+    }
+   ],
+   "why": "duration:{\"rec\":[]}[.years .months .weeks .days .hours .minutes]",
+   "nProbe": 53,
+   "nGood": 39,
+   "nThrow": 14,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 37,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

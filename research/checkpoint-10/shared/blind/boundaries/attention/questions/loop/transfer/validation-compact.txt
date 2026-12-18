@@ -1,0 +1,23 @@
+validation 2 21
+validation 3 24
+validation 4 12
+validation 5 9
+prediction hash 7455839907a5da4bd7d3bc87ee308aa397a282a2d450da164214d2a7e7d7ab0b
+build {'base': 1.542248000005202, 'plain': 0.032634900002449285, 'aligned': 0.7929008999999496, 'matched': 0.5927680999957374, 'wide': 10.043612699999358} array bytes {'plain': 33538, 'aligned': 748808, 'matched': 749112, 'wide': 10301916} run {'empty': 0.3960883000472677, 'plain-all': 0.5268477999707102, 'plain-nearest': 0.4671499999894877, 'aligned-nearest': 0.46714929996960564, 'aligned-random': 0.46279230000800453, 'matched-nearest': 0.4627249000186566, 'wide-nearest': 0.5211143999913475} selection+attach {'plain-all': 0.05833009997877525, 'plain-nearest': 0.030726600016350858, 'aligned-nearest': 0.03385679998609703, 'aligned-random': 0.028138599976955447, 'matched-nearest': 0.03241790000902256, 'wide-nearest': 0.07653789999312721}
+empty owner 0.058777 task 0.061754 wrong 0.066643 perfect 9
+plain-all owner 0.06161 task 0.063126 wrong 0.067945 perfect 8
+plain-nearest owner 0.061607 task 0.063119 wrong 0.067945 perfect 8
+aligned-nearest owner 0.050259 task 0.059333 wrong 0.065933 perfect 8
+aligned-random owner 0.062006 task 0.065131 wrong 0.0683 perfect 9
+matched-nearest owner 0.042882 task 0.053349 wrong 0.061494 perfect 10
+wide-nearest owner 0.037058 task 0.045266 wrong 0.049775 perfect 15
+aligned minus empty -0.008517 [-0.02147094  0.00052564] wins 20 losses 16
+aligned minus plain-all -0.011351 [-0.02550338 -0.00106785] wins 21 losses 15
+aligned minus plain-nearest -0.011348 [-0.02550149 -0.00106661] wins 21 losses 15
+aligned minus aligned-nearest 0.0 [0. 0.] wins 0 losses 0
+aligned minus aligned-random -0.011746 [-0.02639154 -0.00062875] wins 22 losses 14
+aligned minus matched-nearest 0.007377 [-0.00244049  0.02130907] wins 15 losses 21
+aligned minus wide-nearest 0.013201 [0.00282212 0.02723158] wins 10 losses 26
+audit empty Counter({'refuted': 18, 'proved': 4, 'unsupported': 4}) seconds 0.09
+audit aligned-nearest Counter({'refuted': 21, 'unsupported': 5, 'proved': 3}) seconds 0.079
+audit wide-nearest Counter({'refuted': 25, 'unsupported': 4, 'proved': 3}) seconds 0.094

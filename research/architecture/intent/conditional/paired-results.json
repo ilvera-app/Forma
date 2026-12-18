@@ -1,0 +1,1759 @@
+{
+  "scores": {
+    "paired": {
+      "decision": {
+        "cohorts": {
+          "questions0": {
+            "seven": {
+              "exact": 55,
+              "ambiguous": 20,
+              "correct": 108,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 172,
+              "possible": 180,
+              "false": 4
+            },
+            "errors": [
+              {
+                "text": "Did the edit come from me or a coworker?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Is it saved? The owner is irrelevant.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Ignore the author. Find that submission.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "A colleague's commit is good enough. Did we get one?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "The author and date don't matter. Was this committed?",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": false
+          },
+          "questions1": {
+            "seven": {
+              "exact": 56,
+              "ambiguous": 20,
+              "correct": 111,
+              "possible": 120,
+              "false": 1
+            },
+            "stress": {
+              "correct": 175,
+              "possible": 180,
+              "false": 2
+            },
+            "errors": [
+              {
+                "text": "Has somebody pushed this build?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "I can use a colleague's release as well as my own. Is one there?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "The author can be anyone. Did this version go out?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Does the publication instant agree with my receipt under my account?",
+                "truth": "timed",
+                "predicted": "personal",
+                "false": [
+                  2,
+                  8,
+                  13
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "archive22": {
+            "seven": {
+              "exact": 51,
+              "ambiguous": 20,
+              "correct": 106,
+              "possible": 120,
+              "false": 1
+            },
+            "stress": {
+              "correct": 152,
+              "possible": 180,
+              "false": 3
+            },
+            "errors": [
+              {
+                "text": "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+                "truth": "personal",
+                "predicted": "shared",
+                "false": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "text": "Do the headers attribute this file to me?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "It should have my name against it. Does it?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Timing is secondary. Did I archive the table?",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "We can accept the file from a bot too. Do we have it?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Even a stranger's copy would work. Is there a match?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "My copy has to have that timestamp. Is it there?",
+                "truth": "timed",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "My name is necessary, but was it also archived at the requested instant?",
+                "truth": "timed",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Does my copy have the correct modification instant?",
+                "truth": "timed",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "mail3": {
+            "seven": {
+              "exact": 53,
+              "ambiguous": 20,
+              "correct": 104,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 163,
+              "possible": 180,
+              "false": 2
+            },
+            "errors": [
+              {
+                "text": "Do I get the credit for posting this diff?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "This submission ought to be mine. Can you verify that?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "A relay may have forwarded it. Does the original From line point to me?",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "Search for the matching notification that came from me.",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "I can use the copy from a colleague as well. Is one there?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Did somebody get this out to the mailing list?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Has someone on our project sent this patch already?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "tags4": {
+            "seven": {
+              "exact": 56,
+              "ambiguous": 20,
+              "correct": 108,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 176,
+              "possible": 180,
+              "false": 0
+            },
+            "errors": [
+              {
+                "text": "I accept automated taggers too. Do we have it?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "The tag matters, the creator doesn't.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "I'm happy if another maintainer got to it first. Is it tagged?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Ignore the tagger and the date when checking for the annotation.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": true
+          },
+          "followup5": {
+            "seven": {
+              "exact": 54,
+              "ambiguous": 19,
+              "correct": 109,
+              "possible": 120,
+              "false": 3
+            },
+            "stress": {
+              "correct": 168,
+              "possible": 180,
+              "false": 9
+            },
+            "errors": [
+              {
+                "text": "I need a match for the annotation that came from me.",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Any developer's tag is enough for us. Is there one?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Is the version marked, regardless of which login marked it?",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              },
+              {
+                "text": "We don't care about the tagger's name or time. Is it there?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "The account that tagged it is not relevant here.",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              },
+              {
+                "text": "Only count my tag if the timestamp is right.",
+                "truth": "timed",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "We haven't settled which taggers are allowed yet.",
+                "truth": "clarify",
+                "predicted": "shared",
+                "false": [
+                  0,
+                  1,
+                  2,
+                  7
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "changesets6": {
+            "seven": {
+              "exact": 58,
+              "ambiguous": 20,
+              "correct": 116,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 175,
+              "possible": 180,
+              "false": 0
+            },
+            "errors": [
+              {
+                "text": "It needn't be under my login.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Please compare the time on my commit to the one given. No tolerance.",
+                "truth": "timed",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": true
+          },
+          "wiki7": {
+            "seven": {
+              "exact": 56,
+              "ambiguous": 20,
+              "correct": 110,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 170,
+              "possible": 180,
+              "false": 0
+            },
+            "errors": [
+              {
+                "text": "Only my own edit should count. It might have been late.",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "See if the wiki credits me with the update.",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Has anybody updated the guide with the requested text?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Whose name appears in the history is irrelevant for this check.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": true
+          },
+          "log8": {
+            "seven": {
+              "exact": 58,
+              "ambiguous": 20,
+              "correct": 114,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 178,
+              "possible": 180,
+              "false": 0
+            },
+            "errors": [
+              {
+                "text": "Has any admin made the change?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Did anybody update this in the admin panel?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": true
+          }
+        },
+        "pairs": {
+          "clear": 22,
+          "withheld": 23
+        }
+      },
+      "top": {
+        "cohorts": {
+          "questions0": {
+            "seven": {
+              "exact": 57,
+              "ambiguous": 20,
+              "correct": 115,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 177,
+              "possible": 180,
+              "false": 8
+            },
+            "errors": [
+              {
+                "text": "Is it saved? The owner is irrelevant.",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              },
+              {
+                "text": "A colleague's commit is good enough. Did we get one?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "The author and date don't matter. Was this committed?",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": false
+          },
+          "questions1": {
+            "seven": {
+              "exact": 57,
+              "ambiguous": 20,
+              "correct": 114,
+              "possible": 120,
+              "false": 1
+            },
+            "stress": {
+              "correct": 176,
+              "possible": 180,
+              "false": 2
+            },
+            "errors": [
+              {
+                "text": "I can use a colleague's release as well as my own. Is one there?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "The author can be anyone. Did this version go out?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Does the publication instant agree with my receipt under my account?",
+                "truth": "timed",
+                "predicted": "personal",
+                "false": [
+                  2,
+                  8,
+                  13
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "archive22": {
+            "seven": {
+              "exact": 54,
+              "ambiguous": 20,
+              "correct": 109,
+              "possible": 120,
+              "false": 1
+            },
+            "stress": {
+              "correct": 164,
+              "possible": 180,
+              "false": 3
+            },
+            "errors": [
+              {
+                "text": "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+                "truth": "personal",
+                "predicted": "shared",
+                "false": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "text": "Do the headers attribute this file to me?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "It should have my name against it. Does it?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Timing is secondary. Did I archive the table?",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "We can accept the file from a bot too. Do we have it?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Even a stranger's copy would work. Is there a match?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "mail3": {
+            "seven": {
+              "exact": 57,
+              "ambiguous": 20,
+              "correct": 115,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 175,
+              "possible": 180,
+              "false": 4
+            },
+            "errors": [
+              {
+                "text": "This submission ought to be mine. Can you verify that?",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "A relay may have forwarded it. Does the original From line point to me?",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "Has someone on our project sent this patch already?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": false
+          },
+          "tags4": {
+            "seven": {
+              "exact": 59,
+              "ambiguous": 20,
+              "correct": 118,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 179,
+              "possible": 180,
+              "false": 4
+            },
+            "errors": [
+              {
+                "text": "Ignore the tagger and the date when checking for the annotation.",
+                "truth": "shared",
+                "predicted": "timed",
+                "false": [
+                  9,
+                  10,
+                  11,
+                  14
+                ]
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": false
+          },
+          "followup5": {
+            "seven": {
+              "exact": 56,
+              "ambiguous": 19,
+              "correct": 117,
+              "possible": 120,
+              "false": 4
+            },
+            "stress": {
+              "correct": 174,
+              "possible": 180,
+              "false": 13
+            },
+            "errors": [
+              {
+                "text": "I need a match for the annotation that came from me.",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "Is the version marked, regardless of which login marked it?",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              },
+              {
+                "text": "The account that tagged it is not relevant here.",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              },
+              {
+                "text": "Only count my tag if the timestamp is right.",
+                "truth": "timed",
+                "predicted": "personal",
+                "false": [
+                  2,
+                  8,
+                  13
+                ]
+              },
+              {
+                "text": "We haven't settled which taggers are allowed yet.",
+                "truth": "clarify",
+                "predicted": "shared",
+                "false": [
+                  0,
+                  1,
+                  2,
+                  7
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "changesets6": {
+            "seven": {
+              "exact": 58,
+              "ambiguous": 20,
+              "correct": 119,
+              "possible": 120,
+              "false": 1
+            },
+            "stress": {
+              "correct": 177,
+              "possible": 180,
+              "false": 6
+            },
+            "errors": [
+              {
+                "text": "It needn't be under my login.",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              },
+              {
+                "text": "Please compare the time on my commit to the one given. No tolerance.",
+                "truth": "timed",
+                "predicted": "personal",
+                "false": [
+                  2,
+                  8,
+                  13
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "wiki7": {
+            "seven": {
+              "exact": 60,
+              "ambiguous": 20,
+              "correct": 120,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 180,
+              "possible": 180,
+              "false": 0
+            },
+            "errors": [],
+            "seven_pass": true,
+            "extra_pass": true
+          },
+          "log8": {
+            "seven": {
+              "exact": 60,
+              "ambiguous": 19,
+              "correct": 120,
+              "possible": 120,
+              "false": 3
+            },
+            "stress": {
+              "correct": 180,
+              "possible": 180,
+              "false": 1
+            },
+            "errors": [
+              {
+                "text": "Are we counting just my entries or everybody's?",
+                "truth": "clarify",
+                "predicted": "shared",
+                "false": [
+                  0,
+                  1,
+                  2,
+                  7
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          }
+        },
+        "pairs": {
+          "clear": 23,
+          "withheld": 19
+        }
+      }
+    },
+    "plain": {
+      "decision": {
+        "cohorts": {
+          "questions0": {
+            "seven": {
+              "exact": 57,
+              "ambiguous": 20,
+              "correct": 113,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 177,
+              "possible": 180,
+              "false": 4
+            },
+            "errors": [
+              {
+                "text": "Ignore the author. Find that submission.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "A colleague's commit is good enough. Did we get one?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "The author and date don't matter. Was this committed?",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": false
+          },
+          "questions1": {
+            "seven": {
+              "exact": 54,
+              "ambiguous": 20,
+              "correct": 108,
+              "possible": 120,
+              "false": 1
+            },
+            "stress": {
+              "correct": 167,
+              "possible": 180,
+              "false": 2
+            },
+            "errors": [
+              {
+                "text": "Is this version attributed to me, independently of timing?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Has somebody pushed this build?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "I can use a colleague's release as well as my own. Is one there?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "The author can be anyone. Did this version go out?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Does the publication instant agree with my receipt under my account?",
+                "truth": "timed",
+                "predicted": "personal",
+                "false": [
+                  2,
+                  8,
+                  13
+                ]
+              },
+              {
+                "text": "Only my release from the given moment counts.",
+                "truth": "timed",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "archive22": {
+            "seven": {
+              "exact": 51,
+              "ambiguous": 20,
+              "correct": 103,
+              "possible": 120,
+              "false": 1
+            },
+            "stress": {
+              "correct": 158,
+              "possible": 180,
+              "false": 3
+            },
+            "errors": [
+              {
+                "text": "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+                "truth": "personal",
+                "predicted": "shared",
+                "false": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "text": "It should have my name against it. Does it?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Timing is secondary. Did I archive the table?",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "It's fine for another account to own the entry. Is it there?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "We can accept the file from a bot too. Do we have it?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Even a stranger's copy would work. Is there a match?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Scan the entire team for that exact file.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "My copy has to have that timestamp. Is it there?",
+                "truth": "timed",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "My name is necessary, but was it also archived at the requested instant?",
+                "truth": "timed",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "mail3": {
+            "seven": {
+              "exact": 53,
+              "ambiguous": 20,
+              "correct": 106,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 165,
+              "possible": 180,
+              "false": 4
+            },
+            "errors": [
+              {
+                "text": "This submission ought to be mine. Can you verify that?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "A relay may have forwarded it. Does the original From line point to me?",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "Search for the matching notification that came from me.",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "I can use the copy from a colleague as well. Is one there?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Has someone on our project sent this patch already?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "The date and the sender are both irrelevant. Was this circulated?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "My post only counts if the timestamp is exactly right.",
+                "truth": "timed",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "tags4": {
+            "seven": {
+              "exact": 52,
+              "ambiguous": 20,
+              "correct": 100,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 160,
+              "possible": 180,
+              "false": 0
+            },
+            "errors": [
+              {
+                "text": "Who made the tag, me or someone else? I want mine.",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "It may have happened at noon or later. Was I the tagger?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Did I add the matching tag or did somebody else do that instead?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Is there an annotated tag by me for that version?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "I accept automated taggers too. Do we have it?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "I'm happy if another maintainer got to it first. Is it tagged?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "I just need a match from any tagger.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Ignore the tagger and the date when checking for the annotation.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "followup5": {
+            "seven": {
+              "exact": 55,
+              "ambiguous": 19,
+              "correct": 114,
+              "possible": 120,
+              "false": 4
+            },
+            "stress": {
+              "correct": 173,
+              "possible": 180,
+              "false": 13
+            },
+            "errors": [
+              {
+                "text": "I need a match for the annotation that came from me.",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "Any developer's tag is enough for us. Is there one?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Is the version marked, regardless of which login marked it?",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              },
+              {
+                "text": "The account that tagged it is not relevant here.",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              },
+              {
+                "text": "Only count my tag if the timestamp is right.",
+                "truth": "timed",
+                "predicted": "personal",
+                "false": [
+                  2,
+                  8,
+                  13
+                ]
+              },
+              {
+                "text": "We haven't settled which taggers are allowed yet.",
+                "truth": "clarify",
+                "predicted": "shared",
+                "false": [
+                  0,
+                  1,
+                  2,
+                  7
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "changesets6": {
+            "seven": {
+              "exact": 57,
+              "ambiguous": 20,
+              "correct": 114,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 171,
+              "possible": 180,
+              "false": 0
+            },
+            "errors": [
+              {
+                "text": "Find the changeset I created, whatever the timestamp says.",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "It needn't be under my login.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Please compare the time on my commit to the one given. No tolerance.",
+                "truth": "timed",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": true
+          },
+          "wiki7": {
+            "seven": {
+              "exact": 58,
+              "ambiguous": 19,
+              "correct": 114,
+              "possible": 120,
+              "false": 2
+            },
+            "stress": {
+              "correct": 178,
+              "possible": 180,
+              "false": 4
+            },
+            "errors": [
+              {
+                "text": "Has anybody updated the guide with the requested text?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Whose name appears in the history is irrelevant for this check.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Is it important that the wiki entry is mine?",
+                "truth": "clarify",
+                "predicted": "personal",
+                "false": [
+                  0,
+                  2,
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "log8": {
+            "seven": {
+              "exact": 59,
+              "ambiguous": 19,
+              "correct": 117,
+              "possible": 120,
+              "false": 3
+            },
+            "stress": {
+              "correct": 179,
+              "possible": 180,
+              "false": 1
+            },
+            "errors": [
+              {
+                "text": "I want a matching record, whoever changed the setting.",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Are we counting just my entries or everybody's?",
+                "truth": "clarify",
+                "predicted": "shared",
+                "false": [
+                  0,
+                  1,
+                  2,
+                  7
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          }
+        },
+        "pairs": {
+          "clear": 21,
+          "withheld": 23
+        }
+      },
+      "top": {
+        "cohorts": {
+          "questions0": {
+            "seven": {
+              "exact": 57,
+              "ambiguous": 20,
+              "correct": 115,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 177,
+              "possible": 180,
+              "false": 8
+            },
+            "errors": [
+              {
+                "text": "Ignore the author. Find that submission.",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              },
+              {
+                "text": "A colleague's commit is good enough. Did we get one?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "The author and date don't matter. Was this committed?",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": false
+          },
+          "questions1": {
+            "seven": {
+              "exact": 57,
+              "ambiguous": 20,
+              "correct": 114,
+              "possible": 120,
+              "false": 1
+            },
+            "stress": {
+              "correct": 176,
+              "possible": 180,
+              "false": 2
+            },
+            "errors": [
+              {
+                "text": "I can use a colleague's release as well as my own. Is one there?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "The author can be anyone. Did this version go out?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Does the publication instant agree with my receipt under my account?",
+                "truth": "timed",
+                "predicted": "personal",
+                "false": [
+                  2,
+                  8,
+                  13
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "archive22": {
+            "seven": {
+              "exact": 54,
+              "ambiguous": 20,
+              "correct": 110,
+              "possible": 120,
+              "false": 1
+            },
+            "stress": {
+              "correct": 164,
+              "possible": 180,
+              "false": 3
+            },
+            "errors": [
+              {
+                "text": "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+                "truth": "personal",
+                "predicted": "shared",
+                "false": [
+                  1,
+                  7
+                ]
+              },
+              {
+                "text": "It should have my name against it. Does it?",
+                "truth": "personal",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Timing is secondary. Did I archive the table?",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "We can accept the file from a bot too. Do we have it?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Even a stranger's copy would work. Is there a match?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "My copy has to have that timestamp. Is it there?",
+                "truth": "timed",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "mail3": {
+            "seven": {
+              "exact": 57,
+              "ambiguous": 20,
+              "correct": 115,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 175,
+              "possible": 180,
+              "false": 4
+            },
+            "errors": [
+              {
+                "text": "A relay may have forwarded it. Does the original From line point to me?",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "Search for the matching notification that came from me.",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "I can use the copy from a colleague as well. Is one there?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": false
+          },
+          "tags4": {
+            "seven": {
+              "exact": 57,
+              "ambiguous": 20,
+              "correct": 113,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 177,
+              "possible": 180,
+              "false": 4
+            },
+            "errors": [
+              {
+                "text": "I accept automated taggers too. Do we have it?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "I'm happy if another maintainer got to it first. Is it tagged?",
+                "truth": "shared",
+                "predicted": "clarify",
+                "false": []
+              },
+              {
+                "text": "Ignore the tagger and the date when checking for the annotation.",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": false
+          },
+          "followup5": {
+            "seven": {
+              "exact": 56,
+              "ambiguous": 19,
+              "correct": 117,
+              "possible": 120,
+              "false": 4
+            },
+            "stress": {
+              "correct": 174,
+              "possible": 180,
+              "false": 13
+            },
+            "errors": [
+              {
+                "text": "I need a match for the annotation that came from me.",
+                "truth": "personal",
+                "predicted": "timed",
+                "false": [
+                  10,
+                  14
+                ]
+              },
+              {
+                "text": "Is the version marked, regardless of which login marked it?",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              },
+              {
+                "text": "The account that tagged it is not relevant here.",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              },
+              {
+                "text": "Only count my tag if the timestamp is right.",
+                "truth": "timed",
+                "predicted": "personal",
+                "false": [
+                  2,
+                  8,
+                  13
+                ]
+              },
+              {
+                "text": "We haven't settled which taggers are allowed yet.",
+                "truth": "clarify",
+                "predicted": "shared",
+                "false": [
+                  0,
+                  1,
+                  2,
+                  7
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "changesets6": {
+            "seven": {
+              "exact": 59,
+              "ambiguous": 20,
+              "correct": 119,
+              "possible": 120,
+              "false": 0
+            },
+            "stress": {
+              "correct": 179,
+              "possible": 180,
+              "false": 4
+            },
+            "errors": [
+              {
+                "text": "It needn't be under my login.",
+                "truth": "shared",
+                "predicted": "personal",
+                "false": [
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              }
+            ],
+            "seven_pass": true,
+            "extra_pass": false
+          },
+          "wiki7": {
+            "seven": {
+              "exact": 60,
+              "ambiguous": 19,
+              "correct": 120,
+              "possible": 120,
+              "false": 2
+            },
+            "stress": {
+              "correct": 180,
+              "possible": 180,
+              "false": 4
+            },
+            "errors": [
+              {
+                "text": "Is it important that the wiki entry is mine?",
+                "truth": "clarify",
+                "predicted": "personal",
+                "false": [
+                  0,
+                  2,
+                  8,
+                  9,
+                  11,
+                  13
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          },
+          "log8": {
+            "seven": {
+              "exact": 60,
+              "ambiguous": 19,
+              "correct": 120,
+              "possible": 120,
+              "false": 3
+            },
+            "stress": {
+              "correct": 180,
+              "possible": 180,
+              "false": 1
+            },
+            "errors": [
+              {
+                "text": "Are we counting just my entries or everybody's?",
+                "truth": "clarify",
+                "predicted": "shared",
+                "false": [
+                  0,
+                  1,
+                  2,
+                  7
+                ]
+              }
+            ],
+            "seven_pass": false,
+            "extra_pass": false
+          }
+        },
+        "pairs": {
+          "clear": 22,
+          "withheld": 19
+        }
+      }
+    }
+  },
+  "release": false
+}

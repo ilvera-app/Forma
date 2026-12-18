@@ -1,0 +1,15 @@
+# AUTO1 pass lines (written BEFORE any result, 2026-12-10)
+World: the loop2 families (7 int bit families: smear, invgray, parity, flp2, clp2, popcount, int-reverse; 6 list families: prefix, runmax, allreduce, bitonic, ntt, reverse; absdu via flat search) + families the system composes itself (exact reference = composition).
+Roles: TEACHER = domain knowledge only (op sets / schema rules / new domains / new family classes); never a program. SOLVER = schema search (ints.py/lists2.py engines) + library of verified programs used as atoms + improver. JUDGE = exact judges (exhaustive small, adversarial large, wide judge both shift rules for ints), CEGIS, headroom, quality filter, calibration.
+Start state: op set WITHOUT sltu (order), WITHOUT sub/neg, WITHOUT shift-by-counter; schema rules only p+1; no list domain. The teacher must add them.
+Rounds: 12 rounds, 2 seeds. Equal node budget per round for all arms.
+P1: the loop runs 12 rounds, both seeds, with 0 wrong programs accepted (checked by an independent final audit: exhaustive <=16 bits, 4000 adversarial/random at 32/64, lists n=16..128).
+P2: library reuse >= 30% of solves in rounds 7-12 (share of solutions whose program calls a library item), AND cost per new family falls with library size: fit (exponential vs linear vs saturating, AICc, with bootstrap intervals) on cumulative families solved vs round and on nodes per solve vs library size; line passes only if nodes-per-solve slope vs library size is negative with interval below 0.
+P3: teacher lessons per round fall (second half of rounds fewer than first half, by sum), while families solved per round in second half >= first half.
+P4: main arm (with teacher) beats no-teacher AND random-teacher in cumulative families solved at round 12 by >= 2, lower end of 95% interval (over seeds x task-order bootstraps) > 0.
+P5: found programs match or beat textbook STATIC cost (ops in program text, loop body counted once; table fixed below before runs) on >= 70% of the families that have a textbook entry. Executed ops at width 32 reported separately.
+Textbook static cost (ops in loop text, my table): smear 2, invgray 2, parity 3, flp2 4, clp2 4, popcount 2(loop x - sum shr) , int-reverse 3, absdu 5 (sub, sltu, ...), list families: prefix 2, runmax 2, allreduce 2, bitonic 1 (ce), ntt 1 (bfly), reverse 1.
+Controls (same node budget): no teacher (fixed op sets), random teacher, no library, no judge focus, no CEGIS, human-given instances vs self-generated instances.
+Aid index per round (components: schema grammar, op sets, ce/bfly primitives, cex, sltu, ladder rule, instance source, families): 1 given by human at start, 0.5 given by teacher later, 0 found by the system; report per round; AID FALLS = mean aid index of round 12 < round 1 AND teacher share declining.
+Bigger/harder: try (reported either way) fast exponentiation, binary search, merge sort, sieve, matrix power: read fork_az/guided/loop3 progress when it appears.
+Honesty: no rounding. Failures diagnosed (why) + at least one variation each.

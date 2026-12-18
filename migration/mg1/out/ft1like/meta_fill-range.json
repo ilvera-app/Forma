@@ -1,0 +1,640 @@
+{
+ "lib": "fill-range",
+ "mode": "ft1like",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "isObject",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "val"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 165,
+   "nGood": 165,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 28,
+   "goodRows": 28,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": true,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "transform",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "toNumber"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 165,
+   "nGood": 165,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 14,
+   "goodRows": 14,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "isValidValue",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "value"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 165,
+   "nGood": 165,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 28,
+   "goodRows": 28,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "isNumber",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "num"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 165,
+   "nGood": 159,
+   "nThrow": 6,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 34,
+   "goodRows": 28,
+   "badRows": 6,
+   "goodShare": 0.82,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "zeros",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "input"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 165,
+   "nGood": 165,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 22,
+   "goodRows": 22,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "stringify",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "start",
+    "end",
+    "options"
+   ],
+   "types": [
+    "any",
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 497,
+   "nGood": 426,
+   "nThrow": 71,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 35,
+   "goodRows": 28,
+   "badRows": 7,
+   "goodShare": 0.8,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "pad",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "input",
+    "maxLength",
+    "toNumber"
+   ],
+   "types": [
+    "any",
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 497,
+   "nGood": 438,
+   "nThrow": 59,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 155,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "toMaxLen",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "input",
+    "maxLength"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 394,
+   "nThrow": 52,
+   "nHang": 4,
+   "hangEx": [
+    [
+     {
+      "$cls": 1
+     },
+     {
+      "$big": "123456789012"
+     }
+    ],
+    [
+     [],
+     9007199254740994
+    ],
+    [
+     "😀-bé",
+     {
+      "$big": "123456789012"
+     }
+    ]
+   ],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 151,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "toSequence",
+   "public": false,
+   "calls": [
+    "toMaxLen"
+   ],
+   "deps": [],
+   "params": [
+    "parts",
+    "options",
+    "maxLen"
+   ],
+   "types": [
+    "any",
+    "any",
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 497 typed probes (throws 497, hangs 0)",
+   "nProbe": 497,
+   "nGood": 0,
+   "nThrow": 497,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "toRange",
+   "public": false,
+   "calls": [],
+   "deps": [
+    {
+     "local": "toRegexRange",
+     "module": "to-regex-range",
+     "kind": "pkg"
+    }
+   ],
+   "status": "refused-dep",
+   "why": "old READ: calls another package / node built-in (to-regex-range) directly or through a callee"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "toRegex",
+   "public": false,
+   "calls": [],
+   "deps": [
+    {
+     "local": "toRegexRange",
+     "module": "to-regex-range",
+     "kind": "pkg"
+    }
+   ],
+   "status": "refused-dep",
+   "why": "old READ: calls another package / node built-in (to-regex-range) directly or through a callee"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "rangeError",
+   "public": false,
+   "calls": [],
+   "deps": [
+    {
+     "local": "util",
+     "module": "util",
+     "kind": "builtin",
+     "member": "inspect"
+    }
+   ],
+   "status": "refused-dep",
+   "why": "old READ: calls another package / node built-in (util) directly or through a callee"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "invalidRange",
+   "public": false,
+   "calls": [
+    "rangeError"
+   ],
+   "deps": [],
+   "status": "refused-dep",
+   "why": "old READ: calls another package / node built-in (util) directly or through a callee"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "invalidStep",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "step",
+    "options"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "all any (old READ)",
+   "nProbe": 450,
+   "nGood": 404,
+   "nThrow": 46,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 18,
+   "goodRows": 14,
+   "badRows": 4,
+   "goodShare": 0.78,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": true,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "fillNumbers",
+   "public": false,
+   "calls": [
+    "rangeError",
+    "zeros",
+    "stringify",
+    "transform",
+    "toRange",
+    "toMaxLen",
+    "pad",
+    "toSequence",
+    "toRegex"
+   ],
+   "deps": [],
+   "status": "refused-dep",
+   "why": "old READ: calls another package / node built-in (util,to-regex-range) directly or through a callee"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "fillLetters",
+   "public": false,
+   "calls": [
+    "isNumber",
+    "invalidRange",
+    "toRange",
+    "toRegex"
+   ],
+   "deps": [],
+   "status": "refused-dep",
+   "why": "old READ: calls another package / node built-in (util,to-regex-range) directly or through a callee"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": true,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "fill-range",
+   "file": "index.js",
+   "name": "fill",
+   "public": true,
+   "calls": [
+    "isValidValue",
+    "invalidRange",
+    "isObject",
+    "isNumber",
+    "invalidStep",
+    "fillNumbers",
+    "fillLetters"
+   ],
+   "deps": [],
+   "status": "refused-dep",
+   "why": "old READ: calls another package / node built-in (util,to-regex-range) directly or through a callee"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

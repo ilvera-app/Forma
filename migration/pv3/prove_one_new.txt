@@ -1,0 +1,86 @@
+def prove_one(row, idx, text, exe, rec, nrand=300):
+    import types3 as T
+    types = row['types']; ret = row['retType']
+    r = random.Random(idx * 7 + len(text) % 1000)
+    f = D['funcs'][idx]
+    tt = [T.parse_type(x) for x in types]; rt = T.parse_type(ret)
+    if not all(T.supported(x) for x in tt) or (not T.ret_supported(rt) and ret != 'void'): raise Unsupported('type %s -> %s' % (types, ret))
+    plist, has_vec = T.plans(tt)
+    primonly = all(isinstance(x, str) or (x[0] == 'opt' and x[1] in ('num', 'str', 'bool')) for x in tt)
+    engine.TABLES.clear(); engine.TABLES.update(tables_for(f))
+    PARSED = parse3(text)
+    RA = {'paths': [], 'cuts': [], 'steps': 0}; RB = {'paths': [], 'cuts': [], 'steps': 0}
+    assume = []; consts = []
+    for pl in plist:
+        lits = T.case_lits(pl)
+        engine.DEADLINE[0] = time.time() + 60
+        ra = run_function(D['progs'][f['abs']], f['fn'], None, bound=bound, build=lambda st, pl=pl: pl.build(st, False))
+        asmA = list(pl.assume); leavesA = list(pl.leaves)
+        engine.DEADLINE[0] = time.time() + 60
+        rb, entry, fn = rust3_run(text, None, bound=bound, parsed=PARSED, build=lambda st, pl=pl: pl.build(st, True))
+        for R, src in ((RA, ra), (RB, rb)):
+            R['paths'] += [(p + lits, k, s) for p, k, s in src['paths']]
+            R['cuts'] += [(p + lits, w) for p, w in src['cuts']]
+        assume += [Implies(And(*lits), a) if lits else a for a in asmA]
+        for c, _ in leavesA:
+            if not any(c.eq(x) for x in consts): consts.append(c)
+    rec['paths'] = (len(RA['paths']), len(RB['paths'])); rec['plans'] = len(plist)
+    eq = check_equiv2(RA, RB, consts, assume=assume, ms1=2500, ms2=9000, total_s=60, consts=consts)
+    if has_vec and eq.get('status') == 'equal' and eq.get('domain') == 'all':
+        eq['domain'] = 'bounded-vec'; eq['vec_max'] = T.VEC_MAX
+    if any(c[1] == 'loop-bound' for c in RA['cuts'] + RB['cuts']) and os.environ.get('NOINV') != '1' and len(plist) == 1 and primonly:
+        # UNBOUNDED loops: relational invariant (inv.py). Only an upgrade: kept when z3 proves equality for any number of iterations
+        try:
+            import inv
+            pl0 = plist[0]
+            def mkA(): return run_function(D['progs'][f['abs']], f['fn'], None, bound=bound, build=lambda st: pl0.build(st, False))
+            def mkB(): return rust3_run(text, None, bound=bound, parsed=PARSED, build=lambda st: pl0.build(st, True))[0]
+            engine.DEADLINE[0] = time.time() + 60
+            RA2, RB2, asm2, summ = inv.prove_loops(mkA, mkB, f['fn']['body'], PARSED[0][PARSED[2]]['body'], time.time() + 70)
+            eq2 = check_equiv2(RA2, RB2, consts, assume=assume + asm2, ms1=2500, ms2=9000, total_s=60, consts=consts)
+            rec['inv'] = {'status': eq2.get('status'), 'loops': summ, 'cuts': eq2.get('active_cuts')}
+            if eq2.get('status') == 'equal' and eq2.get('domain') == 'all' and not eq2.get('active_cuts'):
+                eq = dict(eq2); eq['mode'] = 'loop-invariant'; eq['loops'] = summ; RA, RB = RA2, RB2
+        except Unsupported as e: rec['inv_fail'] = str(e)[:120]
+        except Exception as e: rec['inv_fail'] = 'error: ' + repr(e)[:120]
+    rec.update(eq)
+    # inputs: tests (compiled Rust exe vs real node on the same inputs)
+    cases = [[T.gen(x, r) for x in tt] for _ in range(nrand)]
+    lines = ['[' + ','.join(T.to_json(x, v) for x, v in zip(tt, c)) + ']' for c in cases]
+    outl = run_exe(exe, lines)
+    real = real_eval(idx, [[T.to_enc(x, v) for x, v in zip(tt, c)] for c in cases], 't')
+    ntest = bad = nvals = 0; ex = None
+    for c, ln, rr in zip(cases, outl, real):
+        try: e = T.exe_dec(ln, rt if ret != 'void' else 'void')
+        except Exception as exn: e = ['bad', repr(exn)[:60]]
+        if rr[0] == 'hang' or e[0] == 'hang': continue
+        ntest += 1
+        if e[0] != 'throw': nvals += 1
+        if not T.same(e, rr):
+            bad += 1; ex = ex or {'args': [T.to_enc(x, v) for x, v in zip(tt, c)], 'node': rr, 'rust': e}
+    rec['tests'] = {'n': ntest, 'values': nvals, 'diff': bad, 'ex': ex}
+    st = rec.get('status')
+    conf = []
+    if st == 'diff' and primonly:
+        for w in rec.get('witnesses', []):
+            js = '[' + ','.join(('null' if a[0] == 'u' else ('true' if a[1] else 'false') if a[0] == 'b' else '"%s"' % a[1] if a[0] == 'd' else '[' + ','.join(map(str, a[1])) + ']') for a in w) + ']'
+            e = T.exe_dec(run_exe(exe, [js])[0], rt)
+            rr = real_eval(idx, [w], 'w')[0]
+            conf.append({'args': w, 'rust': e, 'node': rr, 'differ': (not T.same(e, rr)) and e[0] != 'hang' and rr[0] != 'hang'})
+        rec['confirm'] = conf
+    unb = (rec.get('domain') == 'all' and not rec.get('active_cuts'))
+    bnd = (rec.get('domain') == 'bounded-vec' and not rec.get('active_cuts'))
+    witness_ok = any(c['differ'] for c in conf)
+    if st == 'diff':
+        rec['final'] = 'REFUTED' if (witness_ok or bad) else 'UNKNOWN'
+        rec['counterexample'] = next((c for c in conf if c['differ']), rec['tests']['ex'] if bad else None)
+    elif st == 'equal':
+        if bad: rec['final'] = 'FALSE-PROOF' if unb else 'REFUTED'; rec['counterexample'] = ex
+        else: rec['final'] = 'PROVEN' if unb else 'BOUNDED'
+        if bnd and not bad: rec['bounds'] = 'Vec parameters of length <= %d' % T.VEC_MAX
+    else:
+        rec['final'] = 'REFUTED' if bad else 'UNKNOWN'      # a real differing input (compiled Rust vs real node) refutes even when the solver timed out
+        if bad: rec['counterexample'] = ex
+    return rec
+
+

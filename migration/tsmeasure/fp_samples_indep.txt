@@ -1,0 +1,241 @@
+MID-independent pairs: one random pair from each of 1261 blocks, 60 kept
+
+#1 [zod] packages/zod/src/v4/core/api.ts:1804   (OPT says: independent, PES says: opaque)
+   A: const truthySet = new Set(truthyArray);
+   B: const booleanSchema = new _Boolean({ type: "boolean", error: params.error });
+
+#2 [date-fns] pkgs/core/src/eachDayOfInterval/index.ts:76   (OPT says: independent, PES says: independent)
+   A: const endTime = reversed ? +start : +end;
+   B: const dates: EachDayOfIntervalResult<IntervalType, Options> = [];
+
+#3 [trpc] packages/server/src/adapters/node-http/incomingMessageToRequest.ts:221   (OPT says: independent, PES says: shared)
+   A: res.once('close', onClose);
+   B: const request = new Request(url, init);
+
+#4 [trpc] packages/server/src/unstable-core-do-not-import/stream/utils/mergeAsyncIterables.ts:37   (OPT says: independent, PES says: opaque)
+   A: state = 'idle';
+   B: onResult({ status: 'yield', value: result.value });
+
+#5 [trpc] packages/next/src/app-dir/create-action-hook.tsx:138   (OPT says: independent, PES says: shared)
+   A: const transformed = transformResult(data, transformer.output);
+   B: observer.complete();
+
+#6 [trpc] packages/client/src/links/wsLink/wsClient/wsClient.ts:113   (OPT says: independent, PES says: shared)
+   A: this.reconnectRetryDelay = opts.retryDelayMs ?? exponentialBackoff;
+   B: this.connectionState = behaviorSubject< TRPCConnectionState<TRPCClientError<AnyTRPCRouter>> >({ type: 'state', state: lazyOptions.enabled ? 'idle' : 'connecting', error: null, });
+
+#7 [zod] packages/zod/src/v4/core/json-schema-processors.ts:501   (OPT says: independent, PES says: shared)
+   A: const a = processSchema(def.left, ctx as any, { ...params, path: [...params.path, "allOf", 0], });
+   B: json.allOf = allOf;
+
+#8 [date-fns] pkgs/core/src/locale/eo/_lib/formatDistance/index.ts:90   (OPT says: independent, PES says: independent)
+   A: let result;
+   B: const tokenValue = formatDistanceLocale[token];
+
+#9 [trpc] tooling/release/src/notes.ts:331   (OPT says: independent, PES says: independent)
+   A: if (blocks.length === 0) { blocks.push('No changes to the published packages.'); }
+   B: const listed = new Set(opts.entries.map(({ url }) => url));
+
+#10 [zod] packages/zod/src/v4/core/json-schema-processors.ts:798   (OPT says: independent, PES says: independent)
+   A: processSchema(def.innerType, ctx as any, params);
+   B: let catchValue: any;
+
+#11 [ky] source/utils/merge.ts:175   (OPT says: independent, PES says: independent)
+   A: const isHeadersInstance = source instanceof globalThis.Headers;
+   B: const result: Record<string, string | undefined> = {};
+
+#12 [zod] packages/zod/src/v4/locales/ur.ts:14   (OPT says: independent, PES says: independent)
+   A: function getSizing(origin: string): { unit: string; verb: string } | null { return Sizable[origin] ?? null; }
+   B: const FormatDictionary: { [k in $ZodStringFormats | (string & {})]?: string; } = { regex: "ان پٹ", email: "ای میل ایڈریس", url: "یو آر ایل", emoji: "ایموجی", uuid: "یو یو آئی ڈی", uuidv4: "یو یو آئی ڈی وی 4", uuidv6: "یو یو آئی ڈی وی 6", nanoid: "نینو آئی ڈی",
+
+#13 [trpc] packages/client/src/internals/dataLoader.ts:95   (OPT says: independent, PES says: shared)
+   A: destroyTimerAndPendingItems();
+   B: for (const items of groupedItems) { if (!items.length) { continue; } const batch: Batch<TKey, TValue> = { items, }; for (const item of items) { item.batch = batch; } const promise = batchLoader.fetch(batch.items.map((_item) => _item.key)); promise .then(async 
+
+#14 [date-fns] pkgs/core/src/sub/index.ts:71   (OPT says: independent, PES says: shared)
+   A: const withoutDays = subDays(withoutMonths, days + weeks * 7, options);
+   B: const secondsToSub = seconds + minutesToSub * 60;
+
+#15 [date-fns] pkgs/core/src/locale/hy/_lib/formatDistance/index.ts:90   (OPT says: independent, PES says: independent)
+   A: let result;
+   B: const tokenValue = formatDistanceLocale[token];
+
+#16 [trpc] packages/server/src/adapters/aws-lambda/index.ts:118   (OPT says: independent, PES says: shared)
+   A: const createContext: ResolveHTTPRequestOptionsContextFn<TRouter> = async ( innerOpts, ) => { return await opts.createContext?.({ event, context, ...innerOpts }); };
+   B: await planner.toStream(response, responseStream);
+
+#17 [zod] packages/zod/src/v4/core/visit.ts:43   (OPT says: independent, PES says: shared)
+   A: const cached = cache.get(s);
+   B: const mapped = fn(inner, inner !== s);
+
+#18 [zod] packages/zod/src/v4/core/parse.ts:182   (OPT says: independent, PES says: independent)
+   A: const ctx: schemas.ParseContextInternal = _ctx ? { ..._ctx, async: true, abortEarly: true } : { async: true, abortEarly: true };
+   B: if (result instanceof Promise) result = await result;
+
+#19 [trpc] packages/react-query/src/rsc.tsx:115   (OPT says: independent, PES says: shared)
+   A: const args = [...opts.args];
+   B: const promise = proc(input);
+
+#20 [trpc] packages/server/src/unstable-core-do-not-import/http/contentType.ts:107   (OPT says: independent, PES says: opaque)
+   A: const paths = isBatchCall ? opts.path.split(',') : [opts.path];
+   B: const type: ProcedureType | 'unknown' = types.values().next().value ?? 'unknown';
+
+#21 [trpc] packages/server/src/unstable-core-do-not-import/stream/sse.ts:430   (OPT says: independent, PES says: opaque)
+   A: await reader.cancel().catch(() => { // An errored stream has already reported its failure through read(). });
+   B: _es = null;
+
+#22 [zod] packages/zod/src/v4/locales/sv.ts:6   (OPT says: independent, PES says: independent)
+   A: const Sizable: Record<string, { unit: string; verb: string }> = { string: { unit: "tecken", verb: "att ha" }, file: { unit: "bytes", verb: "att ha" }, array: { unit: "objekt", verb: "att innehålla" }, set: { unit: "objekt", verb: "att innehålla" }, map: { unit
+   B: const TypeDictionary: { [k in errors.$ZodInvalidTypeExpected | (string & {})]?: string; } = { nan: "NaN", number: "antal", array: "lista", };
+
+#23 [trpc] www/src/components/sponsors/jelly.ts:120   (OPT says: independent, PES says: shared)
+   A: const hard = length(dx, dy) * stretch * 8;
+   B: this.qvx[index] = (this.qvx[index] ?? 0) + dx * stretch * 8 * scale;
+
+#24 [zod] packages/zod/src/v4/mini/schemas.ts:589   (OPT says: independent, PES says: independent)
+   A: const enc = params?.enc ?? "hex";
+   B: const regex = core.regexes[format as keyof typeof core.regexes] as RegExp;
+
+#25 [zod] packages/zod/src/v4/core/json-schema-processors.ts:778   (OPT says: independent, PES says: independent)
+   A: const def = schema._zod.def as schemas.$ZodDefaultDef;
+   B: const seen = ctx.seen.get(schema)!;
+
+#26 [zod] packages/zod/src/v4/core/compile.ts:2128   (OPT says: independent, PES says: shared)
+   A: const symsVar = newVar(ctx);
+   B: doc.write(`const ${keysVar} = Object.getOwnPropertyNames(${accessor});`);
+
+#27 [zod] packages/zod/src/v4/core/compile.ts:2184   (OPT says: independent, PES says: shared)
+   A: const valVar = newVar(ctx);
+   B: doc.write(`const ${outputVar} = new Set();`);
+
+#28 [zod] packages/bench/memory/own-props.ts:35   (OPT says: independent, PES says: independent)
+   A: const closures = report.filter( (r) => (r.kind === "function" || r.kind.startsWith("accessor")) && r.perInstance === "YES" );
+   B: console.log(`\n=== ${label} ===`);
+
+#29 [trpc] www/src/components/sponsors/jelly.ts:594   (OPT says: independent, PES says: shared)
+   A: pause();
+   B: container.removeEventListener('pointercancel', onLeave);
+
+#30 [ky] source/core/Ky.ts:592   (OPT says: independent, PES says: independent)
+   A: await Promise.resolve();
+   B: let response = beforeRequestResponse ?? await this.#retry();
+
+#31 [trpc] www/src/demos/kit/network.ts:31   (OPT says: independent, PES says: independent)
+   A: const done = requests .filter((request) => request.status === 'done') .toSorted((a, b) => a.startedAt - b.startedAt);
+   B: const lengths = new Map<number, number>();
+
+#32 [zod] packages/zod/src/v4/core/schemas.ts:240   (OPT says: independent, PES says: independent)
+   A: let isAborted = util.aborted(payload);
+   B: let asyncResult!: Promise<unknown> | undefined;
+
+#33 [zod] packages/bench/memory/snapshot.ts:42   (OPT says: independent, PES says: shared)
+   A: collect();
+   B: const file = path.join(os.tmpdir(), `zod-mem-${tag}-${process.pid}.heapsnapshot`);
+
+#34 [trpc] packages/server/src/observable/operators.ts:101   (OPT says: independent, PES says: independent)
+   A: observers = new Set();
+   B: isConnecting = false;
+
+#35 [zod] packages/zod/src/v4/classic/schemas.ts:1530   (OPT says: independent, PES says: shared)
+   A: _ensureDefaultMemoizer();
+   B: inst._zod.processJSONSchema = (ctx, json, params) => processors.arrayProcessor(inst, ctx, json, params);
+
+#36 [zod] packages/zod/src/v4/classic/schemas.ts:1960   (OPT says: independent, PES says: shared)
+   A: _ensureDefaultMemoizer();
+   B: inst.valueType = def.valueType;
+
+#37 [date-fns] pkgs/tz/src/tzOffset/index.ts:53   (OPT says: independent, PES says: independent)
+   A: const hours = +(values[0] || 0);
+   B: const minutes = +(values[1] || 0);
+
+#38 [trpc] packages/server/src/unstable-core-do-not-import/stream/jsonl.ts:452   (OPT says: independent, PES says: shared)
+   A: streamController.close();
+   B: reader.releaseLock();
+
+#39 [zod] packages/zod/src/v4/core/schemas.ts:3578   (OPT says: independent, PES says: shared)
+   A: const memo = core.globalConfig.memoizer;
+   B: capSize(inst, setSize);
+
+#40 [zod] packages/bench/metabench.ts:152   (OPT says: independent, PES says: opaque)
+   A: console.log(` benchmarking ${chalk.white(this.name)} with ${this.runner}`);
+   B: await suite.run();
+
+#41 [date-fns] pkgs/core/src/locale/lb/_lib/formatRelative/index.ts:5   (OPT says: independent, PES says: independent)
+   A: const day = date.getDay();
+   B: let result = "'läschte";
+
+#42 [date-fns] pkgs/core/src/setQuarter/index.ts:42   (OPT says: independent, PES says: independent)
+   A: const date_ = toDate(date, options?.in);
+   B: const diff = quarter - oldQuarter;
+
+#43 [trpc] packages/openapi/src/schemaExtraction.ts:117   (OPT says: independent, PES says: independent)
+   A: const registry = getZodGlobalRegistry();
+   B: if (topMeta?.description) { map.self = topMeta.description; hasAny = true; }
+
+#44 [trpc] packages/server/src/adapters/ws.ts:869   (OPT says: independent, PES says: shared)
+   A: for (const sub of clientSubscriptions.values()) { sub.abort(); }
+   B: abortController.abort();
+
+#45 [zod] packages/zod/src/v4/core/util.ts:1267   (OPT says: independent, PES says: shared)
+   A: installing = inst._zod;
+   B: Object.defineProperty(proto, key, { configurable: true, get(this: any) { // Shadowed before computing so a re-entrant read from a recursive schema resolves to undefined instead of running the getter again. Object.defineProperty(this, key, breaker); const outer
+
+#46 [trpc] www/src/components/page-actions.tsx:37   (OPT says: independent, PES says: opaque)
+   A: const markdownPath = `${props.basePath}/${props.slug}.md`;
+   B: const [status, setStatus] = useState<'Copied' | 'Copy failed' | 'Copy page'>( 'Copy page', );
+
+#47 [zod] packages/zod/src/v4/core/json-schema-generator.ts:121   (OPT says: independent, PES says: independent)
+   A: this.ctx.sharedDefsExtractedFor = undefined;
+   B: this.ctx.sharedEmitDoneFor = undefined;
+
+#48 [date-fns] pkgs/core/src/locale/mt/_lib/formatDistance/index.ts:95   (OPT says: independent, PES says: independent)
+   A: let result;
+   B: const tokenValue = formatDistanceLocale[token];
+
+#49 [date-fns] pkgs/core/src/parseISO/index.ts:125   (OPT says: independent, PES says: independent)
+   A: const dateStrings: DateString = {};
+   B: const array = dateString.split(patterns.dateTimeDelimiter);
+
+#50 [trpc] www/src/components/search.tsx:399   (OPT says: independent, PES says: independent)
+   A: const index = first + at;
+   B: const entry = hit.entry;
+
+#51 [zod] packages/zod/src/v4/core/registries.ts:53   (OPT says: independent, PES says: shared)
+   A: if (meta && typeof meta === "object" && "id" in meta) { this._idmap.delete(meta.id!); }
+   B: this._map.delete(schema);
+
+#52 [trpc] tooling/release/src/version.ts:106   (OPT says: independent, PES says: independent)
+   A: const own = pkg.name === undefined ? undefined : versions.get(pkg.name);
+   B: for (const field of dependencyFields) { const deps = pkg[field] as Record<string, string> | undefined; if (deps === undefined) { continue; } result[field] = Object.fromEntries( Object.entries(deps).map(([name, range]) => [ name, range.startsWith('workspace:') 
+
+#53 [trpc] packages/client/src/internals/dataLoader.ts:152   (OPT says: independent, PES says: shared)
+   A: item.reject = reject;
+   B: item.resolve = resolve;
+
+#54 [trpc] packages/client/src/links/internals/httpUtils.ts:222   (OPT says: independent, PES says: independent)
+   A: meta.response = res;
+   B: meta.responseJSON = json;
+
+#55 [date-fns] pkgs/core/src/tp/differenceInCalendarWeeks/index.ts:8   (OPT says: independent, PES says: shared)
+   A: const laterStartOfWeek = tpStartOfWeek(laterDate, weekStartsOn);
+   B: const earlierStartOfWeek = tpStartOfWeek(earlierDate, weekStartsOn);
+
+#56 [date-fns] pkgs/core/src/locale/nb/_lib/formatDistance/index.ts:90   (OPT says: independent, PES says: independent)
+   A: let result;
+   B: const tokenValue = formatDistanceLocale[token];
+
+#57 [zod] packages/zod/src/v4/mini/schemas.ts:1260   (OPT says: independent, PES says: independent)
+   A: const params = hasRest ? _params : _paramsOrRest;
+   B: const rest = hasRest ? _paramsOrRest : null;
+
+#58 [trpc] packages/server/src/adapters/ws.ts:213   (OPT says: independent, PES says: independent)
+   A: const clientSubscriptions = new Map<number | string, AbortController>();
+   B: function respondOrReport(response: () => TRPCResponseMessage) { let message: TRPCResponseMessage | null = null; try { message = response(); respond(message); } catch (cause) { reportConnectionError(cause); if (message === null) { return; } try { respond({ id: 
+
+#59 [trpc] www/src/demos/loader-handles.tsx:291   (OPT says: independent, PES says: opaque)
+   A: setPlaying(false);
+   B: setStep(step - 1);
+
+#60 [trpc] packages/server/src/adapters/node-http/writeResponse.ts:19   (OPT says: independent, PES says: opaque)
+   A: resolve();
+   B: cleanup();

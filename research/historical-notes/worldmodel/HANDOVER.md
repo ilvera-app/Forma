@@ -1,0 +1,58 @@
+# HANDOVER: everything from the chat session, for the Claude Code session
+
+Written 2026-11-22 (evening). Folder on the owner's PC: `C:\Users\ilver\Desktop\AI`. Read CLAUDE.md (rules for answering) and this file first.
+
+## 1. The owner and how to answer (repeat of CLAUDE.md)
+- ADHD + dysphasia: very short, plain, jargon-free replies; at most one simple question at a time; short status messages often; no long silences.
+- Standing messages (his words, in his spirit): "partly is not an answer I will take"; "all I need is proven results that are just correct with no caveats or buts, no matter how small"; "we aren't an LLM, we need 100% accuracy; our thing is parallel, super fast, reliable, bug free code"; "this would be an AI model and not code"; "we also don't want to make rules for every single part of computer science or by the end we will write a brute-force program instead of AI"; "too much jargon is bad"; "one small part at a time"; "don't invent designs (label proposals)".
+- He swears when frustrated (compute money): "without this I'm gonna waste 10 euro on compute on nothing". Respond calmly and honestly, do not spend his money without a clear yes.
+
+## 2. The goal (his design, in plain words)
+A new kind of AI for software development. Text in; the output is NOT text. The AI only edits a latent, code-like OBJECT by kernel-checked correct moves ("only correct moves possible"). Zoom out / zoom in (rough parts first, details later); syntax comes last (printers). About 10,000x faster than LLM generation; 100% accurate; deterministic; verification inside; the outside world (networks, hardware, cloud) is part of the intent; settable reasoning-time limit and a visible "can't"; undo belongs to the framework.
+Benchmark he wants: rewrite a whole repository into another language with identical behaviour; real migrations, feature implementations, bug fixes; accuracy must NOT fall with size.
+He wants (latest): natural-language task input, world knowledge, whole-repo view, very compact knowledge (not words), exactness, all together. He decided GPUs may be rented, BUT in the end agreed to hold the money until the language grows (see section 7).
+
+## 3. Architecture (details: worldmodel/ARCHITECTURE.md)
+OBJECT (wish tree, code at leaves) · KERNEL (255 lines Lean, sha256 a109d06941d54fd4, unchanged, generic over languages) · PROPOSER (untrusted model) · PRINTER (object to target language) · INTENT (words to wish; outside world included) · FRAME (step limit, honest "can't", undo).
+Proven in Lean 4.36.0 (about 3,300 lines, 197 theorems, only 3 standard axioms, must-fail controls fail): World3, Loose3, Outside3, Intent3, Slots3, Bridge3, Obj3, Plan3, DPlan3, zoom, parallel, Sec3, Cost3, ArithX, DPlanIdx, DPlanFast (fast independence check proven equal to the list version). `python3 audit.py` in worldmodel/ re-checks everything (24 PASS, 0 FAIL at last run).
+Scale (Z1): indexed split checks proven equal; local change flat; full check n log n; memory about 1.3 KB per part.
+
+## 4. The learned proposer (folder model/)
+- The model never writes text: it fills the next open hole of a tree, one node per move (30 moves: P0..P7 params, LIT (as pointer into the source's k-th NUM token), NAN, INF, TRUE, FALSE, NEG, NOT, ADD SUB MUL DIV MOD, LT LE GT GE, EQN NEN EQB NEB, ITEN, ITEB). Legality machine (moves.py Builder) allows only type-correct moves.
+- Language covered: pure TypeScript functions over `number`/`boolean` parameters: arithmetic, comparisons, ternary/if/&&/||, const. NOTHING else (no strings, records, calls, loops). Z8 measurement on 2,792 real commits: only 0.1% of changed functions fit.
+- Model 2: d=64, 4 heads, FF 192, 2 enc + 2 dec layers, 223,743 parameters, JAX on CPU, own Adam; ordinal embeddings, last-pointer feature, relative-ordinal pointer bias, cached decoding. Best checkpoint `model/ckpt2_v2d.pkl` (M6).
+- Propose-check-retry: 8 candidates (greedy + 7 sampled), checker runs the ORIGINAL TypeScript in node on 5,000 inputs plus boundary combos, accepted ones re-checked on 100,000; none passes = visible CAN'T.
+- Numbers (all small CPU tests): M6 v2d: chain functions 95.8% exact, big set 70.5% (v2_large, n=1,959), small test 98.2%, real 180 of 180. Flat hazard 0.55-0.8% per move; 85% of first errors are an operator confused with another operator present in the source (alignment/lookup error).
+- Experiments this window: T1 latent thoughts (model3.py, train3.py, LAT=K): big 69.8% (none) vs 68.2% (2 thoughts): no gain. T2 vector per part (t2.py): size 16 gives 31% exact, size 64 about 50%: vectors good for finding, not exact content. T3 alignment loss (liftlib_a.js, teach_a.js, common3.py, model4.py/model5.py, train4.py, data v5): 61.2% vs matched control 69.3%: worse, switched off. Honest limits: 2,000-step warm-start tests; one seed; tests are not proofs for real languages.
+- v1 chain for a file: `v1_extract.js` (find and lift functions, report why not) + `v1_apply.py FILE.ts CKPT [ts|py] [K]` writes `FILE.v1out.ts` or `.v1out.py` (+ `.v1report.json`). Python printer uses helper functions `_div`, `_mod` so JavaScript number semantics are kept. Demo on a 5-function file: 2 rewritten, 3 reported "can't" (Math.floor call, string parameter, one model failure). NOT yet done: an independent check of the Python output against node (should be added).
+
+## 5. Data and the training package
+- gen.py (random TypeScript functions, profiles mix/large/chain/any3), teach.js / teach_a.js (real lifter; _a adds source-position labels), common2.py / common3.py (arrays), prep*.py. v6 data: 693,416 train + 20,000 val (chain 270k, large 217k, mix 226k, fresh seeds, held-out sets blocked); 26% of functions have more than 40 moves; functions over 96 moves / 192 tokens were dropped (about 86k) because model limits are TMAX=192, SMAX=96.
+- v1_package/: run.sh (setup / check / train), README_FIRST.txt, train_gpu.py (resumable, EMA, time budget, STOP file), model5.py (AUX default 0), model2.py, common2.py, moves.py, data/v6_train.npz + v6_val.npz. Default model for a 4090: MCFG=640,10,64,2560,5,5 (about 58M parameters, my estimate), TOK=64000, HOURS=12. Tested only on CPU with a tiny model (60 steps, checkpoint, validation, resume all work). NOT tested on a GPU.
+- Not copied to this folder (regenerable, 13 GB + 5 GB): raw jsonl files (data/g_*, t_*, ta_*, data6/*). Regenerate with `model/mkdata.sh` and `model/build_v6.sh` (deterministic seeds; node must handle chunks under 500 MB: split gen files with `split -l 60000` before teach_a.js). Held-out sets (v2_test, v2_large, v2_chaintest, v2_real, v2_realmut) ARE copied.
+
+## 6. Research done (cite if repeated)
+Large Concept Models arXiv 2412.08821; xRAG 2405.13792; Coconut 2412.06769; Memory Layers at Scale 2412.09764; RAPTOR 2401.18059; IRCoder 2403.03894; Diffusion on Syntax Trees 2405.20519; Type-Constrained Code Generation 2504.09246; AlphaEvolve; VL-JEPA 2512.10942; TinyStories 2305.07759; RepoMod-Bench 2602.22518 (agents 91.3% under 10K lines, 15.3% above 50K); RepoTransBench 2412.17744 (best 32.8%). This window: Coarse-to-Fine Decoding (Dong & Lapata 2018, arXiv 1805.04793); Tree-to-tree Neural Networks for Program Translation (Chen, Liu, Song 2018, arXiv 1802.03691; attention locates the source subtree for each target non-terminal); DreamCoder (Ellis et al. 2021, library learning: macro-moves idea); TranX (Yin & Neubig 2018, arXiv 1810.02720; AST action transitions); Supervised attention (Liu et al. 2016, COLING C16-1291; our T3 was this idea and hurt); Levenshtein Transformer (arXiv 1905.11006); Mercury diffusion code LLM (arXiv 2506.17298) and ParallelBench (arXiv 2510.04767: parallel decoding trade-offs); IR-based code translation (arXiv 2207.03578); Program Translation via Code Distillation (arXiv 2310.11476).
+Files: worldmodel/RESEARCH_NOTE.md, BIG_MODEL_PLAN.md, ROADMAP.md. NOT YET WRITTEN: COMBINED_ARCHITECTURE.md (planned synthesis: concept vectors to find, exact records for exact facts, zoom tree, kernel-checked moves; honest status: T1/T2/T3 did not support the fancy parts yet). Proposals not tested: four parts reader/mover/judges/printers; sealed boxes with declared read/write labels; five non-text memories (code object, history as moves, world as contracts, rough zoom vectors, skills in weights); learned macro-moves (DreamCoder-style) to cut moves per function; coarse-to-fine sketch-then-fill using zoom; copy-subtree move.
+
+## 7. Where we stand and what to do next
+Honest: far from the wanted capability. Only the number/boolean slice works; no natural-language input, world knowledge, whole-repo view; exactness drops from about 98% (small) to about 70% (big).
+Decision with the owner (do not spend compute before this is done): grow the language one small part at a time, each tested on CPU with a tiny model: (1) calls to built-ins (Math.floor/abs/min/max...) and strings; (2) records and fields; (3) calls to the project's other functions (whole-repo view: signatures of other functions as input); (4) natural-language task input and compact knowledge; (5) then rent one GPU for the big run (RunPod RTX 4090 about $0.34-0.74/h, Vast.ai from about $0.14/h; 12 h about $2-9; prices from a Sept 2026 article; speeds are my estimates, not measured). JAX CUDA 12 supports his old GTX-class cards (SM 5.2+) but the old 1060 PC was never located.
+Also open: error-mode fix (alignment) needs a different idea than the loss that hurt (candidates: copy-subtree move, macro-moves, sketch-then-fill); independent Python-vs-node check for the Python printer; CHARTER/ARCHITECTURE section 8 updates beyond the lines already appended; Z1 leftovers (smaller layout, derived parent wishes, certFor, one-time zoom-out cost); proper literature survey before any novelty claim; per-commit Z8 tests.
+Earlier unanswered question from me: "grow the core with strings, records, calls?" He then asked for everything together; the order above is my proposal.
+
+## 8. Machines
+- This PC "xgstation": Windows, AMD Ryzen 7 5825U (8 cores/16 threads), 36 GB RAM, AMD integrated graphics only (no Nvidia, no CUDA), Python NOT installed at the time. Elan (Lean) is installed (~/.elan). The old sandbox here had 2 CPU cores, no GPU.
+- Laptop "ilvera" (192.168.1.111, Fedora bootc, GTX 1050 Mobile, 8 GB RAM, no driver) is the OS test lab of the separate Ilvera OS project: read-only only; never deploy/reboot (owner explicitly chose NOT to install a driver there).
+- The "GTX 1060 Linux PC" the owner mentioned: not found on the network.
+- Old absolute paths to fix after moving: /home/claude/model, /home/claude/tsmeasure/tools/node_modules (NODE_PATH; install with `npm i typescript` in tsmeasure/tools), /tmp/*. Needs: Python 3 with numpy and jax (CPU: pip install jax), Node with TypeScript, Lean 4.36.0.
+- Training in the old sandbox only survives while a reply is running; on this PC use a normal long process.
+
+## 9. Folder map (all under C:\Users\ilver\Desktop\AI)
+CLAUDE.md, HANDOVER.md, MANIFEST.md (every file listed with size)
+worldmodel/ : docs (CHARTER, ARCHITECTURE, ROADMAP, BIG_MODEL_PLAN, RESEARCH_NOTE, HANDOVER), all Lean files + c/ + audit.py + benchmarks + model/ (older copy), commit_scan.js, z8_scan1.json
+work/ : Lean working copy (DPlanIdx, DPlanFast, ...)
+model/ : python/js model code, checkpoints (ckpt2_*, ckpt3_*, ckpt4_*), data/ (held-out sets v2_*, v3-v5 train npz), z8/, logs
+v1_package/ : the GPU training package (with data/v6)
+slice/ toyworld/ tsmeasure/ : earlier measurement and demo work (tsmeasure/repos and tools/node_modules not copied: re-clone / npm install)
+snapshots/ : earlier tarballs (model_step1/2, worldmodel_final) and audit_run1.txt

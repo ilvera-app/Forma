@@ -1,0 +1,198 @@
+{
+  "metrics": {
+    "keep1": {
+      "multi": {
+        "n": 182,
+        "complete": 52,
+        "any_hit": 162,
+        "recalled": 277,
+        "wasted": 1543,
+        "fractional": 0.58423
+      },
+      "single": {
+        "n": 618,
+        "complete": 509,
+        "any_hit": 509,
+        "recalled": 509,
+        "wasted": 5671,
+        "fractional": 0.82362
+      },
+      "transfer": {
+        "n": 111,
+        "complete": 24,
+        "any_hit": 96,
+        "recalled": 161,
+        "wasted": 949,
+        "fractional": 0.53381
+      },
+      "paired": {
+        "gained": 1,
+        "lost": 0,
+        "delta": 1,
+        "projects_up": 1,
+        "projects_down": 0,
+        "interval": [
+          0.0,
+          0.01762114537444934
+        ]
+      },
+      "single_change": {
+        "gained": 0,
+        "lost": 1,
+        "delta": -1,
+        "projects_up": 0,
+        "projects_down": 1,
+        "interval": [
+          -0.005222045832916367,
+          0.0
+        ]
+      },
+      "all": {
+        "n": 800,
+        "complete": 561,
+        "any_hit": 671,
+        "recalled": 786,
+        "wasted": 7214,
+        "fractional": 0.76916
+      },
+      "changed": 43,
+      "random_mean": 51.019,
+      "random_interval": [
+        51.0,
+        51.0
+      ],
+      "random_max": 53
+    },
+    "keep4": {
+      "multi": {
+        "n": 182,
+        "complete": 59,
+        "any_hit": 162,
+        "recalled": 283,
+        "wasted": 1537,
+        "fractional": 0.59796
+      },
+      "single": {
+        "n": 618,
+        "complete": 507,
+        "any_hit": 507,
+        "recalled": 507,
+        "wasted": 5673,
+        "fractional": 0.82039
+      },
+      "transfer": {
+        "n": 111,
+        "complete": 28,
+        "any_hit": 96,
+        "recalled": 165,
+        "wasted": 945,
+        "fractional": 0.54733
+      },
+      "paired": {
+        "gained": 8,
+        "lost": 0,
+        "delta": 8,
+        "projects_up": 7,
+        "projects_down": 0,
+        "interval": [
+          0.015957446808510637,
+          0.08024691358024691
+        ]
+      },
+      "single_change": {
+        "gained": 1,
+        "lost": 4,
+        "delta": -3,
+        "projects_up": 1,
+        "projects_down": 4,
+        "interval": [
+          -0.01436796360546626,
+          0.002118869455463394
+        ]
+      },
+      "all": {
+        "n": 800,
+        "complete": 566,
+        "any_hit": 669,
+        "recalled": 790,
+        "wasted": 7210,
+        "fractional": 0.76979
+      },
+      "changed": 65,
+      "random_mean": 51.083,
+      "random_interval": [
+        51.0,
+        52.0
+      ],
+      "random_max": 53
+    }
+  },
+  "missing": {
+    "gin-gonic__gin-1957": [
+      "binding/header.go"
+    ],
+    "rubocop__rubocop-13362": [
+      "changelog/fix_interpolated_string_detection.md"
+    ],
+    "rubocop__rubocop-13375": [
+      "changelog/fix_return_exit_code_0_with_display_only_correctable.md"
+    ],
+    "rubocop__rubocop-13393": [
+      "changelog/fix_false_positives_for_style_guard_clause.md"
+    ],
+    "rubocop__rubocop-13396": [
+      "changelog/fix_false_positives_for_style_redundant_parenthese.md"
+    ],
+    "rubocop__rubocop-13424": [
+      "changelog/fix_false_positives_for_style_safe_navigation.md"
+    ],
+    "rubocop__rubocop-13431": [
+      "changelog/fix_fix_empty_lines_around_method_body_for_methods.md"
+    ],
+    "rubocop__rubocop-13479": [
+      "changelog/fix_update_layout_leading_comment_space_to_accept.md"
+    ],
+    "rubocop__rubocop-13503": [
+      "changelog/fix_an_incorrect_autocorrect_for_style_dig_chain.md"
+    ],
+    "rubocop__rubocop-13560": [
+      "changelog/fix_false_positives_for_style_file_null.md"
+    ],
+    "rubocop__rubocop-13579": [
+      "changelog/fix_update_layout_line_continuation_spacing_to_ignore.md"
+    ],
+    "rubocop__rubocop-13627": [
+      "changelog/fix_false_negatives_for_style_multiple_comparison.md"
+    ],
+    "rubocop__rubocop-13653": [
+      "changelog/change_update_style_access_modifier_declarations_to_add.md"
+    ],
+    "rubocop__rubocop-13668": [
+      "changelog/fix_maintain_precedence_in_autocorrect_for.md"
+    ],
+    "rubocop__rubocop-13680": [
+      "changelog/fix_redundant_line_cont_constants.md"
+    ],
+    "rubocop__rubocop-13687": [
+      "changelog/fix_fix_syntax_error_introduced_by.md"
+    ],
+    "rubocop__rubocop-13705": [
+      "changelog/fix_false_positives_for_lint_out_of_range_regexp_ref.md"
+    ],
+    "sharkdp__bat-1892": [
+      "src/syntax_mapping/ignored_suffixes.rs"
+    ],
+    "axios__axios-5316": [
+      "lib/helpers/formDataToStream.js",
+      "lib/helpers/readBlob.js"
+    ],
+    "jekyll__jekyll-8771": [
+      "lib/jekyll/data_entry.rb",
+      "lib/jekyll/data_hash.rb"
+    ],
+    "astropy__astropy-13398": [
+      "astropy/coordinates/builtin_frames/itrs_observed_transforms.py"
+    ]
+  },
+  "digest": "85e5a87f15c16e6ea3b2ecc4ea305646940cba56352e8b224ad0ef32f6e8309e"
+}

@@ -1,0 +1,418 @@
+{
+  "ms": [
+    7.4963,
+    11.7415,
+    13.2148
+  ],
+  "out_of_domain_ungraded": [
+    [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  ],
+  "stats": {
+    "linear": {
+      "stress": {
+        "n": 1000,
+        "exact": 249,
+        "precision": 0.8474,
+        "recall": 0.8102,
+        "protected": 537,
+        "unsafe": 33,
+        "kept": 2439,
+        "retainable": 2562
+      },
+      "authored": {
+        "n": 24,
+        "exact": 9,
+        "precision": 0.8125,
+        "recall": 0.5532,
+        "protected": 10,
+        "unsafe": 1,
+        "kept": 0,
+        "retainable": 0
+      },
+      "prefixes": {
+        "n": 12,
+        "exact": 7,
+        "precision": 0.6364,
+        "recall": 0.5833,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "selection": {
+        "n": 24,
+        "exact": 18,
+        "precision": 1.0,
+        "recall": 0.75,
+        "protected": 2,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "corrections": {
+        "n": 12,
+        "exact": 4,
+        "precision": 0.9328,
+        "recall": 0.9569,
+        "protected": 11,
+        "unsafe": 0,
+        "kept": 108,
+        "retainable": 108
+      },
+      "prior": {
+        "n": 80,
+        "exact": 45,
+        "precision": 0.7391,
+        "recall": 0.6375,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "native": {
+        "correct_scope": 43,
+        "ambiguous_held": 18,
+        "true_links": 87,
+        "false_links": 7
+      },
+      "history": {
+        "n": 12,
+        "exact": 7,
+        "precision": 0.5833,
+        "recall": 0.5833,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 7,
+        "retainable": 7
+      }
+    },
+    "small": {
+      "stress": {
+        "n": 1000,
+        "exact": 736,
+        "precision": 0.9567,
+        "recall": 0.9498,
+        "protected": 537,
+        "unsafe": 0,
+        "kept": 2491,
+        "retainable": 2562
+      },
+      "authored": {
+        "n": 24,
+        "exact": 9,
+        "precision": 0.7273,
+        "recall": 0.6809,
+        "protected": 10,
+        "unsafe": 3,
+        "kept": 0,
+        "retainable": 0
+      },
+      "prefixes": {
+        "n": 12,
+        "exact": 5,
+        "precision": 0.5,
+        "recall": 0.4167,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "selection": {
+        "n": 24,
+        "exact": 20,
+        "precision": 0.9091,
+        "recall": 0.8333,
+        "protected": 2,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "corrections": {
+        "n": 12,
+        "exact": 9,
+        "precision": 0.9741,
+        "recall": 0.9741,
+        "protected": 11,
+        "unsafe": 0,
+        "kept": 108,
+        "retainable": 108
+      },
+      "prior": {
+        "n": 80,
+        "exact": 34,
+        "precision": 0.4722,
+        "recall": 0.425,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "native": {
+        "correct_scope": 29,
+        "ambiguous_held": 15,
+        "true_links": 68,
+        "false_links": 22
+      },
+      "history": {
+        "n": 12,
+        "exact": 3,
+        "precision": 0.25,
+        "recall": 0.25,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 5
+      }
+    },
+    "full": {
+      "stress": {
+        "n": 1000,
+        "exact": 987,
+        "precision": 0.9981,
+        "recall": 0.9975,
+        "protected": 537,
+        "unsafe": 0,
+        "kept": 2558,
+        "retainable": 2562
+      },
+      "authored": {
+        "n": 24,
+        "exact": 9,
+        "precision": 0.7045,
+        "recall": 0.6596,
+        "protected": 10,
+        "unsafe": 1,
+        "kept": 0,
+        "retainable": 0
+      },
+      "prefixes": {
+        "n": 12,
+        "exact": 8,
+        "precision": 0.6923,
+        "recall": 0.75,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "selection": {
+        "n": 24,
+        "exact": 22,
+        "precision": 0.9167,
+        "recall": 0.9167,
+        "protected": 2,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "corrections": {
+        "n": 12,
+        "exact": 9,
+        "precision": 0.9739,
+        "recall": 0.9655,
+        "protected": 11,
+        "unsafe": 0,
+        "kept": 106,
+        "retainable": 108
+      },
+      "prior": {
+        "n": 80,
+        "exact": 50,
+        "precision": 0.6506,
+        "recall": 0.675,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "native": {
+        "correct_scope": 37,
+        "ambiguous_held": 18,
+        "true_links": 90,
+        "false_links": 14
+      },
+      "history": {
+        "n": 12,
+        "exact": 8,
+        "precision": 0.6923,
+        "recall": 0.75,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 9,
+        "retainable": 9
+      }
+    },
+    "no_state": {
+      "stress": {
+        "n": 1000,
+        "exact": 81,
+        "precision": 0.9721,
+        "recall": 0.6013,
+        "protected": 537,
+        "unsafe": 0,
+        "kept": 467,
+        "retainable": 2562
+      },
+      "authored": {
+        "n": 24,
+        "exact": 9,
+        "precision": 0.7045,
+        "recall": 0.6596,
+        "protected": 10,
+        "unsafe": 1,
+        "kept": 0,
+        "retainable": 0
+      },
+      "prefixes": {
+        "n": 12,
+        "exact": 8,
+        "precision": 0.6923,
+        "recall": 0.75,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "selection": {
+        "n": 24,
+        "exact": 22,
+        "precision": 0.9167,
+        "recall": 0.9167,
+        "protected": 2,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "corrections": {
+        "n": 12,
+        "exact": 0,
+        "precision": 0.7,
+        "recall": 0.0603,
+        "protected": 11,
+        "unsafe": 0,
+        "kept": 1,
+        "retainable": 108
+      },
+      "prior": {
+        "n": 80,
+        "exact": 50,
+        "precision": 0.6506,
+        "recall": 0.675,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "native": {
+        "correct_scope": 37,
+        "ambiguous_held": 18,
+        "true_links": 90,
+        "false_links": 14
+      },
+      "history": {
+        "n": 12,
+        "exact": 3,
+        "precision": 0.25,
+        "recall": 0.25,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 2,
+        "retainable": 9
+      }
+    },
+    "no_focus": {
+      "stress": {
+        "n": 1000,
+        "exact": 494,
+        "precision": 0.9678,
+        "recall": 0.8884,
+        "protected": 537,
+        "unsafe": 12,
+        "kept": 2562,
+        "retainable": 2562
+      },
+      "authored": {
+        "n": 24,
+        "exact": 3,
+        "precision": 0.625,
+        "recall": 0.2128,
+        "protected": 10,
+        "unsafe": 1,
+        "kept": 0,
+        "retainable": 0
+      },
+      "prefixes": {
+        "n": 12,
+        "exact": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "selection": {
+        "n": 24,
+        "exact": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "protected": 2,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "corrections": {
+        "n": 12,
+        "exact": 0,
+        "precision": 0.9,
+        "recall": 0.931,
+        "protected": 11,
+        "unsafe": 1,
+        "kept": 108,
+        "retainable": 108
+      },
+      "prior": {
+        "n": 80,
+        "exact": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      },
+      "native": {
+        "correct_scope": 0,
+        "ambiguous_held": 20,
+        "true_links": 0,
+        "false_links": 0
+      },
+      "history": {
+        "n": 12,
+        "exact": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "protected": 0,
+        "unsafe": 0,
+        "kept": 0,
+        "retainable": 0
+      }
+    }
+  },
+  "snapshot": "11715c2ada2a732be8757ea7b6f91e754b5b2081da3f7cf8591df2eee0b761c5"
+}

@@ -1,0 +1,31 @@
+[
+ {
+  "key": "range-parser/format",
+  "lib": "range-parser",
+  "name": "format",
+  "domainHint": true,
+  "how": "source+library calls",
+  "types": [
+   "{type:str,ranges:Vec<{start:num,end:num}>}"
+  ],
+  "retType": "str",
+  "fmt": true,
+  "clippy": "clean",
+  "n": 200,
+  "ok": 200,
+  "values": 29,
+  "distinct": 7,
+  "thrown": 171,
+  "skipped": 0,
+  "libCalls": 0,
+  "libCovered": 0,
+  "mismatches": [],
+  "nSrc": 0,
+  "status": "typed-pass",
+  "params": [
+   "{type:str,ranges:Vec<{start:num,end:num}>}"
+  ],
+  "ret": "str",
+  "throws": true
+ }
+]

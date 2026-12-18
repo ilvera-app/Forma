@@ -1,0 +1,1119 @@
+[
+ {
+  "case": "absent config",
+  "style": "plain",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "file|instance/config.py"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242",
+  "after": "252ff45ae2e7dae50af1af118f6925e2a84effe16fa31c430e0452be4817c3f8"
+ },
+ {
+  "case": "insert into empty",
+  "style": "empty",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "be9e36c47617821ca48ff4d1efc90fceeb76901613e500f482063668864ab64f"
+  },
+  "before": "8496036c362ed6566cf475aa51dde356a1eef7912697b57b85eb07dcf9b0f49c",
+  "after": "72c2a47138115d7f9f6e02292d96c7c53bd55c7753c51cc0a82eff05084d0c14"
+ },
+ {
+  "case": "insert into populated",
+  "style": "plain",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242",
+  "after": "fa4cf087071ec0ecc1b6cd089867a95d6ae24e211bbcbe2ac46804a94f95d07b"
+ },
+ {
+  "case": "edit page ignores new post",
+  "style": "plain",
+  "route": "/1/update",
+  "changed": false,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": false
+  },
+  "reason": [],
+  "status": "saved",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/update.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/update.html": "0e16cd0d933914628e890411dcddd7527fb96b5a7c9113390d93b3e79b44b5ad",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT * FROM user WHERE id = 1": "1cc6e822b5324e11940555f9e66e75ef4341c4395ad10fbd9830331461687f31",
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1": "d5fda434d79cb8780599c177d586af36cf43eaeaa5a738fd8b14702d59d3e0da"
+  },
+  "before": "3968869ee1cd4cbd7191e614043bb01623adda4d240bdd78f592464f1bd0c77b",
+  "after": "3968869ee1cd4cbd7191e614043bb01623adda4d240bdd78f592464f1bd0c77b"
+ },
+ {
+  "case": "changed owner name",
+  "style": "plain",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242",
+  "after": "60f32bb301dea772270b8506d866d4cb861e93e2996840ad5e09c3a2aa0a9a6c"
+ },
+ {
+  "case": "indirect account rename",
+  "style": "plain",
+  "route": "/1/update",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "query|SELECT * FROM user WHERE id = 1",
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/update.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/update.html": "0e16cd0d933914628e890411dcddd7527fb96b5a7c9113390d93b3e79b44b5ad",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT * FROM user WHERE id = 1": "1cc6e822b5324e11940555f9e66e75ef4341c4395ad10fbd9830331461687f31",
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1": "d5fda434d79cb8780599c177d586af36cf43eaeaa5a738fd8b14702d59d3e0da"
+  },
+  "before": "3968869ee1cd4cbd7191e614043bb01623adda4d240bdd78f592464f1bd0c77b",
+  "after": "1bd63f4325aacc005e3cb26a39d565bf636c85d3c2a2866657fbb234b2be690d"
+ },
+ {
+  "case": "unrelated account",
+  "style": "plain",
+  "route": "/1/update",
+  "changed": false,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": false
+  },
+  "reason": [],
+  "status": "saved",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/update.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/update.html": "0e16cd0d933914628e890411dcddd7527fb96b5a7c9113390d93b3e79b44b5ad",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT * FROM user WHERE id = 1": "1cc6e822b5324e11940555f9e66e75ef4341c4395ad10fbd9830331461687f31",
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1": "d5fda434d79cb8780599c177d586af36cf43eaeaa5a738fd8b14702d59d3e0da"
+  },
+  "before": "3968869ee1cd4cbd7191e614043bb01623adda4d240bdd78f592464f1bd0c77b",
+  "after": "3968869ee1cd4cbd7191e614043bb01623adda4d240bdd78f592464f1bd0c77b"
+ },
+ {
+  "case": "target removed",
+  "style": "plain",
+  "route": "/1/update",
+  "changed": true,
+  "blocked": {
+   "point": true,
+   "opened": true,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/update.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/update.html": "0e16cd0d933914628e890411dcddd7527fb96b5a7c9113390d93b3e79b44b5ad",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT * FROM user WHERE id = 1": "1cc6e822b5324e11940555f9e66e75ef4341c4395ad10fbd9830331461687f31",
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1": "d5fda434d79cb8780599c177d586af36cf43eaeaa5a738fd8b14702d59d3e0da"
+  },
+  "before": "3968869ee1cd4cbd7191e614043bb01623adda4d240bdd78f592464f1bd0c77b",
+  "after": "787ed3bf9ef8dcdad65fe5d7b034fca87b965c8680062016503b2daeaa827520"
+ },
+ {
+  "case": "target changed",
+  "style": "plain",
+  "route": "/1/update",
+  "changed": true,
+  "blocked": {
+   "point": true,
+   "opened": true,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/update.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/update.html": "0e16cd0d933914628e890411dcddd7527fb96b5a7c9113390d93b3e79b44b5ad",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT * FROM user WHERE id = 1": "1cc6e822b5324e11940555f9e66e75ef4341c4395ad10fbd9830331461687f31",
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1": "d5fda434d79cb8780599c177d586af36cf43eaeaa5a738fd8b14702d59d3e0da"
+  },
+  "before": "3968869ee1cd4cbd7191e614043bb01623adda4d240bdd78f592464f1bd0c77b",
+  "after": "600540dd1ad91c1b73c003ad7e592149594a6c6233a2a87a76724b310bda095f"
+ },
+ {
+  "case": "other post",
+  "style": "plain",
+  "route": "/1/update",
+  "changed": false,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": false
+  },
+  "reason": [],
+  "status": "saved",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/update.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/update.html": "0e16cd0d933914628e890411dcddd7527fb96b5a7c9113390d93b3e79b44b5ad",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT * FROM user WHERE id = 1": "1cc6e822b5324e11940555f9e66e75ef4341c4395ad10fbd9830331461687f31",
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1": "d5fda434d79cb8780599c177d586af36cf43eaeaa5a738fd8b14702d59d3e0da"
+  },
+  "before": "3968869ee1cd4cbd7191e614043bb01623adda4d240bdd78f592464f1bd0c77b",
+  "after": "3968869ee1cd4cbd7191e614043bb01623adda4d240bdd78f592464f1bd0c77b"
+ },
+ {
+  "case": "unseen post field",
+  "style": "plain",
+  "route": "/1/update",
+  "changed": false,
+  "blocked": {
+   "point": true,
+   "opened": true,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/update.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/update.html": "0e16cd0d933914628e890411dcddd7527fb96b5a7c9113390d93b3e79b44b5ad",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT * FROM user WHERE id = 1": "1cc6e822b5324e11940555f9e66e75ef4341c4395ad10fbd9830331461687f31",
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1": "d5fda434d79cb8780599c177d586af36cf43eaeaa5a738fd8b14702d59d3e0da"
+  },
+  "before": "3968869ee1cd4cbd7191e614043bb01623adda4d240bdd78f592464f1bd0c77b",
+  "after": "3968869ee1cd4cbd7191e614043bb01623adda4d240bdd78f592464f1bd0c77b"
+ },
+ {
+  "case": "base template",
+  "style": "plain",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": true,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "file|flaskr/templates/base.html"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242",
+  "after": "1ebc5dc09745cc97f915689fee8f0cf2b5a7a318807f0b72b4a6270b9a29f663"
+ },
+ {
+  "case": "unused template",
+  "style": "plain",
+  "route": "/",
+  "changed": false,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": false
+  },
+  "reason": [],
+  "status": "saved",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242",
+  "after": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242"
+ },
+ {
+  "case": "client stylesheet",
+  "style": "plain",
+  "route": "/",
+  "changed": false,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": false
+  },
+  "reason": [],
+  "status": "saved",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242",
+  "after": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242"
+ },
+ {
+  "case": "unused docs",
+  "style": "plain",
+  "route": "/",
+  "changed": false,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": false
+  },
+  "reason": [],
+  "status": "saved",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242",
+  "after": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242"
+ },
+ {
+  "case": "loader preference",
+  "style": "fallback",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": false
+  },
+  "reason": [],
+  "status": "saved",
+  "reads": {
+   "exists|flaskr/templates/alt.html": true,
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/alt.html": "325e84939c6410fa2e09372b2b49328fdf22136efbd5ca1d6746667edfb92abc",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "b4edf920cf32036e57032bfc85a1a7dc96dee5e42c25b4d2a245fef654f7fde2",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "4e8fdab57c7757ceb5acd7d86bedc8b0fb21c99d80d380fddb7bb61e8c2815e0",
+  "after": "eff3fa08f90a1cdd1a85534869beb798d3b6d979f1b1ed2e15968302afc08f2a"
+ },
+ {
+  "case": "fallback changed",
+  "style": "fallback",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": true,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "file|flaskr/templates/alt.html"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/alt.html": true,
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/alt.html": "325e84939c6410fa2e09372b2b49328fdf22136efbd5ca1d6746667edfb92abc",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "b4edf920cf32036e57032bfc85a1a7dc96dee5e42c25b4d2a245fef654f7fde2",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "4e8fdab57c7757ceb5acd7d86bedc8b0fb21c99d80d380fddb7bb61e8c2815e0",
+  "after": "4be4cd41b028947d9c3b0622ec6d1586bf8100ab748413d238870efbc2e3b27b"
+ },
+ {
+  "case": "same output template",
+  "style": "plain",
+  "route": "/",
+  "changed": false,
+  "blocked": {
+   "point": false,
+   "opened": true,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "file|flaskr/templates/base.html"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242",
+  "after": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242"
+ },
+ {
+  "case": "env appears",
+  "style": "settings",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "setting|@FORMA_TEST_PREFIX"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "exists|instance/feature.flag": false,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": "571915c5441c4ace7f6fd5b1ab069a802db10ebdbdc055338f667d8feaa8a801",
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "listing|instance/plugins": [
+    "keep"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd",
+   "setting|@FORMA_TEST_PREFIX": null
+  },
+  "before": "4172963e925b2c0cf07107096da26fd4c4d1a05342a24b39f18fa81a64a16b93",
+  "after": "2b61af72ba68857e4ce25ebec580e28b5dfa58f216dda191ff93fe1876a2da4f"
+ },
+ {
+  "case": "optional flag",
+  "style": "settings",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "exists|instance/feature.flag"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "exists|instance/feature.flag": false,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": "571915c5441c4ace7f6fd5b1ab069a802db10ebdbdc055338f667d8feaa8a801",
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "listing|instance/plugins": [
+    "keep"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd",
+   "setting|@FORMA_TEST_PREFIX": null
+  },
+  "before": "4172963e925b2c0cf07107096da26fd4c4d1a05342a24b39f18fa81a64a16b93",
+  "after": "df27d88cb7686da4dfaa60c47b16235a470d251b167edbb822ae52ccdc11dcf2"
+ },
+ {
+  "case": "new plugin",
+  "style": "settings",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "listing|instance/plugins"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "exists|instance/feature.flag": false,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": "571915c5441c4ace7f6fd5b1ab069a802db10ebdbdc055338f667d8feaa8a801",
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "listing|instance/plugins": [
+    "keep"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd",
+   "setting|@FORMA_TEST_PREFIX": null
+  },
+  "before": "4172963e925b2c0cf07107096da26fd4c4d1a05342a24b39f18fa81a64a16b93",
+  "after": "7cec24f463a6d5f428b2781cd9a84a00e5826c624aa2163723e65cad8f9d721f"
+ },
+ {
+  "case": "irrelevant plugin",
+  "style": "settings",
+  "route": "/",
+  "changed": false,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "listing|instance/plugins"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "exists|instance/feature.flag": false,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": "571915c5441c4ace7f6fd5b1ab069a802db10ebdbdc055338f667d8feaa8a801",
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "listing|instance/plugins": [
+    "keep"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd",
+   "setting|@FORMA_TEST_PREFIX": null
+  },
+  "before": "4172963e925b2c0cf07107096da26fd4c4d1a05342a24b39f18fa81a64a16b93",
+  "after": "4172963e925b2c0cf07107096da26fd4c4d1a05342a24b39f18fa81a64a16b93"
+ },
+ {
+  "case": "other setting",
+  "style": "settings",
+  "route": "/",
+  "changed": false,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": false
+  },
+  "reason": [],
+  "status": "saved",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "exists|instance/feature.flag": false,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": "571915c5441c4ace7f6fd5b1ab069a802db10ebdbdc055338f667d8feaa8a801",
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "listing|instance/plugins": [
+    "keep"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd",
+   "setting|@FORMA_TEST_PREFIX": null
+  },
+  "before": "4172963e925b2c0cf07107096da26fd4c4d1a05342a24b39f18fa81a64a16b93",
+  "after": "4172963e925b2c0cf07107096da26fd4c4d1a05342a24b39f18fa81a64a16b93"
+ },
+ {
+  "case": "two changes",
+  "style": "settings",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "exists|instance/feature.flag",
+   "setting|@FORMA_TEST_PREFIX"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "exists|instance/feature.flag": false,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": "571915c5441c4ace7f6fd5b1ab069a802db10ebdbdc055338f667d8feaa8a801",
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "listing|instance/plugins": [
+    "keep"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd",
+   "setting|@FORMA_TEST_PREFIX": null
+  },
+  "before": "4172963e925b2c0cf07107096da26fd4c4d1a05342a24b39f18fa81a64a16b93",
+  "after": "df27d88cb7686da4dfaa60c47b16235a470d251b167edbb822ae52ccdc11dcf2"
+ },
+ {
+  "case": "combined database",
+  "style": "plain",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242",
+  "after": "d176ff029c686fddc96910131165af901fdd7292abfa1678265ea0357212a980"
+ },
+ {
+  "case": "code becomes different",
+  "style": "plain",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": true,
+   "global_revision": true,
+   "observed": true
+  },
+  "reason": [
+   "file|flaskr/blog.py"
+  ],
+  "status": "review",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": null,
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "ca3adb48ab4c674bae6e5104c10b3843ea899619631353c902bc666414945242",
+  "after": "5507b9b7cb34895df5a358ab1a3109374d2f265e9a4ecb62af461fc06f147ed3"
+ },
+ {
+  "case": "known outside",
+  "style": "service",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": false,
+   "observed": true
+  },
+  "reason": [
+   "unversioned service"
+  ],
+  "status": "unknown",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": "b5ef1115b7ccfcc56c1c50e3822959b7efd560692ab23ee1d2ea8082935758bc",
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "a00f3ae5291d433ba6e1b21d75e13bdc88e707b66553acbc920e64cf8e5b6b34",
+  "after": "cc2c1b346266f105d9426ace3d47bb83cb3310ea6ad2848d6acfbf2151e97bd7"
+ },
+ {
+  "case": "hidden outside",
+  "style": "hidden",
+  "route": "/",
+  "changed": true,
+  "blocked": {
+   "point": false,
+   "opened": false,
+   "global_revision": false,
+   "observed": false
+  },
+  "reason": [],
+  "status": "saved",
+  "reads": {
+   "exists|flaskr/templates/base.html": true,
+   "exists|flaskr/templates/blog/index.html": true,
+   "file|flaskr/__init__.py": "ecfe54451a0cb1cfb8aac26d0f65bdfc4b1fc5ccd7148f4ad38829a8ba26f03a",
+   "file|flaskr/auth.py": "a5ed5eaa05c6f6ee3e5bdb07b9e657a6e9320a115a68fd74b1cb4ac646680167",
+   "file|flaskr/blog.py": "c49c5f6e3db32d74bfac13633fd328ec904cb7159d76ca78f6956432076c1fd7",
+   "file|flaskr/db.py": "700f9d0a455bf79c9bf6de4f2784f13b96256faea19c15ddee71fb7957e14c31",
+   "file|flaskr/templates/base.html": "a3c74c6ba8ae95bd3b4b63c0bcf5712944c5b954578514c1316a248db0949b07",
+   "file|flaskr/templates/blog/index.html": "67cdf10979b06f697953477d0ee8043e56a11ebe87b03b307ada12d13a240617",
+   "file|instance/config.py": "c0967fbe3c7c86ab32deb9c4a4b00a314f64e2844c235eb3adab30d8280795c8",
+   "listing|flaskr": [
+    "__init__.py",
+    "auth.py",
+    "blog.py",
+    "db.py",
+    "schema.sql",
+    "static",
+    "templates"
+   ],
+   "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC": "8f10594ca8a1cc1b6a735079255132da28267428e67274d94adf724493bfd9bd"
+  },
+  "before": "a00f3ae5291d433ba6e1b21d75e13bdc88e707b66553acbc920e64cf8e5b6b34",
+  "after": "cc2c1b346266f105d9426ace3d47bb83cb3310ea6ad2848d6acfbf2151e97bd7"
+ }
+]

@@ -1,0 +1,180 @@
+{
+ "progs": [
+  {
+   "name": "isArray",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "typeis",
+    "list",
+    [
+     "var",
+     "p0"
+    ]
+   ],
+   "id": "mg1/kind-of/index.js::isArray|f0@0",
+   "how": "dec",
+   "lib": "kind-of"
+  },
+  {
+   "name": "isDate",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "obj"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "ohas",
+    [
+     "var",
+     "p0"
+    ],
+    [
+     "lit",
+     "<="
+    ]
+   ],
+   "id": "mg1/kind-of/index.js::isDate|f0@0",
+   "how": "dec",
+   "lib": "kind-of"
+  },
+  {
+   "name": "isRegexp",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "obj"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "ohas",
+    [
+     "var",
+     "p0"
+    ],
+    [
+     "lit",
+     "<="
+    ]
+   ],
+   "id": "mg1/kind-of/index.js::isRegexp|f0@0",
+   "how": "dec",
+   "lib": "kind-of"
+  },
+  {
+   "name": "isGeneratorFn",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "obj"
+    ],
+    [
+     "p1",
+     "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "ohas",
+    [
+     "var",
+     "p0"
+    ],
+    [
+     "lit",
+     "="
+    ]
+   ],
+   "id": "mg1/kind-of/index.js::isGeneratorFn|f0@0",
+   "how": "dec",
+   "lib": "kind-of"
+  },
+  {
+   "name": "isGeneratorObj",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "obj"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "ohas",
+    [
+     "var",
+     "p0"
+    ],
+    [
+     "lit",
+     "<="
+    ]
+   ],
+   "id": "mg1/kind-of/index.js::isGeneratorObj|f0@0",
+   "how": "dec",
+   "lib": "kind-of"
+  },
+  {
+   "name": "isArguments",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "obj"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "ohas",
+    [
+     "var",
+     "p0"
+    ],
+    [
+     "lit",
+     "<="
+    ]
+   ],
+   "id": "mg1/kind-of/index.js::isArguments|f0@0",
+   "how": "dec",
+   "lib": "kind-of"
+  },
+  {
+   "name": "isBuffer_26",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "obj"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "ohas",
+    [
+     "var",
+     "p0"
+    ],
+    [
+     "lit",
+     "<="
+    ]
+   ],
+   "id": "mg1/kind-of/index.js::isBuffer|f0@0",
+   "how": "dec",
+   "lib": "kind-of"
+  }
+ ]
+}

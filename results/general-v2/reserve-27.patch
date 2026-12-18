@@ -1,0 +1,11 @@
+--- a/src/semver/version.py
++++ b/src/semver/version.py
+@@ -319,7 +319,7 @@
+ build=None)
+         """
+         cls = type(self)
+-        prerelease = cls._increment_string(self._prerelease or (token or "rc") + ".0")
++        prerelease = cls._increment_string(self._prerelease or ('0' if token == '' else (token or 'rc') + '.0'))
+         return cls(self._major, self._minor, self._patch, prerelease)
+ 
+     def bump_build(self, token: str = "build") -> "Version":

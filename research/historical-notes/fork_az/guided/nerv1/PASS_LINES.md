@@ -1,0 +1,13 @@
+# NERV1 PASS LINES (written 2026-12-08 ~22:20 (gen_stress data had not finished; no controller number existed), BEFORE any step 2 or step 3 number; not changed later)
+STEP 1 (logger, read-only): Body.read + Affect.compute run on TRIAD1, TRIAD2, SELF2, BR2 round logs and produce per-round tables; sources only read. Pass = tables exist, every signal that the source can supply is non-constant, 3 hand-checked rows per source match the raw log. No behaviour claim.
+STEP 2 (operator chooser, TRIAD2 solver): replace the fixed operator-share rule (weights (succ+1)/(tries+3)) by a bandit on reward-prediction error per node, temperature from surprise. Same code, same seeds, same total node cap per task per round (cap; arms may use less), 16 rounds.
+ P2a: TEST U at the last round of BANDIT (2 seeds pooled) minus FIXED (TRIAD2 MAIN, 2 seeds pooled) >= +0.02, paired bootstrap over tasks, 95% lower bound > 0.   OR   solved share relative gain >= +10% with lower bound > 0.
+ P2b: BANDIT also beats UNIFORM (uniform operator choice, 1 seed) and SHUFFLED-REWARD (rewards randomly permuted among operators, 1 seed) on the same measure with lower bound > 0 (otherwise the gain is not from the learned rewards).
+ Reported without line: successes per million nodes per operator, share of nodes per operator, TEST U per round for all arms, seed risk (controls 1 seed).
+STEP 3 (homeostatic controller + mode switch, BR2 12-round harness, T1, 2 seeds, noise 10% rounds 1-5, noise 20% rounds 6-12; memory 1,400 -> 10,200; the committed answers come from the BR2 raw system, the gate is the BR2/SYS2 learned gate trained on E at noise 10%): 
+ A threshold controller changes the gate threshold; a state machine TASK/AUDIT/EXPLORE/SLEEP decides how much of the delivered answers get audited (AUDIT = all, TASK = 25%). 'wrong' = wrong commits / wishes. Windowed wrong = rounds t-1 and t pooled, both seeds pooled (960 wishes).
+ P3a: windowed wrong in [3.5%, 6.5%] in EVERY round 2..12 (also the stress round 6 and 7).
+ P3b: success of CONTROLLER >= success of FIXED THRESHOLD - 1.0 point, pooled over the 12 rounds (and per round reported).
+ P3c: controls: FIXED THRESHOLD (threshold chosen once on E at noise 10% for wrong <= 5%; no controller) and FIXED ROUND-ROBIN SCHEDULE (same threshold rule, audits on a fixed every-3rd-chunk schedule, same total audit budget). The controller must have fewer rounds out of band than BOTH controls, otherwise 'the biology-style control adds nothing over fixed rules' is written.
+ Chunks of 40 wishes per controller update. Controller gains are fixed in advance (k=1.5 on threshold per unit wrong error, EMA over last 3 chunks) and not tuned on these data.
+Anything not met is FAIL. No rounding up.

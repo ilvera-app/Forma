@@ -1,0 +1,29 @@
+1. kernel sha256 a109d06941d54fd4 PASS
+2. built 34 files from scratch in 28s: PASS
+   CheckK         axiom prints  15 nonstandard 0 | control blocks  6 all fail=True | errors outside blocks 0 PASS
+   CheckB         axiom prints  11 nonstandard 0 | control blocks  6 all fail=True | errors outside blocks 0 PASS
+   CheckObj       axiom prints  22 nonstandard 0 | control blocks  0 all fail=True | errors outside blocks 0 PASS
+   CheckLoose3    axiom prints  16 nonstandard 0 | control blocks  6 all fail=True | errors outside blocks 0 PASS
+   CheckOutside3  axiom prints  17 nonstandard 0 | control blocks  5 all fail=True | errors outside blocks 0 PASS
+   CheckIntent3   axiom prints  21 nonstandard 0 | control blocks  6 all fail=True | errors outside blocks 0 PASS
+   CheckSlots3    axiom prints  15 nonstandard 0 | control blocks  6 all fail=True | errors outside blocks 0 PASS
+   CheckObj3      axiom prints  31 nonstandard 0 | control blocks  0 all fail=True | errors outside blocks 0 PASS
+   CheckLst       axiom prints   8 nonstandard 0 | control blocks  0 all fail=True | errors outside blocks 0 PASS
+   CheckPlan3     axiom prints  14 nonstandard 0 | control blocks  0 all fail=True | errors outside blocks 0 PASS
+   CheckDPlan3    axiom prints  29 nonstandard 0 | control blocks  0 all fail=True | errors outside blocks 0 PASS
+   CheckPar       axiom prints   7 nonstandard 0 | control blocks  0 all fail=True | errors outside blocks 0 PASS
+   CheckSec       axiom prints  16 nonstandard 0 | control blocks  0 all fail=True | errors outside blocks 0 PASS
+   CtlObj         axiom prints   0 nonstandard 0 | control blocks 10 all fail=True | errors outside blocks 0 PASS
+   CtlObj3        axiom prints   0 nonstandard 0 | control blocks 10 all fail=True | errors outside blocks 0 PASS
+   CtlLst         axiom prints   0 nonstandard 0 | control blocks  8 all fail=True | errors outside blocks 0 PASS
+   CtlPlan3       axiom prints   0 nonstandard 0 | control blocks  8 all fail=True | errors outside blocks 0 PASS
+   CtlDPlan3      axiom prints   0 nonstandard 0 | control blocks 11 all fail=True | errors outside blocks 0 PASS
+   CtlPar         axiom prints   0 nonstandard 0 | control blocks  5 all fail=True | errors outside blocks 0 PASS
+   CtlSec         axiom prints   0 nonstandard 0 | control blocks  8 all fail=True | errors outside blocks 0 PASS
+3/4. 222 axiom prints standard-only, 95 must-fail control blocks
+5. node lift.js -> lift time total ms 486.12262 per function us 2627.689837837838
+5. node print.js -> printed 180 functions; print time ms 2.37554 per function us 13.197444444444445
+5. node run_diff.js -> TOTAL MISMATCHES 0
+   real-code DIFF PASS
+
+SUMMARY: PASS items 23 | FAIL items 0 []

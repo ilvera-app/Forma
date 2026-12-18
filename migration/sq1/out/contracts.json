@@ -1,0 +1,3022 @@
+{
+ "color-diff": {
+  "fns": [
+   "ciede2000",
+   "rgbaToLab",
+   "normalize"
+  ],
+  "flows": 51,
+  "learned": [
+   {
+    "id": "rgbaToLab -> rgbaToLab | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 56,
+    "rate": 0.933,
+    "nviol": 4,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[{\"$o\":[[\"R\",115],[\"G\",129],[\"B\",202]]},{\"$o\":[[\"R\",255],[\"G\",255],[\"B\",255]]}]",
+      "y": "{\"$o\":[[\"L\",55.694799196339304],[\"a\",13.793294631329832],[\"b\",-39.519861815933986]]}",
+      "z": "{\"$o\":[[\"L\",{\"$n\":\"NaN\"}],[\"a\",{\"$n\":\"NaN\"}],[\"b\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"L\",55.694799196339304],[\"a\",13.793294631329832],[\"b\",-39.519861815933986]]}"
+     },
+     {
+      "x": "[{\"$o\":[[\"R\",0],[\"G\",0],[\"B\",255]]}]",
+      "y": "{\"$o\":[[\"L\",32.302586667249486],[\"a\",79.19666178930935],[\"b\",-107.86368104495168]]}",
+      "z": "{\"$o\":[[\"L\",{\"$n\":\"NaN\"}],[\"a\",{\"$n\":\"NaN\"}],[\"b\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"L\",32.302586667249486],[\"a\",79.19666178930935],[\"b\",-107.86368104495168]]}"
+     },
+     {
+      "x": "[{\"$o\":[[\"R\",254],[\"G\",29],[\"B\",80]]},{\"$o\":[[\"R\",255],[\"G\",255],[\"B\",255]]}]",
+      "y": "{\"$o\":[[\"L\",54.5835781579912],[\"a\",78.88300150329353],[\"b\",32.420618725060734]]}",
+      "z": "{\"$o\":[[\"L\",{\"$n\":\"NaN\"}],[\"a\",{\"$n\":\"NaN\"}],[\"b\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"L\",54.5835781579912],[\"a\",78.88300150329353],[\"b\",32.420618725060734]]}"
+     },
+     {
+      "x": "[{\"$o\":[[\"R\",135],[\"G\",37],[\"B\",204]]},{\"$o\":[[\"r\",0],[\"g\",0],[\"b\",0]]}]",
+      "y": "{\"$o\":[[\"L\",39.298896786977615],[\"a\",66.54115349313408],[\"b\",-66.85934983874337]]}",
+      "z": "{\"$o\":[[\"L\",{\"$n\":\"NaN\"}],[\"a\",{\"$n\":\"NaN\"}],[\"b\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"L\",39.298896786977615],[\"a\",66.54115349313408],[\"b\",-66.85934983874337]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "rgbaToLab -> rgbaToLab | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 56,
+    "rate": 0.933,
+    "nviol": 4,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[{\"$o\":[[\"R\",115],[\"G\",129],[\"B\",202]]},{\"$o\":[[\"R\",255],[\"G\",255],[\"B\",255]]}]",
+      "y": "{\"$o\":[[\"L\",55.694799196339304],[\"a\",13.793294631329832],[\"b\",-39.519861815933986]]}",
+      "z": "{\"$o\":[[\"L\",{\"$n\":\"NaN\"}],[\"a\",{\"$n\":\"NaN\"}],[\"b\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"L\",55.694799196339304],[\"a\",13.793294631329832],[\"b\",-39.519861815933986]]}"
+     },
+     {
+      "x": "[{\"$o\":[[\"R\",0],[\"G\",0],[\"B\",255]]}]",
+      "y": "{\"$o\":[[\"L\",32.302586667249486],[\"a\",79.19666178930935],[\"b\",-107.86368104495168]]}",
+      "z": "{\"$o\":[[\"L\",{\"$n\":\"NaN\"}],[\"a\",{\"$n\":\"NaN\"}],[\"b\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"L\",32.302586667249486],[\"a\",79.19666178930935],[\"b\",-107.86368104495168]]}"
+     },
+     {
+      "x": "[{\"$o\":[[\"R\",254],[\"G\",29],[\"B\",80]]},{\"$o\":[[\"R\",255],[\"G\",255],[\"B\",255]]}]",
+      "y": "{\"$o\":[[\"L\",54.5835781579912],[\"a\",78.88300150329353],[\"b\",32.420618725060734]]}",
+      "z": "{\"$o\":[[\"L\",{\"$n\":\"NaN\"}],[\"a\",{\"$n\":\"NaN\"}],[\"b\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"L\",54.5835781579912],[\"a\",78.88300150329353],[\"b\",32.420618725060734]]}"
+     },
+     {
+      "x": "[{\"$o\":[[\"R\",135],[\"G\",37],[\"B\",204]]},{\"$o\":[[\"r\",0],[\"g\",0],[\"b\",0]]}]",
+      "y": "{\"$o\":[[\"L\",39.298896786977615],[\"a\",66.54115349313408],[\"b\",-66.85934983874337]]}",
+      "z": "{\"$o\":[[\"L\",{\"$n\":\"NaN\"}],[\"a\",{\"$n\":\"NaN\"}],[\"b\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"L\",39.298896786977615],[\"a\",66.54115349313408],[\"b\",-66.85934983874337]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "rgbaToLab -> rgbaToLab | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 56,
+    "rate": 0.933,
+    "nviol": 4,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[{\"$o\":[[\"R\",115],[\"G\",129],[\"B\",202]]},{\"$o\":[[\"R\",255],[\"G\",255],[\"B\",255]]}]",
+      "y": "{\"$o\":[[\"L\",55.694799196339304],[\"a\",13.793294631329832],[\"b\",-39.519861815933986]]}",
+      "z": "{\"$o\":[[\"L\",{\"$n\":\"NaN\"}],[\"a\",{\"$n\":\"NaN\"}],[\"b\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"L\",55.694799196339304],[\"a\",13.793294631329832],[\"b\",-39.519861815933986]]}"
+     },
+     {
+      "x": "[{\"$o\":[[\"R\",0],[\"G\",0],[\"B\",255]]}]",
+      "y": "{\"$o\":[[\"L\",32.302586667249486],[\"a\",79.19666178930935],[\"b\",-107.86368104495168]]}",
+      "z": "{\"$o\":[[\"L\",{\"$n\":\"NaN\"}],[\"a\",{\"$n\":\"NaN\"}],[\"b\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"L\",32.302586667249486],[\"a\",79.19666178930935],[\"b\",-107.86368104495168]]}"
+     },
+     {
+      "x": "[{\"$o\":[[\"R\",254],[\"G\",29],[\"B\",80]]},{\"$o\":[[\"R\",255],[\"G\",255],[\"B\",255]]}]",
+      "y": "{\"$o\":[[\"L\",54.5835781579912],[\"a\",78.88300150329353],[\"b\",32.420618725060734]]}",
+      "z": "{\"$o\":[[\"L\",{\"$n\":\"NaN\"}],[\"a\",{\"$n\":\"NaN\"}],[\"b\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"L\",54.5835781579912],[\"a\",78.88300150329353],[\"b\",32.420618725060734]]}"
+     },
+     {
+      "x": "[{\"$o\":[[\"R\",135],[\"G\",37],[\"B\",204]]},{\"$o\":[[\"r\",0],[\"g\",0],[\"b\",0]]}]",
+      "y": "{\"$o\":[[\"L\",39.298896786977615],[\"a\",66.54115349313408],[\"b\",-66.85934983874337]]}",
+      "z": "{\"$o\":[[\"L\",{\"$n\":\"NaN\"}],[\"a\",{\"$n\":\"NaN\"}],[\"b\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"L\",39.298896786977615],[\"a\",66.54115349313408],[\"b\",-66.85934983874337]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "normalize -> normalize | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "normalize -> normalize | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "normalize -> normalize | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   }
+  ],
+  "sec": 11
+ },
+ "compare-versions": {
+  "fns": [
+   "validateAndParse",
+   "compareSegments",
+   "compare",
+   "validate",
+   "validateStrict",
+   "satisfies"
+  ],
+  "flows": 158,
+  "learned": [
+   {
+    "id": "validate -> validate | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "validate -> validate | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "validate -> validate | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "validateStrict -> validateStrict | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "validateStrict -> validateStrict | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "validateStrict -> validateStrict | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   }
+  ],
+  "sec": 40
+ },
+ "content-type": {
+  "fns": [
+   "isTypeValid",
+   "isTokenValid",
+   "format",
+   "parse"
+  ],
+  "flows": 77,
+  "learned": [
+   {
+    "id": "isTypeValid -> isTypeValid | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 59,
+    "rate": 0.983,
+    "nviol": 1,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[\"a/b\"]",
+      "y": "true",
+      "z": "false",
+      "want": "true"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "isTypeValid -> isTypeValid | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 45,
+    "holds": 44,
+    "rate": 0.978,
+    "nviol": 1,
+    "ngthrow": 15,
+    "viol": [
+     {
+      "x": "[\"a/b\"]",
+      "y": "true",
+      "z": "false",
+      "want": "true"
+     }
+    ],
+    "gthrow": [
+     {
+      "x": "[\"\\\"\\\"\",\"\\f\",360]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"al\\\"b^la&*^p d\",\"\",255]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"!#$%&'*+-.^_`|~\",-751,-90]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\",{\"$u\":1},128]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\",$x\",false,58]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\\\"\\\"\",\"\",360]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"; \",-192.99057746306062,58]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\\\"\\\"\",\" \\t\\r\\n \",360]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     }
+    ]
+   },
+   {
+    "id": "isTypeValid -> isTypeValid | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 40,
+    "holds": 40,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 20,
+    "viol": [],
+    "gthrow": [
+     {
+      "x": "[\"\",{\"$u\":1},-358.3961369097233]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\\\"!#$%&'*+-.^_`|~\",\"é\",357]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\",{\"$o\":[[\"comma\",{\"$o\":[[\"start\",\"\\t=yy^\"]]}],[\"keys\",{\"$o\":[]}],[\"toLowerCase\",{\"$u\":1}]]},88.80000000000001]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\",$x\",false,58]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\\\"\\\"\",\"\",360]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"; \",-192.99057746306062,58]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\\\"!#$%&'*+-.^_`|~\",[\"b\",\"a\",\"B\",\"é\",\"10\",\"9\",\"a\"],357]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"=\",{\"$o\":[]},50]",
+      "y": "false",
+      "err": "type.charCodeAt is not a function"
+     }
+    ]
+   },
+   {
+    "id": "isTokenValid -> isTokenValid | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 34,
+    "holds": 33,
+    "rate": 0.971,
+    "nviol": 1,
+    "ngthrow": 26,
+    "viol": [
+     {
+      "x": "[\"İ\",256,{\"$u\":1}]",
+      "y": "false",
+      "z": "true",
+      "want": "false"
+     }
+    ],
+    "gthrow": [
+     {
+      "x": "[\"\\\\éb9\",44,127]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\\\"!#$%&'*+-.^_`|~\",2,{\"$n\":\"Infinity\"}]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[{\"$s\":[97,55357,98]},2,410]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"Invalid parameter name: Invalid type: \",15,55295]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\",-2147483648,1e+21]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"!#$%&'*+-.^_`|~Invalid type: \\\"\\\"0\",62,{\"$n\":\"Infinity\"}]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"u\",-735,-172]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\\r\\n\",2,12289]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     }
+    ]
+   },
+   {
+    "id": "isTokenValid -> isTokenValid | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 42,
+    "holds": 30,
+    "rate": 0.714,
+    "nviol": 12,
+    "ngthrow": 18,
+    "viol": [
+     {
+      "x": "[{\"$o\":[]},26.200000000000003,-17]",
+      "y": "false",
+      "z": "true",
+      "want": "false"
+     },
+     {
+      "x": "[{\"$n\":\"NaN\"},{\"$n\":\"NaN\"},703]",
+      "y": "true",
+      "z": "false",
+      "want": "true"
+     },
+     {
+      "x": "[\"; \",{\"$n\":\"NaN\"},1000]",
+      "y": "true",
+      "z": "false",
+      "want": "true"
+     },
+     {
+      "x": "[\"İa\",90,9007199254740992]",
+      "y": "false",
+      "z": "true",
+      "want": "false"
+     },
+     {
+      "x": "[\".##bInvalid type: =\",29.69999999999999,\"Invalid parameter name: *;9\"]",
+      "y": "true",
+      "z": "false",
+      "want": "true"
+     },
+     {
+      "x": "[\"İ\",64,-812]",
+      "y": "false",
+      "z": "true",
+      "want": "false"
+     },
+     {
+      "x": "[\"!#$%&'*+-.^_`|~z$\\\"\\\"\",\"1*\\\\\",35]",
+      "y": "true",
+      "z": "false",
+      "want": "true"
+     },
+     {
+      "x": "[\"?#Invalid parameter name: /b\",{\"$o\":[[\"start\",\"\"],[\"slice\",null],[\"keys\",-56.9]]},0.5]",
+      "y": "true",
+      "z": "false",
+      "want": "true"
+     }
+    ],
+    "gthrow": [
+     {
+      "x": "[\"\\\"!#$%&'*+-.^_`|~\",2,1.5]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\\\"p&aI#$\",8204,90]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"Invalid parameter value: !#$%&'*+-.^_`|~\",592,2]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\\\"!#$%&'*+-.^_`|~\",2,{\"$n\":\"Infinity\"}]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"  \",256,-75.78360406681895]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"\",64.69999999999999,-6]",
+      "y": "false",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[{\"$u\":1},303,\",\"]",
+      "y": "true",
+      "err": "token.charCodeAt is not a function"
+     },
+     {
+      "x": "[\"Invalid type: \\\"\\\"\",\"b\",0.5]",
+      "y": "true",
+      "err": "token.charCodeAt is not a function"
+     }
+    ]
+   },
+   {
+    "id": "parse -> parse | g(...parts of y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 37,
+    "rate": 0.617,
+    "nviol": 23,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[\"café café\",{\"$o\":[[\"parameters\",true],[\"start\",\"$-Iar \"],[\"comma\",{\"$u\":1}]]}]",
+      "y": "{\"$o\":[[\"type\",\"\"],[\"index\",\"$-Iar \"],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "z": "{\"$o\":[[\"type\",\"\"],[\"index\",0],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "want": "{\"$o\":[[\"type\",\"\"],[\"index\",\"$-Iar \"],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}"
+     },
+     {
+      "x": "[\"[?\",{\"$o\":[[\"charCodeAt\",{\"$o\":[[\"comma\",false],[\"charCodeAt\",\"é[]\\r\\nc]\"]]}],[\"start\",2147483648]]}]",
+      "y": "{\"$o\":[[\"type\",\"\"],[\"index\",2147483648],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "z": "{\"$o\":[[\"type\",\"\"],[\"index\",0],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "want": "{\"$o\":[[\"type\",\"\"],[\"index\",2147483648],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}"
+     },
+     {
+      "x": "[\"text/html; charset=\\\"\\\"\"]",
+      "y": "{\"$o\":[[\"type\",\"text/html\"],[\"index\",21],[\"parameters\",{\"$o\":[[\"charset\",\"\"]],\"$p\":\"?\"}]]}",
+      "z": "{\"$o\":[[\"type\",\"text/html\"],[\"index\",9],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "want": "{\"$o\":[[\"type\",\"text/html\"],[\"index\",21],[\"parameters\",{\"$o\":[[\"charset\",\"\"]],\"$p\":\"?\"}]]}"
+     },
+     {
+      "x": "[\"text/plain; foo=bar baz \"]",
+      "y": "{\"$o\":[[\"type\",\"text/plain\"],[\"index\",24],[\"parameters\",{\"$o\":[[\"foo\",\"bar baz\"]],\"$p\":\"?\"}]]}",
+      "z": "{\"$o\":[[\"type\",\"text/plain\"],[\"index\",10],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "want": "{\"$o\":[[\"type\",\"text/plain\"],[\"index\",24],[\"parameters\",{\"$o\":[[\"foo\",\"bar baz\"]],\"$p\":\"?\"}]]}"
+     },
+     {
+      "x": "[\"; \",{\"$o\":[[\"parameters\",320.5076722986996]]}]",
+      "y": "{\"$o\":[[\"type\",\"\"],[\"index\",2],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "z": "{\"$o\":[[\"type\",\"\"],[\"index\",0],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "want": "{\"$o\":[[\"type\",\"\"],[\"index\",2],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}"
+     },
+     {
+      "x": "[\"Invalid parameter name: \",{\"$o\":[[\"parameters\",true],[\"comma\",false]]}]",
+      "y": "{\"$o\":[[\"type\",\"invalid parameter name:\"],[\"index\",24],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "z": "{\"$o\":[[\"type\",\"invalid parameter name:\"],[\"index\",23],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "want": "{\"$o\":[[\"type\",\"invalid parameter name:\"],[\"index\",24],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}"
+     },
+     {
+      "x": "[\"a²b x½ y①\",{\"$o\":[[\"parameters\",true],[\"start\",\"$-Iar \"],[\"comma\",{\"$u\":1}]]}]",
+      "y": "{\"$o\":[[\"type\",\"\"],[\"index\",\"$-Iar \"],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "z": "{\"$o\":[[\"type\",\"\"],[\"index\",0],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "want": "{\"$o\":[[\"type\",\"\"],[\"index\",\"$-Iar \"],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}"
+     },
+     {
+      "x": "[\"text/html; charset=utf-8; charset=iso-8859-1\"]",
+      "y": "{\"$o\":[[\"type\",\"text/html\"],[\"index\",44],[\"parameters\",{\"$o\":[[\"charset\",\"utf-8\"]],\"$p\":\"?\"}]]}",
+      "z": "{\"$o\":[[\"type\",\"text/html\"],[\"index\",9],[\"parameters\",{\"$o\":[],\"$p\":\"?\"}]]}",
+      "want": "{\"$o\":[[\"type\",\"text/html\"],[\"index\",44],[\"parameters\",{\"$o\":[[\"charset\",\"utf-8\"]],\"$p\":\"?\"}]]}"
+     }
+    ],
+    "gthrow": []
+   }
+  ],
+  "sec": 23
+ },
+ "fast-diff": {
+  "fns": [
+   "diff"
+  ],
+  "flows": 8,
+  "learned": [
+   {
+    "id": "diff -> diff | g(...parts of y) = f output (idempotent)",
+    "trials": 60,
+    "both": 12,
+    "holds": 12,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 48,
+    "viol": [],
+    "gthrow": [
+     {
+      "x": "[\"\\n\\n!%\",\">%\",1658.6326295509934,\"\"]",
+      "y": "[[-1,\"\\n\\n!\"],[1,\">\"],[0,\"%\"]]",
+      "err": "Cannot read properties of undefined (reading 'length')"
+     },
+     {
+      "x": "[\"snake_case foo-bar o'neil\",\"number\",0,\"/m-Z\"]",
+      "y": "[[-1,\"snake_case foo-bar o'neil\"],[1,\"number\"]]",
+      "err": "text1.charAt is not a function"
+     },
+     {
+      "x": "[\" \\t\\r\\n \",\"number\",0,\"/m-Z\"]",
+      "y": "[[-1,\" \\t\\r\\n \"],[1,\"number\"]]",
+      "err": "text1.charAt is not a function"
+     },
+     {
+      "x": "[\"Iı İi\",\"number\",0,\"/m-Z\"]",
+      "y": "[[-1,\"Iı İi\"],[1,\"number\"]]",
+      "err": "text1.charAt is not a function"
+     },
+     {
+      "x": "[\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "y": "[[-1,\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "err": "text1.charAt is not a function"
+     },
+     {
+      "x": "[1e-7,1e-7,55295,\"[  \"]",
+      "y": "[[0,1e-7]]",
+      "err": "text1.substring is not a function"
+     },
+     {
+      "x": "[\"\\\"\\\\\",\"\",null,\"~:%​\"]",
+      "y": "[[-1,\"\\\"\\\\\"]]",
+      "err": "text1.substring is not a function"
+     },
+     {
+      "x": "[\"ſ s S\",\"number\",0,\"/m-Z\"]",
+      "y": "[[-1,\"ſ s S\"],[1,\"number\"]]",
+      "err": "text1.charAt is not a function"
+     }
+    ]
+   }
+  ],
+  "sec": 1
+ },
+ "jsesc": {
+  "fns": [
+   "jsesc"
+  ],
+  "flows": 6,
+  "learned": [],
+  "sec": 0
+ },
+ "jsonpointer": {
+  "fns": [
+   "get",
+   "set",
+   "compile"
+  ],
+  "flows": 55,
+  "learned": [
+   {
+    "id": "get -> get | g(y, f-options) = f input 1 (round trip)",
+    "trials": 60,
+    "both": 11,
+    "holds": 11,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 49,
+    "viol": [],
+    "gthrow": [
+     {
+      "x": "[[],[37,7,584,9007199254740992,5]]",
+      "y": "{\"$u\":1}",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[{\"$o\":[[\"id\",[-317,16,{\"$n\":\"Infinity\"},10,0]]]},[1,2]]",
+      "y": "{\"$u\":1}",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[{\"$o\":[[\"foo\",1],[\"bar\",{\"$o\":[[\"baz\",2]]}],[\"qux\",[3,4,5]]]},\"/bar/baz\"]",
+      "y": "2",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[{\"$o\":[[\"foo\",1],[\"bar\",{\"$o\":[[\"baz\",2]]}],[\"qux\",[3,4,5]]]},\"/quo\"]",
+      "y": "{\"$u\":1}",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[[30],[180,-536,1,0.5]]",
+      "y": "{\"$u\":1}",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[[],[\"-\",\"d@[<^9c9d '.\"]]",
+      "y": "{\"$u\":1}",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[{\"$o\":[[\"foo\",[\"bar\",\"baz\"]],[\"\",0],[\"a/b\",1],[\"c%d\",2],[\"e^f\",3],[\"g|h\",4],[\"i\\\\j\",5],[\"k'l\",6],[\" \",7],[\"m~n\",8]]},\"/i\\\\j\"]",
+      "y": "5",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[{\"$o\":[[\"a/b\",{\"$o\":[[\"c\",1]]}],[\"d\",{\"$o\":[[\"e/f\",2]]}],[\"~1\",3],[\"01\",4]]},\"/~1\"]",
+      "y": "{\"$u\":1}",
+      "err": "Invalid input object."
+     }
+    ]
+   },
+   {
+    "id": "get -> get | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 11,
+    "holds": 11,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 49,
+    "viol": [],
+    "gthrow": [
+     {
+      "x": "[[],[37,7,584,9007199254740992,5]]",
+      "y": "{\"$u\":1}",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[{\"$o\":[[\"id\",[-317,16,{\"$n\":\"Infinity\"},10,0]]]},[1,2]]",
+      "y": "{\"$u\":1}",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[{\"$o\":[[\"foo\",1],[\"bar\",{\"$o\":[[\"baz\",2]]}],[\"qux\",[3,4,5]]]},\"/bar/baz\"]",
+      "y": "2",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[{\"$o\":[[\"foo\",1],[\"bar\",{\"$o\":[[\"baz\",2]]}],[\"qux\",[3,4,5]]]},\"/quo\"]",
+      "y": "{\"$u\":1}",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[[30],[180,-536,1,0.5]]",
+      "y": "{\"$u\":1}",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[[],[\"-\",\"d@[<^9c9d '.\"]]",
+      "y": "{\"$u\":1}",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[{\"$o\":[[\"foo\",[\"bar\",\"baz\"]],[\"\",0],[\"a/b\",1],[\"c%d\",2],[\"e^f\",3],[\"g|h\",4],[\"i\\\\j\",5],[\"k'l\",6],[\" \",7],[\"m~n\",8]]},\"/i\\\\j\"]",
+      "y": "5",
+      "err": "Invalid input object."
+     },
+     {
+      "x": "[{\"$o\":[[\"a/b\",{\"$o\":[[\"c\",1]]}],[\"d\",{\"$o\":[[\"e/f\",2]]}],[\"~1\",3],[\"01\",4]]},\"/~1\"]",
+      "y": "{\"$u\":1}",
+      "err": "Invalid input object."
+     }
+    ]
+   },
+   {
+    "id": "set -> get | g(f-inputs after f, first 2) = f input 3 (state)",
+    "trials": 60,
+    "both": 60,
+    "holds": 38,
+    "rate": 0.633,
+    "nviol": 22,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[{\"$o\":[[\"a\",1],[\"b\",{\"$o\":[[\"c\",2]]}],[\"d\",{\"$o\":[[\"e\",[{\"$o\":[[\"a\",3]]},{\"$o\":[[\"b\",4]]},{\"$o\":[[\"c\",5]]}]]]}],[\"nullValue\",null]]},\"/f/g/h/foo/-\",\"test\"]",
+      "y": "{\"$u\":1}",
+      "z": "{\"$u\":1}",
+      "want": "\"test\""
+     },
+     {
+      "x": "[{\"$o\":[[\"x\",true]]},[\"Invalid input object.\",\"~0Invalid input object.[\",\"object\",\"__proto__\"],{\"$o\":[[\"b\",\"]\"],[\"x\",480]]}]",
+      "y": "{\"$o\":[]}",
+      "z": "{\"$o\":[],\"$p\":\"null\"}",
+      "want": "{\"$o\":[[\"b\",\"]\"],[\"x\",480]]}"
+     },
+     {
+      "x": "[{\"$o\":[[\"x\",107]]},[\" pb/aad1ni ed\"],{\"$u\":1}]",
+      "y": "{\"$u\":1}",
+      "z": "{\"$o\":[[\"x\",107]]}",
+      "want": "{\"$u\":1}"
+     },
+     {
+      "x": "[{\"$o\":[[\"x\",true]]},[2147483648],\"\"]",
+      "y": "{\"$u\":1}",
+      "z": "{\"$o\":[[\"x\",true],[\"undefined\",\"\"]]}",
+      "want": "\"\""
+     },
+     {
+      "x": "[{\"$o\":[[\"x\",\"Invalid JSON pointer for set.object\"],[\"a\",null]]},[\"~\",\"prototype\"],52]",
+      "y": "{\"$o\":[[\"x\",\"Invalid JSON pointer for set.object\"],[\"a\",null]]}",
+      "z": "{\"$u\":1}",
+      "want": "52"
+     },
+     {
+      "x": "[{\"$o\":[]},\"/foo/__proto__/boo\",\"polluted\"]",
+      "y": "{\"$o\":[]}",
+      "z": "{\"$u\":1}",
+      "want": "\"polluted\""
+     },
+     {
+      "x": "[{\"$o\":[]},\"/hasOwnProperty/someSpecialProperty\",\"maliciousValue\"]",
+      "y": "{\"$u\":1}",
+      "z": "{\"$u\":1}",
+      "want": "\"maliciousValue\""
+     },
+     {
+      "x": "[{\"$o\":[[\"x\",0],[\"id\",true],[\"a\",\"Invalid input object.\"]]},[-721],\" \"]",
+      "y": "{\"$u\":1}",
+      "z": "{\"$o\":[[\"x\",0],[\"id\",true],[\"a\",\"Invalid input object.\"],[\"undefined\",\" \"]]}",
+      "want": "\" \""
+     }
+    ],
+    "gthrow": []
+   }
+  ],
+  "sec": 3
+ },
+ "kind-of": {
+  "fns": [
+   "module.exports"
+  ],
+  "flows": 6,
+  "learned": [],
+  "sec": 0
+ },
+ "leb128": {
+  "fns": [
+   "read",
+   "readBn",
+   "write",
+   "encode",
+   "decode",
+   "read",
+   "readBn",
+   "write",
+   "encode",
+   "decode"
+  ],
+  "flows": 132,
+  "learned": [
+   {
+    "id": "unsigned:encode -> unsigned:encode | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 38,
+    "rate": 0.633,
+    "nviol": 22,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[57344]",
+      "y": "{\"$t\":[\"Buffer\",[128,192,3]]}",
+      "z": "{\"$t\":[\"Buffer\",[131,128,131,4]]}",
+      "want": "{\"$t\":[\"Buffer\",[128,192,3]]}"
+     },
+     {
+      "x": "[256]",
+      "y": "{\"$t\":[\"Buffer\",[128,2]]}",
+      "z": "{\"$t\":[\"Buffer\",[130,128,2]]}",
+      "want": "{\"$t\":[\"Buffer\",[128,2]]}"
+     },
+     {
+      "x": "[1114113]",
+      "y": "{\"$t\":[\"Buffer\",[129,128,68]]}",
+      "z": "{\"$t\":[\"Buffer\",[196,128,134,4]]}",
+      "want": "{\"$t\":[\"Buffer\",[129,128,68]]}"
+     },
+     {
+      "x": "[55358]",
+      "y": "{\"$t\":[\"Buffer\",[190,176,3]]}",
+      "z": "{\"$t\":[\"Buffer\",[131,224,250,5]]}",
+      "want": "{\"$t\":[\"Buffer\",[190,176,3]]}"
+     },
+     {
+      "x": "[454]",
+      "y": "{\"$t\":[\"Buffer\",[198,3]]}",
+      "z": "{\"$t\":[\"Buffer\",[131,140,3]]}",
+      "want": "{\"$t\":[\"Buffer\",[198,3]]}"
+     },
+     {
+      "x": "[[\"\",{\"$u\":1},-86.5]]",
+      "y": "{\"$t\":[\"Buffer\",[170,255,255,31]]}",
+      "z": "{\"$t\":[\"Buffer\",[159,254,255,215,10]]}",
+      "want": "{\"$t\":[\"Buffer\",[170,255,255,31]]}"
+     },
+     {
+      "x": "[180]",
+      "y": "{\"$t\":[\"Buffer\",[180,1]]}",
+      "z": "{\"$t\":[\"Buffer\",[129,232,2]]}",
+      "want": "{\"$t\":[\"Buffer\",[180,1]]}"
+     },
+     {
+      "x": "[128]",
+      "y": "{\"$t\":[\"Buffer\",[128,1]]}",
+      "z": "{\"$t\":[\"Buffer\",[129,128,2]]}",
+      "want": "{\"$t\":[\"Buffer\",[128,1]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "unsigned:encode -> unsigned:encode | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 38,
+    "rate": 0.633,
+    "nviol": 22,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[57344]",
+      "y": "{\"$t\":[\"Buffer\",[128,192,3]]}",
+      "z": "{\"$t\":[\"Buffer\",[131,128,131,4]]}",
+      "want": "{\"$t\":[\"Buffer\",[128,192,3]]}"
+     },
+     {
+      "x": "[256]",
+      "y": "{\"$t\":[\"Buffer\",[128,2]]}",
+      "z": "{\"$t\":[\"Buffer\",[130,128,2]]}",
+      "want": "{\"$t\":[\"Buffer\",[128,2]]}"
+     },
+     {
+      "x": "[1114113]",
+      "y": "{\"$t\":[\"Buffer\",[129,128,68]]}",
+      "z": "{\"$t\":[\"Buffer\",[196,128,134,4]]}",
+      "want": "{\"$t\":[\"Buffer\",[129,128,68]]}"
+     },
+     {
+      "x": "[55358]",
+      "y": "{\"$t\":[\"Buffer\",[190,176,3]]}",
+      "z": "{\"$t\":[\"Buffer\",[131,224,250,5]]}",
+      "want": "{\"$t\":[\"Buffer\",[190,176,3]]}"
+     },
+     {
+      "x": "[454]",
+      "y": "{\"$t\":[\"Buffer\",[198,3]]}",
+      "z": "{\"$t\":[\"Buffer\",[131,140,3]]}",
+      "want": "{\"$t\":[\"Buffer\",[198,3]]}"
+     },
+     {
+      "x": "[[\"\",{\"$u\":1},-86.5]]",
+      "y": "{\"$t\":[\"Buffer\",[170,255,255,31]]}",
+      "z": "{\"$t\":[\"Buffer\",[159,254,255,215,10]]}",
+      "want": "{\"$t\":[\"Buffer\",[170,255,255,31]]}"
+     },
+     {
+      "x": "[180]",
+      "y": "{\"$t\":[\"Buffer\",[180,1]]}",
+      "z": "{\"$t\":[\"Buffer\",[129,232,2]]}",
+      "want": "{\"$t\":[\"Buffer\",[180,1]]}"
+     },
+     {
+      "x": "[128]",
+      "y": "{\"$t\":[\"Buffer\",[128,1]]}",
+      "z": "{\"$t\":[\"Buffer\",[129,128,2]]}",
+      "want": "{\"$t\":[\"Buffer\",[128,1]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "unsigned:encode -> unsigned:encode | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 38,
+    "rate": 0.633,
+    "nviol": 22,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[57344]",
+      "y": "{\"$t\":[\"Buffer\",[128,192,3]]}",
+      "z": "{\"$t\":[\"Buffer\",[131,128,131,4]]}",
+      "want": "{\"$t\":[\"Buffer\",[128,192,3]]}"
+     },
+     {
+      "x": "[256]",
+      "y": "{\"$t\":[\"Buffer\",[128,2]]}",
+      "z": "{\"$t\":[\"Buffer\",[130,128,2]]}",
+      "want": "{\"$t\":[\"Buffer\",[128,2]]}"
+     },
+     {
+      "x": "[1114113]",
+      "y": "{\"$t\":[\"Buffer\",[129,128,68]]}",
+      "z": "{\"$t\":[\"Buffer\",[196,128,134,4]]}",
+      "want": "{\"$t\":[\"Buffer\",[129,128,68]]}"
+     },
+     {
+      "x": "[55358]",
+      "y": "{\"$t\":[\"Buffer\",[190,176,3]]}",
+      "z": "{\"$t\":[\"Buffer\",[131,224,250,5]]}",
+      "want": "{\"$t\":[\"Buffer\",[190,176,3]]}"
+     },
+     {
+      "x": "[454]",
+      "y": "{\"$t\":[\"Buffer\",[198,3]]}",
+      "z": "{\"$t\":[\"Buffer\",[131,140,3]]}",
+      "want": "{\"$t\":[\"Buffer\",[198,3]]}"
+     },
+     {
+      "x": "[[\"\",{\"$u\":1},-86.5]]",
+      "y": "{\"$t\":[\"Buffer\",[170,255,255,31]]}",
+      "z": "{\"$t\":[\"Buffer\",[159,254,255,215,10]]}",
+      "want": "{\"$t\":[\"Buffer\",[170,255,255,31]]}"
+     },
+     {
+      "x": "[180]",
+      "y": "{\"$t\":[\"Buffer\",[180,1]]}",
+      "z": "{\"$t\":[\"Buffer\",[129,232,2]]}",
+      "want": "{\"$t\":[\"Buffer\",[180,1]]}"
+     },
+     {
+      "x": "[128]",
+      "y": "{\"$t\":[\"Buffer\",[128,1]]}",
+      "z": "{\"$t\":[\"Buffer\",[129,128,2]]}",
+      "want": "{\"$t\":[\"Buffer\",[128,1]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "unsigned:decode -> unsigned:decode | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 54,
+    "rate": 0.9,
+    "nviol": 6,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[[16]]",
+      "y": "\"16\"",
+      "z": "\"1\"",
+      "want": "\"16\""
+     },
+     {
+      "x": "[[-950,128]]",
+      "y": "\"74\"",
+      "z": "\"7\"",
+      "want": "\"74\""
+     },
+     {
+      "x": "[[325.1519242487848,\".f1be-jbs\"]]",
+      "y": "\"69\"",
+      "z": "\"6\"",
+      "want": "\"69\""
+     },
+     {
+      "x": "[[100,{\"$o\":[[\"ishrn\",false]]},{\"$o\":[[\"maskn\",-0.00396471016574651],[\"bitLength\",\"\"],[\"setn\",\"é{\"]]}]]",
+      "y": "\"100\"",
+      "z": "\"1\"",
+      "want": "\"100\""
+     },
+     {
+      "x": "[[100,{\"$o\":[[\"write\",\"9buffer-pipe\"]]}]]",
+      "y": "\"100\"",
+      "z": "\"1\"",
+      "want": "\"100\""
+     },
+     {
+      "x": "[[22691.712132655084,[18,-12.799999999999997,\".0buffer-pipe!+buffer-pipe\"]]]",
+      "y": "\"35\"",
+      "z": "\"3\"",
+      "want": "\"35\""
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "unsigned:decode -> unsigned:decode | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 54,
+    "rate": 0.9,
+    "nviol": 6,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[[16]]",
+      "y": "\"16\"",
+      "z": "\"1\"",
+      "want": "\"16\""
+     },
+     {
+      "x": "[[-950,128]]",
+      "y": "\"74\"",
+      "z": "\"7\"",
+      "want": "\"74\""
+     },
+     {
+      "x": "[[325.1519242487848,\".f1be-jbs\"]]",
+      "y": "\"69\"",
+      "z": "\"6\"",
+      "want": "\"69\""
+     },
+     {
+      "x": "[[100,{\"$o\":[[\"ishrn\",false]]},{\"$o\":[[\"maskn\",-0.00396471016574651],[\"bitLength\",\"\"],[\"setn\",\"é{\"]]}]]",
+      "y": "\"100\"",
+      "z": "\"1\"",
+      "want": "\"100\""
+     },
+     {
+      "x": "[[100,{\"$o\":[[\"write\",\"9buffer-pipe\"]]}]]",
+      "y": "\"100\"",
+      "z": "\"1\"",
+      "want": "\"100\""
+     },
+     {
+      "x": "[[22691.712132655084,[18,-12.799999999999997,\".0buffer-pipe!+buffer-pipe\"]]]",
+      "y": "\"35\"",
+      "z": "\"3\"",
+      "want": "\"35\""
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "unsigned:decode -> unsigned:decode | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 54,
+    "rate": 0.9,
+    "nviol": 6,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[[16]]",
+      "y": "\"16\"",
+      "z": "\"1\"",
+      "want": "\"16\""
+     },
+     {
+      "x": "[[-950,128]]",
+      "y": "\"74\"",
+      "z": "\"7\"",
+      "want": "\"74\""
+     },
+     {
+      "x": "[[325.1519242487848,\".f1be-jbs\"]]",
+      "y": "\"69\"",
+      "z": "\"6\"",
+      "want": "\"69\""
+     },
+     {
+      "x": "[[100,{\"$o\":[[\"ishrn\",false]]},{\"$o\":[[\"maskn\",-0.00396471016574651],[\"bitLength\",\"\"],[\"setn\",\"é{\"]]}]]",
+      "y": "\"100\"",
+      "z": "\"1\"",
+      "want": "\"100\""
+     },
+     {
+      "x": "[[100,{\"$o\":[[\"write\",\"9buffer-pipe\"]]}]]",
+      "y": "\"100\"",
+      "z": "\"1\"",
+      "want": "\"100\""
+     },
+     {
+      "x": "[[22691.712132655084,[18,-12.799999999999997,\".0buffer-pipe!+buffer-pipe\"]]]",
+      "y": "\"35\"",
+      "z": "\"3\"",
+      "want": "\"35\""
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "signed:decode -> signed:decode | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 56,
+    "rate": 0.933,
+    "nviol": 4,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[[16]]",
+      "y": "\"16\"",
+      "z": "\"1\"",
+      "want": "\"16\""
+     },
+     {
+      "x": "[[19]]",
+      "y": "\"19\"",
+      "z": "\"1\"",
+      "want": "\"19\""
+     },
+     {
+      "x": "[[100,{\"$o\":[[\"ishrn\",false]]},{\"$o\":[[\"maskn\",-0.00396471016574651],[\"bitLength\",\"\"],[\"setn\",\"é{\"]]}]]",
+      "y": "\"-28\"",
+      "z": "\"0\"",
+      "want": "\"-28\""
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "signed:decode -> signed:decode | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 56,
+    "rate": 0.933,
+    "nviol": 4,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[[16]]",
+      "y": "\"16\"",
+      "z": "\"1\"",
+      "want": "\"16\""
+     },
+     {
+      "x": "[[19]]",
+      "y": "\"19\"",
+      "z": "\"1\"",
+      "want": "\"19\""
+     },
+     {
+      "x": "[[100,{\"$o\":[[\"ishrn\",false]]},{\"$o\":[[\"maskn\",-0.00396471016574651],[\"bitLength\",\"\"],[\"setn\",\"é{\"]]}]]",
+      "y": "\"-28\"",
+      "z": "\"0\"",
+      "want": "\"-28\""
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "signed:decode -> signed:decode | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 56,
+    "rate": 0.933,
+    "nviol": 4,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[[16]]",
+      "y": "\"16\"",
+      "z": "\"1\"",
+      "want": "\"16\""
+     },
+     {
+      "x": "[[19]]",
+      "y": "\"19\"",
+      "z": "\"1\"",
+      "want": "\"19\""
+     },
+     {
+      "x": "[[100,{\"$o\":[[\"ishrn\",false]]},{\"$o\":[[\"maskn\",-0.00396471016574651],[\"bitLength\",\"\"],[\"setn\",\"é{\"]]}]]",
+      "y": "\"-28\"",
+      "z": "\"0\"",
+      "want": "\"-28\""
+     }
+    ],
+    "gthrow": []
+   }
+  ],
+  "sec": 22
+ },
+ "markdown-table": {
+  "fns": [
+   "markdownTable"
+  ],
+  "flows": 6,
+  "learned": [],
+  "sec": 1
+ },
+ "minimist": {
+  "fns": [
+   "module.exports"
+  ],
+  "flows": 8,
+  "learned": [
+   {
+    "id": "index:module.exports -> index:module.exports | g(...parts of y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 46,
+    "rate": 0.767,
+    "nviol": 14,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[[\"-B=xyz\",\"-B\"],{\"$o\":[[\"boolean\",[\"b\"]],[\"alias\",{\"$o\":[[\"b\",\"B\"]]}]]}]",
+      "y": "{\"$o\":[[\"_\",[]],[\"b\",true],[\"B\",[\"xyz\",true]]]}",
+      "z": "{\"$o\":[[\"_\",[]]]}",
+      "want": "{\"$o\":[[\"_\",[]],[\"b\",true],[\"B\",[\"xyz\",true]]]}"
+     },
+     {
+      "x": "[[\"-x\",\"-z\",\"one\",\"two\",\"three\"],{\"$o\":[[\"boolean\",[\"x\",\"y\",\"z\"]]]}]",
+      "y": "{\"$o\":[[\"_\",[\"one\",\"two\",\"three\"]],[\"x\",true],[\"y\",false],[\"z\",true]]}",
+      "z": "{\"$o\":[[\"_\",[\"one\",\"two\",\"three\"]]]}",
+      "want": "{\"$o\":[[\"_\",[\"one\",\"two\",\"three\"]],[\"x\",true],[\"y\",false],[\"z\",true]]}"
+     },
+     {
+      "x": "[\"S\",{\"$o\":[[\"boolean\",\"[\"],[\"alias\",[\"number^\",\"S-\"]]]}]",
+      "y": "{\"$o\":[[\"_\",[\"S\"]],[\"[\",false]]}",
+      "z": "{\"$o\":[[\"_\",[\"S\"]]]}",
+      "want": "{\"$o\":[[\"_\",[\"S\"]],[\"[\",false]]}"
+     },
+     {
+      "x": "[\"Aé))\",{\"$o\":[[\"default\",{\"$o\":[[\"boolean\",127]]}],[\"slice\",null],[\"unknownFn\",127],[\"alias\",{\"$o\":[]}]]}]",
+      "y": "{\"$o\":[[\"_\",[\"A\",\"é\",\")\",\")\"]],[\"boolean\",127]]}",
+      "z": "{\"$o\":[[\"_\",[\"A\",\"é\",\")\",\")\"]]]}",
+      "want": "{\"$o\":[[\"_\",[\"A\",\"é\",\")\",\")\"]],[\"boolean\",127]]}"
+     },
+     {
+      "x": "[[\"--aaa\",\"true\",\"--bbb\",\"false\",\"--ccc=true\",\"--ddd=false\"],{\"$o\":[[\"boolean\",true]]}]",
+      "y": "{\"$o\":[[\"_\",[]],[\"aaa\",true],[\"bbb\",false],[\"ccc\",\"true\"],[\"ddd\",\"false\"]]}",
+      "z": "{\"$o\":[[\"_\",[]]]}",
+      "want": "{\"$o\":[[\"_\",[]],[\"aaa\",true],[\"bbb\",false],[\"ccc\",\"true\"],[\"ddd\",\"false\"]]}"
+     },
+     {
+      "x": "[[\"--pow=xixxle\"]]",
+      "y": "{\"$o\":[[\"_\",[]],[\"pow\",\"xixxle\"]]}",
+      "z": "{\"$o\":[[\"_\",[]]]}",
+      "want": "{\"$o\":[[\"_\",[]],[\"pow\",\"xixxle\"]]}"
+     },
+     {
+      "x": "[[\"--name=meowmers\",\"bare\",\"-cats\",\"woo\",\"-h\",\"awesome\",\"--multi=quux\",\"--key\",\"value\",\"-b\",\"--bool\",\"--no-meep\",\"--multi=baz\",\"--\",\"--not-a-flag\",\"eek\"]]",
+      "y": "{\"$o\":[[\"_\",[\"bare\",\"--not-a-flag\",\"eek\"]],[\"name\",\"meowmers\"],[\"c\",true],[\"a\",true],[\"t\",true],[\"s\",\"woo\"],[\"h\",\"awesome\"],[\"multi\",[\"quux\",\"baz\"]],[\"key\",\"value\"],[\"b\",true],[\"bool\",true],[\"meep\",false]]}",
+      "z": "{\"$o\":[[\"_\",[\"bare\"]],[\"not-a-flag\",\"eek\"]]}",
+      "want": "{\"$o\":[[\"_\",[\"bare\",\"--not-a-flag\",\"eek\"]],[\"name\",\"meowmers\"],[\"c\",true],[\"a\",true],[\"t\",true],[\"s\",\"woo\"],[\"h\",\"awesome\"],[\"multi\",[\"quux\",\"baz\"]],[\"key\",\"value\"],[\"b\",true],[\"bool\",true],[\"meep\",false]]}"
+     },
+     {
+      "x": "[[\"--nnn\",\"---\"]]",
+      "y": "{\"$o\":[[\"_\",[]],[\"nnn\",\"---\"]]}",
+      "z": "{\"$o\":[[\"_\",[]]]}",
+      "want": "{\"$o\":[[\"_\",[]],[\"nnn\",\"---\"]]}"
+     }
+    ],
+    "gthrow": []
+   }
+  ],
+  "sec": 0
+ },
+ "ngeohash": {
+  "fns": [
+   "encode",
+   "encode_int",
+   "decode_bbox",
+   "decode_bbox_int",
+   "decode",
+   "decode_int",
+   "neighbor",
+   "neighbor_int",
+   "neighbors",
+   "neighbors_int",
+   "bboxes",
+   "bboxes_int"
+  ],
+  "flows": 727,
+  "learned": [
+   {
+    "id": "decode_bbox_int -> decode_bbox_int | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 47,
+    "rate": 0.783,
+    "nviol": 13,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[-28.5,7]",
+      "y": "[-45,-45,-22.5,-22.5]",
+      "z": "[-90,-180,-67.5,-157.5]",
+      "want": "[-45,-45,-22.5,-22.5]"
+     },
+     {
+      "x": "[-2147483649,{\"$u\":1}]",
+      "y": "[-89.99999731779099,-179.82421875,-89.99999463558197,-179.82421338558197]",
+      "z": "[-90,-180,-89.99999731779099,-179.99999463558197]",
+      "want": "[-89.99999731779099,-179.82421875,-89.99999463558197,-179.82421338558197]"
+     },
+     {
+      "x": "[255,16]",
+      "y": "[-79.453125,-158.90625,-78.75,-157.5]",
+      "z": "[-90,-180,-89.296875,-178.59375]",
+      "want": "[-79.453125,-158.90625,-78.75,-157.5]"
+     },
+     {
+      "x": "[2399.420717265457,0.1]",
+      "y": "[-90,0,90,180]",
+      "z": "[-90,-180,90,0]",
+      "want": "[-90,0,90,180]"
+     },
+     {
+      "x": "[true,{\"$n\":\"-0\"}]",
+      "y": "[-89.99999731779099,-180,-89.99999463558197,-179.99999463558197]",
+      "z": "[-90,-180,-89.99999731779099,-179.99999463558197]",
+      "want": "[-89.99999731779099,-180,-89.99999463558197,-179.99999463558197]"
+     },
+     {
+      "x": "[-35.91305823996663,{\"$u\":1}]",
+      "y": "[-89.99999731779099,-179.99997317790985,-89.99999463558197,-179.99996781349182]",
+      "z": "[-90,-180,-89.99999731779099,-179.99999463558197]",
+      "want": "[-89.99999731779099,-179.99997317790985,-89.99999463558197,-179.99996781349182]"
+     },
+     {
+      "x": "[53,14]",
+      "y": "[-80.15625,-168.75,-78.75,-165.9375]",
+      "z": "[-90,-180,-88.59375,-177.1875]",
+      "want": "[-80.15625,-168.75,-78.75,-165.9375]"
+     },
+     {
+      "x": "[32,16]",
+      "y": "[-90,-174.375,-89.296875,-172.96875]",
+      "z": "[-90,-180,-89.296875,-178.59375]",
+      "want": "[-90,-174.375,-89.296875,-172.96875]"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "decode_int -> decode_int | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 48,
+    "rate": 0.8,
+    "nviol": 12,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[90,false]",
+      "y": "{\"$o\":[[\"latitude\",-89.99996647238731],[\"longitude\",-179.9999812245369],[\"error\",{\"$o\":[[\"latitude\",0.000001341104507446289],[\"longitude\",0.000002682209014892578]]}]]}",
+      "z": "{\"$o\":[[\"latitude\",-89.99999865889549],[\"longitude\",-179.99999731779099],[\"error\",{\"$o\":[[\"latitude\",0.000001341104507446289],[\"longitude\",0.000002682209014892578]]}]]}",
+      "want": "{\"$o\":[[\"latitude\",-89.99996647238731],[\"longitude\",-179.9999812245369],[\"error\",{\"$o\":[[\"latitude\",0.000001341104507446289],[\"longitude\",0.000002682209014892578]]}]]}"
+     },
+     {
+      "x": "[4,5]",
+      "y": "{\"$o\":[[\"latitude\",-67.5],[\"longitude\",-67.5],[\"error\",{\"$o\":[[\"latitude\",22.5],[\"longitude\",22.5]]}]]}",
+      "z": "{\"$o\":[[\"latitude\",-67.5],[\"longitude\",-157.5],[\"error\",{\"$o\":[[\"latitude\",22.5],[\"longitude\",22.5]]}]]}",
+      "want": "{\"$o\":[[\"latitude\",-67.5],[\"longitude\",-67.5],[\"error\",{\"$o\":[[\"latitude\",22.5],[\"longitude\",22.5]]}]]}"
+     },
+     {
+      "x": "[7,1]",
+      "y": "{\"$o\":[[\"latitude\",0],[\"longitude\",90],[\"error\",{\"$o\":[[\"latitude\",90],[\"longitude\",90]]}]]}",
+      "z": "{\"$o\":[[\"latitude\",0],[\"longitude\",-90],[\"error\",{\"$o\":[[\"latitude\",90],[\"longitude\",90]]}]]}",
+      "want": "{\"$o\":[[\"latitude\",0],[\"longitude\",90],[\"error\",{\"$o\":[[\"latitude\",90],[\"longitude\",90]]}]]}"
+     },
+     {
+      "x": "[7,\"0x1f\"]",
+      "y": "{\"$o\":[[\"latitude\",-89.99176025390625],[\"longitude\",-179.98077392578125],[\"error\",{\"$o\":[[\"latitude\",0.00274658203125],[\"longitude\",0.00274658203125]]}]]}",
+      "z": "{\"$o\":[[\"latitude\",-89.99725341796875],[\"longitude\",-179.99725341796875],[\"error\",{\"$o\":[[\"latitude\",0.00274658203125],[\"longitude\",0.00274658203125]]}]]}",
+      "want": "{\"$o\":[[\"latitude\",-89.99176025390625],[\"longitude\",-179.98077392578125],[\"error\",{\"$o\":[[\"latitude\",0.00274658203125],[\"longitude\",0.00274658203125]]}]]}"
+     },
+     {
+      "x": "[true,1]",
+      "y": "{\"$o\":[[\"latitude\",0],[\"longitude\",90],[\"error\",{\"$o\":[[\"latitude\",90],[\"longitude\",90]]}]]}",
+      "z": "{\"$o\":[[\"latitude\",0],[\"longitude\",-90],[\"error\",{\"$o\":[[\"latitude\",90],[\"longitude\",90]]}]]}",
+      "want": "{\"$o\":[[\"latitude\",0],[\"longitude\",90],[\"error\",{\"$o\":[[\"latitude\",90],[\"longitude\",90]]}]]}"
+     },
+     {
+      "x": "[90,null]",
+      "y": "{\"$o\":[[\"latitude\",-89.99996647238731],[\"longitude\",-179.9999812245369],[\"error\",{\"$o\":[[\"latitude\",0.000001341104507446289],[\"longitude\",0.000002682209014892578]]}]]}",
+      "z": "{\"$o\":[[\"latitude\",-89.99999865889549],[\"longitude\",-179.99999731779099],[\"error\",{\"$o\":[[\"latitude\",0.000001341104507446289],[\"longitude\",0.000002682209014892578]]}]]}",
+      "want": "{\"$o\":[[\"latitude\",-89.99996647238731],[\"longitude\",-179.9999812245369],[\"error\",{\"$o\":[[\"latitude\",0.000001341104507446289],[\"longitude\",0.000002682209014892578]]}]]}"
+     },
+     {
+      "x": "[2147483648,{\"$u\":1}]",
+      "y": "{\"$o\":[[\"latitude\",-89.99999865889549],[\"longitude\",-179.82421606779099],[\"error\",{\"$o\":[[\"latitude\",0.000001341104507446289],[\"longitude\",0.000002682209014892578]]}]]}",
+      "z": "{\"$o\":[[\"latitude\",-89.99999865889549],[\"longitude\",-179.99999731779099],[\"error\",{\"$o\":[[\"latitude\",0.000001341104507446289],[\"longitude\",0.000002682209014892578]]}]]}",
+      "want": "{\"$o\":[[\"latitude\",-89.99999865889549],[\"longitude\",-179.82421606779099],[\"error\",{\"$o\":[[\"latitude\",0.000001341104507446289],[\"longitude\",0.000002682209014892578]]}]]}"
+     },
+     {
+      "x": "[2,{\"$u\":1}]",
+      "y": "{\"$o\":[[\"latitude\",-89.99999865889549],[\"longitude\",-179.99999195337296],[\"error\",{\"$o\":[[\"latitude\",0.000001341104507446289],[\"longitude\",0.000002682209014892578]]}]]}",
+      "z": "{\"$o\":[[\"latitude\",-89.99999865889549],[\"longitude\",-179.99999731779099],[\"error\",{\"$o\":[[\"latitude\",0.000001341104507446289],[\"longitude\",0.000002682209014892578]]}]]}",
+      "want": "{\"$o\":[[\"latitude\",-89.99999865889549],[\"longitude\",-179.99999195337296],[\"error\",{\"$o\":[[\"latitude\",0.000001341104507446289],[\"longitude\",0.000002682209014892578]]}]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "neighbor -> neighbor | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 56,
+    "rate": 0.933,
+    "nviol": 4,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[\"&}\",[10]]",
+      "y": "\"24\"",
+      "z": "\"8h\"",
+      "want": "\"24\""
+     },
+     {
+      "x": "[[\"ENCODE_AUTO\",\".\",\"0123456789bcdefghjkmnpqrstuvwxyzneighbor_intdecode_bbox\",\".X@b\"],[13,7,13]]",
+      "y": "\"003v\"",
+      "z": "\"00gd\"",
+      "want": "\"003v\""
+     },
+     {
+      "x": "[\"&decode_bbox_inté\",\"(1(\"]",
+      "y": "\"085b08500b0800n81\"",
+      "z": "\"085b08500b0800n84\"",
+      "want": "\"085b08500b0800n81\""
+     },
+     {
+      "x": "[\"encode_uint64\",[912]]",
+      "y": "\"8nb0850h2j8n0\"",
+      "z": "\"8nb0850h8hb40\"",
+      "want": "\"8nb0850h2j8n0\""
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "neighbor -> neighbor | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 46,
+    "rate": 0.767,
+    "nviol": 14,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[{\"$o\":[[\"n\",9007199254740992],[\"f\",1e+21],[\"t\",0.1]]},{\"$o\":[]}]",
+      "y": "\"000000000\"",
+      "z": "\"00000002p\"",
+      "want": "\"000000000\""
+     },
+     {
+      "x": "[\"straße\",\"\"]",
+      "y": "\"000000\"",
+      "z": "\"000002\"",
+      "want": "\"000000\""
+     },
+     {
+      "x": "[[{\"$s\":[55296]},\".\"],{\"$o\":[[\"a\",1]]}]",
+      "y": "\"00\"",
+      "z": "\"21\"",
+      "want": "\"00\""
+     },
+     {
+      "x": "[\"&}\",[10]]",
+      "y": "\"24\"",
+      "z": "\"00\"",
+      "want": "\"24\""
+     },
+     {
+      "x": "[[{\"$s\":[55296]},\".\"],\"ab\"]",
+      "y": "\"00\"",
+      "z": "\"02\"",
+      "want": "\"00\""
+     },
+     {
+      "x": "[\"A\",{\"$o\":[[\"a\",2],[\"x\",false]]}]",
+      "y": "\"0\"",
+      "z": "\"9\"",
+      "want": "\"0\""
+     },
+     {
+      "x": "[[\"ENCODE_AUTO\",\".\",\"0123456789bcdefghjkmnpqrstuvwxyzneighbor_intdecode_bbox\",\".X@b\"],[13,7,13]]",
+      "y": "\"003v\"",
+      "z": "\"0000\"",
+      "want": "\"003v\""
+     },
+     {
+      "x": "[\"h\",\"6\"]",
+      "y": "\"b\"",
+      "z": "\"0\"",
+      "want": "\"b\""
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "neighbor_int -> neighbor_int | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 58,
+    "rate": 0.967,
+    "nviol": 2,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[null,[-859,18,250.91205736622214,91],{\"$u\":1}]",
+      "y": "520",
+      "z": "2080",
+      "want": "520"
+     },
+     {
+      "x": "[0,[10,0],52]",
+      "y": "68",
+      "z": "272",
+      "want": "68"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "neighbor_int -> neighbor_int | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 53,
+    "rate": 0.883,
+    "nviol": 7,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[true,[\"\"],{\"$u\":1}]",
+      "y": "1",
+      "z": "0",
+      "want": "1"
+     },
+     {
+      "x": "[{\"$o\":[[\"decode_uint64\",{\"$u\":1}],[\"neighbor\",null]]},\"9,\",3]",
+      "y": "2",
+      "z": "0",
+      "want": "2"
+     },
+     {
+      "x": "[17.5,{\"$o\":[[\"b\",true],[\"x\",null],[\"id\",false]]},null]",
+      "y": "0",
+      "z": "1",
+      "want": "0"
+     },
+     {
+      "x": "[[-353.5499169677496,2,{\"$n\":\"NaN\"}],{\"$o\":[[\"x\",true]]},null]",
+      "y": "0",
+      "z": "4",
+      "want": "0"
+     },
+     {
+      "x": "[-964,[\"\"],null]",
+      "y": "324",
+      "z": "0",
+      "want": "324"
+     },
+     {
+      "x": "[null,[-859,18,250.91205736622214,91],{\"$u\":1}]",
+      "y": "520",
+      "z": "0",
+      "want": "520"
+     },
+     {
+      "x": "[0,[10,0],52]",
+      "y": "68",
+      "z": "0",
+      "want": "68"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "neighbors_int -> neighbors_int | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 52,
+    "rate": 0.867,
+    "nviol": 8,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[true,null]",
+      "y": "[4,6,3,2,0,3002399751580330,3002399751580331,3002399751580334]",
+      "z": "[1,3,2,2,0,3002399751580330,3002399751580330,3002399751580331]",
+      "want": "[4,6,3,2,0,3002399751580330,3002399751580331,3002399751580334]"
+     },
+     {
+      "x": "[true,1e-7]",
+      "y": "[1,0,0,0,1,0,0,0]",
+      "z": "[0,1,1,1,0,1,1,1]",
+      "want": "[1,0,0,0,1,0,0,0]"
+     },
+     {
+      "x": "[true,1]",
+      "y": "[1,0,0,0,1,0,0,0]",
+      "z": "[0,1,1,1,0,1,1,1]",
+      "want": "[1,0,0,0,1,0,0,0]"
+     },
+     {
+      "x": "[-19,14]",
+      "y": "[22,28,25,24,18,16,17,20]",
+      "z": "[1,3,2,2,0,10922,10922,10923]",
+      "want": "[22,28,25,24,18,16,17,20]"
+     },
+     {
+      "x": "[7,2.5]",
+      "y": "[3,6,4,4,1,0,0,2]",
+      "z": "[2,3,1,1,0,5,5,7]",
+      "want": "[3,6,4,4,1,0,0,2]"
+     },
+     {
+      "x": "[696,10]",
+      "y": "[697,699,698,687,685,679,690,691]",
+      "z": "[1,3,2,2,0,682,682,683]",
+      "want": "[697,699,698,687,685,679,690,691]"
+     },
+     {
+      "x": "[1,{\"$u\":1}]",
+      "y": "[4,6,3,2,0,3002399751580330,3002399751580331,3002399751580334]",
+      "z": "[1,3,2,2,0,3002399751580330,3002399751580330,3002399751580331]",
+      "want": "[4,6,3,2,0,3002399751580330,3002399751580331,3002399751580334]"
+     },
+     {
+      "x": "[7,{\"$u\":1}]",
+      "y": "[18,24,13,12,6,4,5,16]",
+      "z": "[1,3,2,2,0,3002399751580330,3002399751580330,3002399751580331]",
+      "want": "[18,24,13,12,6,4,5,16]"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "bboxes -> bboxes | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 44,
+    "rate": 0.733,
+    "nviol": 16,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[{\"$n\":\"NaN\"},\"neighbors\",[0.5,31,-180],-312,16]",
+      "y": "[\"0000000000000000\"]",
+      "z": "[]",
+      "want": "[\"0000000000000000\"]"
+     },
+     {
+      "x": "[[\"encode\"],[{\"$u\":1},351.486893389374],-363,\"encode_int\",18.5]",
+      "y": "[\"0000000000000000000\"]",
+      "z": "[]",
+      "want": "[\"0000000000000000000\"]"
+     },
+     {
+      "x": "[[\"6jbaot8bb\",3,null,\".\",null],{\"$u\":1},\"_a>%bb{{ *9:{\",[\"autoencode_int\",\"\",\"bboxes_int\",\"decode_bbox_uint64\",\"\"],10]",
+      "y": "[\"0000000000\"]",
+      "z": "[]",
+      "want": "[\"0000000000\"]"
+     },
+     {
+      "x": "[[],{\"$u\":1},864,\"neighbors\",7]",
+      "y": "{\"$cyc\":1}",
+      "z": "[\"000000000\"]",
+      "want": "{\"$cyc\":1}"
+     },
+     {
+      "x": "[false,{\"$o\":[[\"id\",8]]},9007199254740992,\"decode_bbox_uint64.\",1]",
+      "y": "[\"2\",\"8\",\"b\"]",
+      "z": "[\"000000000\"]",
+      "want": "[\"2\",\"8\",\"b\"]"
+     },
+     {
+      "x": "[\"éa\",[\"encode_int.decode_int\",\"\",\"decode_bbox\",\"neighbors_int\",\"decode_uint64\"],null,null,true]",
+      "y": "[\"0\",\"1\",\"4\",\"5\",\"2\",\"3\",\"6\",\"7\"]",
+      "z": "[\"000000000\"]",
+      "want": "[\"0\",\"1\",\"4\",\"5\",\"2\",\"3\",\"6\",\"7\"]"
+     },
+     {
+      "x": "[\"decode_intneighbor_intdecode_int\",null,-367,2,{\"$u\":1}]",
+      "y": "{\"$cyc\":1}",
+      "z": "[\"000000000\"]",
+      "want": "{\"$cyc\":1}"
+     },
+     {
+      "x": "[[],\"bboxesdecode_bbox\",\"Ye{0]\\\\0\",\"decode_uint64\",{\"$o\":[]}]",
+      "y": "[\"\"]",
+      "z": "[]",
+      "want": "[\"\"]"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "bboxes -> bboxes | g(y, f-options) = f output (idempotent)",
+    "trials": 59,
+    "both": 59,
+    "holds": 44,
+    "rate": 0.746,
+    "nviol": 15,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[{\"$n\":\"NaN\"},\"neighbors\",[0.5,31,-180],-312,16]",
+      "y": "[\"0000000000000000\"]",
+      "z": "[]",
+      "want": "[\"0000000000000000\"]"
+     },
+     {
+      "x": "[[\"encode\"],[{\"$u\":1},351.486893389374],-363,\"encode_int\",18.5]",
+      "y": "[\"0000000000000000000\"]",
+      "z": "[]",
+      "want": "[\"0000000000000000000\"]"
+     },
+     {
+      "x": "[4,false,true,\"\",{\"$n\":\"NaN\"}]",
+      "y": "[]",
+      "z": "{\"$cyc\":1}",
+      "want": "[]"
+     },
+     {
+      "x": "[[\"6jbaot8bb\",3,null,\".\",null],{\"$u\":1},\"_a>%bb{{ *9:{\",[\"autoencode_int\",\"\",\"bboxes_int\",\"decode_bbox_uint64\",\"\"],10]",
+      "y": "[\"0000000000\"]",
+      "z": "[]",
+      "want": "[\"0000000000\"]"
+     },
+     {
+      "x": "[[],{\"$u\":1},864,\"neighbors\",7]",
+      "y": "{\"$cyc\":1}",
+      "z": "{\"$cyc\":1}",
+      "want": "{\"$cyc\":1}"
+     },
+     {
+      "x": "[false,{\"$o\":[[\"id\",8]]},9007199254740992,\"decode_bbox_uint64.\",1]",
+      "y": "[\"2\",\"8\",\"b\"]",
+      "z": "[\"0\",\"2\",\"8\",\"b\"]",
+      "want": "[\"2\",\"8\",\"b\"]"
+     },
+     {
+      "x": "[{\"$u\":1},{\"$o\":[[\"b\",true],[\"id\",null],[\"a\",null]]},\"7uw1\",[\"ENCODE_AUTO\"],7]",
+      "y": "[\"0000000\"]",
+      "z": "[]",
+      "want": "[\"0000000\"]"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "bboxes_int -> bboxes_int | g(y, f-options) = f output (idempotent)",
+    "trials": 59,
+    "both": 59,
+    "holds": 57,
+    "rate": 0.966,
+    "nviol": 2,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[{\"$u\":1},{\"$o\":[[\"b\",\"\\\"(~\"],[\"id\",{\"$u\":1}],[\"x\",16]]},\"number\",\"decode_bbox_uint64\",null]",
+      "y": "[0]",
+      "z": "[]",
+      "want": "[0]"
+     }
+    ],
+    "gthrow": []
+   }
+  ],
+  "sec": 277
+ },
+ "parse-link-header": {
+  "fns": [
+   "module.exports"
+  ],
+  "flows": 8,
+  "learned": [],
+  "sec": 0
+ },
+ "percentile": {
+  "fns": [
+   "percentile"
+  ],
+  "flows": 8,
+  "learned": [
+   {
+    "id": "percentile -> percentile | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 10,
+    "holds": 9,
+    "rate": 0.9,
+    "nviol": 1,
+    "ngthrow": 50,
+    "viol": [
+     {
+      "x": "[true,[[null]],false]",
+      "y": "[null]",
+      "z": "{\"$u\":1}",
+      "want": "[null]"
+     }
+    ],
+    "gthrow": [
+     {
+      "x": "[1,[],true]",
+      "y": "{\"$u\":1}",
+      "err": "Expect percentile to be a number but given \"undefined\" and its type is \"undefined\"."
+     },
+     {
+      "x": "[null,[\"- \\\".\\\" and its type is \\\" \"],{\"$o\":[[\"push\",null],[\"reduce\",\"\"]]}]",
+      "y": "{\"$u\":1}",
+      "err": "Expect percentile to be a number but given \"undefined\" and its type is \"undefined\"."
+     },
+     {
+      "x": "[null,[],\"[\"]",
+      "y": "{\"$u\":1}",
+      "err": "Expect percentile to be a number but given \"undefined\" and its type is \"undefined\"."
+     },
+     {
+      "x": "[[null],[{\"$o\":[[\"ceil\",\"\\\".y9\\\" and its type is \\\"  \"],[\"NEGATIVE_INFINITY\",{\"$u\":1}],[\"map\",{\"$u\":1}]]}],{\"$o\":[[\"sort\",[true,0]],[\"NEGATIVE_INFINITY\",{\"$o\":[[\"sort\",false],[\"exports\",0.5]]}]]}]",
+      "y": "{\"$u\":1}",
+      "err": "Expect percentile to be a number but given \"undefined\" and its type is \"undefined\"."
+     },
+     {
+      "x": "[null,[],\"\\\" and its type is \\\"\\\".\"]",
+      "y": "{\"$u\":1}",
+      "err": "Expect percentile to be a number but given \"undefined\" and its type is \"undefined\"."
+     },
+     {
+      "x": "[[null],[],{\"$o\":[]}]",
+      "y": "{\"$u\":1}",
+      "err": "Expect percentile to be a number but given \"undefined\" and its type is \"undefined\"."
+     },
+     {
+      "x": "[null,[],[]]",
+      "y": "{\"$u\":1}",
+      "err": "Expect percentile to be a number but given \"undefined\" and its type is \"undefined\"."
+     },
+     {
+      "x": "[16,[\"tge\",\"Σ\"],{\"$u\":1}]",
+      "y": "\"tge\"",
+      "err": "Expect percentile to be a number but given \"tge\" and its type is \"string\"."
+     }
+    ]
+   }
+  ],
+  "sec": 0
+ },
+ "querystringify": {
+  "fns": [
+   "querystring",
+   "querystringify"
+  ],
+  "flows": 23,
+  "learned": [],
+  "sec": 1
+ },
+ "range-parser": {
+  "fns": [
+   "format",
+   "parse",
+   "combineRanges"
+  ],
+  "flows": 48,
+  "learned": [
+   {
+    "id": "parse -> parse | g(...parts of y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 51,
+    "rate": 0.85,
+    "nviol": 9,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[100,\"bytes=-101\"]",
+      "y": "{\"$o\":[[\"code\",0],[\"type\",\"bytes\"],[\"ranges\",[{\"$o\":[[\"start\",0],[\"end\",99]]}]]]}",
+      "z": "{\"$o\":[[\"code\",1],[\"type\",\"\"],[\"ranges\",[]]]}",
+      "want": "{\"$o\":[[\"code\",0],[\"type\",\"bytes\"],[\"ranges\",[{\"$o\":[[\"start\",0],[\"end\",99]]}]]]}"
+     },
+     {
+      "x": "[200,\"bytes=x-,y-,z-\"]",
+      "y": "{\"$o\":[[\"code\",1],[\"type\",\"bytes\"],[\"ranges\",[]]]}",
+      "z": "{\"$o\":[[\"code\",1],[\"type\",\"\"],[\"ranges\",[]]]}",
+      "want": "{\"$o\":[[\"code\",1],[\"type\",\"bytes\"],[\"ranges\",[]]]}"
+     },
+     {
+      "x": "[1000,\"bytes=0-\"]",
+      "y": "{\"$o\":[[\"code\",0],[\"type\",\"bytes\"],[\"ranges\",[{\"$o\":[[\"start\",0],[\"end\",999]]}]]]}",
+      "z": "{\"$o\":[[\"code\",1],[\"type\",\"\"],[\"ranges\",[]]]}",
+      "want": "{\"$o\":[[\"code\",0],[\"type\",\"bytes\"],[\"ranges\",[{\"$o\":[[\"start\",0],[\"end\",999]]}]]]}"
+     },
+     {
+      "x": "[200,\"bytes=100-x\"]",
+      "y": "{\"$o\":[[\"code\",1],[\"type\",\"bytes\"],[\"ranges\",[]]]}",
+      "z": "{\"$o\":[[\"code\",1],[\"type\",\"\"],[\"ranges\",[]]]}",
+      "want": "{\"$o\":[[\"code\",1],[\"type\",\"bytes\"],[\"ranges\",[]]]}"
+     },
+     {
+      "x": "[200,\"bytes=abc-def,500-999,xyz-uvw\"]",
+      "y": "{\"$o\":[[\"code\",3],[\"type\",\"bytes\"],[\"ranges\",[]]]}",
+      "z": "{\"$o\":[[\"code\",1],[\"type\",\"\"],[\"ranges\",[]]]}",
+      "want": "{\"$o\":[[\"code\",3],[\"type\",\"bytes\"],[\"ranges\",[]]]}"
+     },
+     {
+      "x": "[200,\"bytes=abc-def,500-999\"]",
+      "y": "{\"$o\":[[\"code\",3],[\"type\",\"bytes\"],[\"ranges\",[]]]}",
+      "z": "{\"$o\":[[\"code\",1],[\"type\",\"\"],[\"ranges\",[]]]}",
+      "want": "{\"$o\":[[\"code\",3],[\"type\",\"bytes\"],[\"ranges\",[]]]}"
+     },
+     {
+      "x": "[1000,\"bytes=40-80,900-,-10\"]",
+      "y": "{\"$o\":[[\"code\",0],[\"type\",\"bytes\"],[\"ranges\",[{\"$o\":[[\"start\",40],[\"end\",80]]},{\"$o\":[[\"start\",900],[\"end\",999]]},{\"$o\":[[\"start\",990],[\"end\",999]]}]]]}",
+      "z": "{\"$o\":[[\"code\",1],[\"type\",\"\"],[\"ranges\",[]]]}",
+      "want": "{\"$o\":[[\"code\",0],[\"type\",\"bytes\"],[\"ranges\",[{\"$o\":[[\"start\",40],[\"end\",80]]},{\"$o\":[[\"start\",900],[\"end\",999]]},{\"$o\":[[\"start\",990],[\"end\",999]]}]]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "combineRanges -> combineRanges | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "combineRanges -> combineRanges | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "combineRanges -> combineRanges | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   }
+  ],
+  "sec": 10
+ },
+ "shell-quote": {
+  "fns": [
+   "module.exports",
+   "module.exports"
+  ],
+  "flows": 24,
+  "learned": [],
+  "sec": 2
+ },
+ "strip-json-comments": {
+  "fns": [
+   "stripJsonComments"
+  ],
+  "flows": 6,
+  "learned": [
+   {
+    "id": "stripJsonComments -> stripJsonComments | g(y) = f input 1 (round trip)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "stripJsonComments -> stripJsonComments | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "stripJsonComments -> stripJsonComments | g(y, f-options) = f input 1 (round trip)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "stripJsonComments -> stripJsonComments | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "stripJsonComments -> stripJsonComments | g(y, other g-args) = f input 1 (round trip)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "stripJsonComments -> stripJsonComments | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   }
+  ],
+  "sec": 1
+ },
+ "suncalc": {
+  "fns": [
+   "getPosition",
+   "addTime",
+   "getTimes",
+   "getMoonPosition",
+   "getMoonIllumination",
+   "getMoonTimes"
+  ],
+  "flows": 196,
+  "learned": [
+   {
+    "id": "getPosition -> getPosition | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 42,
+    "rate": 0.7,
+    "nviol": 18,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[910,-190.69118656218052,3]",
+      "y": "{\"$o\":[[\"azimuth\",3.612488514935876],[\"altitude\",56.19562108772859]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",3.612488514935876],[\"altitude\",56.19562108772859]]}"
+     },
+     {
+      "x": "[-192.99057746306062,\"0x1f\",49]",
+      "y": "{\"$o\":[[\"azimuth\",91.64656606698793],[\"altitude\",-46.20264979422519]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",91.64656606698793],[\"altitude\",-46.20264979422519]]}"
+     },
+     {
+      "x": "[10321,-1,81.69999999999999]",
+      "y": "{\"$o\":[[\"azimuth\",113.44954736073043],[\"altitude\",-7.465403802074741]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",113.44954736073043],[\"altitude\",-7.465403802074741]]}"
+     },
+     {
+      "x": "[95.5,1935.136261,-21498.319366946816]",
+      "y": "{\"$o\":[[\"azimuth\",80.24918669016324],[\"altitude\",-23.041952717717297]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",80.24918669016324],[\"altitude\",-23.041952717717297]]}"
+     },
+     {
+      "x": "[0,621,1e+21]",
+      "y": "{\"$o\":[[\"azimuth\",272.6739820004351],[\"altitude\",22.976605264516966]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",272.6739820004351],[\"altitude\",22.976605264516966]]}"
+     },
+     {
+      "x": "[\" \",727,-235]",
+      "y": "{\"$o\":[[\"azimuth\",120.68667210674539],[\"altitude\",27.764000357241276]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",120.68667210674539],[\"altitude\",27.764000357241276]]}"
+     },
+     {
+      "x": "[2,-311.1255494132638,948]",
+      "y": "{\"$o\":[[\"azimuth\",222.80571195689186],[\"altitude\",6.807867958644799]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",222.80571195689186],[\"altitude\",6.807867958644799]]}"
+     },
+     {
+      "x": "[true,256,3]",
+      "y": "{\"$o\":[[\"azimuth\",177.48638797713386],[\"altitude\",37.06758411619094]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",177.48638797713386],[\"altitude\",37.06758411619094]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "getPosition -> getPosition | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 42,
+    "rate": 0.7,
+    "nviol": 18,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[910,-190.69118656218052,3]",
+      "y": "{\"$o\":[[\"azimuth\",3.612488514935876],[\"altitude\",56.19562108772859]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",3.612488514935876],[\"altitude\",56.19562108772859]]}"
+     },
+     {
+      "x": "[-192.99057746306062,\"0x1f\",49]",
+      "y": "{\"$o\":[[\"azimuth\",91.64656606698793],[\"altitude\",-46.20264979422519]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",91.64656606698793],[\"altitude\",-46.20264979422519]]}"
+     },
+     {
+      "x": "[10321,-1,81.69999999999999]",
+      "y": "{\"$o\":[[\"azimuth\",113.44954736073043],[\"altitude\",-7.465403802074741]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",113.44954736073043],[\"altitude\",-7.465403802074741]]}"
+     },
+     {
+      "x": "[95.5,1935.136261,-21498.319366946816]",
+      "y": "{\"$o\":[[\"azimuth\",80.24918669016324],[\"altitude\",-23.041952717717297]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",80.24918669016324],[\"altitude\",-23.041952717717297]]}"
+     },
+     {
+      "x": "[0,621,1e+21]",
+      "y": "{\"$o\":[[\"azimuth\",272.6739820004351],[\"altitude\",22.976605264516966]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",272.6739820004351],[\"altitude\",22.976605264516966]]}"
+     },
+     {
+      "x": "[\" \",727,-235]",
+      "y": "{\"$o\":[[\"azimuth\",120.68667210674539],[\"altitude\",27.764000357241276]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",120.68667210674539],[\"altitude\",27.764000357241276]]}"
+     },
+     {
+      "x": "[2,-311.1255494132638,948]",
+      "y": "{\"$o\":[[\"azimuth\",222.80571195689186],[\"altitude\",6.807867958644799]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",222.80571195689186],[\"altitude\",6.807867958644799]]}"
+     },
+     {
+      "x": "[true,256,3]",
+      "y": "{\"$o\":[[\"azimuth\",177.48638797713386],[\"altitude\",37.06758411619094]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",177.48638797713386],[\"altitude\",37.06758411619094]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "getPosition -> getPosition | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 42,
+    "rate": 0.7,
+    "nviol": 18,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[910,-190.69118656218052,3]",
+      "y": "{\"$o\":[[\"azimuth\",3.612488514935876],[\"altitude\",56.19562108772859]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",3.612488514935876],[\"altitude\",56.19562108772859]]}"
+     },
+     {
+      "x": "[-192.99057746306062,\"0x1f\",49]",
+      "y": "{\"$o\":[[\"azimuth\",91.64656606698793],[\"altitude\",-46.20264979422519]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",91.64656606698793],[\"altitude\",-46.20264979422519]]}"
+     },
+     {
+      "x": "[10321,-1,81.69999999999999]",
+      "y": "{\"$o\":[[\"azimuth\",113.44954736073043],[\"altitude\",-7.465403802074741]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",113.44954736073043],[\"altitude\",-7.465403802074741]]}"
+     },
+     {
+      "x": "[95.5,1935.136261,-21498.319366946816]",
+      "y": "{\"$o\":[[\"azimuth\",80.24918669016324],[\"altitude\",-23.041952717717297]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",80.24918669016324],[\"altitude\",-23.041952717717297]]}"
+     },
+     {
+      "x": "[0,621,1e+21]",
+      "y": "{\"$o\":[[\"azimuth\",272.6739820004351],[\"altitude\",22.976605264516966]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",272.6739820004351],[\"altitude\",22.976605264516966]]}"
+     },
+     {
+      "x": "[\" \",727,-235]",
+      "y": "{\"$o\":[[\"azimuth\",120.68667210674539],[\"altitude\",27.764000357241276]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",120.68667210674539],[\"altitude\",27.764000357241276]]}"
+     },
+     {
+      "x": "[2,-311.1255494132638,948]",
+      "y": "{\"$o\":[[\"azimuth\",222.80571195689186],[\"altitude\",6.807867958644799]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",222.80571195689186],[\"altitude\",6.807867958644799]]}"
+     },
+     {
+      "x": "[true,256,3]",
+      "y": "{\"$o\":[[\"azimuth\",177.48638797713386],[\"altitude\",37.06758411619094]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",177.48638797713386],[\"altitude\",37.06758411619094]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "getPosition -> getPosition | g(...parts of y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 42,
+    "rate": 0.7,
+    "nviol": 18,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[910,-190.69118656218052,3]",
+      "y": "{\"$o\":[[\"azimuth\",3.612488514935876],[\"altitude\",56.19562108772859]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",3.612488514935876],[\"altitude\",56.19562108772859]]}"
+     },
+     {
+      "x": "[-192.99057746306062,\"0x1f\",49]",
+      "y": "{\"$o\":[[\"azimuth\",91.64656606698793],[\"altitude\",-46.20264979422519]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",91.64656606698793],[\"altitude\",-46.20264979422519]]}"
+     },
+     {
+      "x": "[10321,-1,81.69999999999999]",
+      "y": "{\"$o\":[[\"azimuth\",113.44954736073043],[\"altitude\",-7.465403802074741]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",113.44954736073043],[\"altitude\",-7.465403802074741]]}"
+     },
+     {
+      "x": "[95.5,1935.136261,-21498.319366946816]",
+      "y": "{\"$o\":[[\"azimuth\",80.24918669016324],[\"altitude\",-23.041952717717297]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",80.24918669016324],[\"altitude\",-23.041952717717297]]}"
+     },
+     {
+      "x": "[0,621,1e+21]",
+      "y": "{\"$o\":[[\"azimuth\",272.6739820004351],[\"altitude\",22.976605264516966]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",272.6739820004351],[\"altitude\",22.976605264516966]]}"
+     },
+     {
+      "x": "[\" \",727,-235]",
+      "y": "{\"$o\":[[\"azimuth\",120.68667210674539],[\"altitude\",27.764000357241276]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",120.68667210674539],[\"altitude\",27.764000357241276]]}"
+     },
+     {
+      "x": "[2,-311.1255494132638,948]",
+      "y": "{\"$o\":[[\"azimuth\",222.80571195689186],[\"altitude\",6.807867958644799]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",222.80571195689186],[\"altitude\",6.807867958644799]]}"
+     },
+     {
+      "x": "[true,256,3]",
+      "y": "{\"$o\":[[\"azimuth\",177.48638797713386],[\"altitude\",37.06758411619094]]}",
+      "z": "{\"$o\":[[\"azimuth\",{\"$n\":\"NaN\"}],[\"altitude\",{\"$n\":\"NaN\"}]]}",
+      "want": "{\"$o\":[[\"azimuth\",177.48638797713386],[\"altitude\",37.06758411619094]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "addTime -> addTime | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "addTime -> addTime | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "addTime -> addTime | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 60,
+    "rate": 1,
+    "nviol": 0,
+    "ngthrow": 0,
+    "viol": [],
+    "gthrow": []
+   },
+   {
+    "id": "getMoonIllumination -> getMoonIllumination | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 39,
+    "rate": 0.65,
+    "nviol": 21,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[0.5]",
+      "y": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[\"\\f\"]",
+      "y": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[36]",
+      "y": "{\"$o\":[[\"fraction\",0.4965796168762302],[\"phase\",0.751506993594262],[\"angle\",113.14259061896753],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.4965796168762302],[\"phase\",0.751506993594262],[\"angle\",113.14259061896753],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[-9007199254740992]",
+      "y": "{\"$o\":[[\"fraction\",0],[\"phase\",0],[\"angle\",81.8887116338575],[\"waxing\",true]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0],[\"phase\",0],[\"angle\",81.8887116338575],[\"waxing\",true]]}"
+     },
+     {
+      "x": "[180]",
+      "y": "{\"$o\":[[\"fraction\",0.49657944932518866],[\"phase\",0.7515070469626153],[\"angle\",113.14258860901276],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657944932518866],[\"phase\",0.7515070469626153],[\"angle\",113.14258860901276],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[{\"$n\":\"-0\"}]",
+      "y": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[-0.5]",
+      "y": "{\"$o\":[[\"fraction\",0.4965796593371809],[\"phase\",0.7515069800696779],[\"angle\",113.14259112833187],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.4965796593371809],[\"phase\",0.7515069800696779],[\"angle\",113.14259112833187],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[50]",
+      "y": "{\"$o\":[[\"fraction\",0.4965796005843832],[\"phase\",0.7515069987836114],[\"angle\",113.1425904235295],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.4965796005843832],[\"phase\",0.7515069987836114],[\"angle\",113.1425904235295],[\"waxing\",false]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "getMoonIllumination -> getMoonIllumination | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 39,
+    "rate": 0.65,
+    "nviol": 21,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[0.5]",
+      "y": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[\"\\f\"]",
+      "y": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[36]",
+      "y": "{\"$o\":[[\"fraction\",0.4965796168762302],[\"phase\",0.751506993594262],[\"angle\",113.14259061896753],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.4965796168762302],[\"phase\",0.751506993594262],[\"angle\",113.14259061896753],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[-9007199254740992]",
+      "y": "{\"$o\":[[\"fraction\",0],[\"phase\",0],[\"angle\",81.8887116338575],[\"waxing\",true]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0],[\"phase\",0],[\"angle\",81.8887116338575],[\"waxing\",true]]}"
+     },
+     {
+      "x": "[180]",
+      "y": "{\"$o\":[[\"fraction\",0.49657944932518866],[\"phase\",0.7515070469626153],[\"angle\",113.14258860901276],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657944932518866],[\"phase\",0.7515070469626153],[\"angle\",113.14258860901276],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[{\"$n\":\"-0\"}]",
+      "y": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[-0.5]",
+      "y": "{\"$o\":[[\"fraction\",0.4965796593371809],[\"phase\",0.7515069800696779],[\"angle\",113.14259112833187],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.4965796593371809],[\"phase\",0.7515069800696779],[\"angle\",113.14259112833187],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[50]",
+      "y": "{\"$o\":[[\"fraction\",0.4965796005843832],[\"phase\",0.7515069987836114],[\"angle\",113.1425904235295],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.4965796005843832],[\"phase\",0.7515069987836114],[\"angle\",113.1425904235295],[\"waxing\",false]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "getMoonIllumination -> getMoonIllumination | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 39,
+    "rate": 0.65,
+    "nviol": 21,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[0.5]",
+      "y": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[\"\\f\"]",
+      "y": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[36]",
+      "y": "{\"$o\":[[\"fraction\",0.4965796168762302],[\"phase\",0.751506993594262],[\"angle\",113.14259061896753],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.4965796168762302],[\"phase\",0.751506993594262],[\"angle\",113.14259061896753],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[-9007199254740992]",
+      "y": "{\"$o\":[[\"fraction\",0],[\"phase\",0],[\"angle\",81.8887116338575],[\"waxing\",true]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0],[\"phase\",0],[\"angle\",81.8887116338575],[\"waxing\",true]]}"
+     },
+     {
+      "x": "[180]",
+      "y": "{\"$o\":[[\"fraction\",0.49657944932518866],[\"phase\",0.7515070469626153],[\"angle\",113.14258860901276],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657944932518866],[\"phase\",0.7515070469626153],[\"angle\",113.14258860901276],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[{\"$n\":\"-0\"}]",
+      "y": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[-0.5]",
+      "y": "{\"$o\":[[\"fraction\",0.4965796593371809],[\"phase\",0.7515069800696779],[\"angle\",113.14259112833187],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.4965796593371809],[\"phase\",0.7515069800696779],[\"angle\",113.14259112833187],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[50]",
+      "y": "{\"$o\":[[\"fraction\",0.4965796005843832],[\"phase\",0.7515069987836114],[\"angle\",113.1425904235295],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",{\"$n\":\"NaN\"}],[\"phase\",{\"$n\":\"NaN\"}],[\"angle\",{\"$n\":\"NaN\"}],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.4965796005843832],[\"phase\",0.7515069987836114],[\"angle\",113.1425904235295],[\"waxing\",false]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "getMoonIllumination -> getMoonIllumination | g(...parts of y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 45,
+    "rate": 0.75,
+    "nviol": 15,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[36]",
+      "y": "{\"$o\":[[\"fraction\",0.4965796168762302],[\"phase\",0.751506993594262],[\"angle\",113.14259061896753],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.4965796168762302],[\"phase\",0.751506993594262],[\"angle\",113.14259061896753],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[-9007199254740992]",
+      "y": "{\"$o\":[[\"fraction\",0],[\"phase\",0],[\"angle\",81.8887116338575],[\"waxing\",true]]}",
+      "z": "{\"$o\":[[\"fraction\",0.49657965877539795],[\"phase\",0.7515069802485641],[\"angle\",113.14259112159264],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0],[\"phase\",0],[\"angle\",81.8887116338575],[\"waxing\",true]]}"
+     },
+     {
+      "x": "[180]",
+      "y": "{\"$o\":[[\"fraction\",0.49657944932518866],[\"phase\",0.7515070469626153],[\"angle\",113.14258860901276],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657944932518866],[\"phase\",0.7515070469626153],[\"angle\",113.14258860901276],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[-0.5]",
+      "y": "{\"$o\":[[\"fraction\",0.4965796593371809],[\"phase\",0.7515069800696779],[\"angle\",113.14259112833187],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.4965796593371809],[\"phase\",0.7515069800696779],[\"angle\",113.14259112833187],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[50]",
+      "y": "{\"$o\":[[\"fraction\",0.4965796005843832],[\"phase\",0.7515069987836114],[\"angle\",113.1425904235295],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.4965796005843832],[\"phase\",0.7515069987836114],[\"angle\",113.1425904235295],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[-178]",
+      "y": "{\"$o\":[[\"fraction\",0.49657986588562686],[\"phase\",0.7515069142799575],[\"angle\",113.14259360609579],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657986588562686],[\"phase\",0.7515069142799575],[\"angle\",113.14259360609579],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[279.4665]",
+      "y": "{\"$o\":[[\"fraction\",0.49657933359803347],[\"phase\",0.7515070838239808],[\"angle\",113.14258722073902],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657933359803347],[\"phase\",0.7515070838239808],[\"angle\",113.14258722073902],[\"waxing\",false]]}"
+     },
+     {
+      "x": "[88]",
+      "y": "{\"$o\":[[\"fraction\",0.49657955639109075],[\"phase\",0.7515070128600314],[\"angle\",113.14258989338371],[\"waxing\",false]]}",
+      "z": "{\"$o\":[[\"fraction\",0.49657965821361505],[\"phase\",0.751506980427564],[\"angle\",113.14259111485342],[\"waxing\",false]]}",
+      "want": "{\"$o\":[[\"fraction\",0.49657955639109075],[\"phase\",0.7515070128600314],[\"angle\",113.14258989338371],[\"waxing\",false]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "getMoonTimes -> getMoonTimes | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 53,
+    "rate": 0.883,
+    "nviol": 7,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[true,{\"$u\":1},3,true]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":21173633}],[\"lowerTransit\",{\"$d\":65676947}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":21173633}],[\"lowerTransit\",{\"$d\":65676947}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[false,{\"$u\":1},255,1e-7]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[false,{\"$u\":1},255,2147483648]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":47869883}],[\"lowerTransit\",{\"$d\":3384652}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":47869883}],[\"lowerTransit\",{\"$d\":3384652}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[false,{\"$u\":1},255,{\"$n\":\"-0\"}]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[0.5,{\"$u\":1},407,-0.9999999]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":-78575571}],[\"lowerTransit\",{\"$d\":-34151032}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":-78575571}],[\"lowerTransit\",{\"$d\":-34151032}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "getMoonTimes -> getMoonTimes | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 53,
+    "rate": 0.883,
+    "nviol": 7,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[true,{\"$u\":1},3,true]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":21173633}],[\"lowerTransit\",{\"$d\":65676947}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":21173633}],[\"lowerTransit\",{\"$d\":65676947}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[false,{\"$u\":1},255,1e-7]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[false,{\"$u\":1},255,2147483648]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":47869883}],[\"lowerTransit\",{\"$d\":3384652}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":47869883}],[\"lowerTransit\",{\"$d\":3384652}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[false,{\"$u\":1},255,{\"$n\":\"-0\"}]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[0.5,{\"$u\":1},407,-0.9999999]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":-78575571}],[\"lowerTransit\",{\"$d\":-34151032}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":-78575571}],[\"lowerTransit\",{\"$d\":-34151032}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "getMoonTimes -> getMoonTimes | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 53,
+    "rate": 0.883,
+    "nviol": 7,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[true,{\"$u\":1},3,true]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":21173633}],[\"lowerTransit\",{\"$d\":65676947}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":21173633}],[\"lowerTransit\",{\"$d\":65676947}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[false,{\"$u\":1},255,1e-7]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[false,{\"$u\":1},255,2147483648]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":47869883}],[\"lowerTransit\",{\"$d\":3384652}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":47869883}],[\"lowerTransit\",{\"$d\":3384652}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[false,{\"$u\":1},255,{\"$n\":\"-0\"}]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[0.5,{\"$u\":1},407,-0.9999999]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":-78575571}],[\"lowerTransit\",{\"$d\":-34151032}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":-78575571}],[\"lowerTransit\",{\"$d\":-34151032}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "getMoonTimes -> getMoonTimes | g(...parts of y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 53,
+    "rate": 0.883,
+    "nviol": 7,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[true,{\"$u\":1},3,true]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":21173633}],[\"lowerTransit\",{\"$d\":65676947}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"set\",{\"$d\":44671522}],[\"transit\",{\"$d\":21914981}],[\"lowerTransit\",{\"$d\":66419088}]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":21173633}],[\"lowerTransit\",{\"$d\":65676947}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[false,{\"$u\":1},255,1e-7]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"rise\",{\"$d\":80204758}],[\"set\",{\"$d\":51055198}],[\"transit\",{\"$d\":21914981}],[\"lowerTransit\",{\"$d\":66419088}]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[false,{\"$u\":1},255,2147483648]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":47869883}],[\"lowerTransit\",{\"$d\":3384652}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"rise\",{\"$d\":81100366}],[\"set\",{\"$d\":50285089}],[\"transit\",{\"$d\":21914981}],[\"lowerTransit\",{\"$d\":66419088}]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":47869883}],[\"lowerTransit\",{\"$d\":3384652}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[false,{\"$u\":1},255,{\"$n\":\"-0\"}]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"rise\",{\"$d\":80204758}],[\"set\",{\"$d\":51055198}],[\"transit\",{\"$d\":21914981}],[\"lowerTransit\",{\"$d\":66419088}]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":47869882}],[\"lowerTransit\",{\"$d\":3384650}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     },
+     {
+      "x": "[0.5,{\"$u\":1},407,-0.9999999]",
+      "y": "{\"$o\":[[\"transit\",{\"$d\":-78575571}],[\"lowerTransit\",{\"$d\":-34151032}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}",
+      "z": "{\"$o\":[[\"rise\",{\"$d\":-73593}],[\"set\",{\"$d\":-44905064}],[\"transit\",{\"$d\":-66977979}],[\"lowerTransit\",{\"$d\":-22547054}]]}",
+      "want": "{\"$o\":[[\"transit\",{\"$d\":-78575571}],[\"lowerTransit\",{\"$d\":-34151032}],[\"alwaysUp\",false],[\"alwaysDown\",false]]}"
+     }
+    ],
+    "gthrow": []
+   }
+  ],
+  "sec": 93
+ },
+ "tinyduration": {
+  "fns": [
+   "parse",
+   "serialize"
+  ],
+  "flows": 23,
+  "learned": [
+   {
+    "id": "serialize -> serialize | g(y) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 47,
+    "rate": 0.783,
+    "nviol": 13,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[{\"$o\":[[\"minutes\",6]]}]",
+      "y": "\"PT6M\"",
+      "z": "\"PT0S\"",
+      "want": "\"PT6M\""
+     },
+     {
+      "x": "[{\"$o\":[[\"months\",{\"$u\":1}],[\"symbol\",\",(T@z\"],[\"filter\",5],[\"years\",[]]]}]",
+      "y": "\"PY\"",
+      "z": "\"PT0S\"",
+      "want": "\"PY\""
+     },
+     {
+      "x": "[{\"$o\":[[\"negative\",\"months\"],[\"days\",910],[\"weeks\",null]]}]",
+      "y": "\"-P910D\"",
+      "z": "\"PT0S\"",
+      "want": "\"-P910D\""
+     },
+     {
+      "x": "[{\"$o\":[[\"negative\",0],[\"days\",110]]}]",
+      "y": "\"P110D\"",
+      "z": "\"PT0S\"",
+      "want": "\"P110D\""
+     },
+     {
+      "x": "[{\"$o\":[[\"months\",\"((?<\"]]}]",
+      "y": "\"P((?<M\"",
+      "z": "\"PT0S\"",
+      "want": "\"P((?<M\""
+     },
+     {
+      "x": "[{\"$o\":[[\"months\",3]]}]",
+      "y": "\"P3M\"",
+      "z": "\"PT0S\"",
+      "want": "\"P3M\""
+     },
+     {
+      "x": "[{\"$o\":[[\"months\",2],[\"hours\",false]]}]",
+      "y": "\"P2M\"",
+      "z": "\"PT0S\"",
+      "want": "\"P2M\""
+     },
+     {
+      "x": "[{\"$o\":[[\"defineProperty\",2],[\"negative\",[{\"$u\":1},null]],[\"months\",[]]]}]",
+      "y": "\"-PM\"",
+      "z": "\"PT0S\"",
+      "want": "\"-PM\""
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "serialize -> serialize | g(y, f-options) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 47,
+    "rate": 0.783,
+    "nviol": 13,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[{\"$o\":[[\"minutes\",6]]}]",
+      "y": "\"PT6M\"",
+      "z": "\"PT0S\"",
+      "want": "\"PT6M\""
+     },
+     {
+      "x": "[{\"$o\":[[\"months\",{\"$u\":1}],[\"symbol\",\",(T@z\"],[\"filter\",5],[\"years\",[]]]}]",
+      "y": "\"PY\"",
+      "z": "\"PT0S\"",
+      "want": "\"PY\""
+     },
+     {
+      "x": "[{\"$o\":[[\"negative\",\"months\"],[\"days\",910],[\"weeks\",null]]}]",
+      "y": "\"-P910D\"",
+      "z": "\"PT0S\"",
+      "want": "\"-P910D\""
+     },
+     {
+      "x": "[{\"$o\":[[\"negative\",0],[\"days\",110]]}]",
+      "y": "\"P110D\"",
+      "z": "\"PT0S\"",
+      "want": "\"P110D\""
+     },
+     {
+      "x": "[{\"$o\":[[\"months\",\"((?<\"]]}]",
+      "y": "\"P((?<M\"",
+      "z": "\"PT0S\"",
+      "want": "\"P((?<M\""
+     },
+     {
+      "x": "[{\"$o\":[[\"months\",3]]}]",
+      "y": "\"P3M\"",
+      "z": "\"PT0S\"",
+      "want": "\"P3M\""
+     },
+     {
+      "x": "[{\"$o\":[[\"months\",2],[\"hours\",false]]}]",
+      "y": "\"P2M\"",
+      "z": "\"PT0S\"",
+      "want": "\"P2M\""
+     },
+     {
+      "x": "[{\"$o\":[[\"defineProperty\",2],[\"negative\",[{\"$u\":1},null]],[\"months\",[]]]}]",
+      "y": "\"-PM\"",
+      "z": "\"PT0S\"",
+      "want": "\"-PM\""
+     }
+    ],
+    "gthrow": []
+   },
+   {
+    "id": "serialize -> serialize | g(y, other g-args) = f output (idempotent)",
+    "trials": 60,
+    "both": 60,
+    "holds": 47,
+    "rate": 0.783,
+    "nviol": 13,
+    "ngthrow": 0,
+    "viol": [
+     {
+      "x": "[{\"$o\":[[\"minutes\",6]]}]",
+      "y": "\"PT6M\"",
+      "z": "\"PT0S\"",
+      "want": "\"PT6M\""
+     },
+     {
+      "x": "[{\"$o\":[[\"months\",{\"$u\":1}],[\"symbol\",\",(T@z\"],[\"filter\",5],[\"years\",[]]]}]",
+      "y": "\"PY\"",
+      "z": "\"PT0S\"",
+      "want": "\"PY\""
+     },
+     {
+      "x": "[{\"$o\":[[\"negative\",\"months\"],[\"days\",910],[\"weeks\",null]]}]",
+      "y": "\"-P910D\"",
+      "z": "\"PT0S\"",
+      "want": "\"-P910D\""
+     },
+     {
+      "x": "[{\"$o\":[[\"negative\",0],[\"days\",110]]}]",
+      "y": "\"P110D\"",
+      "z": "\"PT0S\"",
+      "want": "\"P110D\""
+     },
+     {
+      "x": "[{\"$o\":[[\"months\",\"((?<\"]]}]",
+      "y": "\"P((?<M\"",
+      "z": "\"PT0S\"",
+      "want": "\"P((?<M\""
+     },
+     {
+      "x": "[{\"$o\":[[\"months\",3]]}]",
+      "y": "\"P3M\"",
+      "z": "\"PT0S\"",
+      "want": "\"P3M\""
+     },
+     {
+      "x": "[{\"$o\":[[\"months\",2],[\"hours\",false]]}]",
+      "y": "\"P2M\"",
+      "z": "\"PT0S\"",
+      "want": "\"P2M\""
+     },
+     {
+      "x": "[{\"$o\":[[\"defineProperty\",2],[\"negative\",[{\"$u\":1},null]],[\"months\",[]]]}]",
+      "y": "\"-PM\"",
+      "z": "\"PT0S\"",
+      "want": "\"-PM\""
+     }
+    ],
+    "gthrow": []
+   }
+  ],
+  "sec": 1
+ },
+ "word-wrap": {
+  "fns": [
+   "module.exports"
+  ],
+  "flows": 6,
+  "learned": [],
+  "sec": 0
+ }
+}

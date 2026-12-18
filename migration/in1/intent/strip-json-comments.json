@@ -1,0 +1,94 @@
+{
+ "library": "strip-json-comments",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "valid JSON",
+  "valid JSON + comments in whitespace",
+  "any string",
+  "valid JSONC",
+  "valid JSON + comments",
+  "valid"
+ ],
+ "facts": [
+  {
+   "id": "sj.json_unchanged",
+   "function": "stripJsonComments",
+   "fact": "valid JSON without comments is returned unchanged",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid JSON",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sj.comment_removed",
+   "function": "stripJsonComments",
+   "fact": "JSON.parse(strip(json with comments)) equals original value",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid JSON + comments in whitespace",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sj.whitespace_len",
+   "function": "stripJsonComments",
+   "fact": "default keeps length and line count",
+   "source": "README (replace comments with whitespace)",
+   "confidence": "high",
+   "domain": "any string",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sj.idem",
+   "function": "stripJsonComments",
+   "fact": "strip is idempotent",
+   "source": "law",
+   "confidence": "high",
+   "domain": "any string",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sj.trailing",
+   "function": "stripJsonComments",
+   "fact": "trailingCommas:true removes comma before ] or }",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid JSONC",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sj.nowhitespace",
+   "function": "stripJsonComments",
+   "fact": "whitespace:false: JSON.parse(strip(commented json)) equals original",
+   "source": "README whitespace option",
+   "confidence": "high",
+   "domain": "valid JSON + comments",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sj.crlf",
+   "function": "stripJsonComments",
+   "fact": "CRLF line comments end at the line break (next line kept)",
+   "source": "README",
+   "confidence": "high",
+   "domain": "valid",
+   "trials": 2,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [],
+ "own_tests": null
+}

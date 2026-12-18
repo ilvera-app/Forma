@@ -1,0 +1,32 @@
+[package]
+name = "sq1_seq"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+jsrt = { path = "../snap/runtime/jsrt" }
+rtlib = { path = "../snap/runtime/rtlib" }
+color_diff_rs = { path = "../snap/out/color-diff/crate" }
+compare_versions_rs = { path = "../snap/out/compare-versions/crate" }
+content_type_rs = { path = "../snap/out/content-type/crate" }
+fast_diff_rs = { path = "../snap/out/fast-diff/crate" }
+jsesc_rs = { path = "../snap/out/jsesc/crate" }
+jsonpointer_rs = { path = "../snap/out/jsonpointer/crate" }
+kind_of_rs = { path = "../snap/out/kind-of/crate" }
+markdown_table_rs = { path = "../snap/out/markdown-table/crate" }
+minimist_rs = { path = "../snap/out/minimist/crate" }
+ngeohash_rs = { path = "../snap/out/ngeohash/crate" }
+parse_link_header_rs = { path = "../snap/out/parse-link-header/crate" }
+percentile_rs = { path = "../snap/out/percentile/crate" }
+querystringify_rs = { path = "../snap/out/querystringify/crate" }
+range_parser_rs = { path = "../snap/out/range-parser/crate" }
+shell_quote_rs = { path = "../snap/out/shell-quote/crate" }
+strip_json_comments_rs = { path = "../snap/out/strip-json-comments/crate" }
+suncalc_rs = { path = "../snap/out/suncalc/crate" }
+tinyduration_rs = { path = "../snap/out/tinyduration/crate" }
+word_wrap_rs = { path = "../snap/out/word-wrap/crate" }
+
+[workspace]
+
+[profile.release]
+opt-level = 2

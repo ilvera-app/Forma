@@ -1,0 +1,414 @@
+{
+  "artifacts": {
+    "preview/proposed/stock_days.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+    "proposal.patch": "4a2822972927684bbe35c73d86e88d8737389f1a0c3e60ac2c3a68830cdb37e9",
+    "units/stock_days.py": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+    "world.json": "64b54b0f2be4584fd10f80b22e81077dec0d57899ce3eea618c62af17822836e"
+  },
+  "before": "e86f83cc80c1daa83bbac6ed31a1ebc3a774dea772d20030e94d977eef3a03c7",
+  "brief": "Create stock_days.\nassert stock_days([]) == 0\nassert stock_days([1]) == 1\nassert stock_days([2, 1]) == 5\nassert stock_days([3, -1, 4]) == 11\nassert stock_days([1, 1, 1, -1]) == 8",
+  "checkpoint": "c6923f865a25a4b283d5f750040243e935011a80c0551846093fa37d349c075e",
+  "decision": {
+    "chosen": {
+      "candidate": "8a28e1dfe1c06bd1d47a8ed63a264ed2da2918a7abd32a93122b6ba4dbefebb2",
+      "effects": {
+        "after": {
+          "cap": false,
+          "checks": [],
+          "claim": "modeled direct calls only",
+          "failed": 0,
+          "inspected": 0,
+          "passed": 0,
+          "paths": [
+            "proposed/stock_days.py"
+          ],
+          "source": "3296135b46d9c9df49862a4a90e0ce25d3bbc7f04be1c9b7842d6c53db9f3fcd",
+          "undecided": 0,
+          "unresolved_ownership_or_syntax": 0
+        },
+        "before": {
+          "cap": false,
+          "checks": [],
+          "claim": "modeled direct calls only",
+          "failed": 0,
+          "inspected": 0,
+          "passed": 0,
+          "paths": [],
+          "source": "e7ef9f43bc71327c7a229550b5c12e778377a154132883e4c1d9939e124ad80f",
+          "undecided": 0,
+          "unresolved_ownership_or_syntax": 0
+        },
+        "fixed": [],
+        "inconclusive": false,
+        "lost": [],
+        "protected_checks": [],
+        "regressions": []
+      },
+      "revision": "3296135b46d9c9df49862a4a90e0ce25d3bbc7f04be1c9b7842d6c53db9f3fcd",
+      "targets": [
+        {
+          "id": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+          "judgment": {
+            "comparison": {
+              "agreement": 0.0,
+              "continuity": 0.0,
+              "previous": null,
+              "probability": 0.9845449924468994,
+              "weight": 1.0673738635477525
+            },
+            "cost": 1.1949875002403854,
+            "craft": 0.5215247612517108,
+            "disagreement": 0.035324870641004494,
+            "estimated_reliability": 0.9845449924468994,
+            "fit": 0.5,
+            "method": {
+              "claim": "operator tokens and syntactic calls only",
+              "constraints": [],
+              "observed": {
+                "+": 3,
+                ">": 5,
+                "for": 1,
+                "len": 1
+              },
+              "permitted": true,
+              "preference": null
+            },
+            "novelty": 1.0,
+            "opinion": 0,
+            "preservation": null,
+            "repair": null
+          },
+          "name": "stock_days",
+          "parent": "167c27bc3d2f2d04308831ed349578d9e317a36bcd947fd25bed48f646286adc",
+          "path": "proposed/stock_days.py",
+          "program": "def stock_days(x0):\n    values = x0\n    if not isinstance(values, list) or len(values) > 512:\n        raise ValueError(\"Expected at most 512 integer events\")\n    result, state_1 = 0, 0\n    for event in values:\n        if (not isinstance(event, int) or isinstance(event, bool)\n                or event.bit_length() > 128):\n            raise ValueError(\"Expected an integer event within the measured type limits\")\n        result, state_1 = result + state_1 + event, state_1 + event\n        if result.bit_length() > 512 or state_1.bit_length() > 512:\n            raise ValueError(\"Internal state limit\")\n    if result.bit_length() > 128:\n        raise ValueError(\"Output limit\")\n    return result\n",
+          "relation": [
+            "history",
+            [
+              "input",
+              0
+            ],
+            "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+          ],
+          "role": "constant reduction",
+          "score": 1.0332016384596114
+        }
+      ]
+    },
+    "competing_relations": [],
+    "counterexamples": [],
+    "disagreement": false,
+    "expiry": "ec5ff9bc65c64d4bd294e20e2e3314c162aa86b96461e2d7ee9d58a0e69c9e93",
+    "exploratory": [],
+    "general_correctness": "unknown",
+    "language_coverage": "open",
+    "pending": [],
+    "permission": null,
+    "reasons": [],
+    "recommendation": {
+      "candidate": "8a28e1dfe1c06bd1d47a8ed63a264ed2da2918a7abd32a93122b6ba4dbefebb2",
+      "effects": {
+        "after": {
+          "cap": false,
+          "checks": [],
+          "claim": "modeled direct calls only",
+          "failed": 0,
+          "inspected": 0,
+          "passed": 0,
+          "paths": [
+            "proposed/stock_days.py"
+          ],
+          "source": "3296135b46d9c9df49862a4a90e0ce25d3bbc7f04be1c9b7842d6c53db9f3fcd",
+          "undecided": 0,
+          "unresolved_ownership_or_syntax": 0
+        },
+        "before": {
+          "cap": false,
+          "checks": [],
+          "claim": "modeled direct calls only",
+          "failed": 0,
+          "inspected": 0,
+          "passed": 0,
+          "paths": [],
+          "source": "e7ef9f43bc71327c7a229550b5c12e778377a154132883e4c1d9939e124ad80f",
+          "undecided": 0,
+          "unresolved_ownership_or_syntax": 0
+        },
+        "fixed": [],
+        "inconclusive": false,
+        "lost": [],
+        "protected_checks": [],
+        "regressions": []
+      },
+      "revision": "3296135b46d9c9df49862a4a90e0ce25d3bbc7f04be1c9b7842d6c53db9f3fcd",
+      "targets": [
+        {
+          "id": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+          "judgment": {
+            "comparison": {
+              "agreement": 0.0,
+              "continuity": 0.0,
+              "previous": null,
+              "probability": 0.9845449924468994,
+              "weight": 1.0673738635477525
+            },
+            "cost": 1.1949875002403854,
+            "craft": 0.5215247612517108,
+            "disagreement": 0.035324870641004494,
+            "estimated_reliability": 0.9845449924468994,
+            "fit": 0.5,
+            "method": {
+              "claim": "operator tokens and syntactic calls only",
+              "constraints": [],
+              "observed": {
+                "+": 3,
+                ">": 5,
+                "for": 1,
+                "len": 1
+              },
+              "permitted": true,
+              "preference": null
+            },
+            "novelty": 1.0,
+            "opinion": 0,
+            "preservation": null,
+            "repair": null
+          },
+          "name": "stock_days",
+          "parent": "167c27bc3d2f2d04308831ed349578d9e317a36bcd947fd25bed48f646286adc",
+          "path": "proposed/stock_days.py",
+          "program": "def stock_days(x0):\n    values = x0\n    if not isinstance(values, list) or len(values) > 512:\n        raise ValueError(\"Expected at most 512 integer events\")\n    result, state_1 = 0, 0\n    for event in values:\n        if (not isinstance(event, int) or isinstance(event, bool)\n                or event.bit_length() > 128):\n            raise ValueError(\"Expected an integer event within the measured type limits\")\n        result, state_1 = result + state_1 + event, state_1 + event\n        if result.bit_length() > 512 or state_1.bit_length() > 512:\n            raise ValueError(\"Internal state limit\")\n    if result.bit_length() > 128:\n        raise ValueError(\"Output limit\")\n    return result\n",
+          "relation": [
+            "history",
+            [
+              "input",
+              0
+            ],
+            "[\"linear-history.1\",[0,0,1],[[[1,0,0],[1,1,0],[0,0,1]],[[0,0,0],[0,0,0],[1,1,0]]],1,[1,0,0],1]"
+          ],
+          "role": "constant reduction",
+          "score": 1.0332016384596114
+        }
+      ]
+    },
+    "requested": {},
+    "resource_comparisons": [],
+    "smaller_alternatives": [],
+    "status": "checked preview"
+  },
+  "episode": "ec5ff9bc65c64d4bd294e20e2e3314c162aa86b96461e2d7ee9d58a0e69c9e93",
+  "forecast": {
+    "agenda": {
+      "archived": 0,
+      "context": {
+        "assumptions": "84a6311caecedd917db3988558f80ca712e1aa0593a25b644c9f76d38fd03a93",
+        "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+        "episode": "ec5ff9bc65c64d4bd294e20e2e3314c162aa86b96461e2d7ee9d58a0e69c9e93",
+        "family": "code",
+        "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+        "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+        "revision": "e7ef9f43bc71327c7a229550b5c12e778377a154132883e4c1d9939e124ad80f",
+        "roles": [
+          "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+        ]
+      },
+      "pending": 2,
+      "permission": null,
+      "shelved": 0,
+      "transitions": []
+    },
+    "diary": {
+      "executable preview": {
+        "bias": -0.5,
+        "brier": 0.25,
+        "n": 1,
+        "success": 1
+      }
+    },
+    "estimated": 0.5,
+    "new_questions": [
+      {
+        "cost": 1.5,
+        "id": "a56f067ccb6d4772cbbc45e4ce7cb00001ab6db7e9ece7bcbf5ab8b1ad76ab39",
+        "impact": 1.0,
+        "permission": null,
+        "question": "What should stock_days return on [[-1, 4]]?",
+        "reason": "2 different predictions remain",
+        "source": "ec5ff9bc65c64d4bd294e20e2e3314c162aa86b96461e2d7ee9d58a0e69c9e93",
+        "surprise": 0.5,
+        "uncertainty": 0.9195500508775977
+      },
+      {
+        "cost": 2.0,
+        "id": "af7830aafc95fe75911d0a4e4f6f4796d2d6865328a775b23bb2822732e75cae",
+        "impact": 1.0,
+        "permission": null,
+        "question": "Do prior conclusions survive the new revision?",
+        "reason": "1 files affected",
+        "source": "ec5ff9bc65c64d4bd294e20e2e3314c162aa86b96461e2d7ee9d58a0e69c9e93",
+        "surprise": 0.0,
+        "uncertainty": 0.75
+      }
+    ],
+    "next_allocation": {
+      "attempts": 316,
+      "attention": 8,
+      "exploration": 0.43641068710412156,
+      "innovation": 0.21177677713416146,
+      "patience": 0.6491091154706417,
+      "reflection": 0.3208640379355771,
+      "verify": 0.7221460224775995
+    },
+    "observed": 1,
+    "priority": [
+      {
+        "context": {
+          "assumptions": "84a6311caecedd917db3988558f80ca712e1aa0593a25b644c9f76d38fd03a93",
+          "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+          "episode": "ec5ff9bc65c64d4bd294e20e2e3314c162aa86b96461e2d7ee9d58a0e69c9e93",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+          "revision": "e7ef9f43bc71327c7a229550b5c12e778377a154132883e4c1d9939e124ad80f",
+          "roles": [
+            "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+          ]
+        },
+        "cost": 1.5,
+        "id": "a56f067ccb6d4772cbbc45e4ce7cb00001ab6db7e9ece7bcbf5ab8b1ad76ab39",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.1609046519146866,
+        "question": "What should stock_days return on [[-1, 4]]?",
+        "reason": "2 different predictions remain",
+        "source": "ec5ff9bc65c64d4bd294e20e2e3314c162aa86b96461e2d7ee9d58a0e69c9e93",
+        "status": "active",
+        "surprise": 0.5,
+        "uncertainty": 0.9195500508775977
+      },
+      {
+        "context": {
+          "assumptions": "84a6311caecedd917db3988558f80ca712e1aa0593a25b644c9f76d38fd03a93",
+          "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+          "episode": "ec5ff9bc65c64d4bd294e20e2e3314c162aa86b96461e2d7ee9d58a0e69c9e93",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+          "revision": "e7ef9f43bc71327c7a229550b5c12e778377a154132883e4c1d9939e124ad80f",
+          "roles": [
+            "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+          ]
+        },
+        "cost": 2.0,
+        "id": "af7830aafc95fe75911d0a4e4f6f4796d2d6865328a775b23bb2822732e75cae",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 0.8216255795594939,
+        "question": "Do prior conclusions survive the new revision?",
+        "reason": "1 files affected",
+        "source": "ec5ff9bc65c64d4bd294e20e2e3314c162aa86b96461e2d7ee9d58a0e69c9e93",
+        "status": "active",
+        "surprise": 0.0,
+        "uncertainty": 0.75
+      }
+    ],
+    "signals": {
+      "after": {
+        "concern": 0.5661247576838238,
+        "curiosity": 0.5612220280849213,
+        "delight": 0.025109798528310488,
+        "doubt": 0.780704540171824,
+        "drive": 0.4121161477675236,
+        "familiarity": 0.38083832170209175,
+        "frustration": 0.026825894720555764,
+        "satisfaction": 0.32504412566183916,
+        "surprise": 0.36480261702568056
+      },
+      "before": {
+        "concern": 0.5186145624383458,
+        "curiosity": 0.4051871369576664,
+        "delight": 0.026553512908601914,
+        "doubt": 0.6733024840231862,
+        "drive": 0.2867041573207191,
+        "familiarity": 0.4473719356667634,
+        "frustration": 0.030894207985734633,
+        "satisfaction": 0.05314876188060469,
+        "surprise": 0.020665061117383064
+      },
+      "inputs": {
+        "chance_to_learn": 0.85,
+        "conflict": 0.0,
+        "estimate": 0.5,
+        "impact": 0.75,
+        "measured": 1,
+        "novelty": 0.5,
+        "obstruction": 0.0,
+        "preference": null,
+        "uncertainty": 0.9195500508775977
+      },
+      "step": 6
+    },
+    "unstable": false
+  },
+  "identity": "owner",
+  "inquiries": {},
+  "limitations": [
+    "Source remains unchanged",
+    "Static dependencies may be incomplete",
+    "Only isolated generated functions ran",
+    "Additional prose and unseen inputs remain open"
+  ],
+  "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+  "practice": null,
+  "source": {
+    "coverage": "selected source files and statically identifiable references",
+    "files": 2,
+    "links": 0,
+    "omitted": 0,
+    "possible_links": 0,
+    "project": "warehouse",
+    "revision": "e7ef9f43bc71327c7a229550b5c12e778377a154132883e4c1d9939e124ad80f",
+    "status": {
+      "parsed": 2
+    },
+    "symbols": 2
+  },
+  "targets": [
+    {
+      "binding": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+      "comparison": {
+        "a": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+        "b": "2776bd1260e43702f38676759211ab1462756523d261416b41441ad076ab3626",
+        "bound": 10000,
+        "domain": "mathematical expressions with all intermediates inside signed 64-bit range",
+        "result": "unsupported",
+        "types": [
+          "sequence"
+        ]
+      },
+      "name": "stock_days",
+      "path": "proposed/stock_days.py",
+      "relation": "b968b9bd0e0549c9b10dc9b65861df001752f5e7c8f09bb4c955353dd3069a6e",
+      "revision": "3296135b46d9c9df49862a4a90e0ce25d3bbc7f04be1c9b7842d6c53db9f3fcd",
+      "unit": "00f9f258e99c59cc6a4b725f5563258a37f776d19cd7c8a55382d90188493e74",
+      "wasm": {
+        "equivalent": null,
+        "unsupported": "Unsupported target signature"
+      }
+    }
+  ],
+  "totals": {
+    "dreams": 2,
+    "evaluated": 420,
+    "files": 2,
+    "goals": 1,
+    "history": 3,
+    "joint": 1,
+    "latent_rows": 2022,
+    "observations": 0,
+    "opinions": 50,
+    "proposed": 2170,
+    "refutations": 0,
+    "world": 47
+  }
+}

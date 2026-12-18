@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forma · Project memory</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4ef;color:#183636;font:16px/1.53 system-ui,sans-serif}
+main{max-width:1080px;padding:3vw 4vw;margin:auto}header{font-weight:750;letter-spacing:.14em;font-size:12px;color:#17625b;display:flex;justify-content:space-between}
+h1{font-size:clamp(30px,5vw,56px);line-height:1.04;letter-spacing:-.052em;margin:28px 0 15px}h2{font-size:24px;line-height:1.25;letter-spacing:-.025em;margin:6px 0 15px}h3{font-size:16px}
+p{max-width:74ch;margin:10px 0}article,section{padding:22px;border-radius:16px;background:white;margin-top:16px;min-width:0}section{border:1px solid #d5dfd9}
+small{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#337068}
+button,input,select{font:inherit;border:1px solid #bdceca;border-radius:8px;background:#fff;color:inherit;padding:8px;max-width:100%}button{cursor:pointer}button:hover{background:#dfece7}
+button[aria-pressed=true]{background:#164f4c;color:white;border-color:#164f4c}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin:20px 0 12px}nav button{padding:10px 17px;font-weight:650}input[type=range]{width:100%;margin:12px 0;accent-color:#147469;padding:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.line{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+#signal{padding:15px;border-radius:10px;background:#faedda;color:#814013;font-weight:650}#signal.ok{background:#d5f1e4;color:#145347}
+pre{font:13px/1.6 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:#143333;color:#ebfaf0;padding:16px;border-radius:10px}
+#examples{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}#examples button{font-size:14px}code{overflow-wrap:anywhere}select,#search{width:100%}summary{cursor:pointer;color:#19685e}details{margin-top:16px}
+#paths{height:290px;overflow:auto;margin-top:12px}#paths button{display:block;width:100%;text-align:left;border:0;border-radius:3px;font:13px/1.3 Consolas,monospace;overflow-wrap:anywhere}
+footer{padding:20px 0;color:#526960;font-size:14px}a{color:#185954}
+@media(max-width:680px){.grid{grid-template-columns:1fr}section,article{padding:16px}main{padding:22px 4vw}}
+</style>
+<main><header><span>FORMA / 03</span><span>PROJECT MEMORY</span></header>
+<h1>What survived the edit?</h1>
+<p>Explore a saved decision in Flaskr or browse the Flask repository behind it. This is a read-only replay of existing evidence.</p>
+<nav><button id="story">One decision · 33 events</button><button id="repo">Whole project · 100 snapshots</button></nav>
+<div id="episode">
+<section><small>Original goal · supplied interpretation</small><p id="goal"></p>
+<div id="examples"></div><select aria-label="Select event" id="step"></select>
+<div class="line"><button id="prev">← Earlier</button><span id="eventnum"></span><button id="next">Later →</button></div></section>
+<div class="grid"><article><small>What the application reported</small><h2 id="raw"></h2><p id="context"></p></article>
+<article><small>What the graph allowed</small><h2 id="signal"></h2><p id="explain"></p></article></div>
+<section><div class="line"><small>Zoom into the evidence</small><code id="origin"></code></div>
+<p id="method"></p><pre id="snippet"></pre><div id="statement"><h3>Executed query</h3><pre id="sql"></pre></div>
+<details><summary>Inspect the recorded event</summary><pre id="evidence"></pre></details></section>
+<p>The 22 original tutorial files match snapshot 100. The patched app and its test variants ran in temporary copies. They were never part of Flask's upstream history.</p>
+</div>
+<div id="project" hidden>
+<section><div class="line"><small id="snap"></small><code id="commit"></code></div><input id="time" type="range" min="1" max="100" value="100" aria-label="Repository snapshot">
+<h2 id="counts"></h2><p id="delta"></p></section>
+<div class="grid"><article><small>All tracked paths</small><input type="search" id="search" placeholder="Find a file" aria-label="Filter paths"><div id="paths"></div></article>
+<article><small>Focused artifact</small><h3 id="filename"></h3><code id="oid"></code><p id="scope"></p><div id="links"></div></article></div>
+<p>Arrows show direct imports between Python modules in src/flask. Other files are available by hash. Missing dependency coverage means unknown.</p>
+</div>
+<footer>13 December 2026 · <a href="README.md">Design</a> · <a href="contract.md">Acceptance plan</a> · No live actions</footer></main>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id),put=(id,text)=>el(id).textContent=text;
+function press(b,on){b.setAttribute('aria-pressed',String(on))}
+function tab(repo){el('episode').hidden=repo;el('project').hidden=!repo;press(el('story'),!repo);press(el('repo'),repo)}
+el('story').onclick=()=>tab(false);el('repo').onclick=()=>tab(true);
+put('goal',data.goal);
+const buttons=[];
+for(const [n,title] of [[8,'Reply lost'],[10,'Confirmed'],[13,'Peer edited'],[15,'Scope missing'],[19,'Wrong account'],[29,'No query'],[33,'Rollback']]){
+ const b=document.createElement('button');b.textContent=title;b.onclick=()=>show(n);buttons.push([n,b]);el('examples').append(b)
+}
+data.events.forEach(({revision,evidence:e})=>{const option=document.createElement('option');option.value=revision;option.textContent=revision+' · '+e.stage+(e.check?' / '+e.check:'');el('step').append(option)});
+function show(n){
+ const entry=data.events[n-1],v=entry.evidence,delivered=v.stage==='delivered',e=delivered?data.events[n-2].evidence:v,code=data.excerpts[e.hash];
+ buttons.forEach(([i,b])=>press(b,i===n));el('step').value=n;el('prev').disabled=n===1;el('next').disabled=n===33;
+ put('eventnum','Event '+n+' of 33');put('raw',e.response||e.stage);
+ put('context',e.latest?'Latest observed revision '+e.latest[0]+' · '+e.latest[1]:e.stage==='reply lost'?'A missing reply leaves the transaction outcome unresolved.':'This event belongs to the temporary edit history.');
+ put('signal',delivered?v.body:entry.confirm?'Historical save confirmed':entry.apply?'Isolated edit eligible':'No confirmation');
+ el('signal').className=entry.confirm||entry.apply?'ok':'';
+ put('explain',e.stage==='missing scope'?'The query never checked the account. The claim reopened even though the reader returned the same text.':e.stage==='wrong binding'?'The query matched account 2. The original request belongs to account 1.':e.stage==='claim without query'?'The success message has no receipt query behind it.':entry.confirm?'The claim concerns revision 7. A later update can change which revision is current.':e.stage==='rollback'?'The disposable copy was discarded. Past events remain available.':code?'The supplied verifier could not establish the claim for this request.':'A prediction or a proposed action cannot confirm a save.');
+ put('origin',code?'flaskr/blog.py · '+e.hash.slice(0,12):'event '+n);
+ put('method',code?'Exact source recovered via '+code.method+'. File and project hashes verified.':'Recorded observation at this event.');
+ put('snippet',code?code.lines.map((l,i)=>String(i+code.start)+'  '+l).join('\n'):JSON.stringify(v,null,2));
+ el('statement').hidden=!code;put('sql',code?(e.sql||'No query observed'):'');put('evidence',JSON.stringify(v,null,2))
+}
+el('step').onchange=()=>show(+el('step').value);el('prev').onclick=()=>show(+el('step').value-1);el('next').onclick=()=>show(+el('step').value+1);
+let tree={},pick='src/flask/app.py',rec;
+function focus(path){
+ pick=path;put('filename',pick);put('oid',tree[path][1]);const inside=pick.startsWith('src/flask/')&&pick.endsWith('.py');
+ const same=data.base[pick.replace(/^examples\/tutorial\//,'')];
+ put('scope',same&&same[0]===tree[path][1]?'Exact content match with the initial tutorial checkout.':inside?'Direct imports in this snapshot.':'File recorded. Import coverage unavailable.');
+ el('links').replaceChildren();for(const [a,b] of rec.graph)if(a===path||b===path){const t=document.createElement('button'),x=a===path?b:a;t.textContent=(a===path?'→ ':'← ')+x;t.onclick=()=>{el('search').value='';selectPath(x)};el('links').append(t)}
+}
+function selectPath(p){pick=p;list()}
+function list(){
+ const names=Object.keys(tree).sort().filter(s=>s.toLowerCase().includes(el('search').value.toLowerCase()));
+ el('paths').replaceChildren();if(!names.length){put('paths','No matching files');put('filename','No selection');put('oid','');put('scope','');el('links').replaceChildren();return}
+ focus(names.includes(pick)?pick:names[0]);
+ for(const x of names){const b=document.createElement('button');b.textContent=x;b.onclick=()=>selectPath(x);press(b,x===pick);el('paths').append(b)}
+}
+function browse(){
+ const n=+el('time').value;tree={};
+ for(let i=0;i<n;i++){rec=data.records[i];for(const [k,v] of Object.entries(rec.change))if(v)tree[k]=v;else delete tree[k]}
+ if(Object.keys(tree).length!==rec.count)throw Error('Incomplete manifest');
+ put('snap','Snapshot '+n+' / 100');put('commit',rec.commit.slice(0,12));put('counts',rec.count+' files · '+rec.graph.length+' direct imports');
+ put('delta',n===1?'Initial tree':Object.keys(rec.change).length+' paths changed since the preceding snapshot.');list()
+}
+el('time').oninput=browse;el('search').oninput=list;tab(false);show(15);browse();
+</script></html>

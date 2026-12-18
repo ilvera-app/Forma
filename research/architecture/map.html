@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forma 1 · Inside a thought</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#172e31;font:16px/1.45 "Segoe UI",sans-serif}main{max-width:1270px;margin:auto;padding:26px 36px}header,.row,.foot,nav{display:flex;align-items:center;justify-content:space-between;gap:14px}header{border-bottom:1px solid #c9d1c9;padding-bottom:14px}
+.tag,small{font:600 11px/1.4 Consolas,monospace;text-transform:uppercase;letter-spacing:1.4px}small{color:#506766}
+h1,h2,p{margin:0}h1{font:normal clamp(30px,3.8vw,52px)/1.2 Georgia,serif;letter-spacing:-1.6px}h2{font:normal 26px/1.25 Georgia,serif}header p{max-width:465px;color:#405756;font-size:15px}
+section{margin-top:20px}.system{display:grid;grid-template-columns:1fr 1.32fr 1fr;gap:14px;align-items:stretch}
+.card{border:1px solid #ced5cc;border-radius:12px;padding:17px 20px;background:#fffefa}
+.block{padding:10px 0}.block+.block{border-top:1px solid #dfe3dd}.block b{display:block;font-size:16px}.block p,.foot{font-size:14px;color:#475f5e}
+.center{background:#123d3e;color:#f5fbf7;border:0;display:flex;flex-direction:column;justify-content:space-between;gap:10px}.center small{color:#9fe0c8}.center p{color:#d1e4df;font-size:15px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips span{padding:4px 8px;background:#245151;border:1px solid #41726b;border-radius:6px;font-size:13px}
+.bar{margin-top:10px;border-radius:8px;background:#ddeae1;color:#214d43;padding:10px 16px;font-size:14px;display:flex;gap:14px;align-items:center}.bar b{white-space:nowrap}
+nav{margin:14px 0;gap:5px;flex-wrap:wrap}button{flex:1 1 105px;color:#294c4a;font:600 14px "Segoe UI",sans-serif;cursor:pointer;background:transparent;border:1px solid #b5c6bb;border-radius:7px;padding:10px 5px}button:hover{background:#e2ebe4}button[aria-pressed=true]{color:white;background:#12675b;border-color:#12675b}button:focus-visible{outline:3px solid #c67f20;outline-offset:2px}
+.story{background:#fffefa;border:1px solid #d2d7cf;border-radius:12px;padding:17px 20px}.story h2{margin-bottom:5px}.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:23px;margin-top:14px}.grid div{border-top:2px solid #488579;padding-top:8px}.grid div:nth-child(2){border-color:#b38849}.grid p{font-size:15px;margin-top:4px}
+#event{color:#415e5b}.foot{margin-top:14px;font-size:13px}a{color:#145c54}.top{color:#1b7167;margin-bottom:6px}
+@media(max-width:850px){main{padding:18px}header,.bar,.foot{align-items:flex-start;flex-direction:column}.system,.grid{grid-template-columns:1fr}.grid{gap:12px}.row{align-items:flex-start;flex-wrap:wrap}.bar{gap:5px}}
+@media print{main{padding:0}.system,.grid{grid-template-columns:1fr 1fr 1fr}*{print-color-adjust:exact}body{font-size:13px}}
+</style></head>
+<body><main>
+<header><div><div class="tag top">Forma 1 &nbsp; / &nbsp; Architecture proposal 0.1</div><h1>Inside a thought</h1></div>
+<p>A thought proposes a change to what Forma understands or where it looks next. Every process can follow that change back to the same situation.</p></header>
+<section aria-label="Architecture" class="system">
+<div class="card"><small>01 &nbsp; Observe and interpret</small>
+<div class="block"><b>Person and project</b><p>Requests, code, UI, execution and feedback give Forma evidence.</p></div>
+<div class="block"><b>Intent and taste</b><p>Whose goal matters? Which promises must hold? What would fit this project?</p></div>
+<div class="block"><b>Internal signals</b><p>Surprise, doubt and curiosity can redirect attention. They cannot certify a claim.</p></div></div>
+<div class="card center"><small>02 &nbsp; Shared world and working memory</small>
+<h2>One situation can support several explanations.</h2>
+<p>Keep stable references to the participants and events. Learn different ways to represent how they relate.</p>
+<div class="chips"><span>Identity</span><span>Version</span><span>Branch</span><span>Evidence</span><span>Scope</span><span>Dependencies</span></div>
+<p>Whole-project overview ↔ exact records<br>Real history ↔ isolated possibilities<br>Past experience ↔ future commitments</p></div>
+<div class="card"><small>03 &nbsp; Explore and act</small>
+<div class="block"><b>Reasoning and imagination</b><p>Propose designs, assign roles, simulate consequences and compare alternatives.</p></div>
+<div class="block"><b>Attention and self-knowledge</b><p>What is missing? Estimate the value and cost of checking it. Split independent work.</p></div>
+<div class="block"><b>Verification and action</b><p>Check scope and permission. Act, ask or defer. Capture actual results as new evidence.</p></div></div>
+</section>
+<div class="bar"><b>↺ &nbsp; Continuous learning</b><span>Teacher locates a gap → student experiments in a branch → judge checks transfer and cost → retain a version or roll back.</span></div>
+<section aria-label="Worked example">
+<div class="row"><div class="tag">One history &nbsp; / &nbsp; Did my draft save?</div><small>Illustrative walkthrough · Select a step</small></div>
+<nav id="steps" aria-label="History"></nav>
+<div class="story" aria-live="polite"><h2 id="title"></h2><p id="event"></p>
+<div class="grid"><div><small>Evidence retained</small><p id="evidence"></p></div>
+<div><small>Belief or open question</small><p id="belief"></p></div>
+<div><small>Decision and next action</small><p id="action"></p></div></div></div>
+</section>
+<div class="foot"><span>Hand-authored design example. No live system or background learning is running.</span><a href="README.md">Read the representation design ↗</a></div>
+</main><script>
+const states=[
+['1 · Intent','Two promises share one draft.','A sends revision 7 of draft D with request R. A wants the draft preserved without overwriting peer edits.','The request and A’s stated goals are recorded.','What would establish durability? Could someone else be editing D?','Track both obligations. Sending the request does not settle either one.'],
+['2 · Timeout','A timeout leaves the outcome open.','The client stopped waiting for R. No confirmation reached it.','Keep the send event and the timeout as separate observations.','The request could be lost, committed with a lost reply, or still pending.','Mark the save as pending. Look for independent evidence before retrying.'],
+['3 · Imagine','A possible duplicate changes the next question.','Forma imagines retrying after B has edited D. In this branch the retry creates a duplicate.','The timeout is still the latest live observation. A simulation exists in a separate branch.','Would the server recognize a repeated R after another edit?','Prioritize inspecting the journal. Keep the imagined duplicate out of live history.'],
+['4 · Taste','A preference changes the presentation.','A prefers a quiet indication while work is pending.','Record A’s preference and where it applies. Preserve the earlier observations.','The state of R is still unknown. A’s preference says nothing about persistence.','Prefer an unobtrusive pending indicator. Do not claim a confirmed save.'],
+['5 · Receipt','A receipt appears to support confirmation.','A reader returns R and revision 7. The reader is assumed to limit its results to A’s account.','Store the receipt, the reader version and the assumed account filter.','The receipt supports a write by A only if the reader really checked the account.','Stage a confirmation that depends on the account check. No message has been sent.'],
+['6 · Challenge','One broken assumption reopens the decision.','Review reveals the reader omitted the account filter. R can be reused across accounts.','Keep the receipt. Keep the timeout, goals and quiet-feedback preference.','The receipt may belong to another account. Its link to A is now disputed.','Withdraw the staged confirmation. Ask for the receipt scoped to A, D, R and revision 7.'],
+['7 · Resolve','Saved and latest are different claims.','An account-scoped check confirms A’s revision 7 and a later revision 8 by B.','Keep both versions and the failed reader assumption. Record the corrected check.','The write succeeded. Resending revision 7 could overwrite B’s work.','Show that revision 7 was saved and newer edits exist. Offer reconciliation.']
+];
+const buttons=states.map((s,i)=>{const b=document.createElement('button');b.textContent=s[0];b.onclick=()=>show(i);document.getElementById('steps').appendChild(b);return b});
+function show(i){buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));['title','event','evidence','belief','action'].forEach((id,j)=>document.getElementById(id).textContent=states[i][j+1]);}
+show(1);
+</script></body></html>

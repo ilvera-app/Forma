@@ -1,0 +1,83 @@
+{
+ "skipped": [
+  {
+   "name": "extend",
+   "why": "type outside the Rust printer (str obj -> str)"
+  }
+ ],
+ "lib": "jsesc",
+ "nProgs": 8,
+ "printed": [
+  "isObject",
+  "isString",
+  "isNumber",
+  "isFunction",
+  "isMap",
+  "isSet"
+ ],
+ "cant": [
+  {
+   "name": "isBuffer",
+   "why": "idea prim has no printer"
+  },
+  {
+   "name": "isBigInt",
+   "why": "record field name URI"
+  }
+ ],
+ "compileOk": true,
+ "compileErrors": 0,
+ "log": "",
+ "tree": "crate gen8\n  types.rs  (record structs: 1)\n  jsesc.rs  (6 fn: 6 pub, 0 private)\n",
+ "clippyFirstOk": false,
+ "clippyFirstLints": [
+  "eq_op",
+  "nonminimal_bool"
+ ],
+ "clippyAllowed": [
+  "eq_op",
+  "nonminimal_bool"
+ ],
+ "clippyOk": true,
+ "clippyN": 0,
+ "clippyLog": "",
+ "testsPass": true,
+ "testLine": "test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s | test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s",
+ "cases": 9651,
+ "badBy": {},
+ "first": [],
+ "runOk": true,
+ "runErr": "",
+ "perFn": {
+  "isObject": {
+   "cases": 1564,
+   "realFail": 0,
+   "encFail": 0
+  },
+  "isString": {
+   "cases": 1653,
+   "realFail": 0,
+   "encFail": 0
+  },
+  "isNumber": {
+   "cases": 1643,
+   "realFail": 0,
+   "encFail": 0
+  },
+  "isFunction": {
+   "cases": 1592,
+   "realFail": 0,
+   "encFail": 0
+  },
+  "isMap": {
+   "cases": 1597,
+   "realFail": 0,
+   "encFail": 0
+  },
+  "isSet": {
+   "cases": 1602,
+   "realFail": 0,
+   "encFail": 0
+  }
+ }
+}

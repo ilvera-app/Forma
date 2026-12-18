@@ -1,0 +1,31 @@
+test 2 7
+test 3 13
+test 4 13
+test 5 5
+prediction hash cf1c5fe3771212bcf7c0f6f199855bd0e296660cb6daf4ba662817a0f5086e08
+build {'base': 1.4953390999871772, 'plain': 0.03380180000385735, 'aligned': 0.7906882999959635, 'matched': 0.5841627999980119, 'wide': 9.933383099996718, 'original': 0.3679032000072766} array bytes {'plain': 33538, 'aligned': 748808, 'matched': 749112, 'wide': 10301916, 'original': 462861} run {'empty': 0.2281372000288684, 'plain-all': 0.34283930000674445, 'plain-nearest': 0.26889490002940875, 'aligned-nearest': 0.27071679999062326, 'aligned-random': 0.2677336000051582, 'matched-nearest': 0.26863659999798983, 'wide-nearest': 0.30440420000377344, 'original-nearest': 0.27166419997956837, 'wide-random': 0.2751146999798948} selection+attach {'plain-all': 0.043386099983763415, 'plain-nearest': 0.017415599977539387, 'aligned-nearest': 0.01983909995033173, 'aligned-random': 0.016453700001875404, 'matched-nearest': 0.018672599973797332, 'wide-nearest': 0.053237499996612314, 'original-nearest': 0.018437299979268573, 'wide-random': 0.0233251000099699}
+empty owner 0.038024 task 0.048907 wrong 0.058697 perfect 6
+plain-all owner 0.038158 task 0.049132 wrong 0.061369 perfect 6
+plain-nearest owner 0.038165 task 0.049144 wrong 0.061369 perfect 6
+aligned-nearest owner 0.039601 task 0.051358 wrong 0.062397 perfect 6
+aligned-random owner 0.040015 task 0.052278 wrong 0.061266 perfect 7
+matched-nearest owner 0.037656 task 0.051987 wrong 0.059211 perfect 5
+wide-nearest owner 0.026059 task 0.037026 wrong 0.041016 perfect 6
+original-nearest owner 0.039007 task 0.05103 wrong 0.061575 perfect 6
+wide-random owner 0.037825 task 0.048806 wrong 0.055613 perfect 6
+aligned minus empty 0.001577 [-0.00208254  0.00546731] wins 10 losses 13
+aligned minus plain-all 0.001443 [-0.00220101  0.00530866] wins 14 losses 9
+aligned minus plain-nearest 0.001436 [-0.00220232  0.00528912] wins 14 losses 9
+aligned minus aligned-nearest 0.0 [0. 0.] wins 0 losses 0
+aligned minus aligned-random -0.000413 [-0.00327908  0.00199752] wins 11 losses 12
+aligned minus matched-nearest 0.001946 [-0.00291706  0.00853291] wins 10 losses 13
+aligned minus wide-nearest 0.013542 [0.00684559 0.0212715 ] wins 5 losses 19
+aligned minus original-nearest 0.000594 [-0.00298533  0.00422223] wins 12 losses 12
+aligned minus wide-random 0.001776 [-0.00094148  0.00460042] wins 9 losses 14
+wide minus empty -0.011965 [-0.02114265 -0.00440838] wins 16 losses 8
+wide minus original-nearest -0.012948 [-0.02185022 -0.00567095] wins 18 losses 6
+wide minus wide-random -0.011766 [-0.02080171 -0.00415667] wins 17 losses 7
+wide minus aligned-nearest -0.013542 [-0.0212715  -0.00684559] wins 19 losses 5
+audit empty Counter({'refuted': 16, 'unsupported': 1, 'proved': 1}) seconds 0.083
+audit aligned-nearest Counter({'refuted': 16, 'unsupported': 2, 'proved': 1}) seconds 0.065
+audit wide-nearest Counter({'refuted': 19, 'unsupported': 1, 'proved': 1}) seconds 0.085

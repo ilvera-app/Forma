@@ -1,0 +1,87 @@
+{
+ "library": "leb128",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "n>=0 integers",
+  "integers",
+  "outside (negative)",
+  "outside (truncated bytes)"
+ ],
+ "facts": [
+  {
+   "id": "leb.u_ref",
+   "function": "unsigned encode/decode",
+   "fact": "unsigned.encode(n) equals the canonical minimal LEB128 bytes and decode inverts (n>=0, strings or numbers)",
+   "source": "LEB128 spec + own tests (08, 808080fd07)",
+   "confidence": "high",
+   "domain": "n>=0 integers",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "leb.s_ref",
+   "function": "signed encode/decode",
+   "fact": "signed.encode(n) equals canonical signed LEB128 bytes for all integers incl negatives and decode inverts",
+   "source": "LEB128 spec + own tests (9c7f for -100)",
+   "confidence": "high",
+   "domain": "integers",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "leb.edge",
+   "function": "unsigned/signed",
+   "fact": "edge ints: 0, 63, 64, -64, -65, 127, 128, -1, -128 round trip signed & canonical",
+   "source": "LEB128 spec",
+   "confidence": "high",
+   "domain": "integers",
+   "trials": 15,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "leb.u_neg",
+   "function": "unsigned.encode",
+   "fact": "unsigned.encode(negative) throws (not hang, not garbage)",
+   "source": "law: unsigned means n>=0",
+   "confidence": "medium",
+   "domain": "outside (negative)",
+   "trials": 1,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "leb.truncated",
+   "function": "decode",
+   "fact": "decode of truncated input (last byte has continuation bit) throws, not return a wrong number",
+   "source": "law",
+   "confidence": "medium",
+   "domain": "outside (truncated bytes)",
+   "trials": 2,
+   "violations": 2,
+   "status": "REAL-OUTSIDE"
+  }
+ ],
+ "bugs": [
+  {
+   "fact": "leb.truncated",
+   "verdict": "REAL-OUTSIDE",
+   "function": "decode",
+   "input": "80",
+   "original_output": "\"0\"",
+   "why_unintended": "decode of bytes whose last byte has the continuation bit reads undefined and returns \"0\" (unsigned) instead of failing.",
+   "proposed_fix": "Throw on end of input.",
+   "reported_reason": "unsigned.decode of truncated bytes returns a value",
+   "inside_intended_domain": false
+  }
+ ],
+ "own_tests": {
+  "lib": "leb128",
+  "files": 1,
+  "assertions": 18,
+  "failed": []
+ }
+}

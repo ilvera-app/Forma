@@ -1,0 +1,60 @@
+0|0backup 1!backup|Back up Dune, but skip that step for Moss.
+1|1install 2!install|Install Moss, not Coral.
+0|2test 1!test|Test Coral. Don't do the same for Moss.
+1|0translate 2!translate|Translate Dune, leaving Coral out of that operation.
+2|1speed 2!speed|Benchmark Moss. Skip it on Coral.
+1|1build 0!build|Compile Moss but don't do that for Dune.
+0|2print 0!print|Print Coral, but not Dune.
+0|1restart 2!restart|Restart Moss. Don't repeat that on Coral.
+1|0backup 1!backup|Take a snapshot of Dune and omit that step on Moss.
+0|1edit 2!edit|Make changes to Moss, never to Coral.
+1|2test 0!test|Run the tests for Coral. Leave Dune out of the run.
+2|1install 0!install|Set up Moss but skip the installation on Dune.
+0|0test 2!edit|Check Dune for bugs without modifying Coral.
+0|1backup 2!restart|Make a backup of Moss and keep Coral running.
+2|0test 2!edit|Run checks on Dune. Coral must stay untouched.
+1|1design 1!edit|Review the appearance of Moss. No edits to it.
+2|1build 2!translate|Compile Moss but keep Coral in its original language.
+1|2translate 1!edit|Translate Coral. Please keep Moss intact.
+2|2test 2!edit|Read-only inspection, please. Test this.
+0|0!edit|Leave this just the way you found it.
+0|2backup 0!edit|Dune is off limits. Back up Coral.
+2|0speed 2!restart|Measure Dune's performance and leave Coral online.
+1|1test 0!edit|Keep Dune unchanged and test Moss.
+0|2print 0!edit|Print Coral. I don't want Dune changed in any way.
+0|2!build|Please do not compile Coral.
+2|1!translate|Don't localize Moss.
+0|0!restart 1!restart|Restart neither Dune nor Moss.
+1|2!install|No installation of Coral, please.
+2|0!backup|I don't want a backup of Dune.
+0|1!test|No one should run the tests on Moss.
+2|0!print 2!edit|Don't print Dune or edit Coral.
+0|1!speed|Do not measure the performance of Moss.
+0|0!edit|This is strictly read-only.
+1|0!edit 2!restart|Nobody may change Dune or reboot Coral.
+2|2!print|Please skip printing this.
+2|0!translate 1!test|Never translate Dune. Do not test Moss either.
+0|0speed|How quickly does Dune run?
+1|1backup|Can you save a spare copy of Moss?
+0|1install 0test|Please install Moss and test Dune.
+2|2design|What do you think about the typography on Coral?
+0|0test 1test|Run the suite for Dune and Moss.
+0|2test 0test|Test Coral. Repeat it on Dune.
+1|2restart 1build|Reboot Coral and compile Moss afterwards.
+2|2translate|Can you translate this for me?
+1|0print 1print|Print Dune and do the same for Moss.
+0|2backup 1test|Save a backup of Coral, then check Moss for regressions.
+1|0edit 2design|Update Dune and review Coral's layout.
+0|1speed 2speed|Compare the speed of Moss and Coral.
+1||Moss was read-only last month.
+2||My teammate told me not to test Dune yesterday.
+0||The wiki used to say "do not reboot Moss".
+0||A year ago I asked for a backup of Coral.
+1||Dune's old checklist mentioned a performance review.
+2||They've already compiled Coral for me.
+0||I'm quoting the old task. "Translate Dune but leave Moss alone."
+0||Yesterday I restarted Dune without touching Coral.
+2||The former maintainer wanted to install Moss.
+1||Thanks for leaving Moss unchanged last time.
+1||Last week's example was "don't print Coral".
+2||Someone asked the designer to check the layout of Dune. That was last year.

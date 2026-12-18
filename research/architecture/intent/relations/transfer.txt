@@ -1,0 +1,40 @@
+known|0|0test 1speed|Run the tests on Raven, then benchmark Lily.
+known|0|1test 0speed|Run the tests on Lily, then benchmark Raven.
+known|1|0!edit 1design|Keep Raven untouched. Look at the design of Lily.
+known|0|0test 0!edit|Check for bugs. No changes, please.
+known|1|1speed 1!edit|Measure the latency without modifying anything.
+known|1|0edit 1!edit|Please edit Raven and leave Lily alone.
+known|1|1edit 0!edit|Please edit Lily and leave Raven alone.
+known|0|0design 1design|Can you assess the layout of both Raven and Lily?
+known|1|1test 0!test|Test Lily but don't test Raven.
+known|0|0design 0test|Is the interface clear, and does it pass the tests?
+known|0|1speed|How quickly does Lily load?
+known|0|0test 0design 0!edit|Perform a visual review and run tests. Read-only.
+new|0|0print|Can you print it for me?
+new|1|1summarize|Please summarize this.
+new|0|0print 1summarize|Print Raven and summarize Lily.
+new|0|1print 0summarize|Print Lily and summarize Raven.
+new|0|1!print|Don't print Lily yet.
+new|1|0summarize|I'd like a brief summary of Raven.
+new|0|0summarize 0!edit|Summarize it without changing the source.
+new|0|0print 1test|Print Raven. Run tests on Lily.
+new|1|1print 1summarize|Summarize it and print it.
+new|1|0summarize 1!print|For Raven write a summary. For Lily do not print it.
+new|0|0!summarize 1print|Don't summarize Raven. Print Lily instead.
+new|1|0print 1print|Print both Raven and Lily.
+new|0|0summarize|Could you give me a quick rundown?
+new|1|1print|Get me a hard copy, please.
+new|0|1summarize 0speed|Can you recap Lily and profile Raven?
+new|1|1summarize 0!edit|Summarize Lily, keep Raven unchanged.
+three|0|1summarize 0test 2print|Summarize Lily, test Raven and print Echo.
+three|2|0translate 2backup|Translate Raven and back up Echo.
+three|1|0test 1test 2test|Run the tests for Raven, Lily and Echo.
+three|2|1!edit 0edit 2design|Don't edit Lily. Change Raven and check Echo's layout.
+three|2|2summarize|I want a summary.
+three|1|0!print 1print 2!print|Don't print Raven or Echo, just print Lily.
+none|0||Raven was printed last week.
+none|1||Thanks, that's everything.
+none|0||The other person asked "summarize Raven". I'm just reporting what they said.
+none|1||Lily's tests passed earlier today.
+none|0||I already took a snapshot.
+none|0||The code review will happen next week.

@@ -1,0 +1,794 @@
+{
+ "jsonpointer/jsonpointer.js::escapeReplacer": {
+  "id": "jsonpointer/jsonpointer.js::escapeReplacer",
+  "lib": "jsonpointer",
+  "kind": "fn",
+  "fn": "jsonpointer.js::escapeReplacer",
+  "file": "jsonpointer.js",
+  "name": "escapeReplacer",
+  "module": "jsonpointer",
+  "lifted": "ok",
+  "rec_n": 382,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/jsonpointer__escapeReplacer.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/jsonpointer__escapeReplacer.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "str",
+   "throws": true,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "escape_replacer",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsonpointer",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 219,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 163,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 382,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 14,
+     "cap": 71
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsonpointer/jsonpointer.js::untilde": {
+  "id": "jsonpointer/jsonpointer.js::untilde",
+  "lib": "jsonpointer",
+  "kind": "fn",
+  "fn": "jsonpointer.js::untilde",
+  "file": "jsonpointer.js",
+  "name": "untilde",
+  "module": "jsonpointer",
+  "lifted": "ok",
+  "rec_n": 439,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/jsonpointer__untilde.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/jsonpointer__untilde.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "str",
+   "throws": true,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "untilde",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsonpointer",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 413,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 26,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 439,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 10,
+     "cap": 62
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsonpointer/jsonpointer.js::setter": {
+  "id": "jsonpointer/jsonpointer.js::setter",
+  "lib": "jsonpointer",
+  "kind": "fn",
+  "fn": "jsonpointer.js::setter",
+  "file": "jsonpointer.js",
+  "name": "setter",
+  "module": "jsonpointer",
+  "lifted": "ok",
+  "rec_n": 1024,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type clash str vs Option<str>"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "setter",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsonpointer",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 842,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 182,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "134 Rust lines > cap 122 (3 x 24 + 50)",
+     "rust_lines": 134,
+     "cap": 122
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsonpointer/jsonpointer.js::compilePointer": {
+  "id": "jsonpointer/jsonpointer.js::compilePointer",
+  "lib": "jsonpointer",
+  "kind": "fn",
+  "fn": "jsonpointer.js::compilePointer",
+  "file": "jsonpointer.js",
+  "name": "compilePointer",
+  "module": "jsonpointer",
+  "lifted": "ok",
+  "rec_n": 532,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type clash str vs Vec<str>"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "compile_pointer",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsonpointer",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 525,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 41,
+     "cap": 95
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsonpointer/jsonpointer.js::get": {
+  "id": "jsonpointer/jsonpointer.js::get",
+  "lib": "jsonpointer",
+  "kind": "fn",
+  "fn": "jsonpointer.js::get",
+  "file": "jsonpointer.js",
+  "name": "get",
+  "module": "jsonpointer",
+  "lifted": "ok",
+  "rec_n": 854,
+  "intent": {
+   "facts": 5,
+   "violated": 2,
+   "bugs": 2
+  },
+  "bug_flags": [
+   {
+    "fact": "jp.nulldoc",
+    "verdict": "REAL-OUTSIDE",
+    "input": "get(null,\"/a\")"
+   },
+   {
+    "fact": "jp.proto",
+    "verdict": "REAL-INSIDE",
+    "input": "get({}, \"/constructor\")"
+   }
+  ],
+  "typed": {
+   "status": "none",
+   "why": "type clash str vs Vec<str>"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "get_fn",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsonpointer",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 826,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 46,
+     "cap": 83
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsonpointer/jsonpointer.js::set": {
+  "id": "jsonpointer/jsonpointer.js::set",
+  "lib": "jsonpointer",
+  "kind": "fn",
+  "fn": "jsonpointer.js::set",
+  "file": "jsonpointer.js",
+  "name": "set",
+  "module": "jsonpointer",
+  "lifted": "ok",
+  "rec_n": 958,
+  "intent": {
+   "facts": 3,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type clash str vs Vec<str>"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "set_fn",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsonpointer",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 906,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 52,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 21,
+     "cap": 68
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "jsonpointer/jsonpointer.js::compile": {
+  "id": "jsonpointer/jsonpointer.js::compile",
+  "lib": "jsonpointer",
+  "kind": "fn",
+  "fn": "jsonpointer.js::compile",
+  "file": "jsonpointer.js",
+  "name": "compile",
+  "module": "jsonpointer",
+  "lifted": "ok",
+  "rec_n": 481,
+  "intent": {
+   "facts": 1,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "type clash str vs Vec<str>"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "compile",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_jsonpointer",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 474,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 44,
+     "cap": 83
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true,
+  "rec_extra_n": 0
+ },
+ "LIB:jsonpointer": {
+  "id": "LIB:jsonpointer",
+  "lib": "jsonpointer",
+  "kind": "lib",
+  "assembled": 1,
+  "built": 1,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/jsonpointer/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "jsonpointer/jsonpointer.js::escapeReplacer": "typed",
+   "jsonpointer/jsonpointer.js::untilde": "typed",
+   "jsonpointer/jsonpointer.js::setter": "dynamic",
+   "jsonpointer/jsonpointer.js::compilePointer": "dynamic",
+   "jsonpointer/jsonpointer.js::get": "dynamic",
+   "jsonpointer/jsonpointer.js::set": "dynamic",
+   "jsonpointer/jsonpointer.js::compile": "dynamic"
+  },
+  "test_result": null,
+  "tests_written": "tests written 0, skipped 2",
+  "crate_name": "jsonpointer_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/jsonpointer/crate/",
+  "mods": {
+   "jsonpointer": [
+    "jsonpointer/jsonpointer.js::escapeReplacer",
+    "jsonpointer/jsonpointer.js::untilde",
+    "jsonpointer/jsonpointer.js::setter",
+    "jsonpointer/jsonpointer.js::compilePointer",
+    "jsonpointer/jsonpointer.js::get",
+    "jsonpointer/jsonpointer.js::set",
+    "jsonpointer/jsonpointer.js::compile"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/jsonpointer_rs_check.exe",
+  "clippy_dirty": {
+   "src/dynamic.rs": [
+    [
+     75,
+     "this comparison involving the minimum or maximum element for this type contains a case that is alway"
+    ]
+   ]
+  },
+  "clippy_counts": {
+   "src/dynamic.rs": 1
+  },
+  "clippy_lines": {
+   "src/dynamic.rs": [
+    75
+   ]
+  }
+ }
+}

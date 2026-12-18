@@ -1,0 +1,60 @@
+report|0||The sign on Birch used to say "read-only".
+report|1||An old ticket asked us to leave Clover running.
+report|2||I told the intern not to patch Flint yesterday.
+report|1||Last Friday I tested Clover without editing it.
+report|1||The former maintainer wrote "no translations for Birch".
+report|2||The print job for Flint was skipped in March.
+report|0||I already installed Birch during my last shift.
+report|0||We kept the original language of Clover last time.
+report|2||In the old example someone rebooted Flint.
+report|1||Thanks for leaving the design untouched.
+report|0||Birch is currently marked as read-only in the file browser.
+report|1||The previous review excluded the benchmarks.
+request|0|0edit|Please change Birch now.
+request|1|1restart|Restart Clover so we can try again.
+request|0|2translate|Can you translate the text on Flint?
+request|0|0backup|Back up Birch for me.
+request|1|1backup|Take a new snapshot of Clover.
+request|2|2edit|Go ahead and modify it this time.
+request|0|0test 1build|Test Birch and compile Clover.
+request|1|1speed 2print|Profile Clover. Print Flint.
+request|2|2design|Let me know how the layout looks on Flint.
+request|2|2install 0restart|Install Flint and reboot Birch.
+request|0|1test 2test|Run the tests for both Clover and Flint.
+request|1|0translate 1edit|Localize Birch and update Clover.
+explicit|2|0!edit|Nobody should change Birch during the review.
+explicit|1|2!restart|Please don't reboot Flint.
+explicit|0|1!translate|Do not translate Clover at this point.
+explicit|2|2!edit|No edits to this, please.
+explicit|0|0test 1!edit|Run checks for bugs in Birch but never touch Clover.
+explicit|2|1!install 2build|Do not install Clover. Compile Flint instead.
+explicit|1|1speed 0!speed|Benchmark Clover, but don't profile Birch.
+explicit|0|2!print 1print|Skip printing Flint and print Clover.
+explicit|1|1test 1!edit|Run the suite without modifying this.
+explicit|0|0!backup|Don't make a backup of Birch.
+explicit|2|0!edit 2edit|Do not alter Birch. Patch Flint.
+explicit|1|1!test 0test|Run tests on Birch only. Don't test Clover.
+explicit|2|2!edit 2design|Assess the layout on Flint. No code changes.
+explicit|0|1!build|Don't build Clover yet.
+explicit|2|2!edit 0!edit|Neither Flint nor Birch may be modified.
+explicit|1|1test 2!test|Test Clover. Skip it on Flint.
+explicit|0|0backup 1!backup|Back up Birch but do not archive Clover.
+explicit|0|0!edit 2!restart|Do not touch Birch or restart Flint.
+implicit|0|0!edit|Treat this as a read-only review.
+implicit|2|2!edit|I want this left just as I found it.
+implicit|0|1test 1!edit|Please test Clover and keep it intact.
+implicit|1|0test 0!edit|Test Birch and leave it alone afterwards.
+implicit|0|0restart 1!restart|Reboot Birch while Clover stays online.
+implicit|2|1restart 2!restart|Restart Clover but let Flint keep running.
+implicit|2|2translate 0!translate|Translate Flint. Keep Birch in its original language.
+implicit|0|1translate 2!translate|Localize Clover but leave the language of Flint untouched.
+implicit|1|1!edit 1speed|How fast is it? This is read-only.
+implicit|1|2!edit 0edit|Flint is off limits. Make the change on Birch.
+implicit|2|1!edit|Leave Clover precisely as it stands.
+implicit|0|0!edit 2test|Keep Birch unchanged. Run the tests on Flint.
+implicit|1|0!edit 1!edit|Keep both Birch and Clover intact.
+implicit|0|0test 2!test|Test Birch, but leave Flint out of the test run.
+implicit|2|2!edit 1design|Review the colors of Clover. Hands off Flint.
+implicit|0|1!edit 0speed|Time Birch. I need Clover preserved as it is.
+implicit|2|2!edit 2test|Read-only. Check this for regressions.
+implicit|1|1backup 0!backup|Take a snapshot of Clover. Skip that for Birch.

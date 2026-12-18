@@ -1,0 +1,353 @@
+{
+ "lib": "shell-quote",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "shell-quote",
+   "file": "parse.js",
+   "name": "matchAll",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "s",
+    "r"
+   ],
+   "types": [
+    "any",
+    {
+     "rec": []
+    }
+   ],
+   "why": "fewer than 4 good rows after 381 typed probes (throws 381, hangs 0)",
+   "nProbe": 381,
+   "nGood": 0,
+   "nThrow": 381,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "shell-quote",
+   "file": "parse.js",
+   "name": "getVar",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "env",
+    "pre",
+    "key"
+   ],
+   "types": [
+    "any",
+    "any",
+    "str"
+   ],
+   "why": "env:any[typeof==function called [i]]; pre:any[]; key:str[as-index ===str]",
+   "nProbe": 484,
+   "nGood": 465,
+   "nThrow": 19,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 164,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "shell-quote",
+   "file": "parse.js",
+   "name": "expandAnsiCEscape",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "m",
+    "escape"
+   ],
+   "types": [
+    "any",
+    "str"
+   ],
+   "why": "m:any[]; escape:str[.charAt() .charAt() .slice() parseInt]",
+   "nProbe": 410,
+   "nGood": 410,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 46,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "shell-quote",
+   "file": "parse.js",
+   "name": "expandAnsiC",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "body"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "body:str[.replace()]",
+   "nProbe": 43,
+   "nGood": 43,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 40,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "shell-quote",
+   "file": "parse.js",
+   "name": "closesAnsiC",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "s",
+    "i"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 450 typed probes (throws 450, hangs 0)",
+   "nProbe": 450,
+   "nGood": 0,
+   "nThrow": 450,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": true,
+    "objects": true,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "shell-quote",
+   "file": "parse.js",
+   "name": "parseInternal",
+   "public": false,
+   "calls": [
+    "matchAll",
+    "getVar",
+    "closesAnsiC",
+    "expandAnsiC"
+   ],
+   "deps": [],
+   "params": [
+    "string",
+    "env",
+    "opts"
+   ],
+   "types": [
+    "str",
+    "any",
+    {
+     "rec": []
+    }
+   ],
+   "why": "string:str[.slice()]; env:any[]; opts:{\"rec\":[]}[.escape .splitUnquoted .splitUnquoted .splitUnquoted]",
+   "nProbe": 446,
+   "nGood": 446,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 96,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "shell-quote",
+   "file": "parse.js",
+   "name": "module.exports",
+   "public": true,
+   "calls": [
+    "parseInternal"
+   ],
+   "deps": [],
+   "params": [
+    "s",
+    "env",
+    "opts"
+   ],
+   "types": [
+    "any",
+    "any",
+    {
+     "rec": []
+    }
+   ],
+   "why": "s:any[callee parseInternal typeof==object .split()]; env:any[typeof==function]; opts:{\"rec\":[]}[callee parseInternal]",
+   "nProbe": 222,
+   "nGood": 222,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 53,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": true,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "shell-quote",
+   "file": "quote.js",
+   "name": "module.exports",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "xs"
+   ],
+   "types": [
+    {
+     "list": "any"
+    }
+   ],
+   "why": "xs:{\"list\":\"any\"}[.map()]",
+   "nProbe": 23,
+   "nGood": 23,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 23,
+   "goodRows": 23,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 23,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

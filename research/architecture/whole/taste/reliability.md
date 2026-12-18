@@ -1,0 +1,9 @@
+# Can an anonymous judgment stand in for the reviewer?
+
+[Development](development.json) · [Unchanged design study](protocol.md)
+
+On 193 development screens the combined appearance predictor ordered recorded mean design quality correctly 56.6% of the time. The first reviewer's overall rating ordered the remaining ratings at 47.8% with ties given half credit. This is a reason to check how well an anonymous target can represent personal judgment.
+
+For every pair of screens from different apps, count all cross-screen combinations of observed answers giving a strict comparison. An anonymous ranker seeing the same two screens every time must give one order. Even with the answers available it can get at most the larger directional count right. Sum these upper bounds and divide by the number of strict comparisons. This upper bound allows cycles. It may overstate what any single real-valued rating could achieve. It is specific to these anonymous cross-products and does not apply to a known individual, to pairs directly compared by the same person, or to the separate ordering of mean scores. Also report the disagreement fraction and what a perfect ordering of means would achieve. Check all axes. Do not waive the original gate.
+
+The screen-only primary remains the equal mixture of the pooled tree head (one half), a spatial similarity regression (one quarter) and a hierarchy similarity regression (one quarter). Compare all simple controls and publish the stronger development solo tree as a comparator. Judge information is only available to assisted comparisons. The comparison of human-only critique uses the first annotation, before the remainder. Mismatched source arrays cannot grant a human attribution. They and empty comments fall back to the initial estimate. Omit the single missing learnability cell in means. A recorded difference between aesthetics and usability on two screens tests if the learner can separate those directions.

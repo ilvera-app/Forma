@@ -1,0 +1,70 @@
+{
+ "progs": [
+  {
+   "name": "hasRel",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "obj"
+    ]
+   ],
+   "out": "U<L<num>|L<str>|R{a:num,b:str}|absent|bool|null|num|str>",
+   "expr": [
+    "oget",
+    [
+     "var",
+     "p0"
+    ],
+    [
+     "lit",
+     "rel"
+    ]
+   ],
+   "id": "mg1/parse-link-header/index.js::hasRel|f0@0",
+   "how": "obj",
+   "lib": "parse-link-header"
+  },
+  {
+   "name": "checkHeader",
+   "group": "index",
+   "scope": [
+    [
+     "p0",
+     "str"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "not",
+    [
+     "prim",
+     "s_includes",
+     [
+      "prim",
+      "s_replaceAll",
+      [
+       "lit",
+       " "
+      ],
+      [
+       "var",
+       "p0"
+      ],
+      [
+       "lit",
+       "\n"
+      ]
+     ],
+     [
+      "var",
+      "p0"
+     ]
+    ]
+   ],
+   "id": "mg1/parse-link-header/index.js::checkHeader|f0@0",
+   "how": "dec",
+   "lib": "parse-link-header"
+  }
+ ]
+}

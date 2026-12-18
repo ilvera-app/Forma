@@ -1,0 +1,398 @@
+{
+  "pin": "db4e42df0bffd939228d64a0af37c530794ae43e24a6841e1cf4a5d2f04eb6a5",
+  "predictions": "7534f2b69d0c4cd2463f215dc161bb40a3c7c59a872c3df8abe29a444a01c9f5",
+  "primary": "consensus",
+  "receipts": {
+    "consensus": {
+      "seven": {
+        "exact": 58,
+        "ambiguous": 19,
+        "correct": 114,
+        "possible": 120,
+        "false": 3
+      },
+      "stress": {
+        "correct": 169,
+        "possible": 180,
+        "false": 1
+      },
+      "errors": [
+        {
+          "index": 3,
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 32,
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 70,
+          "truth": "clarify",
+          "guess": "shared",
+          "wrong": [
+            0,
+            1,
+            2,
+            7
+          ]
+        }
+      ],
+      "meets_numbers": false,
+      "extra_pass": false
+    },
+    "joint-cross": {
+      "seven": {
+        "exact": 58,
+        "ambiguous": 19,
+        "correct": 115,
+        "possible": 120,
+        "false": 3
+      },
+      "stress": {
+        "correct": 175,
+        "possible": 180,
+        "false": 1
+      },
+      "errors": [
+        {
+          "index": 3,
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 32,
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 70,
+          "truth": "clarify",
+          "guess": "shared",
+          "wrong": [
+            0,
+            1,
+            2,
+            7
+          ]
+        }
+      ],
+      "meets_numbers": false,
+      "extra_pass": false
+    },
+    "joint": {
+      "seven": {
+        "exact": 54,
+        "ambiguous": 19,
+        "correct": 106,
+        "possible": 120,
+        "false": 3
+      },
+      "stress": {
+        "correct": 162,
+        "possible": 180,
+        "false": 1
+      },
+      "errors": [
+        {
+          "index": 1,
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 10,
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 11,
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 12,
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 28,
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 38,
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 70,
+          "truth": "clarify",
+          "guess": "shared",
+          "wrong": [
+            0,
+            1,
+            2,
+            7
+          ]
+        }
+      ],
+      "meets_numbers": false,
+      "extra_pass": false
+    },
+    "previous": {
+      "seven": {
+        "exact": 55,
+        "ambiguous": 20,
+        "correct": 112,
+        "possible": 120,
+        "false": 1
+      },
+      "stress": {
+        "correct": 168,
+        "possible": 180,
+        "false": 3
+      },
+      "errors": [
+        {
+          "index": 9,
+          "truth": "personal",
+          "guess": "timed",
+          "wrong": [
+            10,
+            14
+          ]
+        },
+        {
+          "index": 11,
+          "truth": "personal",
+          "guess": "shared",
+          "wrong": [
+            1,
+            7
+          ]
+        },
+        {
+          "index": 23,
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 39,
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 56,
+          "truth": "timed",
+          "guess": "clarify",
+          "wrong": []
+        }
+      ],
+      "meets_numbers": false,
+      "extra_pass": false
+    },
+    "individual": {
+      "seven": {
+        "exact": 55,
+        "ambiguous": 19,
+        "correct": 108,
+        "possible": 120,
+        "false": 2
+      },
+      "stress": {
+        "correct": 166,
+        "possible": 180,
+        "false": 4
+      },
+      "errors": [
+        {
+          "index": 10,
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 11,
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 14,
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 28,
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 38,
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 71,
+          "truth": "clarify",
+          "guess": "personal",
+          "wrong": [
+            0,
+            2,
+            8,
+            9,
+            11,
+            13
+          ]
+        }
+      ],
+      "meets_numbers": false,
+      "extra_pass": false
+    },
+    "direct": {
+      "seven": {
+        "exact": 56,
+        "ambiguous": 20,
+        "correct": 111,
+        "possible": 120,
+        "false": 0
+      },
+      "stress": {
+        "correct": 167,
+        "possible": 180,
+        "false": 0
+      },
+      "errors": [
+        {
+          "index": 10,
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 11,
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 12,
+          "truth": "personal",
+          "guess": "clarify",
+          "wrong": []
+        },
+        {
+          "index": 38,
+          "truth": "shared",
+          "guess": "clarify",
+          "wrong": []
+        }
+      ],
+      "meets_numbers": true,
+      "extra_pass": true
+    }
+  },
+  "reference": {
+    "7": {
+      "file": "component-23",
+      "body": "remove shadow",
+      "reference": "Team view",
+      "person": "dana",
+      "instant": "1699219182"
+    },
+    "8": {
+      "file": "component-23",
+      "body": "remove shadow",
+      "reference": "Input page",
+      "person": "max",
+      "instant": "1699219182"
+    },
+    "10": {
+      "file": "component-59",
+      "body": "enable caching",
+      "reference": "Asset list",
+      "person": "max",
+      "instant": "1699219182"
+    },
+    "11": {
+      "file": "component-59",
+      "body": "enable caching",
+      "reference": "Asset list",
+      "person": "cedric",
+      "instant": "1699219182"
+    },
+    "1": {
+      "file": "component-59",
+      "body": "enable caching",
+      "reference": "Asset list",
+      "person": "cedric",
+      "instant": "1691210099"
+    },
+    "2": {
+      "file": "component-59",
+      "body": "enable caching",
+      "reference": "Asset list",
+      "person": "max",
+      "instant": "1691210099"
+    },
+    "4": {
+      "file": "component-59",
+      "body": "remove shadow",
+      "reference": "Asset list",
+      "person": "cedric",
+      "instant": "1691210099"
+    },
+    "5": {
+      "file": "component-23",
+      "body": "enable caching",
+      "reference": "Asset list",
+      "person": "cedric",
+      "instant": "1691210099"
+    },
+    "6": {
+      "file": "component-59",
+      "body": "enable caching",
+      "reference": "Asset list",
+      "person": "cedric",
+      "instant": "1691210099"
+    },
+    "9": {
+      "file": "component-59",
+      "body": "enable caching",
+      "reference": "Input page",
+      "person": "cedric",
+      "instant": "1691210099"
+    },
+    "3": {
+      "file": "component-11",
+      "body": "remove shadow",
+      "reference": "Input page",
+      "person": "max",
+      "instant": "1682905528"
+    },
+    "12": {
+      "file": "component-23",
+      "body": "add footer",
+      "reference": "Team view",
+      "person": "max",
+      "instant": "1682905528"
+    }
+  },
+  "release": false
+}

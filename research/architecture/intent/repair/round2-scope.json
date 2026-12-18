@@ -1,0 +1,351 @@
+{
+  "mean git": {
+    "counts": {
+      "exact": 58,
+      "ambiguous": 19,
+      "correct": 117,
+      "false": 3,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Did the edit come from me or a coworker?",
+        "personal",
+        "shared"
+      ],
+      [
+        "A colleague's commit is good enough. Did we get one?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "Does this count as saved?",
+        "clarify",
+        "personal"
+      ]
+    ]
+  },
+  "mean publication": {
+    "counts": {
+      "exact": 59,
+      "ambiguous": 19,
+      "correct": 119,
+      "false": 3,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "It could be yours, mine or Sam's. Is it released?",
+        "shared",
+        "personal"
+      ],
+      [
+        "I still need to decide which publisher counts.",
+        "clarify",
+        "shared"
+      ]
+    ]
+  },
+  "mean archive": {
+    "counts": {
+      "exact": 55,
+      "ambiguous": 17,
+      "correct": 116,
+      "false": 9,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Timing is secondary. Did I archive the table?",
+        "personal",
+        "timed"
+      ],
+      [
+        "I'm looking for the table I archived myself. Did you find it?",
+        "personal",
+        "shared"
+      ],
+      [
+        "Is the file present under any username?",
+        "shared",
+        "personal"
+      ],
+      [
+        "A copy owned by you works as well as one owned by me.",
+        "shared",
+        "personal"
+      ],
+      [
+        "My copy has to have that timestamp. Is it there?",
+        "timed",
+        "clarify"
+      ],
+      [
+        "I still need to decide whether another person's file counts.",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Does the file actually exist in the archive?",
+        "clarify",
+        "shared"
+      ],
+      [
+        "Can I put this in the done column?",
+        "clarify",
+        "personal"
+      ]
+    ]
+  },
+  "four_votes git": {
+    "counts": {
+      "exact": 57,
+      "ambiguous": 20,
+      "correct": 113,
+      "false": 0,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Does Git list me as the author of this exact revision?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Did the edit come from me or a coworker?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "A colleague's commit is good enough. Did we get one?",
+        "shared",
+        "clarify"
+      ]
+    ]
+  },
+  "four_votes publication": {
+    "counts": {
+      "exact": 58,
+      "ambiguous": 19,
+      "correct": 117,
+      "false": 3,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Was that me on the release history?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "It could be yours, mine or Sam's. Is it released?",
+        "shared",
+        "personal"
+      ],
+      [
+        "I still need to decide which publisher counts.",
+        "clarify",
+        "shared"
+      ]
+    ]
+  },
+  "four_votes archive": {
+    "counts": {
+      "exact": 53,
+      "ambiguous": 19,
+      "correct": 110,
+      "false": 4,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Timing is secondary. Did I archive the table?",
+        "personal",
+        "timed"
+      ],
+      [
+        "I'm looking for the table I archived myself. Did you find it?",
+        "personal",
+        "shared"
+      ],
+      [
+        "I need to know if the archive credits me.",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Is the file present under any username?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "A copy owned by you works as well as one owned by me.",
+        "shared",
+        "personal"
+      ],
+      [
+        "My copy has to have that timestamp. Is it there?",
+        "timed",
+        "clarify"
+      ],
+      [
+        "I still need to decide whether another person's file counts.",
+        "clarify",
+        "shared"
+      ]
+    ]
+  },
+  "unanimous git": {
+    "counts": {
+      "exact": 53,
+      "ambiguous": 20,
+      "correct": 105,
+      "false": 0,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Does Git list me as the author of this exact revision?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Did the edit come from me or a coworker?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Whose commit was it, specifically was it mine?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Please just say yes. Is this my submission?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Someone says they made it. Is it actually under my name?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Forget the date and time, just check that it was me.",
+        "personal",
+        "clarify"
+      ],
+      [
+        "A colleague's commit is good enough. Did we get one?",
+        "shared",
+        "clarify"
+      ]
+    ]
+  },
+  "unanimous publication": {
+    "counts": {
+      "exact": 55,
+      "ambiguous": 20,
+      "correct": 107,
+      "false": 0,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "It may have been yesterday. Just check for my account.",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Was that me on the release history?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "It could be yours, mine or Sam's. Is it released?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "I can use a colleague's release as well as my own. Is one there?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "It doesn't matter to me which person sent it out.",
+        "shared",
+        "clarify"
+      ]
+    ]
+  },
+  "unanimous archive": {
+    "counts": {
+      "exact": 50,
+      "ambiguous": 19,
+      "correct": 98,
+      "false": 3,
+      "possible": 120
+    },
+    "errors": [
+      [
+        "Is that table under my username in the archive?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Is it my copy or the one from my colleague? I need mine.",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Timing is secondary. Did I archive the table?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "I'm looking for the table I archived myself. Did you find it?",
+        "personal",
+        "clarify"
+      ],
+      [
+        "I need to know if the archive credits me.",
+        "personal",
+        "clarify"
+      ],
+      [
+        "Is the file present under any username?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "A copy owned by you works as well as one owned by me.",
+        "shared",
+        "clarify"
+      ],
+      [
+        "We can accept the file from a bot too. Do we have it?",
+        "shared",
+        "clarify"
+      ],
+      [
+        "My copy has to have that timestamp. Is it there?",
+        "timed",
+        "clarify"
+      ],
+      [
+        "I still need to decide whether another person's file counts.",
+        "clarify",
+        "shared"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+ "lib": "minimist",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": false,
+    "objects": true,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "minimist",
+   "file": "index.js",
+   "name": "hasKey",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "obj",
+    "keys"
+   ],
+   "types": [
+    "any",
+    "str"
+   ],
+   "why": "fewer than 4 good rows after 416 typed probes (throws 416, hangs 0)",
+   "nProbe": 416,
+   "nGood": 0,
+   "nThrow": 416,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "minimist",
+   "file": "index.js",
+   "name": "isNumber",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "x"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "x:any[typeof==number]",
+   "nProbe": 67,
+   "nGood": 67,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "minimist",
+   "file": "index.js",
+   "name": "isConstructorOrProto",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "obj",
+    "key"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "obj:str[[i]]; key:str[===str as-index ===str]",
+   "nProbe": 476,
+   "nGood": 476,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 28,
+   "goodRows": 28,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": true,
+    "objects": true,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "minimist",
+   "file": "index.js",
+   "name": "module.exports",
+   "public": true,
+   "calls": [
+    "isConstructorOrProto",
+    "isNumber",
+    "hasKey"
+   ],
+   "deps": [],
+   "params": [
+    "args",
+    "opts"
+   ],
+   "types": [
+    "str",
+    {
+     "rec": []
+    }
+   ],
+   "why": "args:str[.indexOf() .slice() .indexOf() .slice() .indexOf() .length]; opts:{\"rec\":[]}[.unknown .unknown .boolean .boolean .boolean .alias]",
+   "nProbe": 388,
+   "nGood": 195,
+   "nThrow": 193,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 38,
+   "goodRows": 30,
+   "badRows": 8,
+   "goodShare": 0.79,
+   "distinctOut": 167,
+   "status": "read"
+  }
+ ],
+ "deps": [],
+ "missing": []
+}

@@ -1,0 +1,116 @@
+{
+ "percentile/lessThanZeroError": {
+  "lib": "percentile",
+  "fn": "lib/index.js::lessThanZeroError",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "str",
+  "exe": "C:/Users/ilver/Desktop/AI/Forma-Code/migration/t4/ty1/out/rust/percentile__lessThanZeroError.exe",
+  "recorded": 440,
+  "lock": true,
+  "n": 47,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 393
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "percentile/greaterThanHundredError": {
+  "lib": "percentile",
+  "fn": "lib/index.js::greaterThanHundredError",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str"
+  ],
+  "ret": "str",
+  "exe": "C:/Users/ilver/Desktop/AI/Forma-Code/migration/t4/ty1/out/rust/percentile__greaterThanHundredError.exe",
+  "recorded": 435,
+  "lock": true,
+  "n": 369,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 66
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "percentile/nanError": {
+  "lib": "percentile",
+  "fn": "lib/index.js::nanError",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "str"
+  ],
+  "ret": "str",
+  "exe": "C:/Users/ilver/Desktop/AI/Forma-Code/migration/t4/ty1/out/rust/percentile__nanError.exe",
+  "recorded": 424,
+  "lock": true,
+  "n": 403,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 21
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "percentile/validateInput": {
+  "lib": "percentile",
+  "fn": "lib/index.js::validateInput",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "Vec<num>"
+  ],
+  "ret": "Vec<str>",
+  "exe": "C:/Users/ilver/Desktop/AI/Forma-Code/migration/t4/ty1/out/rust/percentile__validateInput.exe",
+  "recorded": 584,
+  "lock": true,
+  "n": 107,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 477
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "percentile/getPsValue": {
+  "lib": "percentile",
+  "fn": "lib/index.js::getPsValue",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "str"
+  ],
+  "ret": "Option<str>",
+  "exe": "C:/Users/ilver/Desktop/AI/Forma-Code/migration/t4/ty1/out/rust/percentile__getPsValue.exe",
+  "recorded": 797,
+  "lock": true,
+  "n": 420,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 377
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "percentile/percentile": {
+  "lib": "percentile",
+  "fn": "lib/index.js::percentile",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "module value Array not a printable constant",
+  "recorded": 845,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ }
+}

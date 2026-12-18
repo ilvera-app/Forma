@@ -1,0 +1,182 @@
+{
+  "artifacts": {
+    "world.json": "6078c1fb8f18f876c1d1a4527f03219cb76fb46387b4ba9f7714266005235f4b"
+  },
+  "before": null,
+  "brief": "Create stock_days.\nassert stock_days([]) == 0\nassert stock_days([1]) == 1\nassert stock_days([2, 1]) == 5\nassert stock_days([3, -1, 4]) == 11\nassert stock_days([1, 1, 1, -1]) == 8",
+  "checkpoint": "9cf40539949c309e7a0c3101a798c75a7002efc2a680ad2518c441091be3a627",
+  "decision": {
+    "chosen": null,
+    "competing_relations": [],
+    "counterexamples": [],
+    "disagreement": false,
+    "expiry": "c938cc1ad45ecbe935c35e2f550f96590c864b88663cbf1d77fb404b7eb06575",
+    "exploratory": [],
+    "general_correctness": "unknown",
+    "language_coverage": "open",
+    "pending": [],
+    "permission": null,
+    "reasons": [
+      "No matching expression for stock_days"
+    ],
+    "recommendation": null,
+    "requested": {},
+    "status": "hold"
+  },
+  "episode": "c938cc1ad45ecbe935c35e2f550f96590c864b88663cbf1d77fb404b7eb06575",
+  "forecast": {
+    "agenda": {
+      "archived": 0,
+      "context": {
+        "assumptions": "acb37db16f5ce0e4a2ca720382441d2fdf4adc03723f33a88f954195a44e56a9",
+        "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+        "episode": "c938cc1ad45ecbe935c35e2f550f96590c864b88663cbf1d77fb404b7eb06575",
+        "family": "code",
+        "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+        "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+        "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+        "roles": [
+          "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+        ]
+      },
+      "pending": 1,
+      "permission": null,
+      "shelved": 0,
+      "transitions": []
+    },
+    "diary": {
+      "executable preview": {
+        "bias": 0.5,
+        "brier": 0.25,
+        "n": 1,
+        "success": 0
+      }
+    },
+    "estimated": 0.5,
+    "new_questions": [
+      {
+        "cost": 1.0,
+        "id": "57ab4d5aa34ecf66976f20445e2792d0a174c76c28c5151f03720031e36cf098",
+        "impact": 1.0,
+        "permission": null,
+        "question": "Which assumption blocked stock_days?",
+        "reason": "Unresolved behavior",
+        "source": "c938cc1ad45ecbe935c35e2f550f96590c864b88663cbf1d77fb404b7eb06575",
+        "surprise": 0.5,
+        "uncertainty": 1.0
+      }
+    ],
+    "next_allocation": {
+      "attempts": 358,
+      "attention": 8,
+      "exploration": 0.5509769957387199,
+      "innovation": 0.18994426664112,
+      "patience": 0.426468746908,
+      "reflection": 0.47241268453119994,
+      "verify": 0.76041469653952
+    },
+    "observed": 0,
+    "priority": [
+      {
+        "context": {
+          "assumptions": "acb37db16f5ce0e4a2ca720382441d2fdf4adc03723f33a88f954195a44e56a9",
+          "audience": "2d2f65aeebaabc83cb3385c901f153b12eeacedd69b9c8490b5b94cc0232e439",
+          "episode": "c938cc1ad45ecbe935c35e2f550f96590c864b88663cbf1d77fb404b7eb06575",
+          "family": "code",
+          "person": "622f06cbcd2e7e61637e17212e714e6c721d2dd5a9f7bc1aec911b65b34edcf5",
+          "project": "7cbbd0184f4d2461ac868af79bb683454c0d4ef36325ad99cb29cbd682c8a55a",
+          "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+          "roles": [
+            "1cf46b03883ae453aee51949b609791035250a3570b88e66d2f66f3f3750fb9d"
+          ]
+        },
+        "cost": 1.0,
+        "id": "57ab4d5aa34ecf66976f20445e2792d0a174c76c28c5151f03720031e36cf098",
+        "impact": 1.0,
+        "permission": null,
+        "priority": 1.69759803454384,
+        "question": "Which assumption blocked stock_days?",
+        "reason": "Unresolved behavior",
+        "source": "c938cc1ad45ecbe935c35e2f550f96590c864b88663cbf1d77fb404b7eb06575",
+        "status": "active",
+        "surprise": 0.5,
+        "uncertainty": 1.0
+      }
+    ],
+    "signals": {
+      "after": {
+        "concern": 0.6008508618239999,
+        "curiosity": 0.7157170357679999,
+        "delight": 0.04835323710000001,
+        "doubt": 0.8501217795519997,
+        "drive": 0.624194280192,
+        "familiarity": 0.07982649284400001,
+        "frustration": 0.24908035788799998,
+        "satisfaction": 0.10201785170400002,
+        "surprise": 0.36833157619199997
+      },
+      "before": {
+        "concern": 0.554176,
+        "curiosity": 0.577688,
+        "delight": 0.07686000000000001,
+        "doubt": 0.7478319999999998,
+        "drive": 0.46766399999999997,
+        "familiarity": 0.104412,
+        "frustration": 0.064256,
+        "satisfaction": 0.137028,
+        "surprise": 0.037343999999999995
+      },
+      "inputs": {
+        "chance_to_learn": 0.85,
+        "conflict": 0.0,
+        "estimate": 0.5,
+        "impact": 0.75,
+        "measured": 0,
+        "novelty": 1.0,
+        "obstruction": 1.0,
+        "preference": null,
+        "uncertainty": 1.0
+      },
+      "step": 2
+    },
+    "unstable": true
+  },
+  "identity": "owner",
+  "inquiries": {},
+  "limitations": [
+    "Source remains unchanged",
+    "Static dependencies may be incomplete",
+    "Only isolated generated functions ran",
+    "Additional prose and unseen inputs remain open"
+  ],
+  "model": "fa89042976bb574eabaa1fe6661743891fb6f4d87cae9170db2d652cf171aebd",
+  "practice": null,
+  "source": {
+    "coverage": "selected source files and statically identifiable references",
+    "files": 1,
+    "links": 0,
+    "omitted": 0,
+    "possible_links": 0,
+    "project": "warehouse",
+    "revision": "45f44946f1b1e87455c86e90b2633be9d5cf88997c3c0644abe64c00add11e53",
+    "status": {
+      "parsed": 1
+    },
+    "symbols": 1
+  },
+  "targets": [],
+  "totals": {
+    "dreams": 2,
+    "evaluated": 420,
+    "files": 1,
+    "goals": 1,
+    "history": 1,
+    "joint": 0,
+    "latent_rows": 3880,
+    "observations": 0,
+    "opinions": 50,
+    "proposed": 4124,
+    "refutations": 0,
+    "world": 11
+  }
+}

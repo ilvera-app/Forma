@@ -1,0 +1,232 @@
+#![allow(unused_assignments, unused_mut, unused_parens, unused_labels, non_snake_case)]
+extern crate rtlib;
+use rtlib::*;
+
+
+pub fn decode_bbox_int(hash_int: f64, mut bit_depth: f64) -> Vec<f64> {
+    let mut i: f64;
+    let mut lon_bit: f64;
+    let mut j: f64;
+    let mut lat_bit: f64;
+    bit_depth = {
+        let v = bit_depth;
+        if truthy_num(v) {
+            v
+        } else {
+            52.0_f64
+        }
+    };
+    let mut max_lat: f64 = C_MAX_LAT;
+    let mut min_lat: f64 = C_MIN_LAT;
+    let mut max_lon: f64 = C_MAX_LON;
+    let mut min_lon: f64 = C_MIN_LON;
+    let lon_bits: f64 = (bit_depth / 2.0_f64).ceil();
+    let lat_bits: f64 = (bit_depth / 2.0_f64).floor();
+    {
+        i = 0.0_f64;
+        while i < lon_bits {
+            {
+                lon_bit = get_bit(hash_int, (bit_depth - 1.0_f64) - (i * 2.0_f64));
+                if lon_bit == 0.0_f64 {
+                    {
+                        max_lon = (max_lon + min_lon) / 2.0_f64;
+                    }
+                } else {
+                    {
+                        min_lon = (max_lon + min_lon) / 2.0_f64;
+                    }
+                }
+            }
+            i += 1.0;
+        }
+    }
+    {
+        j = 0.0_f64;
+        while j < lat_bits {
+            {
+                lat_bit = get_bit(hash_int, (bit_depth - 2.0_f64) - (j * 2.0_f64));
+                if lat_bit == 0.0_f64 {
+                    {
+                        max_lat = (max_lat + min_lat) / 2.0_f64;
+                    }
+                } else {
+                    {
+                        min_lat = (max_lat + min_lat) / 2.0_f64;
+                    }
+                }
+            }
+            j += 1.0;
+        }
+    }
+    vec![min_lat, min_lon, max_lat, max_lon]
+}
+
+pub fn get_bit(bits: f64, position: f64) -> f64 {
+    js_band(bits / js_pow(2.0_f64, position), 1.0_f64)
+}
+
+const C_MAX_LAT: f64 = 90.0_f64;
+
+const C_MIN_LAT: f64 = -90.0_f64;
+
+const C_MAX_LON: f64 = 180.0_f64;
+
+const C_MIN_LON: f64 = -180.0_f64;
+
+#[allow(dead_code)] #[derive(Debug, Clone)] enum J {
+    Null,
+    B(bool),
+    N(f64),
+    S(String),
+    A(Vec<J>),
+    O(Vec<(String, J)>),
+}
+struct P<'a> {
+    b: &'a [u8],
+    i: usize,
+}
+impl<'a> P<'a> {
+    fn ws(&mut self) {
+        while self.i < self.b.len() && (self.b[self.i] == b' ') {
+            self.i += 1;
+        }
+    }
+    fn val(&mut self) -> J {
+        self.ws();
+        match self.b[self.i] {
+            b'n' => {
+                self.i += 4;
+                J::Null
+            }
+            b't' => {
+                self.i += 4;
+                J::B(true)
+            }
+            b'f' => {
+                self.i += 5;
+                J::B(false)
+            }
+            b'"' => {
+                self.i += 1;
+                let st = self.i;
+                while self.b[self.i] != b'"' {
+                    self.i += 1;
+                }
+                let s = std::str::from_utf8(&self.b[st..self.i])
+                    .unwrap()
+                    .to_string();
+                self.i += 1;
+                J::S(s)
+            }
+            b'[' => {
+                self.i += 1;
+                let mut v = vec![];
+                loop {
+                    self.ws();
+                    if self.b[self.i] == b']' {
+                        self.i += 1;
+                        break;
+                    }
+                    v.push(self.val());
+                    self.ws();
+                    if self.b[self.i] == b',' {
+                        self.i += 1;
+                    }
+                }
+                J::A(v)
+            }
+            b'{' => {
+                self.i += 1;
+                let mut v = vec![];
+                loop {
+                    self.ws();
+                    if self.b[self.i] == b'}' {
+                        self.i += 1;
+                        break;
+                    }
+                    let k = match self.val() {
+                        J::S(s) => s,
+                        _ => panic!(),
+                    };
+                    self.ws();
+                    self.i += 1;
+                    let x = self.val();
+                    v.push((k, x));
+                    self.ws();
+                    if self.b[self.i] == b',' {
+                        self.i += 1;
+                    }
+                }
+                J::O(v)
+            }
+            _ => {
+                let st = self.i;
+                while self.i < self.b.len()
+                    && (self.b[self.i] == b'-' || self.b[self.i].is_ascii_digit())
+                {
+                    self.i += 1;
+                }
+                J::N(
+                    std::str::from_utf8(&self.b[st..self.i])
+                        .unwrap()
+                        .parse()
+                        .unwrap(),
+                )
+            }
+        }
+    }
+}
+#[allow(dead_code)]
+fn dec_f64(j: &J) -> f64 {
+    match j {
+        J::S(s) => {
+            if s == "NaN" {
+                f64::NAN
+            } else {
+                f64::from_bits(u64::from_str_radix(s, 16).unwrap())
+            }
+        }
+        _ => panic!("num"),
+    }
+}
+#[allow(dead_code)]
+fn enc_f64(x: &f64) -> String {
+    if x.is_nan() {
+        "\"NaN\"".to_string()
+    } else {
+        format!("\"{:016x}\"", x.to_bits())
+    }
+}
+#[allow(dead_code)]
+fn enc_vec_f64(x: &[f64]) -> String {
+    format!("[{}]", x.iter().map(enc_f64).collect::<Vec<_>>().join(","))
+}
+#[allow(dead_code)]
+fn enc_s(x: &S) -> String {
+    format!(
+        "[{}]",
+        x.iter()
+            .map(|u| u.to_string())
+            .collect::<Vec<_>>()
+            .join(",")
+    )
+}
+fn main() {
+    use std::io::BufRead;
+    let stdin = std::io::stdin();
+    for line in stdin.lock().lines() {
+        let line = line.unwrap();
+        let mut p = P {
+            b: line.as_bytes(),
+            i: 0,
+        };
+        let _args = match p.val() {
+            J::A(a) => a,
+            _ => panic!(),
+        };
+        let a0 = dec_f64(&_args[0]);
+        let a1 = dec_f64(&_args[1]);
+        let v = decode_bbox_int(a0, a1);
+        println!("V {}", enc_vec_f64(&v));
+    }
+}

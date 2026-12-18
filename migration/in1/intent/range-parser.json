@@ -1,0 +1,58 @@
+{
+ "library": "range-parser",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "safe-int size, any header",
+  "valid ranges",
+  "outside (beyond safe int)"
+ ],
+ "facts": [
+  {
+   "id": "rp.bounds",
+   "function": "parse",
+   "fact": "every returned range satisfies 0<=start<=end<=size-1",
+   "source": "README: valid and satisfiable ranges, inclusive",
+   "confidence": "high",
+   "domain": "safe-int size, any header",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "rp.roundtrip",
+   "function": "parse/format",
+   "fact": "parse(size, format(ranges)).ranges == ranges for in-bound ranges",
+   "source": "cross-function inverse",
+   "confidence": "high",
+   "domain": "valid ranges",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "rp.combine",
+   "function": "combineRanges",
+   "fact": "combined ranges cover same bytes, disjoint and non-adjacent",
+   "source": "JSDoc \"Combine overlapping & adjacent ranges\"",
+   "confidence": "high",
+   "domain": "valid ranges",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "rp.bigdigits",
+   "function": "parse",
+   "fact": "huge digit strings (beyond 2^53) must not give imprecise but accepted ranges",
+   "source": "README: max supported size is MAX_SAFE_INTEGER",
+   "confidence": "medium",
+   "domain": "outside (beyond safe int)",
+   "trials": 3,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [],
+ "own_tests": null
+}

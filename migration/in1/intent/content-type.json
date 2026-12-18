@@ -1,0 +1,58 @@
+{
+ "library": "content-type",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "valid type, token names, visible-ASCII values",
+  "strings",
+  "well-formed headers with token/quoted values"
+ ],
+ "facts": [
+  {
+   "id": "ct.roundtrip",
+   "function": "parse/format",
+   "fact": "parse(format(o)) == o (type/param names lowercased)",
+   "source": "cross-function inverse; README",
+   "confidence": "high",
+   "domain": "valid type, token names, visible-ASCII values",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "ct.nothrow_garbage",
+   "function": "parse",
+   "fact": "parse(any string) returns object or throws TypeError only",
+   "source": "law: error type",
+   "confidence": "medium",
+   "domain": "strings",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "ct.valid_agree",
+   "function": "isTokenValid/isTypeValid",
+   "fact": "format accepts type iff isTypeValid",
+   "source": "cross-function rule",
+   "confidence": "medium",
+   "domain": "strings",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "ct.oracle_mime",
+   "function": "parse",
+   "fact": "parse(header) type and parameters equal Node util.MIMEType for well-formed headers",
+   "source": "oracle: Node WHATWG MIMEType (same RFC 7231 grammar)",
+   "confidence": "medium",
+   "domain": "well-formed headers with token/quoted values",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  }
+ ],
+ "bugs": [],
+ "own_tests": null
+}

@@ -1,0 +1,748 @@
+[
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 2,
+  "kind": "strlit",
+  "desc": "'-' -> \"\"",
+  "caught": true,
+  "by": [
+   "slugify=217"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 3,
+  "kind": "strlit",
+  "desc": "'a' -> \"\"",
+  "caught": true,
+  "by": [
+   "titleCase=6"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 3,
+  "kind": "strlit",
+  "desc": "'an' -> \"a\"",
+  "caught": true,
+  "by": [
+   "titleCase=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 3,
+  "kind": "strlit",
+  "desc": "'the' -> \"th\"",
+  "caught": true,
+  "by": [
+   "titleCase=4"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 3,
+  "kind": "strlit",
+  "desc": "'of' -> \"o\"",
+  "caught": true,
+  "by": [
+   "titleCase=4"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 10,
+  "kind": "strlit",
+  "desc": "'' -> \"x\"",
+  "caught": true,
+  "by": [
+   "slugify=255"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 11,
+  "kind": "bool",
+  "desc": "true -> false",
+  "caught": true,
+  "by": [
+   "slugify=88"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 12,
+  "kind": "surrogate",
+  "desc": "s.toLowerCase() -> (s.toLowerCase() as any).split?.('') ?? ",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 12,
+  "kind": "strmethod",
+  "desc": "toLowerCase -> toUpperCase",
+  "caught": true,
+  "by": [
+   "slugify=199"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 13,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "slugify=213"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 13,
+  "kind": "bool",
+  "desc": "false -> true",
+  "caught": true,
+  "by": [
+   "slugify=112"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 14,
+  "kind": "logic",
+  "desc": "!lastSep -> lastSep",
+  "caught": true,
+  "by": [
+   "slugify=181"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 14,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "slugify=157"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 14,
+  "kind": "bool",
+  "desc": "true -> false",
+  "caught": true,
+  "by": [
+   "slugify=100"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 16,
+  "kind": "strmethod",
+  "desc": "endsWith -> startsWith",
+  "caught": true,
+  "by": [
+   "slugify=97"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 16,
+  "kind": "strmethod",
+  "desc": "endsWith -> includes",
+  "caught": true,
+  "by": [
+   "slugify=60"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 16,
+  "kind": "strmethod",
+  "desc": "slice -> substring",
+  "caught": true,
+  "by": [
+   "slugify=97"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 16,
+  "kind": "strmethod",
+  "desc": "slice -> substr",
+  "caught": true,
+  "by": [
+   "slugify=97"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "slugify=97"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "slugify=97"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "slugify=97"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 16,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "slugify=97"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 20,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "capitalize=102",
+   "titleCase=177"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "capitalize=6",
+   "titleCase=30"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 20,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 21,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "capitalize=269",
+   "titleCase=285"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 21,
+  "kind": "strmethod",
+  "desc": "toUpperCase -> toLowerCase",
+  "caught": true,
+  "by": [
+   "capitalize=137",
+   "titleCase=200"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 21,
+  "kind": "strmethod",
+  "desc": "charAt -> at",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "capitalize=259",
+   "titleCase=276"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "capitalize=269",
+   "titleCase=288"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 21,
+  "kind": "strmethod",
+  "desc": "slice -> substring",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 21,
+  "kind": "strmethod",
+  "desc": "slice -> substr",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "capitalize=250",
+   "titleCase=252"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "capitalize=269",
+   "titleCase=288"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 25,
+  "kind": "strlit",
+  "desc": "' ' -> \"\"",
+  "caught": true,
+  "by": [
+   "titleCase=270"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 25,
+  "kind": "logic",
+  "desc": "&& -> ||",
+  "caught": true,
+  "by": [
+   "titleCase=86"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 25,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": true,
+  "by": [
+   "titleCase=21"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 25,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": true,
+  "by": [
+   "titleCase=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 25,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "titleCase=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 25,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "titleCase=21"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 25,
+  "kind": "strmethod",
+  "desc": "includes -> startsWith",
+  "caught": true,
+  "by": [
+   "titleCase=112"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 25,
+  "kind": "strmethod",
+  "desc": "toLowerCase -> toUpperCase",
+  "caught": true,
+  "by": [
+   "titleCase=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 25,
+  "kind": "strmethod",
+  "desc": "toLowerCase -> toUpperCase",
+  "caught": true,
+  "by": [
+   "titleCase=15"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 25,
+  "kind": "strlit",
+  "desc": "' ' -> \"\"",
+  "caught": true,
+  "by": [
+   "titleCase=112"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 29,
+  "kind": "offby1",
+  "desc": "<= -> <",
+  "caught": true,
+  "by": [
+   "truncate=58"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 29,
+  "kind": "compare",
+  "desc": "<= -> >=",
+  "caught": true,
+  "by": [
+   "truncate=589"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 30,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 30,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "truncate=356"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 30,
+  "kind": "offby1",
+  "desc": "3 -> 4",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 30,
+  "kind": "offby1",
+  "desc": "3 -> 2",
+  "caught": true,
+  "by": [
+   "truncate=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 30,
+  "kind": "strlit",
+  "desc": "'.' -> \"\"",
+  "caught": true,
+  "by": [
+   "truncate=60"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 30,
+  "kind": "method",
+  "desc": "max -> min",
+  "caught": true,
+  "by": [
+   "truncate=201"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 30,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "truncate=258"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 30,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "truncate=141"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 31,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "truncate=79"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 31,
+  "kind": "strmethod",
+  "desc": "slice -> substring",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 31,
+  "kind": "strmethod",
+  "desc": "slice -> substr",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "truncate=39"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "truncate=39"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 31,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "truncate=66"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "3 -> 4",
+  "caught": true,
+  "by": [
+   "truncate=64"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 31,
+  "kind": "offby1",
+  "desc": "3 -> 2",
+  "caught": true,
+  "by": [
+   "truncate=66"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t01_strutil.ts",
+  "file": "t01_strutil.ts",
+  "line": 31,
+  "kind": "strlit",
+  "desc": "'...' -> \"..\"",
+  "caught": true,
+  "by": [
+   "truncate=79"
+  ],
+  "err": null
+ }
+]

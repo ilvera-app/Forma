@@ -1,0 +1,8 @@
+chosen relationship (0, 16) nonzero weights [(7, '1'), (17, '-1'), ((0, 16), '1')]
+heldout 1200 pooled misses 0
+v2-heldout 1200 pooled misses 0
+A-B-A identical on return, changes only in dedup 20
+A A errors, B errors, pooled errors 0 14 0
+example ('committed', 0, False, 'before') [[1, 0, 0, 0, 0], [1, 1, 1, 1, 1], [1, 0, 0, 0, 0], [1, 0, 0, 0, 0]] actual 1
+B A errors, B errors, pooled errors 14 0 0
+example ('committed', 0, False, 'before') [[1, 0, 0, 0, 0], [1, 1, 1, 1, 1], [1, 0, 0, 0, 0], [1, 1, 1, 1, 1]] actual 1

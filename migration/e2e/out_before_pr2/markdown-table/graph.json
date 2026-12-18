@@ -1,0 +1,471 @@
+{
+ "markdown-table/index.js::defaultStringLength": {
+  "id": "markdown-table/index.js::defaultStringLength",
+  "lib": "markdown-table",
+  "kind": "fn",
+  "fn": "index.js::defaultStringLength",
+  "file": "index.js",
+  "name": "defaultStringLength",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 512,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/markdown-table__defaultStringLength.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/markdown-table__defaultStringLength.exe",
+   "types": [
+    "str"
+   ],
+   "ret": "num",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "default_string_length",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_markdown_table",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 377,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 135,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 505,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "markdown-table/index.js::markdownTable": {
+  "id": "markdown-table/index.js::markdownTable",
+  "lib": "markdown-table",
+  "kind": "fn",
+  "fn": "index.js::markdownTable",
+  "file": "index.js",
+  "name": "markdownTable",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 861,
+  "intent": {
+   "facts": 5,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "method concat"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "markdown_table",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_markdown_table",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 840,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 21,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "655 Rust lines > cap 485 (3 x 145 + 50)",
+     "rust_lines": 655,
+     "cap": 485
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "markdown-table/index.js::serialize": {
+  "id": "markdown-table/index.js::serialize",
+  "lib": "markdown-table",
+  "kind": "fn",
+  "fn": "index.js::serialize",
+  "file": "index.js",
+  "name": "serialize",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 506,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/markdown-table__serialize.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/markdown-table__serialize.exe",
+   "types": [
+    "num"
+   ],
+   "ret": "str",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "serialize",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_markdown_table",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 143,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 363,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 499,
+   "bad": 1,
+   "state": "unresolved",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 59
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 1.0
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "markdown-table/index.js::toAlignment": {
+  "id": "markdown-table/index.js::toAlignment",
+  "lib": "markdown-table",
+  "kind": "fn",
+  "fn": "index.js::toAlignment",
+  "file": "index.js",
+  "name": "toAlignment",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 430,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "method codePointAt on an undetermined type"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "to_alignment",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_markdown_table",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 430,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 0,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 46,
+     "cap": 80
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "LIB:markdown-table": {
+  "id": "LIB:markdown-table",
+  "lib": "markdown-table",
+  "kind": "lib",
+  "assembled": 1,
+  "built": 1,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/markdown-table/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "markdown-table/index.js::defaultStringLength": "typed",
+   "markdown-table/index.js::markdownTable": "dynamic",
+   "markdown-table/index.js::serialize": "typed",
+   "markdown-table/index.js::toAlignment": "dynamic"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 2,
+   "failed": 0,
+   "tail": "s\\t_index_default_string_length.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_index_default_string_length-f63eeb511e3cdf83.exe)\n     Running tests\\t_index_serialize.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_index_serialize-ed9bbfbb405fbe3a.exe)\n   Doc-tests markdown_table_rs\n"
+  },
+  "tests_written": "tests written 2, skipped 0",
+  "crate_name": "markdown_table_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/markdown-table/crate/",
+  "mods": {
+   "index": [
+    "markdown-table/index.js::defaultStringLength",
+    "markdown-table/index.js::markdownTable",
+    "markdown-table/index.js::serialize",
+    "markdown-table/index.js::toAlignment"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/markdown_table_rs_check.exe",
+  "clippy_dirty": {},
+  "clippy_counts": {},
+  "clippy_lines": {}
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "jsesc/jsesc.js::forOwn": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::forOwn",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 652,
+  "lock": true,
+  "n": 652,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::extend": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::extend",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 476,
+  "lock": true,
+  "n": 476,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::forEach": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::forEach",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 693,
+  "lock": true,
+  "n": 693,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::fourHexEscape": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::fourHexEscape",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 509,
+  "lock": true,
+  "n": 509,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::hexadecimal": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::hexadecimal",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 410,
+  "lock": true,
+  "n": 410,
+  "bad": 1,
+  "skipped": {},
+  "mismatches": [
+   {
+    "mid": "f8b3b75fce",
+    "sig": "7cd4945b",
+    "id": "e56f79e4653c",
+    "fn": "jsesc.js::hexadecimal",
+    "path": "out",
+    "kind": "out",
+    "src": "trap",
+    "in": [
+     {
+      "$f": ""
+     },
+     0
+    ],
+    "want": {
+     "ok": "() => 1"
+    },
+    "got": {
+     "ok": "FUNCTION () { RETURN UNDEFINED; }"
+    }
+   }
+  ],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isBuffer": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isBuffer",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 536,
+  "lock": true,
+  "n": 536,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isObject": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isObject",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 537,
+  "lock": true,
+  "n": 537,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isString": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isString",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 541,
+  "lock": true,
+  "n": 541,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isNumber": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isNumber",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 457,
+  "lock": true,
+  "n": 457,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isBigInt": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isBigInt",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 563,
+  "lock": true,
+  "n": 563,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isFunction": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isFunction",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 351,
+  "lock": true,
+  "n": 351,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isMap": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isMap",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 540,
+  "lock": true,
+  "n": 540,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::isSet": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::isSet",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 540,
+  "lock": true,
+  "n": 540,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "jsesc/jsesc.js::jsesc": {
+  "lib": "jsesc",
+  "fn": "jsesc.js::jsesc",
+  "claimed_pass": true,
+  "claimed_n": 400,
+  "recorded": 414,
+  "lock": true,
+  "n": 414,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "ok"
+ }
+}

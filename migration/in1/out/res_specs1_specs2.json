@@ -1,0 +1,1683 @@
+[
+ {
+  "lib": "word-wrap",
+  "fn": "module.exports",
+  "id": "ww.nolost",
+  "text": "wrapping never loses or adds non-space characters",
+  "source": "README+name",
+  "conf": "high",
+  "domain": "string, width>=1",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "word-wrap",
+  "fn": "module.exports",
+  "id": "ww.width",
+  "text": "with cut:true, trim:true each output line (minus indent) is at most width chars",
+  "source": "README (width: default 50, cut: break long words)",
+  "conf": "high",
+  "domain": "string, width>=1, cut",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "word-wrap",
+  "fn": "module.exports",
+  "id": "ww.nullpass",
+  "text": "string input returns string",
+  "source": "source guard+JSDoc",
+  "conf": "high",
+  "domain": "any",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "word-wrap",
+  "fn": "module.exports",
+  "id": "ww.width0",
+  "text": "odd width options do not throw",
+  "source": "law",
+  "conf": "medium",
+  "domain": "edge (outside: width<=0)",
+  "trials": 6,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "compareVersions",
+  "id": "cv.antisym",
+  "text": "compare(a,b) = -compare(b,a) for valid semver",
+  "source": "README + law",
+  "conf": "high",
+  "domain": "valid semver",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "compareVersions",
+  "id": "cv.refl",
+  "text": "compare(a,a)=0",
+  "source": "law",
+  "conf": "high",
+  "domain": "valid semver",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "compareVersions",
+  "id": "cv.trans",
+  "text": "compare is transitive",
+  "source": "law",
+  "conf": "high",
+  "domain": "valid semver",
+  "trials": 8000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "compareVersions",
+  "id": "cv.meta",
+  "text": "build metadata (+x) ignored; prerelease < release",
+  "source": "semver.org spec (README says semver)",
+  "conf": "high",
+  "domain": "valid semver",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "validate",
+  "id": "cv.valid_nothrow",
+  "text": "validate(v)==true => compareVersions(v,..) does not throw",
+  "source": "cross-function rule",
+  "conf": "high",
+  "domain": "any string",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "compare",
+  "id": "cv.ops",
+  "text": "compare(a,b,op) agrees with compareVersions",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid semver",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "satisfies",
+  "id": "cv.sat_self",
+  "text": "a version satisfies its own exact range, >=v, <=v, ^v, ~v, *",
+  "source": "README+law",
+  "conf": "high",
+  "domain": "valid release semver",
+  "trials": 4000,
+  "nViol": 3,
+  "viol": [
+   {
+    "input": "\"2.7.8\"",
+    "why": "checker threw Error: Invalid argument not valid semver ('*' received)",
+    "output": "Error: Invalid argument not valid semver ('*' received)"
+   },
+   {
+    "input": "\"4.0.4\"",
+    "why": "checker threw Error: Invalid argument not valid semver ('*' received)",
+    "output": "Error: Invalid argument not valid semver ('*' received)"
+   },
+   {
+    "input": "\"9.4.1\"",
+    "why": "checker threw Error: Invalid argument not valid semver ('*' received)",
+    "output": "Error: Invalid argument not valid semver ('*' received)"
+   }
+  ]
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "satisfies",
+  "id": "cv.sat_vs_compare",
+  "text": "satisfies(v,\">=a\") == compare>=0; \"<a\" same",
+  "source": "cross-function rule",
+  "conf": "high",
+  "domain": "valid release semver",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "satisfies",
+  "id": "cv.sat_range",
+  "text": "\">=a <b\" is AND of both; \"||\" is OR",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid release semver",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "validate",
+  "id": "cv.validate_total",
+  "text": "validate never throws on strings and returns boolean",
+  "source": "name + law",
+  "conf": "high",
+  "domain": "strings",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "validate",
+  "id": "cv.validate_nonstring",
+  "text": "validate(non-string) returns false",
+  "source": "README",
+  "conf": "medium",
+  "domain": "outside (non-string)",
+  "trials": 6,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "content-type",
+  "fn": "parse/format",
+  "id": "ct.roundtrip",
+  "text": "parse(format(o)) == o (type/param names lowercased)",
+  "source": "cross-function inverse; README",
+  "conf": "high",
+  "domain": "valid type, token names, visible-ASCII values",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "content-type",
+  "fn": "parse",
+  "id": "ct.nothrow_garbage",
+  "text": "parse(any string) returns object or throws TypeError only",
+  "source": "law: error type",
+  "conf": "medium",
+  "domain": "strings",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "content-type",
+  "fn": "isTokenValid/isTypeValid",
+  "id": "ct.valid_agree",
+  "text": "format accepts type iff isTypeValid",
+  "source": "cross-function rule",
+  "conf": "medium",
+  "domain": "strings",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "range-parser",
+  "fn": "parse",
+  "id": "rp.bounds",
+  "text": "every returned range satisfies 0<=start<=end<=size-1",
+  "source": "README: valid and satisfiable ranges, inclusive",
+  "conf": "high",
+  "domain": "safe-int size, any header",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "range-parser",
+  "fn": "parse/format",
+  "id": "rp.roundtrip",
+  "text": "parse(size, format(ranges)).ranges == ranges for in-bound ranges",
+  "source": "cross-function inverse",
+  "conf": "high",
+  "domain": "valid ranges",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "range-parser",
+  "fn": "combineRanges",
+  "id": "rp.combine",
+  "text": "combined ranges cover same bytes, disjoint and non-adjacent",
+  "source": "JSDoc \"Combine overlapping & adjacent ranges\"",
+  "conf": "high",
+  "domain": "valid ranges",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "range-parser",
+  "fn": "parse",
+  "id": "rp.bigdigits",
+  "text": "huge digit strings (beyond 2^53) must not give imprecise but accepted ranges",
+  "source": "README: max supported size is MAX_SAFE_INTEGER",
+  "conf": "medium",
+  "domain": "outside (beyond safe int)",
+  "trials": 3,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "parse-link-header",
+  "fn": "parse",
+  "id": "pl.basic",
+  "text": "each <url>; rel=\"x\" gives result[x].url==url",
+  "source": "README / own test",
+  "conf": "high",
+  "domain": "well-formed header",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "parse-link-header",
+  "fn": "parse",
+  "id": "pl.nothrow",
+  "text": "parse(any string) returns null or an object, never throws",
+  "source": "law + README",
+  "conf": "medium",
+  "domain": "strings",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "parse-link-header",
+  "fn": "parse",
+  "id": "pl.protopollute",
+  "text": "rel named __proto__/constructor must not pollute or crash",
+  "source": "security law",
+  "conf": "medium",
+  "domain": "strings",
+  "trials": 4,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "querystringify",
+  "fn": "stringify/parse",
+  "id": "qs.roundtrip",
+  "text": "parse(stringify(obj)) == obj for objects of non-empty string keys and string values",
+  "source": "cross-function inverse; README",
+  "conf": "high",
+  "domain": "string keys (non-empty), string values",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "querystringify",
+  "fn": "stringify/parse",
+  "id": "qs.roundtrip_proto",
+  "text": "keys like \"__proto__\", \"constructor\", \"toString\" survive round trip",
+  "source": "cross-function inverse",
+  "conf": "low",
+  "domain": "string keys",
+  "trials": 5,
+  "nViol": 5,
+  "viol": [
+   {
+    "input": "{\"__proto__\":\"v\"}",
+    "output": "{}",
+    "why": "key \"__proto__\" lost in round trip (parse uses `key in result`)",
+    "inDomain": true
+   },
+   {
+    "input": "{\"constructor\":\"v\"}",
+    "output": "{}",
+    "why": "key \"constructor\" lost in round trip (parse uses `key in result`)",
+    "inDomain": true
+   },
+   {
+    "input": "{\"toString\":\"v\"}",
+    "output": "{}",
+    "why": "key \"toString\" lost in round trip (parse uses `key in result`)",
+    "inDomain": true
+   },
+   {
+    "input": "{\"hasOwnProperty\":\"v\"}",
+    "output": "{}",
+    "why": "key \"hasOwnProperty\" lost in round trip (parse uses `key in result`)",
+    "inDomain": true
+   },
+   {
+    "input": "{\"valueOf\":\"v\"}",
+    "output": "{}",
+    "why": "key \"valueOf\" lost in round trip (parse uses `key in result`)",
+    "inDomain": true
+   }
+  ]
+ },
+ {
+  "lib": "querystringify",
+  "fn": "stringify/parse",
+  "id": "qs.emptykey",
+  "text": "empty-string key survives round trip",
+  "source": "cross-function inverse",
+  "conf": "low",
+  "domain": "edge key \"\"",
+  "trials": 1,
+  "nViol": 1,
+  "viol": [
+   {
+    "input": "{\"\":\"v\"}",
+    "output": "{\"v\":\"\"} via =v",
+    "why": "empty key lost",
+    "inDomain": false
+   }
+  ]
+ },
+ {
+  "lib": "querystringify",
+  "fn": "parse",
+  "id": "qs.nothrow",
+  "text": "parse never throws and never changes Object.prototype",
+  "source": "law/security",
+  "conf": "high",
+  "domain": "strings",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "querystringify",
+  "fn": "stringify",
+  "id": "qs.values",
+  "text": "stringify encodes number/boolean values as string; null/undefined/NaN as empty",
+  "source": "README + source comment",
+  "conf": "medium",
+  "domain": "primitive values",
+  "trials": 7,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "tinyduration",
+  "fn": "parse/serialize",
+  "id": "td.roundtrip",
+  "text": "parse(serialize(d)) == d for non-empty durations with non-negative integer parts",
+  "source": "cross-function inverse; README",
+  "conf": "high",
+  "domain": "valid durations",
+  "trials": 4000,
+  "nViol": 3,
+  "viol": [
+   {
+    "input": "{\"years\":0,\"negative\":true}",
+    "why": "round trip differs",
+    "output": "{\"seconds\":0} via PT0S"
+   },
+   {
+    "input": "{\"months\":0,\"negative\":true}",
+    "why": "round trip differs",
+    "output": "{\"seconds\":0} via PT0S"
+   },
+   {
+    "input": "{\"minutes\":0,\"negative\":true}",
+    "why": "round trip differs",
+    "output": "{\"seconds\":0} via PT0S"
+   }
+  ]
+ },
+ {
+  "lib": "tinyduration",
+  "fn": "parse",
+  "id": "td.nothrow",
+  "text": "parse returns object or throws InvalidDurationError/MultipleFractionsError only; values finite >=0",
+  "source": "law: error type",
+  "conf": "medium",
+  "domain": "strings",
+  "trials": 4000,
+  "nViol": 1,
+  "viol": [
+   {
+    "input": "\"P-1,3DM11T\"",
+    "why": "bad value days",
+    "output": "{\"days\":-1.3}"
+   }
+  ]
+ },
+ {
+  "lib": "tinyduration",
+  "fn": "serialize",
+  "id": "td.zero",
+  "text": "serialize of all-zero/empty duration is a parseable duration string",
+  "source": "law",
+  "conf": "high",
+  "domain": "edge",
+  "trials": 4,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "fast-diff",
+  "fn": "diff",
+  "id": "fd.reconstruct",
+  "text": "dropping INSERTs gives a, dropping DELETEs gives b (well-formed inputs)",
+  "source": "README + name",
+  "conf": "high",
+  "domain": "any strings",
+  "trials": 4000,
+  "nViol": 3,
+  "viol": [
+   {
+    "input": "[\"b😀 😀c\\ude00b\\ud83d\",\"\\nca\\n\\n\\ud83db \\ud83d\"]",
+    "why": "checker threw RangeError: Maximum call stack size exceeded",
+    "output": "RangeError: Maximum call stack size exceeded"
+   },
+   {
+    "input": "[\"\\ud83db\\ude00\\ude00b\\ude00c\\n😀\\ud83d\",\"😀\\né\"]",
+    "why": "checker threw RangeError: Maximum call stack size exceeded",
+    "output": "RangeError: Maximum call stack size exceeded"
+   },
+   {
+    "input": "[\"\\ude00 a😀 \",\"\\ude00\\ude00 😀😀\"]",
+    "why": "checker threw RangeError: Maximum call stack size exceeded",
+    "output": "RangeError: Maximum call stack size exceeded"
+   }
+  ]
+ },
+ {
+  "lib": "fast-diff",
+  "fn": "diff",
+  "id": "fd.nosplitpair",
+  "text": "no segment starts with lone low surrogate / ends with lone high surrogate when inputs well-formed",
+  "source": "source helpers is_surrogate_pair_*",
+  "conf": "high",
+  "domain": "well-formed UTF-16",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "fast-diff",
+  "fn": "diff",
+  "id": "fd.normalform",
+  "text": "no empty segments, no adjacent same-op segments, identity is [] or single EQUAL",
+  "source": "law (normal form)",
+  "conf": "medium",
+  "domain": "any strings",
+  "trials": 4000,
+  "nViol": 3,
+  "viol": [
+   {
+    "input": "[\"😀\\nb\\ude00\\ud83dé\\ud83da\",\"\\ud83d \\ude00\\n\\nc\"]",
+    "why": "checker threw RangeError: Maximum call stack size exceeded",
+    "output": "RangeError: Maximum call stack size exceeded"
+   },
+   {
+    "input": "[\"\\ude00😀😀 \\n\\n\",\"\\ude00 \\ud83dé\"]",
+    "why": "checker threw RangeError: Maximum call stack size exceeded",
+    "output": "RangeError: Maximum call stack size exceeded"
+   },
+   {
+    "input": "[\"\\ude00\\ud83db\\ude00\\ude00cbaa\",\"\\ude00😀b\\n😀\"]",
+    "why": "checker threw RangeError: Maximum call stack size exceeded",
+    "output": "RangeError: Maximum call stack size exceeded"
+   }
+  ]
+ },
+ {
+  "lib": "fast-diff",
+  "fn": "diff",
+  "id": "fd.cursor",
+  "text": "diff with cursor_pos: reconstruction still holds, no throw",
+  "source": "README cursor_pos",
+  "conf": "high",
+  "domain": "cursor in [0,len(b)]",
+  "trials": 4000,
+  "nViol": 3,
+  "viol": [
+   {
+    "input": "[\"\\ud83dé\\ude00\\nc\\ude00\\n😀\",\"😀😀  \",6]",
+    "why": "throws with cursor",
+    "output": "Maximum call stack size exceeded"
+   },
+   {
+    "input": "[\"acé\\ud83d\",\"\\ude00é😀\\ud83d\",2]",
+    "why": "throws with cursor",
+    "output": "Maximum call stack size exceeded"
+   },
+   {
+    "input": "[\"\\ude00b\\ud83dé \",\"\\ude00😀b😀 \\ude00\\n\",4]",
+    "why": "throws with cursor",
+    "output": "Maximum call stack size exceeded"
+   }
+  ]
+ },
+ {
+  "lib": "fast-diff",
+  "fn": "diff",
+  "id": "fd.prefix",
+  "text": "common prefix is kept as EQUAL",
+  "source": "law",
+  "conf": "medium",
+  "domain": "any strings",
+  "trials": 4000,
+  "nViol": 3,
+  "viol": [
+   {
+    "input": "[\"ab\",\"acbcab\"]",
+    "why": "common prefix not kept equal",
+    "output": "[[1,\"acbc\"],[0,\"ab\"]]"
+   },
+   {
+    "input": "[\"aabbc\",\"abba\"]",
+    "why": "common prefix not kept equal",
+    "output": "[[-1,\"a\"],[0,\"abb\"],[-1,\"c\"],[1,\"a\"]]"
+   },
+   {
+    "input": "[\"aabbab\",\"aaaaaba\"]",
+    "why": "common prefix not kept equal",
+    "output": "[[1,\"aaa\"],[0,\"aab\"],[-1,\"b\"],[0,\"a\"],[-1,\"b\"]]"
+   }
+  ]
+ },
+ {
+  "lib": "minimist",
+  "fn": "parse",
+  "id": "mm.noproto",
+  "text": "no argument vector can modify Object.prototype",
+  "source": "CHANGELOG security fixes",
+  "conf": "high",
+  "domain": "any args",
+  "trials": 7,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "minimist",
+  "fn": "parse",
+  "id": "mm.basic",
+  "text": "--k=v, --k v, -k v, positional to _, numbers parsed, -- stops options",
+  "source": "README",
+  "conf": "high",
+  "domain": "simple args",
+  "trials": 10,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "minimist",
+  "fn": "parse",
+  "id": "mm.nothrow",
+  "text": "parse never throws on string arrays; _ is array",
+  "source": "law",
+  "conf": "high",
+  "domain": "string arrays",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "minimist",
+  "fn": "parse",
+  "id": "mm.bigint",
+  "text": "numeric-looking arg beyond float precision keeps exact value",
+  "source": "law: no silent precision loss",
+  "conf": "low",
+  "domain": "outside",
+  "trials": 1,
+  "nViol": 1,
+  "viol": [
+   {
+    "input": "--a=12345678901234567890",
+    "output": "{\"_\":[],\"a\":12345678901234567000}",
+    "why": "silently rounded to a float",
+    "inDomain": false
+   }
+  ]
+ },
+ {
+  "lib": "strip-json-comments",
+  "fn": "stripJsonComments",
+  "id": "sj.json_unchanged",
+  "text": "valid JSON without comments is returned unchanged",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid JSON",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "strip-json-comments",
+  "fn": "stripJsonComments",
+  "id": "sj.comment_removed",
+  "text": "JSON.parse(strip(json with comments)) equals original value",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid JSON + comments in whitespace",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "strip-json-comments",
+  "fn": "stripJsonComments",
+  "id": "sj.whitespace_len",
+  "text": "default keeps length and line count",
+  "source": "README (replace comments with whitespace)",
+  "conf": "high",
+  "domain": "any string",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "strip-json-comments",
+  "fn": "stripJsonComments",
+  "id": "sj.idem",
+  "text": "strip is idempotent",
+  "source": "law",
+  "conf": "high",
+  "domain": "any string",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "strip-json-comments",
+  "fn": "stripJsonComments",
+  "id": "sj.trailing",
+  "text": "trailingCommas:true removes comma before ] or }",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid JSONC",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "satisfies",
+  "id": "cv.oracle_sat",
+  "text": "satisfies(v, range) equals npm semver.satisfies for release versions and npm ranges",
+  "source": "README claims npm version ranges; oracle = npm semver",
+  "conf": "high",
+  "domain": "release versions, npm ranges",
+  "trials": 12000,
+  "nViol": 34,
+  "viol": [
+   {
+    "input": "[\"2.1.0\",\"*\"]",
+    "why": "throws on npm range \"*\"",
+    "output": "Invalid argument not valid semver ('*' received)"
+   },
+   {
+    "input": "[\"2.3.2\",\"*\"]",
+    "why": "throws on npm range \"*\"",
+    "output": "Invalid argument not valid semver ('*' received)"
+   },
+   {
+    "input": "[\"1.1.1\",\"1.x\"]",
+    "why": "differs from npm semver for range \"1.x\"",
+    "output": "false vs npm true"
+   },
+   {
+    "input": "[\"2.2.2\",\"2.x\"]",
+    "why": "differs from npm semver for range \"2.x\"",
+    "output": "false vs npm true"
+   },
+   {
+    "input": "[\"3.3.2\",\"3.x\"]",
+    "why": "differs from npm semver for range \"3.x\"",
+    "output": "false vs npm true"
+   },
+   {
+    "input": "[\"1.2.1\",\"1\"]",
+    "why": "differs from npm semver for range \"1\"",
+    "output": "false vs npm true"
+   }
+  ]
+ },
+ {
+  "lib": "compare-versions",
+  "fn": "compareVersions",
+  "id": "cv.oracle_cmp",
+  "text": "compareVersions equals semver.compare for strict versions (with prerelease)",
+  "source": "semver.org; oracle=npm semver",
+  "conf": "high",
+  "domain": "strict semver",
+  "trials": 8000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "fast-diff",
+  "fn": "diff",
+  "id": "fd.wf_nocrash",
+  "text": "well-formed UTF-16 inputs never crash (stack overflow)",
+  "source": "law: valid input never throws",
+  "conf": "high",
+  "domain": "well-formed strings",
+  "trials": 12000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "fast-diff",
+  "fn": "diff",
+  "id": "fd.lone_nocrash",
+  "text": "any JS string (incl lone surrogates) never crashes",
+  "source": "law: total on strings",
+  "conf": "medium",
+  "domain": "outside (malformed UTF-16)",
+  "trials": 12000,
+  "nViol": 3,
+  "viol": [
+   {
+    "input": "[\"\\ude00😀\\ud83d\\ud83dé\\ud83d\",\"😀\\ud83d\"]",
+    "why": "throws on string with lone surrogate",
+    "output": "Maximum call stack size exceeded",
+    "inDomain": false
+   },
+   {
+    "input": "[\"\\ud83dc\\ude00\\ud83dé\",\"😀😀\\ude00c\\na\"]",
+    "why": "throws on string with lone surrogate",
+    "output": "Maximum call stack size exceeded",
+    "inDomain": false
+   },
+   {
+    "input": "[\"\\ude00a\\ud83d😀\\ude00c\\ude00\",\"\\ude00ca \\né\"]",
+    "why": "throws on string with lone surrogate",
+    "output": "Maximum call stack size exceeded",
+    "inDomain": false
+   }
+  ]
+ },
+ {
+  "lib": "shell-quote",
+  "fn": "quote/parse",
+  "id": "sq.roundtrip",
+  "text": "parse(quote(args)) == args for non-empty strings without line terminators",
+  "source": "README (quote is the inverse of parse for strings)",
+  "conf": "high",
+  "domain": "string args",
+  "trials": 4000,
+  "nViol": 3,
+  "viol": [
+   {
+    "input": "[\")b]*(]\"]",
+    "why": "round trip differs",
+    "output": "[{\"op\":\"glob\",\"pattern\":\")b]*(]\"}] via \\)b\\]\\*\\(\\]"
+   },
+   {
+    "input": "[\"é))b{\",\"*%^\"]",
+    "why": "round trip differs",
+    "output": "[\"é))b{\",{\"op\":\"glob\",\"pattern\":\"*%^\"}] via é\\)\\)b\\{ \\*%\\^"
+   },
+   {
+    "input": "[\":\\t-_\",\"?\",\"%'~,\\\\%\"]",
+    "why": "round trip differs",
+    "output": "[\":\\t-_\",{\"op\":\"glob\",\"pattern\":\"?\"},\"%'~,\\\\%\"] via ':\t-_' \\? \"%'~,\\\\%\""
+   }
+  ]
+ },
+ {
+  "lib": "shell-quote",
+  "fn": "quote/parse",
+  "id": "sq.roundtrip_empty",
+  "text": "empty-string and line-terminator args survive round trip",
+  "source": "README + law",
+  "conf": "medium",
+  "domain": "edge strings",
+  "trials": 6,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "shell-quote",
+  "fn": "parse",
+  "id": "sq.nothrow",
+  "text": "parse never throws on strings and returns array",
+  "source": "law",
+  "conf": "medium",
+  "domain": "strings",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "shell-quote",
+  "fn": "parse",
+  "id": "sq.env",
+  "text": "$VAR expands from env object; quoted single not expanded",
+  "source": "README",
+  "conf": "high",
+  "domain": "simple",
+  "trials": 5,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsesc",
+  "fn": "jsesc",
+  "id": "js.eval_string",
+  "text": "eval(jsesc(s)) === s (default single quotes)",
+  "source": "README",
+  "conf": "high",
+  "domain": "any string",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsesc",
+  "fn": "jsesc",
+  "id": "js.json_string",
+  "text": "JSON.parse(jsesc(s,{json:true})) === s",
+  "source": "README (json option)",
+  "conf": "high",
+  "domain": "any string",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsesc",
+  "fn": "jsesc",
+  "id": "js.quotes",
+  "text": "for quotes double/backtick: eval(jsesc(s,{quotes})) === s",
+  "source": "README quotes option",
+  "conf": "high",
+  "domain": "any string",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsesc",
+  "fn": "jsesc",
+  "id": "js.eval_value",
+  "text": "eval(jsesc(v)) deep-equals v for numbers/arrays/objects/booleans/null",
+  "source": "README",
+  "conf": "high",
+  "domain": "JSON-like values",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsesc",
+  "fn": "jsesc",
+  "id": "js.script_ctx",
+  "text": "isScriptContext output never contains \"</script\" or \"<!--\" (case-insens)",
+  "source": "README isScriptContext",
+  "conf": "high",
+  "domain": "any string",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsesc",
+  "fn": "jsesc",
+  "id": "js.ascii",
+  "text": "with default options (not minimal) output is pure printable ASCII",
+  "source": "README (escapes all non-ASCII)",
+  "conf": "high",
+  "domain": "any string",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsesc",
+  "fn": "jsesc",
+  "id": "js.sets_maps",
+  "text": "Set/Map/Buffer/BigInt/undefined/NaN/Infinity/Date/RegExp inputs do not throw and eval back to equal value",
+  "source": "README (supports Map, Set, Buffer, bigint...)",
+  "conf": "medium",
+  "domain": "typed values",
+  "trials": 10,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "color-diff",
+  "fn": "diff",
+  "id": "cd.metric",
+  "text": "diff(x,x)=0; diff>=0; symmetric; finite",
+  "source": "README (CIEDE2000) + metric law",
+  "conf": "high",
+  "domain": "valid rgb",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "color-diff",
+  "fn": "diff",
+  "id": "cd.sharma",
+  "text": "CIEDE2000 test data of Sharma et al. 2005 (pairs 1,2,3,4,18?,25) within 1e-4",
+  "source": "published reference dataset (CIEDE2000 spec)",
+  "conf": "high",
+  "domain": "valid Lab",
+  "trials": 12,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "color-diff",
+  "fn": "rgb_to_lab",
+  "id": "cd.known",
+  "text": "rgb_to_lab(white)=L100 a0 b0; black=0; red ~ (53.24,80.09,67.20)",
+  "source": "sRGB D65 standard values",
+  "conf": "high",
+  "domain": "valid rgb",
+  "trials": 5,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "color-diff",
+  "fn": "diff",
+  "id": "cd.hue_edge",
+  "text": "diff finite for achromatic / near-gray pairs (hue undefined case)",
+  "source": "law: no NaN on valid numbers",
+  "conf": "high",
+  "domain": "valid Lab",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "color-diff",
+  "fn": "closest",
+  "id": "cd.closest",
+  "text": "closest(target,palette) is a palette member with minimal diff; matches brute force",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid rgb",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "markdown-table",
+  "fn": "markdownTable",
+  "id": "mt.shape",
+  "text": "output has rows+1 lines; each line has same number of columns (max row length)",
+  "source": "README",
+  "conf": "high",
+  "domain": "cells without | or newline",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "markdown-table",
+  "fn": "markdownTable",
+  "id": "mt.align",
+  "text": "alignDelimiters: all lines same string width (ASCII cells); align delimiter row uses :--, :-:, --: for l,c,r",
+  "source": "README",
+  "conf": "high",
+  "domain": "ASCII cells",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "markdown-table",
+  "fn": "markdownTable",
+  "id": "mt.nothrow",
+  "text": "any array of rows of strings never throws, incl. empty rows/cells",
+  "source": "law",
+  "conf": "medium",
+  "domain": "string cells",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsonpointer",
+  "fn": "get/set",
+  "id": "jp.set_get",
+  "text": "after set(o,p,v), get(o,p)===v; escapes ~0 ~1 honoured",
+  "source": "RFC 6901 + README",
+  "conf": "high",
+  "domain": "object paths with string keys",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsonpointer",
+  "fn": "get",
+  "id": "jp.rfc",
+  "text": "RFC 6901 section 5 example document and pointers",
+  "source": "RFC 6901",
+  "conf": "high",
+  "domain": "valid",
+  "trials": 12,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsonpointer",
+  "fn": "compile",
+  "id": "jp.compile",
+  "text": "compile(p).get(o)==get(o,p) and compile(p).set equals set",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsonpointer",
+  "fn": "get",
+  "id": "jp.missing",
+  "text": "get on missing path returns undefined and never throws on object docs (incl null values on path)",
+  "source": "README",
+  "conf": "high",
+  "domain": "object docs",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsonpointer",
+  "fn": "get",
+  "id": "jp.nulldoc",
+  "text": "get(null,\"/a\") returns undefined or throws a clear error, not TypeError from property access",
+  "source": "source guard typeof obj !== object (null passes!)",
+  "conf": "medium",
+  "domain": "outside (null document)",
+  "trials": 1,
+  "nViol": 1,
+  "viol": [
+   {
+    "input": "get(null,\"/a\")",
+    "output": "Cannot read properties of null (reading 'a')",
+    "why": "null passes the object guard then crashes with raw TypeError",
+    "inDomain": false
+   }
+  ]
+ },
+ {
+  "lib": "jsonpointer",
+  "fn": "get",
+  "id": "jp.proto",
+  "text": "get does not return inherited properties (constructor, __proto__, toString) for missing keys",
+  "source": "security law; set() already blocks these names",
+  "conf": "medium",
+  "domain": "object docs",
+  "trials": 4,
+  "nViol": 4,
+  "viol": [
+   {
+    "input": "get({}, \"/constructor\")",
+    "output": "function",
+    "why": "returns inherited constructor (set() refuses these names, get does not)",
+    "inDomain": true
+   },
+   {
+    "input": "get({}, \"/__proto__\")",
+    "output": "object",
+    "why": "returns inherited __proto__ (set() refuses these names, get does not)",
+    "inDomain": true
+   },
+   {
+    "input": "get({}, \"/toString\")",
+    "output": "function",
+    "why": "returns inherited toString (set() refuses these names, get does not)",
+    "inDomain": true
+   },
+   {
+    "input": "get({}, \"/hasOwnProperty\")",
+    "output": "function",
+    "why": "returns inherited hasOwnProperty (set() refuses these names, get does not)",
+    "inDomain": true
+   }
+  ]
+ },
+ {
+  "lib": "jsonpointer",
+  "fn": "set",
+  "id": "jp.set_arr",
+  "text": "set(arr,\"/-\",v) appends; set creates arrays for numeric next keys",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid",
+  "trials": 3,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "jsonpointer",
+  "fn": "set",
+  "id": "jp.set_proto",
+  "text": "set can never modify Object.prototype (any pointer spelling)",
+  "source": "security law",
+  "conf": "high",
+  "domain": "any pointer",
+  "trials": 7,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "encode/decode_bbox",
+  "id": "gh.contains",
+  "text": "the bbox of encode(lat,lon,n) contains (lat,lon)",
+  "source": "geohash definition",
+  "conf": "high",
+  "domain": "lat[-90,90], lon[-180,180]",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "encode/decode",
+  "id": "gh.prefix",
+  "text": "encode(...,n) is a prefix of encode(...,n+k); decode error < cell size",
+  "source": "geohash definition",
+  "conf": "high",
+  "domain": "valid lat/lon",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "encode_int/decode_int",
+  "id": "gh.int",
+  "text": "decode_int(encode_int(lat,lon,bits),bits) within error; encode_int at 5k bits equals base32 hash value",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid lat/lon, bits<=52",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "neighbor",
+  "id": "gh.neigh_inv",
+  "text": "neighbor(neighbor(h,[a,b]),[-a,-b]) == h away from poles",
+  "source": "geohash definition",
+  "conf": "high",
+  "domain": "lat in (-80,80)",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "neighbors",
+  "id": "gh.neighs8",
+  "text": "neighbors(h) returns 8 distinct hashes different from h, same length",
+  "source": "README",
+  "conf": "high",
+  "domain": "lat in (-80,80)",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "bboxes",
+  "id": "gh.bboxes",
+  "text": "bboxes(box,n) hashes cover the box: encode of any point inside is in the list",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid small boxes",
+  "trials": 1334,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "encode",
+  "id": "gh.ownexpect",
+  "text": "own-test expected values: encode(37.8324,112.5584)=ww8p1r4t8, encode(32,117,3)=wte, encode_int(...,52)=4064984913515641, auto precision",
+  "source": "library own tests",
+  "conf": "high",
+  "domain": "valid",
+  "trials": 5,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "encode",
+  "id": "gh.badinput",
+  "text": "encode with lat/lon outside valid range or NaN either throws or clamps; must not return a hash that decodes elsewhere silently",
+  "source": "source ensure_valid_lat/lon + law",
+  "conf": "medium",
+  "domain": "outside (invalid lat/lon)",
+  "trials": 7,
+  "nViol": 7,
+  "viol": [
+   {
+    "input": "[\"100\",\"0\"]",
+    "output": "gzzzzz",
+    "why": "silently returns hash gzzzzz (decodes to 90.00,-0.01)",
+    "inDomain": false
+   },
+   {
+    "input": "[\"0\",\"200\"]",
+    "output": "rzzzzz",
+    "why": "silently returns hash rzzzzz (decodes to -0.00,179.99)",
+    "inDomain": false
+   },
+   {
+    "input": "[\"NaN\",\"0\"]",
+    "output": "5bpbpb",
+    "why": "silently returns hash 5bpbpb (decodes to -90.00,-0.01)",
+    "inDomain": false
+   },
+   {
+    "input": "[\"0\",\"NaN\"]",
+    "output": "2pbpbp",
+    "why": "silently returns hash 2pbpbp (decodes to -0.00,-179.99)",
+    "inDomain": false
+   },
+   {
+    "input": "[\"-91\",\"0\"]",
+    "output": "5bpbpb",
+    "why": "silently returns hash 5bpbpb (decodes to -90.00,-0.01)",
+    "inDomain": false
+   },
+   {
+    "input": "[\"0\",\"-181\"]",
+    "output": "2pbpbp",
+    "why": "silently returns hash 2pbpbp (decodes to -0.00,-179.99)",
+    "inDomain": false
+   }
+  ]
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "encode",
+  "id": "gh.len_big",
+  "text": "encode(...,n) for n>12 is still length n and deterministic (hash_value shifts overflow?)",
+  "source": "law",
+  "conf": "medium",
+  "domain": "n up to 20",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getPosition",
+  "id": "sc.pos",
+  "text": "azimuth in [0,360), altitude in [-90,90], finite (all angles in degrees per d.ts)",
+  "source": "index.d.ts",
+  "conf": "high",
+  "domain": "valid lat/lng/date",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getTimes",
+  "id": "sc.order",
+  "text": "dawn<sunrise<solarNoon<sunset<dusk when present; all valid Dates; solarNoon within the day",
+  "source": "index.d.ts + physics",
+  "conf": "high",
+  "domain": "|lat|<=60",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getTimes",
+  "id": "sc.noon_max",
+  "text": "sun altitude at solarNoon >= altitude 30 min before/after",
+  "source": "definition of solar noon",
+  "conf": "high",
+  "domain": "|lat|<=70",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getTimes",
+  "id": "sc.sunrise_alt",
+  "text": "sun altitude at sunrise/sunset is about -0.83 deg (within 0.5)",
+  "source": "README/d.ts (rise/set altitude)",
+  "conf": "high",
+  "domain": "|lat|<=65",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getTimes",
+  "id": "sc.polar",
+  "text": "when sunrise/sunset is null, alwaysUp or alwaysDown flag is set; when set, flags absent",
+  "source": "index.d.ts",
+  "conf": "high",
+  "domain": "any lat",
+  "trials": 4000,
+  "nViol": 3,
+  "viol": [
+   {
+    "input": "{\"d\":\"2020-11-24T12:42:54.543Z\",\"lat\":-68.38760616257787,\"lng\":-70.86993318982422}",
+    "why": "sunrise/sunset missing without alwaysUp/Down",
+    "output": "[-68.38760616257787,-70.86993318982422,\"2020-11-24T12:42:54.543Z\",\"2020-11-24T04:58:03.210Z\",null]"
+   },
+   {
+    "input": "{\"d\":\"2022-02-26T17:55:01.808Z\",\"lat\":-80.82675975747406,\"lng\":137.116114301607}",
+    "why": "sunrise/sunset missing without alwaysUp/Down",
+    "output": "[-80.82675975747406,137.116114301607,\"2022-02-26T17:55:01.808Z\",null,\"2022-02-27T14:24:42.476Z\"]"
+   },
+   {
+    "input": "{\"d\":\"2026-01-22T06:54:08.656Z\",\"lat\":-69.52477712184191,\"lng\":-72.04798009246588}",
+    "why": "sunrise/sunset missing without alwaysUp/Down",
+    "output": "[-69.52477712184191,-72.04798009246588,\"2026-01-22T06:54:08.656Z\",null,\"2026-01-23T04:27:01.880Z\"]"
+   }
+  ]
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getMoonIllumination",
+  "id": "sc.moon_ill",
+  "text": "fraction in [0,1], phase in [0,1), angle finite, waxing consistent with phase<0.5",
+  "source": "index.d.ts",
+  "conf": "high",
+  "domain": "any date",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getMoonIllumination",
+  "id": "sc.moon_known",
+  "text": "full moon 2020-01-10 19:21 UTC: fraction>0.98 phase~0.5; new moon 2020-01-24 21:42 UTC: fraction<0.02",
+  "source": "astronomical almanac",
+  "conf": "high",
+  "domain": "valid",
+  "trials": 2,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getMoonPosition",
+  "id": "sc.moonpos",
+  "text": "moon distance within 350000..410000 km; azimuth [0,360); altitude [-90,90]; finite",
+  "source": "index.d.ts + astronomy",
+  "conf": "high",
+  "domain": "valid",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getMoonTimes",
+  "id": "sc.moontimes",
+  "text": "rise/set are valid Dates; at rise altitude is near horizon (-0.83+-0.9deg incl. parallax)",
+  "source": "index.d.ts",
+  "conf": "medium",
+  "domain": "|lat|<=60",
+  "trials": 2000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getPosition",
+  "id": "sc.badinput",
+  "text": "lat/lng outside range or NaN/invalid Date do not silently return plausible numbers",
+  "source": "law",
+  "conf": "low",
+  "domain": "outside",
+  "trials": 3,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "leb128",
+  "fn": "unsigned encode/decode",
+  "id": "leb.u_ref",
+  "text": "unsigned.encode(n) equals the canonical minimal LEB128 bytes and decode inverts (n>=0, strings or numbers)",
+  "source": "LEB128 spec + own tests (08, 808080fd07)",
+  "conf": "high",
+  "domain": "n>=0 integers",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "leb128",
+  "fn": "signed encode/decode",
+  "id": "leb.s_ref",
+  "text": "signed.encode(n) equals canonical signed LEB128 bytes for all integers incl negatives and decode inverts",
+  "source": "LEB128 spec + own tests (9c7f for -100)",
+  "conf": "high",
+  "domain": "integers",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "leb128",
+  "fn": "unsigned/signed",
+  "id": "leb.edge",
+  "text": "edge ints: 0, 63, 64, -64, -65, 127, 128, -1, -128 round trip signed & canonical",
+  "source": "LEB128 spec",
+  "conf": "high",
+  "domain": "integers",
+  "trials": 15,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "leb128",
+  "fn": "unsigned.encode",
+  "id": "leb.u_neg",
+  "text": "unsigned.encode(negative) throws (not hang, not garbage)",
+  "source": "law: unsigned means n>=0",
+  "conf": "medium",
+  "domain": "outside (negative)",
+  "trials": 1,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "leb128",
+  "fn": "decode",
+  "id": "leb.truncated",
+  "text": "decode of truncated input (last byte has continuation bit) throws, not return a wrong number",
+  "source": "law",
+  "conf": "medium",
+  "domain": "outside (truncated bytes)",
+  "trials": 2,
+  "nViol": 2,
+  "viol": [
+   {
+    "input": "80",
+    "output": "\"0\"",
+    "why": "unsigned.decode of truncated bytes returns a value",
+    "inDomain": false
+   },
+   {
+    "input": "ff",
+    "output": "\"127\"",
+    "why": "signed.decode of truncated bytes returns a value",
+    "inDomain": false
+   }
+  ]
+ },
+ {
+  "lib": "kind-of",
+  "fn": "kindOf",
+  "id": "ko.table",
+  "text": "kindOf returns README names for standard values",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid",
+  "trials": 33,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "kind-of",
+  "fn": "kindOf",
+  "id": "ko.tag",
+  "text": "kindOf of any value equals lowercased Object.prototype.toString tag for non-special values (plain consistency)",
+  "source": "law (naming rule)",
+  "conf": "low",
+  "domain": "valid",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "percentile",
+  "fn": "percentile",
+  "id": "pc.member",
+  "text": "result is a member of the list; p=0 gives min; p=100 gives max (numeric lists)",
+  "source": "README",
+  "conf": "high",
+  "domain": "p in [0,100], non-empty numeric list",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "percentile",
+  "fn": "percentile",
+  "id": "pc.monotone",
+  "text": "p1<=p2 => percentile(p1)<=percentile(p2)",
+  "source": "law",
+  "conf": "high",
+  "domain": "p in [0,100]",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "percentile",
+  "fn": "percentile",
+  "id": "pc.nearzero",
+  "text": "tiny positive p (0.0001) returns the minimum, same as p=0",
+  "source": "law (continuity at 0)",
+  "conf": "high",
+  "domain": "p in [0,100]",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "percentile",
+  "fn": "percentile",
+  "id": "pc.array",
+  "text": "percentile([p1,p2],l) == [percentile(p1,l),percentile(p2,l)]; input list not mutated",
+  "source": "JSDoc",
+  "conf": "high",
+  "domain": "valid",
+  "trials": 4000,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "percentile",
+  "fn": "percentile",
+  "id": "pc.empty",
+  "text": "empty list does not return undefined silently",
+  "source": "law: valid-looking input",
+  "conf": "low",
+  "domain": "outside (empty list)",
+  "trials": 1,
+  "nViol": 1,
+  "viol": [
+   {
+    "input": "percentile(50,[])",
+    "output": "undefined",
+    "why": "empty list gives undefined silently (no error)",
+    "inDomain": false
+   }
+  ]
+ },
+ {
+  "lib": "percentile",
+  "fn": "percentile",
+  "id": "pc.null_p",
+  "text": "p=null (Number(null)=0) treated like p=0; p=\"50\" works; p=\"\"",
+  "source": "source validateInput uses Number(p)",
+  "conf": "medium",
+  "domain": "outside (non-number p)",
+  "trials": 6,
+  "nViol": 5,
+  "viol": [
+   {
+    "input": "null on [3,1,2]",
+    "output": "undefined",
+    "why": "validated as number 0..100 but result is undefined (expected 1)",
+    "inDomain": false
+   },
+   {
+    "input": "\"0\" on [3,1,2]",
+    "output": "undefined",
+    "why": "validated as number 0..100 but result is undefined (expected 1)",
+    "inDomain": false
+   },
+   {
+    "input": "false on [3,1,2]",
+    "output": "undefined",
+    "why": "validated as number 0..100 but result is undefined (expected 1)",
+    "inDomain": false
+   },
+   {
+    "input": "\"\" on [3,1,2]",
+    "output": "undefined",
+    "why": "validated as number 0..100 but result is undefined (expected 1)",
+    "inDomain": false
+   },
+   {
+    "input": "[] on [3,1,2]",
+    "output": "",
+    "why": "validated as number 0..100 but result is  (expected 1)",
+    "inDomain": false
+   }
+  ]
+ },
+ {
+  "lib": "percentile",
+  "fn": "percentile",
+  "id": "pc.fn_nan",
+  "text": "with fn extractor and NaN values sorting is stable/no crash; strings sorted as strings",
+  "source": "JSDoc",
+  "conf": "low",
+  "domain": "valid",
+  "trials": 1,
+  "nViol": 0,
+  "viol": []
+ }
+]

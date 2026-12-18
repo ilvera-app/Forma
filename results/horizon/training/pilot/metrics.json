@@ -1,0 +1,140 @@
+{
+  "best": 0.7022832833230496,
+  "best_file": "checkpoint-00007233.npz",
+  "best_step": 7233,
+  "exposures": {
+    "behaviors": 176256,
+    "pairs": 573696,
+    "paths": 143808,
+    "proposals": 176256,
+    "sites": 494976
+  },
+  "records": [
+    {
+      "exposures": {
+        "behaviors": 0,
+        "pairs": 0,
+        "paths": 0,
+        "proposals": 0,
+        "sites": 0
+      },
+      "file": "checkpoint-00000000.npz",
+      "metrics": {
+        "candidate_acc": 0.5602087378501892,
+        "candidate_brier": 0.24785856902599335,
+        "path_5": 0.0364583320915699,
+        "score": 0.20311092890799046,
+        "search_1": 0.0358072929084301,
+        "search_10": 0.1184895858168602,
+        "site_1": 0.080078125,
+        "site_4": 0.29150390625
+      },
+      "phase": "initial",
+      "seconds": 0,
+      "sha": "fa1fbbe619cc21d25552b71e2d434751ea29a8ab21f67ad350cb54e8d202396f",
+      "step": 0,
+      "utc": "2026-12-15T23:50:44+00:00"
+    },
+    {
+      "exposures": {
+        "behaviors": 9216,
+        "pairs": 170880,
+        "paths": 16512,
+        "proposals": 9216,
+        "sites": 91776
+      },
+      "file": "checkpoint-00001502.npz",
+      "metrics": {
+        "candidate_acc": 0.7682974338531494,
+        "candidate_brier": 0.16020230948925018,
+        "path_5": 0.26953125,
+        "score": 0.6519820301234722,
+        "search_1": 0.3841145932674408,
+        "search_10": 0.6842448115348816,
+        "site_1": 0.67333984375,
+        "site_4": 0.930419921875
+      },
+      "phase": "alignment",
+      "seconds": 45.007,
+      "sha": "4c3378ca63a37ae3c6dd7caa60ec3cbd3b666255947637c2c0f1fcf872b2e345",
+      "step": 1502,
+      "utc": "2026-12-15T23:51:29+00:00"
+    },
+    {
+      "exposures": {
+        "behaviors": 40320,
+        "pairs": 321024,
+        "paths": 48192,
+        "proposals": 40320,
+        "sites": 224256
+      },
+      "file": "checkpoint-00003301.npz",
+      "metrics": {
+        "candidate_acc": 0.79752117395401,
+        "candidate_brier": 0.14313848316669464,
+        "path_5": 0.3307291567325592,
+        "score": 0.6872605158388614,
+        "search_1": 0.4368489682674408,
+        "search_10": 0.7272135615348816,
+        "site_1": 0.700927734375,
+        "site_4": 0.94384765625
+      },
+      "phase": "joint",
+      "seconds": 90.434,
+      "sha": "9e8cc9d038d9aa550a0c8b25189a755406b4397121825ec44167649cdfdd14e6",
+      "step": 3301,
+      "utc": "2026-12-15T23:52:14+00:00"
+    },
+    {
+      "exposures": {
+        "behaviors": 107328,
+        "pairs": 454464,
+        "paths": 94272,
+        "proposals": 107328,
+        "sites": 362880
+      },
+      "file": "checkpoint-00005307.npz",
+      "metrics": {
+        "candidate_acc": 0.8006523251533508,
+        "candidate_brier": 0.1387535035610199,
+        "path_5": 0.3515625,
+        "score": 0.6971842142939568,
+        "search_1": 0.4524739682674408,
+        "search_10": 0.7389323115348816,
+        "site_1": 0.706298828125,
+        "site_4": 0.95068359375
+      },
+      "phase": "counterexamples",
+      "seconds": 135.775,
+      "sha": "2e49ff589438d81d04812dff59c5c00fbafdd8c63d697af1f3e3013842744553",
+      "step": 5307,
+      "utc": "2026-12-15T23:53:00+00:00"
+    },
+    {
+      "exposures": {
+        "behaviors": 176256,
+        "pairs": 573696,
+        "paths": 143808,
+        "proposals": 176256,
+        "sites": 494976
+      },
+      "file": "checkpoint-00007233.npz",
+      "metrics": {
+        "candidate_acc": 0.7988258600234985,
+        "candidate_brier": 0.1408490389585495,
+        "path_5": 0.3580729067325592,
+        "score": 0.7022832833230496,
+        "search_1": 0.4563802182674408,
+        "search_10": 0.7513020634651184,
+        "site_1": 0.709228515625,
+        "site_4": 0.95166015625
+      },
+      "phase": "final",
+      "seconds": 180.032,
+      "sha": "c089c6612e2224560f1e12e2f86325c80170dbcf676d42004553748ab0209158",
+      "step": 7233,
+      "utc": "2026-12-15T23:53:44+00:00"
+    }
+  ],
+  "training_start": "2026-12-15T23:50:44+00:00"
+}

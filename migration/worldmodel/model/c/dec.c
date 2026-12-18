@@ -1,0 +1,163 @@
+// C runtime of the proposer (model 2).  Same math as model2.py, no framework.  Greedy decoding, one move per step.
+// build: gcc -O3 -march=native -DD=64 -DH=4 -DDH=16 -DFF=192 -DNE=2 -DND=2 dec.c -o dec -lm
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <math.h>
+#include <time.h>
+#include <stdint.h>
+#ifndef NV
+#define NV 64
+#endif
+#ifndef NMV
+#define NMV 31
+#endif
+#define MAXORD 40
+#define TMAXC 192
+#define SMAXC 96
+typedef float f32;
+static int NM_, LITID_;
+static f32 *W; static size_t wpos;
+static f32 *take(size_t n) { f32 *r = W + wpos; wpos += n; return r; }
+typedef struct { f32 *wq, *wk, *wv, *wo; } Attn;
+typedef struct { f32 *w1, *b1, *w2, *b2; } Ffn;
+typedef struct { f32 *g, *b; } Ln;
+typedef struct { Attn a; Ffn f; Ln l1, l2; } EncL;
+typedef struct { Attn sa, ca; Ffn f; Ln l1, l2, l3; } DecL;
+static f32 *emb; static EncL enc[NE]; static Ln enc_ln; static DecL dec[ND]; static Ln dec_ln;
+static f32 *mv_emb, *par_emb, *hole_emb, *ci_emb, *val_w, *ord_emb, *lastord_emb, *rel_bias, *w_mv, *b_mv, *w_pq, *w_pk;
+static int MT[64], ARITY[64], CH[64][3], PIDX[64];
+static f32 SINT[TMAXC + SMAXC][D];
+static Attn rd_attn(void) { Attn a; a.wq = take(D * D); a.wk = take(D * D); a.wv = take(D * D); a.wo = take(D * D); return a; }
+static Ffn rd_ffn(void) { Ffn f; f.w1 = take(D * FF); f.b1 = take(FF); f.w2 = take(FF * D); f.b2 = take(D); return f; }
+static Ln rd_ln(void) { Ln l; l.g = take(D); l.b = take(D); return l; }
+static void load(const char *path) {
+  FILE *fp = fopen(path, "rb"); if (!fp) { perror("weights"); exit(1); }
+  int32_t hdr[16]; if (fread(hdr, 4, 16, fp) != 16) exit(1);
+  if (hdr[0] != D || hdr[1] != H || hdr[2] != DH || hdr[3] != FF || hdr[4] != NE || hdr[5] != ND) { fprintf(stderr, "config mismatch\n"); exit(1); }
+  NM_ = hdr[6]; LITID_ = hdr[7];
+  int32_t tab[64 * 7]; if (fread(tab, 4, NM_ * 7, fp) != (size_t)NM_ * 7) exit(1);
+  for (int m = 0; m < NM_; m++) { MT[m] = tab[m * 7]; ARITY[m] = tab[m * 7 + 1]; CH[m][0] = tab[m * 7 + 2]; CH[m][1] = tab[m * 7 + 3]; CH[m][2] = tab[m * 7 + 4]; PIDX[m] = tab[m * 7 + 5]; }
+  fseek(fp, 0, SEEK_END); long sz = ftell(fp); long off = 64 + NM_ * 7 * 4; fseek(fp, off, SEEK_SET);
+  W = malloc(sz - off); if (fread(W, 1, sz - off, fp) != (size_t)(sz - off)) exit(1); fclose(fp);
+  wpos = 0; emb = take(NV * D);
+  for (int l = 0; l < NE; l++) { enc[l].a = rd_attn(); enc[l].f = rd_ffn(); enc[l].l1 = rd_ln(); enc[l].l2 = rd_ln(); }
+  enc_ln = rd_ln();
+  for (int l = 0; l < ND; l++) { dec[l].sa = rd_attn(); dec[l].ca = rd_attn(); dec[l].f = rd_ffn(); dec[l].l1 = rd_ln(); dec[l].l2 = rd_ln(); dec[l].l3 = rd_ln(); }
+  dec_ln = rd_ln();
+  mv_emb = take((NM_ + 1) * D); par_emb = take((NM_ + 1) * D); hole_emb = take(2 * D); ci_emb = take(3 * D); val_w = take(6 * D);
+  ord_emb = take(MAXORD * D); lastord_emb = take((MAXORD + 1) * D); rel_bias = take(33);
+  w_mv = take(D * NM_); b_mv = take(NM_); w_pq = take(D * D); w_pk = take(D * D);
+  if ((long)(wpos * 4) != sz - off) { fprintf(stderr, "weight size mismatch %zu vs %ld\n", wpos * 4, sz - off); exit(1); }
+  for (int p = 0; p < TMAXC + SMAXC; p++) for (int i = 0; i < D / 2; i++) { double a = p / pow(10000.0, 2.0 * i / D); SINT[p][i] = (f32)sin(a); SINT[p][i + D / 2] = (f32)cos(a); }
+}
+// out[j] (+)= sum_i x[i] * M[i*n + j]
+static inline void vm(const f32 *x, const f32 *M, int k, int n, f32 *out) {
+  for (int j = 0; j < n; j++) out[j] = 0;
+  for (int i = 0; i < k; i++) { f32 xi = x[i]; const f32 *row = M + (size_t)i * n; for (int j = 0; j < n; j++) out[j] += xi * row[j]; }
+}
+static inline void lnorm(const f32 *x, const Ln *l, f32 *o) {
+  f32 m = 0; for (int i = 0; i < D; i++) m += x[i]; m /= D;
+  f32 v = 0; for (int i = 0; i < D; i++) { f32 d = x[i] - m; v += d * d; } v /= D;
+  f32 r = 1.0f / sqrtf(v + 1e-5f);
+  for (int i = 0; i < D; i++) o[i] = (x[i] - m) * r * l->g[i] + l->b[i];
+}
+static inline f32 gelu(f32 x) { return 0.5f * x * (1.0f + tanhf(0.7978845608028654f * (x + 0.044715f * x * x * x))); }
+static inline void ffn(const f32 *x, const Ffn *f, f32 *o) {
+  f32 h[FF]; vm(x, f->w1, D, FF, h); for (int j = 0; j < FF; j++) h[j] = gelu(h[j] + f->b1[j]);
+  vm(h, f->w2, FF, D, o); for (int j = 0; j < D; j++) o[j] += f->b2[j];
+}
+// attention of one query over n keys/values (each D wide), all heads
+static inline void attend(const f32 *q, const f32 *K, const f32 *V, int n, f32 *o) {
+  const f32 sc = 1.0f / sqrtf((f32)DH);
+  for (int h = 0; h < H; h++) {
+    f32 s[TMAXC + 1]; f32 mx = -1e30f;
+    for (int t = 0; t < n; t++) { f32 a = 0; const f32 *k = K + (size_t)t * D + h * DH; for (int d = 0; d < DH; d++) a += q[h * DH + d] * k[d]; s[t] = a * sc; if (s[t] > mx) mx = s[t]; }
+    f32 z = 0; for (int t = 0; t < n; t++) { s[t] = expf(s[t] - mx); z += s[t]; }
+    f32 acc[DH]; for (int d = 0; d < DH; d++) acc[d] = 0;
+    for (int t = 0; t < n; t++) { f32 w = s[t] / z; const f32 *v = V + (size_t)t * D + h * DH; for (int d = 0; d < DH; d++) acc[d] += w * v[d]; }
+    for (int d = 0; d < DH; d++) o[h * DH + d] = acc[d];
+  }
+}
+typedef struct { int T; int32_t tok[TMAXC], eord[TMAXC]; f32 numv[TMAXC]; int32_t ptypes[8]; int root; } Ex;
+static f32 XE[TMAXC][D], CK[ND][TMAXC][D], CV[ND][TMAXC][D], PK[TMAXC][D];
+static void encode(const Ex *e) {
+  int T = e->T;
+  for (int t = 0; t < T; t++) { for (int j = 0; j < D; j++) XE[t][j] = emb[e->tok[t] * D + j] + SINT[t][j] + (e->tok[t] == 6 ? ord_emb[e->eord[t] * D + j] : 0.0f); }
+  static f32 H1[TMAXC][D], Q[TMAXC][D], K[TMAXC][D], V[TMAXC][D];
+  for (int l = 0; l < NE; l++) {
+    for (int t = 0; t < T; t++) { lnorm(XE[t], &enc[l].l1, H1[t]); vm(H1[t], enc[l].a.wq, D, D, Q[t]); vm(H1[t], enc[l].a.wk, D, D, K[t]); vm(H1[t], enc[l].a.wv, D, D, V[t]); }
+    for (int t = 0; t < T; t++) { f32 o[D], p[D]; attend(Q[t], &K[0][0], &V[0][0], T, o); vm(o, enc[l].a.wo, D, D, p); for (int j = 0; j < D; j++) XE[t][j] += p[j]; }
+    for (int t = 0; t < T; t++) { f32 h[D], o[D]; lnorm(XE[t], &enc[l].l2, h); ffn(h, &enc[l].f, o); for (int j = 0; j < D; j++) XE[t][j] += o[j]; }
+  }
+  for (int t = 0; t < T; t++) { f32 h[D]; lnorm(XE[t], &enc_ln, h); memcpy(XE[t], h, sizeof h); vm(XE[t], w_pk, D, D, PK[t]); }
+  for (int l = 0; l < ND; l++) for (int t = 0; t < T; t++) { vm(XE[t], dec[l].ca.wk, D, D, CK[l][t]); vm(XE[t], dec[l].ca.wv, D, D, CV[l][t]); }
+}
+static f32 KC[ND][SMAXC][D], VC[ND][SMAXC][D];
+// greedy decode; returns number of moves; out_move[i] = move id (LIT for number), out_pos[i] = source position for numbers
+static int decode(const Ex *e, int32_t *out_move, int32_t *out_pos) {
+  int T = e->T; int sp = 1; int st_t[SMAXC], st_p[SMAXC], st_c[SMAXC];
+  st_t[0] = e->root; st_p[0] = NM_; st_c[0] = 0;
+  int prev_move = NM_, last1 = 0; f32 prev_val = 0; int i = 0;
+  const f32 sdh = 1.0f / sqrtf((f32)D);
+  while (sp > 0 && i < SMAXC) {
+    int hole = st_t[sp - 1], par = st_p[sp - 1], ci = st_c[sp - 1];
+    f32 x[D];
+    for (int j = 0; j < D; j++) x[j] = mv_emb[prev_move * D + j] + par_emb[par * D + j] + hole_emb[hole * D + j] + ci_emb[ci * D + j] + lastord_emb[last1 * D + j] + SINT[i][j];
+    if (prev_move == LITID_) {
+      f32 a = fabsf(prev_val); f32 vf[6] = {1.0f, prev_val == 0, prev_val == 1, log1pf(a) / 10.0f, prev_val != floorf(prev_val), a >= 256};
+      for (int k = 0; k < 6; k++) for (int j = 0; j < D; j++) x[j] += vf[k] * val_w[k * D + j];
+    }
+    for (int l = 0; l < ND; l++) {
+      f32 h[D], q[D], o[D], p[D];
+      lnorm(x, &dec[l].l1, h); vm(h, dec[l].sa.wq, D, D, q); vm(h, dec[l].sa.wk, D, D, KC[l][i]); vm(h, dec[l].sa.wv, D, D, VC[l][i]);
+      attend(q, &KC[l][0][0], &VC[l][0][0], i + 1, o); vm(o, dec[l].sa.wo, D, D, p); for (int j = 0; j < D; j++) x[j] += p[j];
+      lnorm(x, &dec[l].l2, h); vm(h, dec[l].ca.wq, D, D, q);
+      attend(q, &CK[l][0][0], &CV[l][0][0], T, o); vm(o, dec[l].ca.wo, D, D, p); for (int j = 0; j < D; j++) x[j] += p[j];
+      lnorm(x, &dec[l].l3, h); ffn(h, &dec[l].f, o); for (int j = 0; j < D; j++) x[j] += o[j];
+    }
+    f32 hd[D]; lnorm(x, &dec_ln, hd);
+    f32 mv[64]; vm(hd, w_mv, D, NM_, mv); for (int m = 0; m < NM_; m++) mv[m] += b_mv[m];
+    f32 pq[D]; vm(hd, w_pq, D, D, pq);
+    int best = -1; f32 bv = -1e30f; int is_ptr = 0;
+    for (int m = 0; m < NM_; m++) {
+      int ok = (m == LITID_) ? 0 : (PIDX[m] >= 0 ? (e->ptypes[PIDX[m]] == hole) : (MT[m] == hole));
+      if (ok && mv[m] > bv) { bv = mv[m]; best = m; is_ptr = 0; }
+    }
+    if (hole == 0) for (int t = 0; t < T; t++) if (e->tok[t] == 6) {
+      f32 a = 0; for (int j = 0; j < D; j++) a += pq[j] * PK[t][j];
+      int r = e->eord[t] - (last1 - 1) + 16; r = r < 0 ? 0 : (r > 32 ? 32 : r);
+      a = a * sdh + rel_bias[r];
+      if (a > bv) { bv = a; best = t; is_ptr = 1; }
+    }
+    int move = is_ptr ? LITID_ : best; out_move[i] = move; out_pos[i] = is_ptr ? best : -1;
+    if (is_ptr) { last1 = e->eord[best] + 1; prev_val = e->numv[best]; }
+    sp--; for (int c = ARITY[move] - 1; c >= 0; c--) { st_t[sp] = CH[move][c]; st_p[sp] = move; st_c[sp] = c; sp++; }
+    prev_move = move; i++;
+  }
+  return i;
+}
+static double now(void) { struct timespec ts; clock_gettime(CLOCK_MONOTONIC, &ts); return ts.tv_sec + ts.tv_nsec * 1e-9; }
+int main(int argc, char **argv) {
+  if (argc < 4) { fprintf(stderr, "usage: dec weights.bin examples.bin out.bin [reps]\n"); return 1; }
+  load(argv[1]); int reps = argc > 4 ? atoi(argv[4]) : 1;
+  FILE *fp = fopen(argv[2], "rb"); int32_t n; if (fread(&n, 4, 1, fp) != 1) return 1;
+  Ex *ex = malloc(sizeof(Ex) * n);
+  for (int k = 0; k < n; k++) {
+    Ex *e = &ex[k]; memset(e, 0, sizeof *e); int32_t T, root; if (fread(&T, 4, 1, fp) != 1) return 1; e->T = T;
+    if (fread(e->tok, 4, T, fp) != (size_t)T || fread(e->eord, 4, T, fp) != (size_t)T || fread(e->numv, 4, T, fp) != (size_t)T || fread(e->ptypes, 4, 8, fp) != 8 || fread(&root, 4, 1, fp) != 1) return 1;
+    e->root = root;
+  }
+  fclose(fp);
+  int32_t (*om)[SMAXC] = malloc(sizeof(int32_t) * SMAXC * n), (*op)[SMAXC] = malloc(sizeof(int32_t) * SMAXC * n); int *len = malloc(sizeof(int) * n);
+  double best_enc = 1e9, best_all = 1e9; long total_moves = 0;
+  for (int r = 0; r < reps; r++) {
+    double te = 0; double t0 = now(); total_moves = 0;
+    for (int k = 0; k < n; k++) { double a = now(); encode(&ex[k]); te += now() - a; memset(om[k], -1, sizeof om[k]); memset(op[k], -1, sizeof op[k]); len[k] = decode(&ex[k], om[k], op[k]); total_moves += len[k]; }
+    double all = now() - t0; if (all < best_all) { best_all = all; best_enc = te; }
+  }
+  FILE *fo = fopen(argv[3], "wb"); fwrite(&n, 4, 1, fo); for (int k = 0; k < n; k++) { fwrite(&len[k], 4, 1, fo); fwrite(om[k], 4, len[k], fo); fwrite(op[k], 4, len[k], fo); } fclose(fo);
+  printf("functions %d moves %ld | per function: total %.1f us (encoder %.1f us, decoder %.1f us) | per move (decoder only) %.2f us | per move (all) %.2f us\n",
+         n, total_moves, 1e6 * best_all / n, 1e6 * best_enc / n, 1e6 * (best_all - best_enc) / n, 1e6 * (best_all - best_enc) / total_moves, 1e6 * best_all / total_moves);
+  return 0;
+}

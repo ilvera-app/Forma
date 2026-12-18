@@ -1,0 +1,87 @@
+"""Independent confirmation. Lock actions from every continuous checkpoint before evaluating."""
+from evaluation.coordinate_trial import cases,DOMAINS,LIB,paired,packed
+from discovery.general_memory import GeneralMemory,deployed,Stream,torch,D,P
+from forma.paths import *
+import numpy as np,secrets,sys
+R=D/"confirmation"
+G=P/"confirmation"
+
+def plan():
+    path=R/"protocol.json"
+    files={f:sha(HOME/f)for f in ("evaluation/general_confirmation.py","evaluation/coordinate_trial.py",
+        "evaluation/shared_world.py","evaluation/relation_trial.py","evaluation/consequence_trial.py","discovery/general_memory.py",
+        "discovery/coordinate_policy.py","discovery/coordinate_network.py","discovery/latent_judge.py","discovery/latent_coordinates.py",
+        "discovery/coordinate_stream.py","discovery/emergent_field.py","results/coordinate-v1/stream/log.json",
+        "results/coordinate-v1/general/lock.json","results/coordinate-v1/adaptive/2400.json")}
+    if not path.exists():
+        seed=lambda:(1<<62)+(1<<61)+secrets.randbits(51)
+        jobs=dict(original=read(HOME/"results/experience/confirm/protocol.json")["jobs"]["original"],
+                  software=[[k,seed()]for k in sorted(LIB)for _ in range(64)])
+        for k in ("fresh_1","fresh_2","fresh_3","fresh_4","alternate"):
+            jobs[k]=[[w,seed()]for w in DOMAINS for _ in range(256)]
+        seeds=[v for t,l in jobs.items() if t!="original" for _,v in l]
+        require(len(set(seeds))==len(seeds),"duplicate seeds")
+        seal(path,dict(files=files,jobs=jobs,goal="Compare initial coordinates and last admitted teacher to the previous neural policy. Four fresh V1 panels. Require >5 points, no lost wins. Report eight stages relative to the first, the unsupported full-field variant and full transfer tests."))
+    s=read(path)
+    require(s["files"]==files,"versions")
+    return s
+
+@torch.inference_mode()
+def run(s):
+    torch.set_num_threads(3)
+    app=GeneralMemory()
+    machines=[deployed(i)for i in range(8)]
+    output={}
+    for tag,jobs in s["jobs"].items():
+        public=[data[0]for w,data in cases(tag,jobs)]
+        record={}
+        for i in range(0,len(public),32):
+            data=[torch.tensor(np.stack(t),dtype=torch.float32)for t in zip(*public[i:i+32])]
+            values=app.model.features(*data)
+            v={k:values[k]for k in ("previous","initial","relaxed","field")}
+            for j,m in enumerate(machines):
+                v[str(j)]=m.decisions(values)
+                active=Stream.accept(m.student,values["features"])
+                v[f"student{j}"]=torch.where(active,values["target"],values["initial"])
+            if i==0:
+                require(torch.equal(app.choose(*data),v["initial"]) and
+                    torch.equal(app.choose(*data,adaptive=True),v["7"]),"restart")
+            for name,val in v.items():record.setdefault(name,[]).extend(val.tolist())
+            for name in ("base","projected","adaptive"):record.setdefault(name,[]).extend(packed(values[name]))
+        output[tag]=record
+        print(tag,flush=True)
+    seal(R/"lock.json",dict(version=key(s),answers=seal(G/"answers.json",output)))
+
+def grade(s):
+    require(read(R/"lock.json")==dict(version=key(s),answers=sha(G/"answers.json")),"lock")
+    scores={}
+    fresh={}
+    for tag,arms in read(G/"answers.json").items():
+        truth=[(w,c[1])for w,c in cases(tag,s["jobs"][tag])]
+        w=np.asarray([name for name,_ in truth])
+        labels=np.stack([r.all(1)for _,(z,r) in truth])
+        actual=(np.stack([z for _,(z,r) in truth])>0)@(1<<np.arange(8))
+        measures={}
+        for k in ("base","projected","adaptive"):
+            exact=np.asarray(arms.pop(k))==actual
+            measures[k]=dict(exact=int(exact.sum()),n=int(exact.size),domains={t:int(exact[w==t].sum())for t in sorted(set(w))})
+        hits={k:labels[np.arange(len(v)),v].astype(int)for k,v in arms.items()}
+        result={}
+        for k,v in hits.items():
+            d=v-hits["previous"]
+            result[k]=dict(total=int(v.sum()),n=len(v),wins=int((d>0).sum()),losses=int((d<0).sum()),
+                    domains={t:int(v[w==t].sum())for t in sorted(set(w))})
+            if tag.startswith("fresh"):fresh.setdefault(k,[]).extend(v)
+        scores[tag]=dict(actions=result,measurements=measures,omitted=len(s["jobs"][tag])-len(truth))
+        print(tag,{k:v["total"]for k,v in result.items() if k in ("previous","initial","field","relaxed","0","7","student7")},flush=True)
+    metrics={}
+    for left,right in [("initial","previous"),("7","previous"),("7","initial"),("7","0"),("student7","7"),("relaxed","previous"),("field","previous")]:
+        metrics[left+"-"+right]=paired(np.array(fresh[left])-np.array(fresh[right]))
+    scores["totals"]={k:int(sum(v))for k,v in fresh.items()}
+    scores["paired"]=metrics
+    print(metrics)
+    seal(R/"scores.json",scores)
+if __name__=="__main__":
+    s=plan()
+    if sys.argv[1]=="run":run(s)
+    if sys.argv[1]!="design":grade(s)

@@ -1,0 +1,19 @@
+[package]
+name = "parse_link_header"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "gen8"
+path = "src/lib.rs"
+
+[[bin]]
+name = "harness"
+path = "src/main.rs"
+
+[dependencies]
+jsrt = { path = "C:/Users/ilver/Desktop/AI/model/innov/e104/ts/../jsrt" }
+
+[profile.release]
+opt-level = 1
+debug = false

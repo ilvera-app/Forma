@@ -1,0 +1,51 @@
+R1 selfplay: 240 tasks, solved small 152, frontier(big only) 14, unsolved 74, hindsight samples 391, fdag mean 4.6 max 6, nodes 22.7M cum 23M, lib 505 top100mean 5.7 max 7 p2 0.2 (30s)
+R1 train: rows 39157 loss 0.457 (8s)
+R1 learned_mix: hard 133/360 easy 223/240 frontier 10 per {5: 60, 6: 60, 7: 54, 8: 49, 9: 37, 10: 35, 11: 29, 12: 15, 13: 10, 14: 7} nodes/sol 11133 judge_bad 0 (71s)
+R1 learned_nomix: hard 108/360 easy 206/240 frontier 9 per {5: 59, 6: 55, 7: 49, 8: 43, 9: 31, 10: 27, 11: 25, 12: 13, 13: 7, 14: 5} nodes/sol 10048 judge_bad 0 (68s)
+R1 done in 2.9 min
+R2 selfplay: 240 tasks, solved small 113, frontier(big only) 16, unsolved 111, hindsight samples 464, fdag mean 12.1 max 20, nodes 24.5M cum 47M, lib 1082 top100mean 13.0 max 20 p2 0.1 (96s)
+R2 train: rows 82528 loss 2.336 (2s)
+R2 learned_mix: hard 146/360 easy 229/240 frontier 11 per {5: 60, 6: 59, 7: 58, 8: 52, 9: 46, 10: 35, 11: 30, 12: 22, 13: 9, 14: 4} nodes/sol 10360 judge_bad 0 (71s)
+R2 learned_nomix: hard 138/360 easy 227/240 frontier 10 per {5: 60, 6: 59, 7: 55, 8: 53, 9: 41, 10: 38, 11: 27, 12: 15, 13: 13, 14: 4} nodes/sol 9748 judge_bad 0 (64s)
+R2 done in 3.9 min
+R3 selfplay: 240 tasks, solved small 108, frontier(big only) 20, unsolved 112, hindsight samples 462, fdag mean 16.9 max 27, nodes 24.4M cum 72M, lib 1650 top100mean 17.3 max 27 p2 0.1 (96s)
+R3 train: rows 125441 loss 2.229 (4s)
+R3 learned_mix: hard 164/360 easy 227/240 frontier 11 per {5: 60, 6: 60, 7: 54, 8: 53, 9: 45, 10: 40, 11: 36, 12: 21, 13: 13, 14: 9} nodes/sol 10304 judge_bad 0 (70s)
+R3 learned_nomix: hard 165/360 easy 227/240 frontier 11 per {5: 60, 6: 60, 7: 55, 8: 52, 9: 46, 10: 37, 11: 35, 12: 20, 13: 17, 14: 10} nodes/sol 10717 judge_bad 0 (63s)
+R3 done in 3.9 min
+R4 selfplay: 240 tasks, solved small 108, frontier(big only) 17, unsolved 115, hindsight samples 468, fdag mean 19.5 max 39, nodes 24.6M cum 96M, lib 2229 top100mean 20.0 max 39 p2 0.1 (101s)
+R4 train: rows 171627 loss 1.879 (5s)
+R4 learned_mix: hard 170/360 easy 229/240 frontier 11 per {5: 60, 6: 60, 7: 56, 8: 53, 9: 45, 10: 36, 11: 39, 12: 22, 13: 11, 14: 17} nodes/sol 8973 judge_bad 0 (69s)
+R4 learned_nomix: hard 125/360 easy 209/240 frontier 10 per {5: 58, 6: 59, 7: 43, 8: 49, 9: 35, 10: 31, 11: 28, 12: 9, 13: 13, 14: 9} nodes/sol 7279 judge_bad 0 (62s)
+R4 done in 4.0 min
+R5 selfplay: 240 tasks, solved small 119, frontier(big only) 22, unsolved 99, hindsight samples 467, fdag mean 19.9 max 41, nodes 23.1M cum 119M, lib 2809 top100mean 22.7 max 41 p2 0.1 (95s)
+R5 train: rows 218839 loss 1.913 (7s)
+R5 learned_mix: hard 141/360 easy 234/240 frontier 10 per {5: 60, 6: 60, 7: 57, 8: 57, 9: 44, 10: 31, 11: 28, 12: 18, 13: 10, 14: 10} nodes/sol 8831 judge_bad 0 (76s)
+R5 learned_nomix: hard 154/360 easy 228/240 frontier 10 per {5: 60, 6: 60, 7: 55, 8: 53, 9: 42, 10: 38, 11: 28, 12: 19, 13: 12, 14: 15} nodes/sol 9202 judge_bad 0 (66s)
+R5 done in 4.1 min
+R6 selfplay: 240 tasks, solved small 110, frontier(big only) 10, unsolved 120, hindsight samples 467, fdag mean 16.1 max 31, nodes 25.3M cum 145M, lib 3385 top100mean 23.4 max 41 p2 0.1 (110s)
+R6 train: rows 250000 loss 1.601 (8s)
+R6 learned_mix: hard 160/360 easy 235/240 frontier 11 per {5: 60, 6: 60, 7: 59, 8: 56, 9: 45, 10: 39, 11: 34, 12: 19, 13: 13, 14: 10} nodes/sol 8611 judge_bad 0 (73s)
+R6 learned_nomix: hard 133/360 easy 226/240 frontier 9 per {5: 60, 6: 60, 7: 57, 8: 49, 9: 36, 10: 29, 11: 29, 12: 18, 13: 12, 14: 9} nodes/sol 6337 judge_bad 0 (63s)
+R6 done in 4.2 min
+R7 selfplay: 240 tasks, solved small 102, frontier(big only) 14, unsolved 124, hindsight samples 464, fdag mean 16.3 max 39, nodes 25.6M cum 170M, lib 3944 top100mean 24.4 max 41 p2 0.1 (112s)
+R7 train: rows 250000 loss 1.587 (8s)
+R7 learned_mix: hard 145/360 easy 226/240 frontier 9 per {5: 60, 6: 60, 7: 58, 8: 48, 9: 47, 10: 29, 11: 32, 12: 16, 13: 12, 14: 9} nodes/sol 7487 judge_bad 0 (81s)
+R7 learned_nomix: hard 132/360 easy 227/240 frontier 10 per {5: 59, 6: 60, 7: 57, 8: 51, 9: 37, 10: 33, 11: 26, 12: 16, 13: 12, 14: 8} nodes/sol 7819 judge_bad 0 (73s)
+R7 done in 4.6 min
+R8 selfplay: 240 tasks, solved small 87, frontier(big only) 10, unsolved 143, hindsight samples 461, fdag mean 20.2 max 63, nodes 26.9M cum 197M, lib 4484 top100mean 25.2 max 63 p2 0.1 (124s)
+R8 train: rows 250000 loss 1.520 (9s)
+R8 learned_mix: hard 155/360 easy 232/240 frontier 10 per {5: 60, 6: 60, 7: 59, 8: 53, 9: 46, 10: 37, 11: 28, 12: 20, 13: 14, 14: 10} nodes/sol 8096 judge_bad 0 (74s)
+R8 learned_nomix: hard 139/360 easy 227/240 frontier 10 per {5: 60, 6: 60, 7: 58, 8: 49, 9: 41, 10: 35, 11: 27, 12: 16, 13: 15, 14: 5} nodes/sol 7675 judge_bad 0 (69s)
+R8 pv_mix: hard 143/360 easy 226/240 frontier 11 per {5: 60, 6: 60, 7: 58, 8: 48, 9: 42, 10: 32, 11: 34, 12: 15, 13: 13, 14: 7} nodes/sol 7437 judge_bad 0 (80s)
+R8 frozen_mix: hard 133/360 easy 223/240 frontier 10 per {5: 60, 6: 60, 7: 54, 8: 49, 9: 37, 10: 35, 11: 29, 12: 15, 13: 10, 14: 7} nodes/sol 11133 judge_bad 0 (87s)
+R8 shuffled_mix: hard 1/360 easy 131/240 frontier 6 per {5: 60, 6: 42, 7: 20, 8: 9, 9: 1, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0} nodes/sol 15984 judge_bad 0 (124s)
+R8 done in 9.6 min
+R9 selfplay: 240 tasks, solved small 92, frontier(big only) 10, unsolved 138, hindsight samples 468, fdag mean 13.6 max 23, nodes 26.5M cum 224M, lib 5035 top100mean 25.5 max 63 p2 0.1 (114s)
+R9 train: rows 250000 loss 1.510 (8s)
+R9 learned_mix: hard 153/360 easy 226/240 frontier 11 per {5: 60, 6: 60, 7: 57, 8: 49, 9: 44, 10: 39, 11: 30, 12: 18, 13: 12, 14: 10} nodes/sol 8805 judge_bad 0 (83s)
+R9 learned_nomix: hard 144/360 easy 224/240 frontier 10 per {5: 60, 6: 60, 7: 56, 8: 48, 9: 41, 10: 32, 11: 27, 12: 21, 13: 13, 14: 10} nodes/sol 8058 judge_bad 0 (76s)
+R9 done in 4.7 min
+R10 selfplay: 240 tasks, solved small 98, frontier(big only) 14, unsolved 128, hindsight samples 460, fdag mean 13.5 max 30, nodes 25.4M cum 249M, lib 5583 top100mean 26.0 max 63 p2 0.1 (116s)
+R10 train: rows 250000 loss 1.385 (8s)
+R10 learned_mix: hard 141/360 easy 229/240 frontier 10 per {5: 60, 6: 60, 7: 58, 8: 51, 9: 47, 10: 32, 11: 27, 12: 16, 13: 11, 14: 8} nodes/sol 8782 judge_bad 0 (81s)

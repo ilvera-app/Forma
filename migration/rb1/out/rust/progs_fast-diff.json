@@ -1,0 +1,62 @@
+{
+ "progs": [
+  {
+   "name": "is_surrogate_pair_end",
+   "group": "diff",
+   "scope": [
+    [
+     "p0",
+     "num"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "eq",
+    [
+     "var",
+     "p0"
+    ],
+    [
+     "lit",
+     57
+    ]
+   ],
+   "id": "mg1/fast-diff/diff.js::is_surrogate_pair_end|f0@0",
+   "how": "dec",
+   "lib": "fast-diff"
+  },
+  {
+   "name": "starts_with_pair_end",
+   "group": "diff",
+   "scope": [
+    [
+     "p0",
+     "str"
+    ]
+   ],
+   "out": "bool",
+   "expr": [
+    "somec",
+    [
+     "var",
+     "p0"
+    ],
+    "q89723",
+    [
+     "eq",
+     [
+      "var",
+      "q89723"
+     ],
+     [
+      "lit",
+      "_"
+     ]
+    ]
+   ],
+   "id": "mg1/fast-diff/diff.js::starts_with_pair_end|f0@0",
+   "how": "dec",
+   "lib": "fast-diff"
+  }
+ ]
+}

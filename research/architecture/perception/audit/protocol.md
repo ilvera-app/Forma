@@ -1,0 +1,5 @@
+# Integration review · 13 December 2026
+
+Decision. Assess the original Chapter 2 contract. Separate a bounded demonstration from real-project qualification. Preserve the declared requirement for a native receipt and independent cases. No score by addition of unrelated test counts.
+
+Use the pinned Flaskr example and the existing supplied patch. Preserve the original request and explicit interpretation, code manifests, actual SQL bindings, response, branch prediction, tests, source conflict, interrupted execution, rollback and one reloadable Chapter 1 record. One request identity from start to finish. Withhold action when its basis changes. Inject missing account filtering and wrong binding into the actual reader as well as missing evidence. Use a second account with the same submission ID. Confirm the correct historical save even after a later edit. Reject false confirmations and stale tickets. Compare revision-only and filter-presence controls. Restore and replay from a separate process. Rerun core checks and review prior failures. Use disposable data. Existing development cases remain development cases.

@@ -1,0 +1,1266 @@
+{
+  "alerts": [],
+  "authority": 0,
+  "compared": "9b2fc370b545ac9b09250c35cae6a165deedc18c59477ebae0ec0a18fb719105",
+  "groups": {
+    "git-both": {
+      "clean": {
+        "effects": {
+          "active_cells": 21978,
+          "active_correct": 20979,
+          "cells": 35964,
+          "correct": 34965,
+          "correct_on_known_vectors": 999,
+          "exact_vectors": 0,
+          "positive_cells": 11742,
+          "positive_recovered": 10743,
+          "samples": 999,
+          "withheld": 999
+        },
+        "inverse": {
+          "bad": {
+            "counts": {
+              "ambiguous": 3291,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 3340,
+              "forced_true": 3324,
+              "identical_to_usable": 999,
+              "identifiable": 6699,
+              "identifiable_false": 3355,
+              "identifiable_true": 3344,
+              "missed": 35,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 3326,
+              "usable": 6664,
+              "verified": 6664,
+              "verified_false": 3340,
+              "verified_true": 3324
+            },
+            "invert_microseconds_p50_p95": [
+              306.7,
+              566.8499999999999
+            ]
+          },
+          "full": {
+            "counts": {
+              "ambiguous": 2997,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 3495,
+              "forced_true": 3498,
+              "identical_to_usable": 999,
+              "identifiable": 6993,
+              "identifiable_false": 3495,
+              "identifiable_true": 3498,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 2997,
+              "usable": 6993,
+              "verified": 6993,
+              "verified_false": 3495,
+              "verified_true": 3498
+            },
+            "invert_microseconds_p50_p95": [
+              101.5,
+              164.41
+            ]
+          },
+          "masked": {
+            "counts": {
+              "ambiguous": 3499,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 3328,
+              "forced_true": 3163,
+              "identical_to_usable": 999,
+              "identifiable": 6491,
+              "identifiable_false": 3328,
+              "identifiable_true": 3163,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 3499,
+              "usable": 6491,
+              "verified": 6491,
+              "verified_false": 3328,
+              "verified_true": 3163
+            },
+            "invert_microseconds_p50_p95": [
+              92.3,
+              123.9
+            ]
+          },
+          "masked_bad": {
+            "counts": {
+              "ambiguous": 4066,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 2960,
+              "forced_true": 2847,
+              "identical_to_usable": 999,
+              "identifiable": 5924,
+              "identifiable_false": 3027,
+              "identifiable_true": 2897,
+              "missed": 117,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 4183,
+              "usable": 5807,
+              "verified": 5807,
+              "verified_false": 2960,
+              "verified_true": 2847
+            },
+            "invert_microseconds_p50_p95": [
+              1001.9,
+              4583.999999999998
+            ]
+          }
+        },
+        "maps": {
+          "active": 22,
+          "active_local": 21,
+          "active_local_recovered": 21,
+          "channels": 36,
+          "degree_0": 14,
+          "degree_1": 20,
+          "degree_10": 1,
+          "degree_2": 1,
+          "exact_functions": 35,
+          "fitted": 35,
+          "unknown": 1,
+          "unmodeled_high_order": 1
+        }
+      },
+      "fault": {
+        "effects": {
+          "active_cells": 21978,
+          "active_correct": 20979,
+          "cells": 35964,
+          "correct": 34965,
+          "correct_on_known_vectors": 999,
+          "exact_vectors": 0,
+          "positive_cells": 11742,
+          "positive_recovered": 10743,
+          "samples": 999,
+          "withheld": 999
+        },
+        "inverse": {
+          "bad": {
+            "counts": {
+              "ambiguous": 3291,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 3340,
+              "forced_true": 3324,
+              "identical_to_usable": 999,
+              "identifiable": 6699,
+              "identifiable_false": 3355,
+              "identifiable_true": 3344,
+              "missed": 35,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 3326,
+              "usable": 6664,
+              "verified": 6664,
+              "verified_false": 3340,
+              "verified_true": 3324
+            },
+            "invert_microseconds_p50_p95": [
+              291.0,
+              671.7499999999969
+            ]
+          },
+          "full": {
+            "counts": {
+              "ambiguous": 2997,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 3495,
+              "forced_true": 3498,
+              "identical_to_usable": 999,
+              "identifiable": 6993,
+              "identifiable_false": 3495,
+              "identifiable_true": 3498,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 2997,
+              "usable": 6993,
+              "verified": 6993,
+              "verified_false": 3495,
+              "verified_true": 3498
+            },
+            "invert_microseconds_p50_p95": [
+              87.6,
+              159.9
+            ]
+          },
+          "masked": {
+            "counts": {
+              "ambiguous": 3499,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 3328,
+              "forced_true": 3163,
+              "identical_to_usable": 999,
+              "identifiable": 6491,
+              "identifiable_false": 3328,
+              "identifiable_true": 3163,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 3499,
+              "usable": 6491,
+              "verified": 6491,
+              "verified_false": 3328,
+              "verified_true": 3163
+            },
+            "invert_microseconds_p50_p95": [
+              61.6,
+              116.11999999999998
+            ]
+          },
+          "masked_bad": {
+            "counts": {
+              "ambiguous": 4066,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 2960,
+              "forced_true": 2847,
+              "identical_to_usable": 999,
+              "identifiable": 5924,
+              "identifiable_false": 3027,
+              "identifiable_true": 2897,
+              "missed": 117,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 4183,
+              "usable": 5807,
+              "verified": 5807,
+              "verified_false": 2960,
+              "verified_true": 2847
+            },
+            "invert_microseconds_p50_p95": [
+              559.3,
+              3997.959999999997
+            ]
+          }
+        },
+        "maps": {
+          "active": 22,
+          "active_local": 21,
+          "active_local_recovered": 21,
+          "channels": 36,
+          "degree_0": 14,
+          "degree_1": 20,
+          "degree_10": 1,
+          "degree_2": 1,
+          "exact_functions": 35,
+          "fitted": 35,
+          "unknown": 1,
+          "unmodeled_high_order": 1
+        }
+      },
+      "nearest": {
+        "cases": 999,
+        "cells": 35964,
+        "forward_correct": 32087,
+        "guessed": 9990,
+        "identities": 0,
+        "missed": 992,
+        "unjustified": 2997,
+        "vectors": 116,
+        "wrong": 2528
+      },
+      "same_fitted_after_fault": true
+    },
+    "git-one": {
+      "clean": {
+        "effects": {
+          "active_cells": 10989,
+          "active_correct": 9990,
+          "cells": 17982,
+          "correct": 16983,
+          "correct_on_known_vectors": 999,
+          "exact_vectors": 0,
+          "positive_cells": 6245,
+          "positive_recovered": 5246,
+          "samples": 999,
+          "withheld": 999
+        },
+        "inverse": {
+          "bad": {
+            "counts": {
+              "ambiguous": 5384,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 2399,
+              "forced_true": 2038,
+              "identical_to_usable": 999,
+              "identifiable": 4606,
+              "identifiable_false": 2506,
+              "identifiable_true": 2100,
+              "missed": 169,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 5553,
+              "usable": 4437,
+              "verified": 4437,
+              "verified_false": 2399,
+              "verified_true": 2038
+            },
+            "invert_microseconds_p50_p95": [
+              171.3,
+              341.51
+            ]
+          },
+          "full": {
+            "counts": {
+              "ambiguous": 4493,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 2998,
+              "forced_true": 2499,
+              "identical_to_usable": 999,
+              "identifiable": 5497,
+              "identifiable_false": 2998,
+              "identifiable_true": 2499,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 4493,
+              "usable": 5497,
+              "verified": 5497,
+              "verified_false": 2998,
+              "verified_true": 2499
+            },
+            "invert_microseconds_p50_p95": [
+              73.1,
+              98.3099999999999
+            ]
+          },
+          "masked": {
+            "counts": {
+              "ambiguous": 5659,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 2331,
+              "forced_true": 2000,
+              "identical_to_usable": 999,
+              "identifiable": 4331,
+              "identifiable_false": 2331,
+              "identifiable_true": 2000,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 5659,
+              "usable": 4331,
+              "verified": 4331,
+              "verified_false": 2331,
+              "verified_true": 2000
+            },
+            "invert_microseconds_p50_p95": [
+              54.0,
+              80.01999999999998
+            ]
+          },
+          "masked_bad": {
+            "counts": {
+              "ambiguous": 6774,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 1660,
+              "forced_true": 1431,
+              "identical_to_usable": 999,
+              "identifiable": 3216,
+              "identifiable_false": 1729,
+              "identifiable_true": 1487,
+              "missed": 125,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 6899,
+              "usable": 3091,
+              "verified": 3091,
+              "verified_false": 1660,
+              "verified_true": 1431
+            },
+            "invert_microseconds_p50_p95": [
+              133.5,
+              297.18999999999994
+            ]
+          }
+        },
+        "maps": {
+          "active": 11,
+          "active_local": 10,
+          "active_local_recovered": 10,
+          "channels": 18,
+          "degree_0": 7,
+          "degree_1": 9,
+          "degree_10": 1,
+          "degree_2": 1,
+          "exact_functions": 17,
+          "fitted": 17,
+          "unknown": 1,
+          "unmodeled_high_order": 1
+        }
+      },
+      "fault": {
+        "effects": {
+          "active_cells": 10989,
+          "active_correct": 9990,
+          "cells": 17982,
+          "correct": 16983,
+          "correct_on_known_vectors": 999,
+          "exact_vectors": 0,
+          "positive_cells": 6245,
+          "positive_recovered": 5246,
+          "samples": 999,
+          "withheld": 999
+        },
+        "inverse": {
+          "bad": {
+            "counts": {
+              "ambiguous": 5384,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 2399,
+              "forced_true": 2038,
+              "identical_to_usable": 999,
+              "identifiable": 4606,
+              "identifiable_false": 2506,
+              "identifiable_true": 2100,
+              "missed": 169,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 5553,
+              "usable": 4437,
+              "verified": 4437,
+              "verified_false": 2399,
+              "verified_true": 2038
+            },
+            "invert_microseconds_p50_p95": [
+              166.5,
+              339.51
+            ]
+          },
+          "full": {
+            "counts": {
+              "ambiguous": 4493,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 2998,
+              "forced_true": 2499,
+              "identical_to_usable": 999,
+              "identifiable": 5497,
+              "identifiable_false": 2998,
+              "identifiable_true": 2499,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 4493,
+              "usable": 5497,
+              "verified": 5497,
+              "verified_false": 2998,
+              "verified_true": 2499
+            },
+            "invert_microseconds_p50_p95": [
+              64.9,
+              102.32999999999997
+            ]
+          },
+          "masked": {
+            "counts": {
+              "ambiguous": 5659,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 2331,
+              "forced_true": 2000,
+              "identical_to_usable": 999,
+              "identifiable": 4331,
+              "identifiable_false": 2331,
+              "identifiable_true": 2000,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 5659,
+              "usable": 4331,
+              "verified": 4331,
+              "verified_false": 2331,
+              "verified_true": 2000
+            },
+            "invert_microseconds_p50_p95": [
+              52.7,
+              80.91
+            ]
+          },
+          "masked_bad": {
+            "counts": {
+              "ambiguous": 6774,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 1660,
+              "forced_true": 1431,
+              "identical_to_usable": 999,
+              "identifiable": 3216,
+              "identifiable_false": 1729,
+              "identifiable_true": 1487,
+              "missed": 125,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 6899,
+              "usable": 3091,
+              "verified": 3091,
+              "verified_false": 1660,
+              "verified_true": 1431
+            },
+            "invert_microseconds_p50_p95": [
+              112.6,
+              248.23999999999987
+            ]
+          }
+        },
+        "maps": {
+          "active": 11,
+          "active_local": 10,
+          "active_local_recovered": 10,
+          "channels": 18,
+          "degree_0": 7,
+          "degree_1": 9,
+          "degree_10": 1,
+          "degree_2": 1,
+          "exact_functions": 17,
+          "fitted": 17,
+          "unknown": 1,
+          "unmodeled_high_order": 1
+        }
+      },
+      "nearest": {
+        "cases": 999,
+        "cells": 17982,
+        "forward_correct": 16090,
+        "guessed": 9990,
+        "identities": 0,
+        "missed": 616,
+        "unjustified": 4493,
+        "vectors": 197,
+        "wrong": 2840
+      },
+      "same_fitted_after_fault": true
+    },
+    "package-both": {
+      "clean": {
+        "effects": {
+          "active_cells": 19980,
+          "active_correct": 19980,
+          "cells": 37962,
+          "correct": 37962,
+          "correct_on_known_vectors": 999,
+          "exact_vectors": 999,
+          "positive_cells": 9990,
+          "positive_recovered": 9990,
+          "samples": 999
+        },
+        "inverse": {
+          "bad": {
+            "counts": {
+              "ambiguous": 533,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 466,
+              "forced_false": 4739,
+              "forced_true": 4718,
+              "identical_to_usable": 999,
+              "identifiable": 9457,
+              "identifiable_false": 4739,
+              "identifiable_true": 4718,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 533,
+              "usable": 9457,
+              "verified": 9457,
+              "verified_false": 4739,
+              "verified_true": 4718
+            },
+            "invert_microseconds_p50_p95": [
+              389.8,
+              781.6899999999998
+            ]
+          },
+          "full": {
+            "counts": {
+              "ambiguous": 0,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 999,
+              "forced_false": 4995,
+              "forced_true": 4995,
+              "identical_to_usable": 999,
+              "identifiable": 9990,
+              "identifiable_false": 4995,
+              "identifiable_true": 4995,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 0,
+              "usable": 9990,
+              "verified": 9990,
+              "verified_false": 4995,
+              "verified_true": 4995
+            },
+            "invert_microseconds_p50_p95": [
+              161.4,
+              208.56999999999994
+            ]
+          },
+          "masked": {
+            "counts": {
+              "ambiguous": 668,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 665,
+              "forced_false": 4664,
+              "forced_true": 4658,
+              "identical_to_usable": 999,
+              "identifiable": 9322,
+              "identifiable_false": 4664,
+              "identifiable_true": 4658,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 668,
+              "usable": 9322,
+              "verified": 9322,
+              "verified_false": 4664,
+              "verified_true": 4658
+            },
+            "invert_microseconds_p50_p95": [
+              112.9,
+              154.3099999999999
+            ]
+          },
+          "masked_bad": {
+            "counts": {
+              "ambiguous": 2121,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 292,
+              "forced_false": 3941,
+              "forced_true": 3928,
+              "identical_to_usable": 999,
+              "identifiable": 7869,
+              "identifiable_false": 3941,
+              "identifiable_true": 3928,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 2121,
+              "usable": 7869,
+              "verified": 7869,
+              "verified_false": 3941,
+              "verified_true": 3928
+            },
+            "invert_microseconds_p50_p95": [
+              351.0,
+              687.5099999999996
+            ]
+          }
+        },
+        "maps": {
+          "active": 20,
+          "active_local": 20,
+          "active_local_recovered": 20,
+          "channels": 38,
+          "degree_0": 18,
+          "degree_1": 20,
+          "exact_functions": 38,
+          "fitted": 38
+        }
+      },
+      "fault": {
+        "effects": {
+          "active_cells": 19980,
+          "active_correct": 19980,
+          "cells": 37962,
+          "correct": 37962,
+          "correct_on_known_vectors": 999,
+          "exact_vectors": 999,
+          "positive_cells": 9990,
+          "positive_recovered": 9990,
+          "samples": 999
+        },
+        "inverse": {
+          "bad": {
+            "counts": {
+              "ambiguous": 533,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 466,
+              "forced_false": 4739,
+              "forced_true": 4718,
+              "identical_to_usable": 999,
+              "identifiable": 9457,
+              "identifiable_false": 4739,
+              "identifiable_true": 4718,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 533,
+              "usable": 9457,
+              "verified": 9457,
+              "verified_false": 4739,
+              "verified_true": 4718
+            },
+            "invert_microseconds_p50_p95": [
+              451.9,
+              864.66
+            ]
+          },
+          "full": {
+            "counts": {
+              "ambiguous": 0,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 999,
+              "forced_false": 4995,
+              "forced_true": 4995,
+              "identical_to_usable": 999,
+              "identifiable": 9990,
+              "identifiable_false": 4995,
+              "identifiable_true": 4995,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 0,
+              "usable": 9990,
+              "verified": 9990,
+              "verified_false": 4995,
+              "verified_true": 4995
+            },
+            "invert_microseconds_p50_p95": [
+              156.7,
+              204.75999999999993
+            ]
+          },
+          "masked": {
+            "counts": {
+              "ambiguous": 668,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 665,
+              "forced_false": 4664,
+              "forced_true": 4658,
+              "identical_to_usable": 999,
+              "identifiable": 9322,
+              "identifiable_false": 4664,
+              "identifiable_true": 4658,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 668,
+              "usable": 9322,
+              "verified": 9322,
+              "verified_false": 4664,
+              "verified_true": 4658
+            },
+            "invert_microseconds_p50_p95": [
+              128.8,
+              171.67999999999992
+            ]
+          },
+          "masked_bad": {
+            "counts": {
+              "ambiguous": 2121,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 292,
+              "forced_false": 3941,
+              "forced_true": 3928,
+              "identical_to_usable": 999,
+              "identifiable": 7869,
+              "identifiable_false": 3941,
+              "identifiable_true": 3928,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 2121,
+              "usable": 7869,
+              "verified": 7869,
+              "verified_false": 3941,
+              "verified_true": 3928
+            },
+            "invert_microseconds_p50_p95": [
+              469.9,
+              5085.449999999995
+            ]
+          }
+        },
+        "maps": {
+          "active": 20,
+          "active_local": 20,
+          "active_local_recovered": 20,
+          "channels": 38,
+          "degree_0": 18,
+          "degree_1": 20,
+          "exact_functions": 38,
+          "fitted": 38
+        }
+      },
+      "nearest": {
+        "cases": 999,
+        "cells": 37962,
+        "forward_correct": 34220,
+        "guessed": 9990,
+        "identities": 0,
+        "missed": 1871,
+        "unjustified": 0,
+        "vectors": 0,
+        "wrong": 1871
+      },
+      "same_fitted_after_fault": true
+    },
+    "package-one": {
+      "clean": {
+        "effects": {
+          "active_cells": 9990,
+          "active_correct": 9990,
+          "cells": 18981,
+          "correct": 18981,
+          "correct_on_known_vectors": 999,
+          "exact_vectors": 999,
+          "positive_cells": 4995,
+          "positive_recovered": 4995,
+          "samples": 999
+        },
+        "inverse": {
+          "bad": {
+            "counts": {
+              "ambiguous": 5330,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 466,
+              "forced_false": 2395,
+              "forced_true": 2265,
+              "identical_to_usable": 999,
+              "identifiable": 4660,
+              "identifiable_false": 2395,
+              "identifiable_true": 2265,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 5330,
+              "usable": 4660,
+              "verified": 4660,
+              "verified_false": 2395,
+              "verified_true": 2265
+            },
+            "invert_microseconds_p50_p95": [
+              248.1,
+              496.4999999999999
+            ]
+          },
+          "full": {
+            "counts": {
+              "ambiguous": 0,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 999,
+              "forced_false": 4995,
+              "forced_true": 4995,
+              "identical_to_usable": 999,
+              "identifiable": 9990,
+              "identifiable_false": 4995,
+              "identifiable_true": 4995,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 0,
+              "usable": 9990,
+              "verified": 9990,
+              "verified_false": 4995,
+              "verified_true": 4995
+            },
+            "invert_microseconds_p50_p95": [
+              84.5,
+              121.28999999999982
+            ]
+          },
+          "masked": {
+            "counts": {
+              "ambiguous": 3329,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 3338,
+              "forced_true": 3323,
+              "identical_to_usable": 999,
+              "identifiable": 6661,
+              "identifiable_false": 3338,
+              "identifiable_true": 3323,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 3329,
+              "usable": 6661,
+              "verified": 6661,
+              "verified_false": 3338,
+              "verified_true": 3323
+            },
+            "invert_microseconds_p50_p95": [
+              62.2,
+              95.91999999999989
+            ]
+          },
+          "masked_bad": {
+            "counts": {
+              "ambiguous": 6911,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 1572,
+              "forced_true": 1507,
+              "identical_to_usable": 999,
+              "identifiable": 3079,
+              "identifiable_false": 1572,
+              "identifiable_true": 1507,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 6911,
+              "usable": 3079,
+              "verified": 3079,
+              "verified_false": 1572,
+              "verified_true": 1507
+            },
+            "invert_microseconds_p50_p95": [
+              153.3,
+              305.18999999999994
+            ]
+          }
+        },
+        "maps": {
+          "active": 10,
+          "active_local": 10,
+          "active_local_recovered": 10,
+          "channels": 19,
+          "degree_0": 9,
+          "degree_1": 10,
+          "exact_functions": 19,
+          "fitted": 19
+        }
+      },
+      "fault": {
+        "effects": {
+          "active_cells": 9990,
+          "active_correct": 9990,
+          "cells": 18981,
+          "correct": 18981,
+          "correct_on_known_vectors": 999,
+          "exact_vectors": 999,
+          "positive_cells": 4995,
+          "positive_recovered": 4995,
+          "samples": 999
+        },
+        "inverse": {
+          "bad": {
+            "counts": {
+              "ambiguous": 5330,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 466,
+              "forced_false": 2395,
+              "forced_true": 2265,
+              "identical_to_usable": 999,
+              "identifiable": 4660,
+              "identifiable_false": 2395,
+              "identifiable_true": 2265,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 5330,
+              "usable": 4660,
+              "verified": 4660,
+              "verified_false": 2395,
+              "verified_true": 2265
+            },
+            "invert_microseconds_p50_p95": [
+              379.5,
+              704.4199999999997
+            ]
+          },
+          "full": {
+            "counts": {
+              "ambiguous": 0,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 999,
+              "forced_false": 4995,
+              "forced_true": 4995,
+              "identical_to_usable": 999,
+              "identifiable": 9990,
+              "identifiable_false": 4995,
+              "identifiable_true": 4995,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 0,
+              "usable": 9990,
+              "verified": 9990,
+              "verified_false": 4995,
+              "verified_true": 4995
+            },
+            "invert_microseconds_p50_p95": [
+              72.3,
+              115.0
+            ]
+          },
+          "masked": {
+            "counts": {
+              "ambiguous": 3329,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 3338,
+              "forced_true": 3323,
+              "identical_to_usable": 999,
+              "identifiable": 6661,
+              "identifiable_false": 3338,
+              "identifiable_true": 3323,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 3329,
+              "usable": 6661,
+              "verified": 6661,
+              "verified_false": 3338,
+              "verified_true": 3323
+            },
+            "invert_microseconds_p50_p95": [
+              65.4,
+              93.14999999999995
+            ]
+          },
+          "masked_bad": {
+            "counts": {
+              "ambiguous": 6911,
+              "bits": 9990,
+              "conflicts": 0,
+              "distinct_states": 0,
+              "forced_false": 1572,
+              "forced_true": 1507,
+              "identical_to_usable": 999,
+              "identifiable": 3079,
+              "identifiable_false": 1572,
+              "identifiable_true": 1507,
+              "missed": 0,
+              "outright_wrong": 0,
+              "queries": 999,
+              "unjustified": 0,
+              "unresolved": 6911,
+              "usable": 3079,
+              "verified": 3079,
+              "verified_false": 1572,
+              "verified_true": 1507
+            },
+            "invert_microseconds_p50_p95": [
+              271.2,
+              2185.469999999999
+            ]
+          }
+        },
+        "maps": {
+          "active": 10,
+          "active_local": 10,
+          "active_local_recovered": 10,
+          "channels": 19,
+          "degree_0": 9,
+          "degree_1": 10,
+          "exact_functions": 19,
+          "fitted": 19
+        }
+      },
+      "nearest": {
+        "cases": 999,
+        "cells": 18981,
+        "forward_correct": 17110,
+        "guessed": 9990,
+        "identities": 0,
+        "missed": 1871,
+        "unjustified": 0,
+        "vectors": 0,
+        "wrong": 1871
+      },
+      "same_fitted_after_fault": true
+    }
+  },
+  "learning": {
+    "fit": "6d2a04c12464edda1af425ded654fb65734f983c97d94ec83b5f199c99ab72ea",
+    "seconds": 0.03285
+  },
+  "locked": "6f036f8e98da8ba7795a65ecc5c566a70e33dd9921db53b1aa03cfe7dfdf76d9",
+  "models": "6d2a04c12464edda1af425ded654fb65734f983c97d94ec83b5f199c99ab72ea",
+  "pooled": {
+    "ambiguous": 110110,
+    "bits": 319680,
+    "conflicts": 0,
+    "distinct_states": 7774,
+    "forced_false": 106300,
+    "forced_true": 102378,
+    "identical_to_usable": 31968,
+    "identifiable": 209570,
+    "identifiable_false": 106816,
+    "identifiable_true": 102754,
+    "missed": 892,
+    "outright_wrong": 0,
+    "queries": 31968,
+    "unjustified": 0,
+    "unresolved": 111002,
+    "usable": 208678,
+    "verified": 208678,
+    "verified_false": 106300,
+    "verified_true": 102378
+  },
+  "relationships": {
+    "active": 126,
+    "active_local": 122,
+    "active_local_recovered": 122,
+    "channels": 222,
+    "degree_0": 96,
+    "degree_1": 118,
+    "degree_10": 4,
+    "degree_2": 4,
+    "exact_functions": 218,
+    "fitted": 218,
+    "unknown": 4,
+    "unmodeled_high_order": 4
+  },
+  "seconds": 150.464,
+  "separation": {
+    "random-00": 0,
+    "random-01": 1,
+    "random-02": 1,
+    "random-03": 1,
+    "random-04": 0,
+    "random-05": 1,
+    "random-06": 1,
+    "random-07": 0,
+    "random-08": 0,
+    "random-09": 0,
+    "random-10": 0,
+    "random-11": 1,
+    "random-12": 0,
+    "random-13": 0,
+    "random-14": 0,
+    "random-15": 0,
+    "random-16": 0,
+    "random-17": 0,
+    "random-18": 0,
+    "random-19": 0,
+    "separated": 4,
+    "single": 0
+  },
+  "status": "finite requirements met",
+  "versions": {
+    "git": {
+      "held": {
+        "original": "1a7e04a430f43f5a34f64f9dd00c488a5acdf84ee2c9322e37af535422f8f9b9",
+        "public": "89fd32945a7af2fd0b00f8750145ba0f94d59b2f9878b113a9e976020dd8ddaa",
+        "seconds": 555.8177,
+        "steps": 1024,
+        "version": {
+          "binary": "3cbd024d9d11ef08bd6a0cb5a973613c50825b4952bc6006f3f4222f436091e5",
+          "tool": "git",
+          "version": "git version 2.52.0.windows.1"
+        }
+      },
+      "study": {
+        "original": "0567e31c73d0ff3ba3593f77969a2b44fdc98d1a260e927d80b81a832ebfab40",
+        "public": "cf05aef164b1661535182fd0af3696beb9a4332850d4da90051e740c9ba2f63b",
+        "seconds": 27.9396,
+        "steps": 25,
+        "version": {
+          "binary": "3cbd024d9d11ef08bd6a0cb5a973613c50825b4952bc6006f3f4222f436091e5",
+          "tool": "git",
+          "version": "git version 2.52.0.windows.1"
+        }
+      }
+    },
+    "package": {
+      "held": {
+        "original": "a9556219fa7935266383f9e0a8f96d94ebbdf39b73b03dca244173ed92987eda",
+        "public": "a0013df7dd096331f488663a55bf368234b63b3f0048a1e0cb8d32939e17185f",
+        "seconds": 235.4252,
+        "steps": 1024,
+        "version": {
+          "python": "3.12.10",
+          "reader": "18260859ce1d1eed53a996f445e4dbdec851c9d398de0306c1ee9fba3fd53179",
+          "tool": "package",
+          "writer": "78.1.0"
+        }
+      },
+      "study": {
+        "original": "2a5273777f05b903793b6f530e1da09de78aee0e071949bc14cc501907d992e4",
+        "public": "fb965d7be144e17814bd2f8117df6fb3e62e7f258fa6935ee898ce95760dbe98",
+        "seconds": 5.3405,
+        "steps": 25,
+        "version": {
+          "python": "3.12.10",
+          "reader": "18260859ce1d1eed53a996f445e4dbdec851c9d398de0306c1ee9fba3fd53179",
+          "tool": "package",
+          "writer": "78.1.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,702 @@
+[
+ {
+  "step": 1,
+  "name": "docs",
+  "dirty": [],
+  "changed": [],
+  "groups": [],
+  "why": {},
+  "cost": 6.353,
+  "full": 400.0258,
+  "tests": 0,
+  "all": 25
+ },
+ {
+  "step": 2,
+  "name": "edit 1",
+  "dirty": [
+   "A",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "A"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "I": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   ],
+   "A": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+   ]
+  },
+  "cost": 312.0656,
+  "full": 339.7857,
+  "tests": 4,
+  "all": 25
+ },
+ {
+  "step": 3,
+  "name": "insert 5",
+  "dirty": [
+   "F",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "F"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "I": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   ],
+   "F": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 5"
+   ]
+  },
+  "cost": 222.2329,
+  "full": 339.0817,
+  "tests": 4,
+  "all": 25
+ },
+ {
+  "step": 4,
+  "name": "edit 2",
+  "dirty": [
+   "B",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "B"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "I": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   ],
+   "B": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 2"
+   ]
+  },
+  "cost": 290.5868,
+  "full": 356.2978,
+  "tests": 4,
+  "all": 25
+ },
+ {
+  "step": 5,
+  "name": "orphan",
+  "dirty": [],
+  "changed": [],
+  "groups": [],
+  "why": {},
+  "cost": 8.9323,
+  "full": 338.017,
+  "tests": 4,
+  "all": 25
+ },
+ {
+  "step": 6,
+  "name": "join",
+  "dirty": [
+   "I"
+  ],
+  "changed": [
+   "I"
+  ],
+  "groups": [
+   "project"
+  ],
+  "why": {
+   "I": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   ]
+  },
+  "cost": 195.2208,
+  "full": 313.1537,
+  "tests": 5,
+  "all": 25
+ },
+ {
+  "step": 7,
+  "name": "equivalent banner",
+  "dirty": [
+   "I"
+  ],
+  "changed": [],
+  "groups": [],
+  "why": {
+   "I": [
+    "exists|flaskr/templates/banner.html"
+   ]
+  },
+  "cost": 228.2943,
+  "full": 323.6435,
+  "tests": 2,
+  "all": 25
+ },
+ {
+  "step": 8,
+  "name": "old fallback",
+  "dirty": [],
+  "changed": [],
+  "groups": [],
+  "why": {},
+  "cost": 9.2705,
+  "full": 328.1312,
+  "tests": 1,
+  "all": 24
+ },
+ {
+  "step": 9,
+  "name": "new banner",
+  "dirty": [
+   "I"
+  ],
+  "changed": [
+   "I"
+  ],
+  "groups": [
+   "project"
+  ],
+  "why": {
+   "I": [
+    "file|flaskr/templates/banner.html"
+   ]
+  },
+  "cost": 136.264,
+  "full": 331.0873,
+  "tests": 3,
+  "all": 24
+ },
+ {
+  "step": 10,
+  "name": "edit form",
+  "dirty": [
+   "A",
+   "B",
+   "F"
+  ],
+  "changed": [],
+  "groups": [],
+  "why": {
+   "F": [
+    "file|flaskr/templates/blog/update.html"
+   ],
+   "A": [
+    "file|flaskr/templates/blog/update.html"
+   ],
+   "B": [
+    "file|flaskr/templates/blog/update.html"
+   ]
+  },
+  "cost": 341.3749,
+  "full": 326.6641,
+  "tests": 3,
+  "all": 24
+ },
+ {
+  "step": 11,
+  "name": "parent",
+  "dirty": [
+   "A",
+   "B",
+   "C",
+   "F",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "A",
+   "B",
+   "F",
+   "C"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "A": [
+    "file|flaskr/templates/base.html"
+   ],
+   "C": [
+    "file|flaskr/templates/base.html"
+   ],
+   "I": [
+    "file|flaskr/templates/base.html"
+   ],
+   "F": [
+    "file|flaskr/templates/base.html"
+   ],
+   "B": [
+    "file|flaskr/templates/base.html"
+   ]
+  },
+  "cost": 611.0916,
+  "full": 331.632,
+  "tests": 3,
+  "all": 24
+ },
+ {
+  "step": 12,
+  "name": "environment",
+  "dirty": [
+   "A",
+   "B",
+   "C",
+   "F",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "A",
+   "B",
+   "F",
+   "C"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "A": [
+    "setting|@FORMA_TEST_PREFIX"
+   ],
+   "C": [
+    "setting|@FORMA_TEST_PREFIX"
+   ],
+   "I": [
+    "setting|@FORMA_TEST_PREFIX"
+   ],
+   "F": [
+    "setting|@FORMA_TEST_PREFIX"
+   ],
+   "B": [
+    "setting|@FORMA_TEST_PREFIX"
+   ]
+  },
+  "cost": 573.1961,
+  "full": 321.3913,
+  "tests": 1,
+  "all": 24
+ },
+ {
+  "step": 13,
+  "name": "flag",
+  "dirty": [
+   "A",
+   "B",
+   "C",
+   "F",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "A",
+   "B",
+   "F",
+   "C"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "A": [
+    "exists|instance/feature.flag"
+   ],
+   "C": [
+    "exists|instance/feature.flag"
+   ],
+   "I": [
+    "exists|instance/feature.flag"
+   ],
+   "F": [
+    "exists|instance/feature.flag"
+   ],
+   "B": [
+    "exists|instance/feature.flag"
+   ]
+  },
+  "cost": 586.2099,
+  "full": 324.0293,
+  "tests": 1,
+  "all": 24
+ },
+ {
+  "step": 14,
+  "name": "shadowed setting",
+  "dirty": [
+   "A",
+   "B",
+   "C",
+   "F",
+   "I"
+  ],
+  "changed": [],
+  "groups": [],
+  "why": {
+   "A": [
+    "setting|@FORMA_TEST_PREFIX"
+   ],
+   "C": [
+    "setting|@FORMA_TEST_PREFIX"
+   ],
+   "I": [
+    "setting|@FORMA_TEST_PREFIX"
+   ],
+   "F": [
+    "setting|@FORMA_TEST_PREFIX"
+   ],
+   "B": [
+    "setting|@FORMA_TEST_PREFIX"
+   ]
+  },
+  "cost": 516.7691,
+  "full": 332.4976,
+  "tests": 1,
+  "all": 24
+ },
+ {
+  "step": 15,
+  "name": "enable plugin",
+  "dirty": [
+   "A",
+   "B",
+   "C",
+   "F",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "A",
+   "B",
+   "F",
+   "C"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "A": [
+    "listing|instance/plugins"
+   ],
+   "C": [
+    "listing|instance/plugins"
+   ],
+   "I": [
+    "listing|instance/plugins"
+   ],
+   "F": [
+    "listing|instance/plugins"
+   ],
+   "B": [
+    "listing|instance/plugins"
+   ]
+  },
+  "cost": 474.0223,
+  "full": 339.8011,
+  "tests": 1,
+  "all": 24
+ },
+ {
+  "step": 16,
+  "name": "remove plugin",
+  "dirty": [
+   "A",
+   "B",
+   "C",
+   "F",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "A",
+   "B",
+   "F",
+   "C"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "A": [
+    "listing|instance/plugins"
+   ],
+   "C": [
+    "listing|instance/plugins"
+   ],
+   "I": [
+    "listing|instance/plugins"
+   ],
+   "F": [
+    "listing|instance/plugins"
+   ],
+   "B": [
+    "listing|instance/plugins"
+   ]
+  },
+  "cost": 492.0556,
+  "full": 328.3096,
+  "tests": 1,
+  "all": 24
+ },
+ {
+  "step": 17,
+  "name": "remove flag",
+  "dirty": [
+   "A",
+   "B",
+   "C",
+   "F",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "A",
+   "B",
+   "F",
+   "C"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "A": [
+    "exists|instance/feature.flag"
+   ],
+   "C": [
+    "exists|instance/feature.flag"
+   ],
+   "I": [
+    "exists|instance/feature.flag"
+   ],
+   "F": [
+    "exists|instance/feature.flag"
+   ],
+   "B": [
+    "exists|instance/feature.flag"
+   ]
+  },
+  "cost": 503.8456,
+  "full": 406.9578,
+  "tests": 1,
+  "all": 24
+ },
+ {
+  "step": 18,
+  "name": "account",
+  "dirty": [
+   "A",
+   "B",
+   "C",
+   "F",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "A",
+   "B",
+   "F",
+   "C"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "F": [
+    "query|SELECT * FROM user WHERE id = 1",
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 5"
+   ],
+   "A": [
+    "query|SELECT * FROM user WHERE id = 1",
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+   ],
+   "C": [
+    "query|SELECT * FROM user WHERE id = 1"
+   ],
+   "B": [
+    "query|SELECT * FROM user WHERE id = 1",
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 2"
+   ],
+   "I": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   ]
+  },
+  "cost": 542.5329,
+  "full": 330.4553,
+  "tests": 5,
+  "all": 24
+ },
+ {
+  "step": 19,
+  "name": "delete 5",
+  "dirty": [
+   "F",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "F"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "I": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   ],
+   "F": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 5"
+   ]
+  },
+  "cost": 201.5437,
+  "full": 325.8623,
+  "tests": 4,
+  "all": 24
+ },
+ {
+  "step": 20,
+  "name": "edit form again",
+  "dirty": [
+   "A",
+   "B"
+  ],
+  "changed": [],
+  "groups": [],
+  "why": {
+   "A": [
+    "file|flaskr/templates/blog/update.html"
+   ],
+   "B": [
+    "file|flaskr/templates/blog/update.html"
+   ]
+  },
+  "cost": 207.0624,
+  "full": 324.9768,
+  "tests": 3,
+  "all": 24
+ },
+ {
+  "step": 21,
+  "name": "unrelated user",
+  "dirty": [],
+  "changed": [],
+  "groups": [],
+  "why": {},
+  "cost": 8.2401,
+  "full": 323.9404,
+  "tests": 5,
+  "all": 24
+ },
+ {
+  "step": 22,
+  "name": "empty",
+  "dirty": [
+   "A",
+   "B",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "A",
+   "B"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "I": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   ],
+   "A": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+   ],
+   "B": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 2"
+   ]
+  },
+  "cost": 290.9997,
+  "full": 311.5378,
+  "tests": 4,
+  "all": 24
+ },
+ {
+  "step": 23,
+  "name": "first row",
+  "dirty": [
+   "A",
+   "I"
+  ],
+  "changed": [
+   "I",
+   "A"
+  ],
+  "groups": [
+   "editing",
+   "project",
+   "writing"
+  ],
+  "why": {
+   "I": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id ORDER BY created DESC"
+   ],
+   "A": [
+    "query|SELECT p.id, title, body, created, author_id, username FROM post p JOIN user u ON p.author_id = u.id WHERE p.id = 1"
+   ]
+  },
+  "cost": 238.108,
+  "full": 323.317,
+  "tests": 4,
+  "all": 22
+ },
+ {
+  "step": 24,
+  "name": "create template",
+  "dirty": [
+   "C"
+  ],
+  "changed": [],
+  "groups": [],
+  "why": {
+   "C": [
+    "file|flaskr/templates/blog/create.html"
+   ]
+  },
+  "cost": 124.4448,
+  "full": 323.6412,
+  "tests": 3,
+  "all": 24
+ }
+]

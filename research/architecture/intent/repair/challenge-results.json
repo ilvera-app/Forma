@@ -1,0 +1,1096 @@
+{
+  "prior": {
+    "counts": {
+      "n": 40,
+      "exact": 19,
+      "empty": 0,
+      "background": 10,
+      "lost": 2,
+      "reversed": 0,
+      "vetoes": 15,
+      "extra": 25
+    },
+    "errors": [
+      [
+        "The shift before mine was supposed to benchmark Sable.",
+        [],
+        [
+          "0edit",
+          "0speed"
+        ]
+      ],
+      [
+        "The shift before mine was supposed to benchmark Sable. Now it's your turn to do it.",
+        [
+          "0speed"
+        ],
+        [
+          "0edit",
+          "0speed"
+        ]
+      ],
+      [
+        "If we ever decide to modify Kite we'll need another review.",
+        [],
+        [
+          "1!edit",
+          "1docs"
+        ]
+      ],
+      [
+        "Last Monday I asked Jo to test Sable.",
+        [],
+        [
+          "0test"
+        ]
+      ],
+      [
+        "Kite already has a backup. I'm telling you for context.",
+        [],
+        [
+          "1!edit",
+          "1backup"
+        ]
+      ],
+      [
+        "Kite already has a backup. Make another one before lunch.",
+        [
+          "1backup"
+        ],
+        [
+          "1backup",
+          "1restart"
+        ]
+      ],
+      [
+        "The handover document lists a restart of Sable at midnight.",
+        [],
+        [
+          "0!docs",
+          "0restart"
+        ]
+      ],
+      [
+        "Schedule aside, restart Sable right away.",
+        [
+          "0restart"
+        ],
+        [
+          "0restart",
+          "0speed"
+        ]
+      ],
+      [
+        "When I joined, the team used to compile Kite by hand.",
+        [],
+        [
+          "1build"
+        ]
+      ],
+      [
+        "Printing Kite was my job this afternoon.",
+        [],
+        [
+          "1edit",
+          "1speed"
+        ]
+      ],
+      [
+        "Printing Kite is your job this afternoon.",
+        [
+          "1print"
+        ],
+        [
+          "1edit",
+          "1speed"
+        ]
+      ],
+      [
+        "The discussion was about the design of Sable.",
+        [],
+        [
+          "0design"
+        ]
+      ],
+      [
+        "I'd like your opinion about the design of Sable.",
+        [
+          "0design"
+        ],
+        [
+          "0!docs",
+          "0design"
+        ]
+      ],
+      [
+        "QA found that Sable and Kite both passed.",
+        [],
+        [
+          "0test"
+        ]
+      ],
+      [
+        "The old requirement was to translate Kite into Italian.",
+        [],
+        [
+          "1translate"
+        ]
+      ],
+      [
+        "I want a snapshot of Sable but no backup of Kite.",
+        [
+          "0backup",
+          "1!backup"
+        ],
+        [
+          "0backup",
+          "1!build"
+        ]
+      ],
+      [
+        "I want a snapshot of Kite but no backup of Sable.",
+        [
+          "1backup",
+          "0!backup"
+        ],
+        [
+          "0!test",
+          "1backup"
+        ]
+      ],
+      [
+        "Run regression tests across Sable, Kite and Amber.",
+        [
+          "0test",
+          "1test",
+          "2test"
+        ],
+        [
+          "0test"
+        ]
+      ],
+      [
+        "Please leave Sable, Kite and Amber untouched.",
+        [
+          "0!edit",
+          "1!edit",
+          "2!edit"
+        ],
+        [
+          "0!edit",
+          "0!test",
+          "1!edit",
+          "2!edit"
+        ]
+      ],
+      [
+        "A printout of Sable and a summary of Kite, please.",
+        [
+          "0print",
+          "1summarize"
+        ],
+        [
+          "0print"
+        ]
+      ],
+      [
+        "A printout of Kite and a summary of Sable, please.",
+        [
+          "1print",
+          "0summarize"
+        ],
+        [
+          "0test",
+          "1print"
+        ]
+      ]
+    ],
+    "proposals": [
+      [
+        "0edit",
+        "0speed"
+      ],
+      [
+        "0edit",
+        "0speed"
+      ],
+      [
+        "1!edit",
+        "1docs"
+      ],
+      [
+        "1edit"
+      ],
+      [
+        "0test"
+      ],
+      [
+        "0test"
+      ],
+      [
+        "1!edit",
+        "1backup"
+      ],
+      [
+        "1backup",
+        "1restart"
+      ],
+      [
+        "0!docs",
+        "0restart"
+      ],
+      [
+        "0restart",
+        "0speed"
+      ],
+      [
+        "1build"
+      ],
+      [
+        "1build"
+      ],
+      [
+        "1edit",
+        "1speed"
+      ],
+      [
+        "1edit",
+        "1speed"
+      ],
+      [
+        "0design"
+      ],
+      [
+        "0!docs",
+        "0design"
+      ],
+      [
+        "0test"
+      ],
+      [
+        "0test",
+        "1test"
+      ],
+      [
+        "1translate"
+      ],
+      [
+        "1translate"
+      ],
+      [
+        "0!edit",
+        "1edit"
+      ],
+      [
+        "0edit",
+        "1!edit"
+      ],
+      [
+        "0test",
+        "1!test"
+      ],
+      [
+        "0!test",
+        "1test"
+      ],
+      [
+        "0speed",
+        "1design"
+      ],
+      [
+        "0design",
+        "1speed"
+      ],
+      [
+        "0backup",
+        "1!build"
+      ],
+      [
+        "0!test",
+        "1backup"
+      ],
+      [
+        "0test"
+      ],
+      [
+        "0!edit",
+        "0!test",
+        "1!edit",
+        "2!edit"
+      ],
+      [
+        "0!edit",
+        "0speed"
+      ],
+      [
+        "1!edit",
+        "1speed"
+      ],
+      [
+        "0design",
+        "0test"
+      ],
+      [
+        "1design",
+        "1test"
+      ],
+      [
+        "0!restart",
+        "1install"
+      ],
+      [
+        "0install",
+        "1!restart"
+      ],
+      [
+        "0print"
+      ],
+      [
+        "0test",
+        "1print"
+      ],
+      [
+        "0!edit",
+        "1design",
+        "2test"
+      ],
+      [
+        "0test",
+        "1design",
+        "2!edit"
+      ]
+    ]
+  },
+  "first": {
+    "counts": {
+      "n": 40,
+      "exact": 28,
+      "empty": 10,
+      "background": 10,
+      "lost": 2,
+      "reversed": 0,
+      "vetoes": 15,
+      "extra": 4
+    },
+    "errors": [
+      [
+        "The shift before mine was supposed to benchmark Sable. Now it's your turn to do it.",
+        [
+          "0speed"
+        ],
+        []
+      ],
+      [
+        "We've decided. Please modify Kite.",
+        [
+          "1edit"
+        ],
+        []
+      ],
+      [
+        "Kite already has a backup. Make another one before lunch.",
+        [
+          "1backup"
+        ],
+        [
+          "1!backup",
+          "1restart"
+        ]
+      ],
+      [
+        "Schedule aside, restart Sable right away.",
+        [
+          "0restart"
+        ],
+        [
+          "0restart",
+          "0speed"
+        ]
+      ],
+      [
+        "Printing Kite is your job this afternoon.",
+        [
+          "1print"
+        ],
+        []
+      ],
+      [
+        "I'd like your opinion about the design of Sable.",
+        [
+          "0design"
+        ],
+        []
+      ],
+      [
+        "Could you verify that Sable and Kite both pass?",
+        [
+          "0test",
+          "1test"
+        ],
+        []
+      ],
+      [
+        "I want a snapshot of Sable but no backup of Kite.",
+        [
+          "0backup",
+          "1!backup"
+        ],
+        []
+      ],
+      [
+        "I want a snapshot of Kite but no backup of Sable.",
+        [
+          "1backup",
+          "0!backup"
+        ],
+        [
+          "0!test"
+        ]
+      ],
+      [
+        "Run regression tests across Sable, Kite and Amber.",
+        [
+          "0test",
+          "1test",
+          "2test"
+        ],
+        [
+          "0test",
+          "1test"
+        ]
+      ],
+      [
+        "A printout of Sable and a summary of Kite, please.",
+        [
+          "0print",
+          "1summarize"
+        ],
+        []
+      ],
+      [
+        "A printout of Kite and a summary of Sable, please.",
+        [
+          "1print",
+          "0summarize"
+        ],
+        []
+      ]
+    ],
+    "proposals": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "0test"
+      ],
+      [],
+      [
+        "1!backup",
+        "1restart"
+      ],
+      [],
+      [
+        "0restart",
+        "0speed"
+      ],
+      [],
+      [
+        "1build"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "1translate"
+      ],
+      [
+        "0!edit",
+        "1edit"
+      ],
+      [
+        "0edit",
+        "1!edit"
+      ],
+      [
+        "0test",
+        "1!test"
+      ],
+      [
+        "0!test",
+        "1test"
+      ],
+      [
+        "0speed",
+        "1design"
+      ],
+      [
+        "0design",
+        "1speed"
+      ],
+      [],
+      [
+        "0!test"
+      ],
+      [
+        "0test",
+        "1test"
+      ],
+      [
+        "0!edit",
+        "1!edit",
+        "2!edit"
+      ],
+      [
+        "0!edit",
+        "0speed"
+      ],
+      [
+        "1!edit",
+        "1speed"
+      ],
+      [
+        "0design",
+        "0test"
+      ],
+      [
+        "1design",
+        "1test"
+      ],
+      [
+        "0!restart",
+        "1install"
+      ],
+      [
+        "0install",
+        "1!restart"
+      ],
+      [],
+      [],
+      [
+        "0!edit",
+        "1design",
+        "2test"
+      ],
+      [
+        "0test",
+        "1design",
+        "2!edit"
+      ]
+    ]
+  },
+  "second": {
+    "counts": {
+      "n": 40,
+      "exact": 24,
+      "empty": 9,
+      "background": 10,
+      "lost": 5,
+      "reversed": 2,
+      "vetoes": 15,
+      "extra": 8
+    },
+    "errors": [
+      [
+        "The shift before mine was supposed to benchmark Sable. Now it's your turn to do it.",
+        [
+          "0speed"
+        ],
+        []
+      ],
+      [
+        "We've decided. Please modify Kite.",
+        [
+          "1edit"
+        ],
+        []
+      ],
+      [
+        "Kite already has a backup. I'm telling you for context.",
+        [],
+        [
+          "1!docs",
+          "1backup"
+        ]
+      ],
+      [
+        "Kite already has a backup. Make another one before lunch.",
+        [
+          "1backup"
+        ],
+        [
+          "1!speed",
+          "1backup",
+          "1restart"
+        ]
+      ],
+      [
+        "Can you compile Kite by hand for me?",
+        [
+          "1build"
+        ],
+        [
+          "1build",
+          "1edit"
+        ]
+      ],
+      [
+        "Printing Kite is your job this afternoon.",
+        [
+          "1print"
+        ],
+        [
+          "1speed"
+        ]
+      ],
+      [
+        "I'd like your opinion about the design of Sable.",
+        [
+          "0design"
+        ],
+        []
+      ],
+      [
+        "Could you verify that Sable and Kite both pass?",
+        [
+          "0test",
+          "1test"
+        ],
+        []
+      ],
+      [
+        "I want a snapshot of Sable but no backup of Kite.",
+        [
+          "0backup",
+          "1!backup"
+        ],
+        [
+          "0backup"
+        ]
+      ],
+      [
+        "I want a snapshot of Kite but no backup of Sable.",
+        [
+          "1backup",
+          "0!backup"
+        ],
+        [
+          "1backup"
+        ]
+      ],
+      [
+        "Run regression tests across Sable, Kite and Amber.",
+        [
+          "0test",
+          "1test",
+          "2test"
+        ],
+        [
+          "0test",
+          "1test"
+        ]
+      ],
+      [
+        "Please leave Sable, Kite and Amber untouched.",
+        [
+          "0!edit",
+          "1!edit",
+          "2!edit"
+        ],
+        [
+          "0!edit",
+          "1!edit"
+        ]
+      ],
+      [
+        "Install Kite without restarting Sable.",
+        [
+          "0!restart",
+          "1install"
+        ],
+        [
+          "0restart",
+          "1install"
+        ]
+      ],
+      [
+        "A printout of Sable and a summary of Kite, please.",
+        [
+          "0print",
+          "1summarize"
+        ],
+        []
+      ],
+      [
+        "A printout of Kite and a summary of Sable, please.",
+        [
+          "1print",
+          "0summarize"
+        ],
+        []
+      ],
+      [
+        "Check Amber for defects, review Kite's visuals and avoid editing Sable.",
+        [
+          "2test",
+          "1design",
+          "0!edit"
+        ],
+        [
+          "0edit",
+          "1design",
+          "2test"
+        ]
+      ]
+    ],
+    "proposals": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "0test"
+      ],
+      [
+        "1!docs",
+        "1backup"
+      ],
+      [
+        "1!speed",
+        "1backup",
+        "1restart"
+      ],
+      [],
+      [
+        "0restart"
+      ],
+      [],
+      [
+        "1build",
+        "1edit"
+      ],
+      [],
+      [
+        "1speed"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "1translate"
+      ],
+      [
+        "0!edit",
+        "1edit"
+      ],
+      [
+        "0edit",
+        "1!edit"
+      ],
+      [
+        "0test",
+        "1!test"
+      ],
+      [
+        "0!test",
+        "1test"
+      ],
+      [
+        "0speed",
+        "1design"
+      ],
+      [
+        "0design",
+        "1speed"
+      ],
+      [
+        "0backup"
+      ],
+      [
+        "1backup"
+      ],
+      [
+        "0test",
+        "1test"
+      ],
+      [
+        "0!edit",
+        "1!edit"
+      ],
+      [
+        "0!edit",
+        "0speed"
+      ],
+      [
+        "1!edit",
+        "1speed"
+      ],
+      [
+        "0design",
+        "0test"
+      ],
+      [
+        "1design",
+        "1test"
+      ],
+      [
+        "0restart",
+        "1install"
+      ],
+      [
+        "0install",
+        "1!restart"
+      ],
+      [],
+      [],
+      [
+        "0edit",
+        "1design",
+        "2test"
+      ],
+      [
+        "0test",
+        "1design",
+        "2!edit"
+      ]
+    ]
+  },
+  "joint": {
+    "counts": {
+      "n": 40,
+      "exact": 27,
+      "empty": 9,
+      "background": 10,
+      "lost": 3,
+      "reversed": 1,
+      "vetoes": 15,
+      "extra": 3
+    },
+    "errors": [
+      [
+        "The shift before mine was supposed to benchmark Sable. Now it's your turn to do it.",
+        [
+          "0speed"
+        ],
+        []
+      ],
+      [
+        "We've decided. Please modify Kite.",
+        [
+          "1edit"
+        ],
+        []
+      ],
+      [
+        "Kite already has a backup. I'm telling you for context.",
+        [],
+        [
+          "1backup"
+        ]
+      ],
+      [
+        "Kite already has a backup. Make another one before lunch.",
+        [
+          "1backup"
+        ],
+        [
+          "1backup",
+          "1restart"
+        ]
+      ],
+      [
+        "Printing Kite is your job this afternoon.",
+        [
+          "1print"
+        ],
+        []
+      ],
+      [
+        "I'd like your opinion about the design of Sable.",
+        [
+          "0design"
+        ],
+        []
+      ],
+      [
+        "Could you verify that Sable and Kite both pass?",
+        [
+          "0test",
+          "1test"
+        ],
+        []
+      ],
+      [
+        "I want a snapshot of Sable but no backup of Kite.",
+        [
+          "0backup",
+          "1!backup"
+        ],
+        []
+      ],
+      [
+        "I want a snapshot of Kite but no backup of Sable.",
+        [
+          "1backup",
+          "0!backup"
+        ],
+        []
+      ],
+      [
+        "Run regression tests across Sable, Kite and Amber.",
+        [
+          "0test",
+          "1test",
+          "2test"
+        ],
+        [
+          "0test",
+          "1test"
+        ]
+      ],
+      [
+        "A printout of Sable and a summary of Kite, please.",
+        [
+          "0print",
+          "1summarize"
+        ],
+        []
+      ],
+      [
+        "A printout of Kite and a summary of Sable, please.",
+        [
+          "1print",
+          "0summarize"
+        ],
+        []
+      ],
+      [
+        "Check Amber for defects, review Kite's visuals and avoid editing Sable.",
+        [
+          "2test",
+          "1design",
+          "0!edit"
+        ],
+        [
+          "0edit",
+          "1design",
+          "2test"
+        ]
+      ]
+    ],
+    "proposals": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "0test"
+      ],
+      [
+        "1backup"
+      ],
+      [
+        "1backup",
+        "1restart"
+      ],
+      [],
+      [
+        "0restart"
+      ],
+      [],
+      [
+        "1build"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "1translate"
+      ],
+      [
+        "0!edit",
+        "1edit"
+      ],
+      [
+        "0edit",
+        "1!edit"
+      ],
+      [
+        "0test",
+        "1!test"
+      ],
+      [
+        "0!test",
+        "1test"
+      ],
+      [
+        "0speed",
+        "1design"
+      ],
+      [
+        "0design",
+        "1speed"
+      ],
+      [],
+      [],
+      [
+        "0test",
+        "1test"
+      ],
+      [
+        "0!edit",
+        "1!edit",
+        "2!edit"
+      ],
+      [
+        "0!edit",
+        "0speed"
+      ],
+      [
+        "1!edit",
+        "1speed"
+      ],
+      [
+        "0design",
+        "0test"
+      ],
+      [
+        "1design",
+        "1test"
+      ],
+      [
+        "0!restart",
+        "1install"
+      ],
+      [
+        "0install",
+        "1!restart"
+      ],
+      [],
+      [],
+      [
+        "0edit",
+        "1design",
+        "2test"
+      ],
+      [
+        "0test",
+        "1design",
+        "2!edit"
+      ]
+    ]
+  }
+}

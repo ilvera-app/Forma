@@ -1,0 +1,11 @@
+# Taste in a particular situation
+
+15 December 2026 · A stronger observation of the requested direction
+
+A person liking something on a first viewing can be useful evidence. It does not tell us whether the design answers a different client's brief. Treat actual appearance, estimated technical success, the requested direction, general reactions, private reactions and the final authority to decide as distinct observations about the same set of options.
+
+Use the earlier [TASTE study and partitions](../../Forma-research/architecture/whole/preference/README.md) as exposed development data. Use the existing fit panel of 48 groups to learn. Keep all alternatives together. No voting outcome from the 17 development or 15 test groups may enter training. Never use a file name, order, author, reviewer ID, producer or grade as a feature. Train a multiple-output regression on measured appearance, text/image similarity and their interaction with the brief. Predict relative human ranks for preference and typography and the available tracks of color, mood, space and hierarchy. A predicted reaction remains a prediction.
+
+Compare current population taste, appearance alone, direct matching of the text and image, the joint model without language and the whole response. Measure changed recommendations with the wrong brief, reverse order, and report rank agreement across every axis with a separate preference result. Retain the original stronger popularity and individual controls where available. Average over unique brief groups, with paired 95% resampling by group. A correct brief that does no better than an unrelated one cannot be credited with understanding intent. Use public historical outcomes only, without asking the owner to supply a form, paying for ratings or sending a design outside the machine.
+
+Keep the visual experiment finite. A small project can present a title, an issue, a source of numeric facts and a style direction. Generate programs describing covers and arrangements of type. Look at their actual local renderings on two widths. Check hard constraints separately, retain a recommendation and allow a one-time choice, including an unconventional direction. Never feed an imagined or scripted user choice back as training. Never call these reactions the user's own or a measure of consciousness.

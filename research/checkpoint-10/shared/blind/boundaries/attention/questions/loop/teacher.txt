@@ -1,0 +1,7 @@
+school before after Counter({('refuted', 'refuted'): 109, ('proved', 'proved'): 69, ('refuted', 'proved'): 53, ('unsupported', 'unsupported'): 20, ('refuted', 'unsupported'): 6})
+school random on refuted Counter({'refuted': 155, 'proved': 12, 'unsupported': 1})
+school targeted only, random only 41 0
+test before after Counter({('refuted', 'refuted'): 16, ('refuted', 'proved'): 15, ('proved', 'proved'): 12, ('refuted', 'unsupported'): 2, ('unsupported', 'unsupported'): 1})
+test random on refuted Counter({'refuted': 30, 'proved': 3})
+test targeted only, random only 12 0
+example 33 ['tqdm', 'std.py', 1324, 2, ['Lt', 'v0', ['Or', 'v1', 20]]] [[['Or', ['And', 'v1', ['Gt', 'v1', 'v0']], ['And', ['Not', 'v1'], ['Not', ['Gt', ['Sub', 'v0', 'v1'], 20]]]], 'refuted', [20, 0]], [['Or', ['And', 'v1', ['Gt', 'v1', 'v0']], ['And', ['Not', 'v1'], ['Not', ['GtE', ['Sub', 'v0', 'v1'], 20]]]], 'proved', None]]

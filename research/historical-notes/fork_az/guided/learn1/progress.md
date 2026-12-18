@@ -1,0 +1,12 @@
+# LEARN1 progress (held-out numbers per round)
+| round | what | held-out numbers |
+|---|---|---|
+| R1 | exact world, 1500 steps, E1 objectives (deepL z / bank z MRR; chance .03/.19 untrained) | see res_e + tables.py | 
+| R1 (exact bool world, 1500 steps, seed 0, 12,000 train programs = 1,200 behaviours x 10 deep variants; test = 400 NEVER-seen behaviours, deepL = 5 larger deep variants each (mean 28 nodes vs 21 train), bank = 5 natural random programs each; MRR, chance ~0.03/0.19) | untrained z .029/.184, token-bag .092/.259 | root-only (SEE1 style) z .264/.597 | +trace (out) z .335/.728, pp .460/.661 | contrastive only z .206/.449 | out+con z .431/.710 | +cost+pair z .416/.694 | full (+mask) z .410/.707 | shallow-twin training (E2_shallow) z .039/.445 |
+| R1b (real, night2/a train 2,456 fns, val = fold-0 twin queries, untrained .258) | A_exec val .238 (1 seed, early stop) | D_multi val ~.19-.25 | C_kernel .21 | test 183 q: Z MRR untr .072, A_exec .058, D_multi .066, C_kernel .091 vs words .329, raw .346 |
+| R1c (guesser, held-out functions, unseen probes) | A_exec throws .691 / ident .793 vs best baseline .667 / .773 (+.024 [-.006,.054], +.019 [.008,.033]) | D_multi throws .640 | C_kernel throws .508 |
+| R2 (exact world, 4000 steps, "L" runs, seed 0) | root-only z .406/.710 (deepL/bank), trace-only (out) .675/.878, out+con .674/.820, full .625/.810, shallow-twin-trained full .056/.472, random-structure (bank) full .349/.886 | contrastive/cost/pair/mask add NOTHING over trace-only at convergence (full - out: -0.05 [-0.09,-0.01] deepL) |
+| R3 (exact world, curve) | K=1/3/10/30 variants per behaviour (400 behaviours): deepL .067/.069/.323/.442; shallow twins .067/.042/.037/.038; equal total 4000: K=1/3/10/30 .080/.239/.323/.302 | deep >> shallow at every K>=3 (CI above 0) |
+| R4 (real, picker T1/T2) | embedding-centrality tie-break: T1 37.5/37.5/36.8/38.1 vs shortest 39.2 (twin+vote); random 37.9. T2 9.2-10.4 vs 10.3. | all <= shortest: FAIL |
+| R5 (real guesser, 3 seeds) | exec-only 1200 steps: throws +.042/+.052/+.017, ident +.024/+.026/+.012 over best baseline; landscape pretrain adds nothing (+.024/+.037 throws; shuffled-landscape control +.034) | passes in 2 of 3 seeds without the landscape |
+| R6 (E4) | trained on the other helper's algo1 landscape (12,000 programs): algo1 held-out .417 (full) / .521 (out+con); mine-trained .243 / .270 | in-distribution wins, cross-generator transfer partial |

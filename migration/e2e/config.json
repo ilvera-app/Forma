@@ -1,0 +1,37 @@
+{
+  "_doc": "Pinned to the latest previously selected migration engines t4, t2 and pv4.",
+  "typed_dirs": [
+    "t4",
+    "t3",
+    "t2"
+  ],
+  "translator_dirs": [
+    "t2"
+  ],
+  "prover_dirs": [
+    "pv4",
+    "pv3",
+    "pv2",
+    "p2"
+  ],
+  "baseline": {
+    "t3": "t2",
+    "pv2": "p2",
+    "t4": "t3",
+    "pv3": "pv2",
+    "pv4": "pv3"
+  },
+  "force": {
+    "t4": true,
+    "pv4": true
+  },
+  "p2_timeout_s": 1500,
+  "p2_budget_s_per_lib": 7200,
+  "p2_env": {
+    "INV_SECS": "800",
+    "EQ_TOTAL": "300",
+    "RUN_SECS": "600",
+    "EQ_MS2": "60000"
+  },
+  "_doc_pr3": "PR3 B1: longer prover limits (process 2400 s, per library 7200 s, loop-invariant search 900 s, end goals 300 s). Only limits; no proof rule."
+}

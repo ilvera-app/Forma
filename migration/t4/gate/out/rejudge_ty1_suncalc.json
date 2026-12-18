@@ -1,0 +1,581 @@
+{
+ "suncalc/fromJulian": {
+  "lib": "suncalc",
+  "fn": "index.js::fromJulian",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "date",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__fromJulian.exe",
+  "recorded": 509,
+  "lock": true,
+  "n": 483,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 26
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/toDays": {
+  "lib": "suncalc",
+  "fn": "index.js::toDays",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "date"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__toDays.exe",
+  "recorded": 529,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 529
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/deltaT": {
+  "lib": "suncalc",
+  "fn": "index.js::deltaT",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__deltaT.exe",
+  "recorded": 496,
+  "lock": true,
+  "n": 451,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 45
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/toDaysTT": {
+  "lib": "suncalc",
+  "fn": "index.js::toDaysTT",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__toDaysTT.exe",
+  "recorded": 528,
+  "lock": true,
+  "n": 325,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 203
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/azimuth": {
+  "lib": "suncalc",
+  "fn": "index.js::azimuth",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__azimuth.exe",
+  "recorded": 1110,
+  "lock": true,
+  "n": 30,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 1080
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/altitude": {
+  "lib": "suncalc",
+  "fn": "index.js::altitude",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__altitude.exe",
+  "recorded": 1109,
+  "lock": true,
+  "n": 26,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 1083
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/siderealTime": {
+  "lib": "suncalc",
+  "fn": "index.js::siderealTime",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__siderealTime.exe",
+  "recorded": 784,
+  "lock": true,
+  "n": 599,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 185
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/astroRefraction": {
+  "lib": "suncalc",
+  "fn": "index.js::astroRefraction",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__astroRefraction.exe",
+  "recorded": 509,
+  "lock": true,
+  "n": 484,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 25
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/sunCoords": {
+  "lib": "suncalc",
+  "fn": "index.js::sunCoords",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "{ra:num,dec:num,lon:num}",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__sunCoords.exe",
+  "recorded": 508,
+  "lock": true,
+  "n": 483,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 25
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/getPosition": {
+  "lib": "suncalc",
+  "fn": "index.js::getPosition",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "date",
+   "num",
+   "num"
+  ],
+  "ret": "{azimuth:num,altitude:num}",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getPosition.exe",
+  "recorded": 903,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 903
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/addTime": {
+  "lib": "suncalc",
+  "fn": "index.js::addTime",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "push on a temporary",
+  "recorded": 1070,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "suncalc/observerAngle": {
+  "lib": "suncalc",
+  "fn": "index.js::observerAngle",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__observerAngle.exe",
+  "recorded": 520,
+  "lock": true,
+  "n": 181,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 339
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/wrapPi": {
+  "lib": "suncalc",
+  "fn": "index.js::wrapPi",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__wrapPi.exe",
+  "recorded": 507,
+  "lock": true,
+  "n": 479,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 28
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/solarTransit": {
+  "lib": "suncalc",
+  "fn": "index.js::solarTransit",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__solarTransit.exe",
+  "recorded": 931,
+  "lock": true,
+  "n": 254,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 677
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/getSetJ": {
+  "lib": "suncalc",
+  "fn": "index.js::getSetJ",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getSetJ.exe",
+  "recorded": 111,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 111
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/civilMidnight": {
+  "lib": "suncalc",
+  "fn": "index.js::civilMidnight",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "date",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__civilMidnight.exe",
+  "recorded": 747,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 747
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/solarDayTransit": {
+  "lib": "suncalc",
+  "fn": "index.js::solarDayTransit",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "date",
+   "num",
+   "Option<num>"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__solarDayTransit.exe",
+  "recorded": 923,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 923
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/getTimes": {
+  "lib": "suncalc",
+  "fn": "index.js::getTimes",
+  "claimed_pass": false,
+  "status": "not-printable",
+  "reason": "type clash date vs num",
+  "recorded": 1201,
+  "n": 0,
+  "bad": 0,
+  "skipped": {},
+  "mismatches": [],
+  "candidate": "not-printed"
+ },
+ "suncalc/nutationObliquity": {
+  "lib": "suncalc",
+  "fn": "index.js::nutationObliquity",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "{dpsi:num,eps:num}",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__nutationObliquity.exe",
+  "recorded": 503,
+  "lock": true,
+  "n": 475,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 28
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/moonCoords": {
+  "lib": "suncalc",
+  "fn": "index.js::moonCoords",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num"
+  ],
+  "ret": "{ra:num,dec:num,dist:num,lon:num}",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__moonCoords.exe",
+  "recorded": 509,
+  "lock": true,
+  "n": 483,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 26
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/getMoonPosition": {
+  "lib": "suncalc",
+  "fn": "index.js::getMoonPosition",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "date",
+   "num",
+   "num"
+  ],
+  "ret": "{azimuth:num,altitude:num,distance:num,parallacticAngle:num}",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getMoonPosition.exe",
+  "recorded": 943,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 943
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/getMoonIllumination": {
+  "lib": "suncalc",
+  "fn": "index.js::getMoonIllumination",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "Option<date>"
+  ],
+  "ret": "{fraction:num,phase:num,angle:num,waxing:bool}",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getMoonIllumination.exe",
+  "recorded": 521,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 520,
+   "wildcard": 1
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/hoursLater": {
+  "lib": "suncalc",
+  "fn": "index.js::hoursLater",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "date",
+   "num"
+  ],
+  "ret": "date",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__hoursLater.exe",
+  "recorded": 755,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 755
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/moonHeight": {
+  "lib": "suncalc",
+  "fn": "index.js::moonHeight",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "date",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__moonHeight.exe",
+  "recorded": 1113,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 1113
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/refineMoonCross": {
+  "lib": "suncalc",
+  "fn": "index.js::refineMoonCross",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__refineMoonCross.exe",
+  "recorded": 1026,
+  "lock": true,
+  "n": 48,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 978
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/moonHourAngle": {
+  "lib": "suncalc",
+  "fn": "index.js::moonHourAngle",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "date",
+   "num"
+  ],
+  "ret": "num",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__moonHourAngle.exe",
+  "recorded": 931,
+  "lock": true,
+  "n": 0,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 931
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/moonTransit": {
+  "lib": "suncalc",
+  "fn": "index.js::moonTransit",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "num",
+   "num",
+   "num"
+  ],
+  "ret": "Option<num>",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__moonTransit.exe",
+  "recorded": 1028,
+  "lock": true,
+  "n": 50,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 978
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ },
+ "suncalc/getMoonTimes": {
+  "lib": "suncalc",
+  "fn": "index.js::getMoonTimes",
+  "claimed_pass": true,
+  "status": "typed-pass",
+  "types": [
+   "date",
+   "num",
+   "num",
+   "Option<num>"
+  ],
+  "ret": "{rise:Option<date>,set:Option<date>,transit:Option<date>,lowerTransit:Option<date>,alwaysUp:Option<bool>,alwaysDown:Option<bool>}",
+  "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/suncalc__getMoonTimes.exe",
+  "recorded": 1139,
+  "lock": true,
+  "n": 3,
+  "bad": 0,
+  "skipped": {
+   "outside typed domain (arg types)": 1136
+  },
+  "mismatches": [],
+  "candidate": "ok"
+ }
+}

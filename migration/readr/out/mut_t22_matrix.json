@@ -1,0 +1,472 @@
+[
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 3,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "transpose=326"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 3,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "transpose=326"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 3,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "transpose=326"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 4,
+  "kind": "method",
+  "desc": "min -> max",
+  "caught": true,
+  "by": [
+   "transpose=227"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "transpose=237"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "transpose=325"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "transpose=325"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 6,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "transpose=237"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 6,
+  "kind": "method",
+  "desc": "push -> unshift",
+  "caught": true,
+  "by": [
+   "transpose=153"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 11,
+  "kind": "compare",
+  "desc": "!== -> ===",
+  "caught": true,
+  "by": [
+   "dot=707"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 12,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "dot=65"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 12,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "dot=66"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "dot=43"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "dot=114"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 13,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "dot=114"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 13,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "dot=183"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 13,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "dot=79"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 13,
+  "kind": "arith",
+  "desc": "* -> /",
+  "caught": true,
+  "by": [
+   "dot=106"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 14,
+  "kind": "neg0",
+  "desc": "s -> (s) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "identity=171"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "transpose=missing",
+   "dot=missing",
+   "identity=missing"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "identity=85"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "transpose=missing",
+   "dot=missing",
+   "identity=missing"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "logic",
+  "desc": "!Number.isInteger(n) -> Number.isInteger(n)",
+  "caught": true,
+  "by": [
+   "identity=66"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "method",
+  "desc": "isInteger -> isFinite",
+  "caught": true,
+  "by": [
+   "identity=46"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "identity=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "identity=55"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "identity=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "identity=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": true,
+  "by": [
+   "identity=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": true,
+  "by": [
+   "identity=175"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "20 -> 21",
+  "caught": true,
+  "by": [
+   "identity=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "offby1",
+  "desc": "20 -> 19",
+  "caught": true,
+  "by": [
+   "identity=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 18,
+  "kind": "strlit",
+  "desc": "'bad size' -> \"bad siz\"",
+  "caught": true,
+  "by": [
+   "identity=187"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 19,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "identity=17"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "identity=17"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "identity=17"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "identity=16"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t22_matrix.ts",
+  "file": "t22_matrix.ts",
+  "line": 19,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "identity=16"
+  ],
+  "err": null
+ }
+]

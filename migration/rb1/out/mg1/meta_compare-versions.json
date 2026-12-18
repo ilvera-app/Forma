@@ -1,0 +1,521 @@
+{
+ "lib": "compare-versions",
+ "mode": "mg1",
+ "fns": [
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "compare-versions",
+   "file": "lib/esm/utils.js",
+   "name": "validateAndParse",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "version"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "version:any[typeof==string .match()]",
+   "nProbe": 114,
+   "nGood": 6,
+   "nThrow": 108,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 8,
+   "goodRows": 6,
+   "badRows": 2,
+   "goodShare": 0.75,
+   "distinctOut": 5,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "compare-versions",
+   "file": "lib/esm/utils.js",
+   "name": "isWildcard",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "s"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "s:str[===str ===str ===str]",
+   "nProbe": 43,
+   "nGood": 43,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 17,
+   "goodRows": 17,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "compare-versions",
+   "file": "lib/esm/utils.js",
+   "name": "tryParse",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "v"
+   ],
+   "types": [
+    "str"
+   ],
+   "why": "v:str[parseInt]",
+   "nProbe": 35,
+   "nGood": 35,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 34,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": true,
+    "classes": false
+   },
+   "lib": "compare-versions",
+   "file": "lib/esm/utils.js",
+   "name": "forceType",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "a",
+    "b"
+   ],
+   "types": [
+    "any",
+    "any"
+   ],
+   "why": "a:any[]; b:any[]",
+   "nProbe": 482,
+   "nGood": 482,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 415,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "compare-versions",
+   "file": "lib/esm/utils.js",
+   "name": "compareStrings",
+   "public": false,
+   "calls": [
+    "isWildcard",
+    "forceType",
+    "tryParse"
+   ],
+   "deps": [],
+   "params": [
+    "a",
+    "b"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "a:str[callee isWildcard callee tryParse]; b:str[callee isWildcard callee tryParse]",
+   "nProbe": 401,
+   "nGood": 401,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 3,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": true,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "compare-versions",
+   "file": "lib/esm/utils.js",
+   "name": "compareSegments",
+   "public": true,
+   "calls": [
+    "compareStrings"
+   ],
+   "deps": [],
+   "params": [
+    "a",
+    "b"
+   ],
+   "types": [
+    "str",
+    "str"
+   ],
+   "why": "a:str[.length [i]]; b:str[.length [i]]",
+   "nProbe": 397,
+   "nGood": 397,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 3,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "compare-versions",
+   "file": "lib/esm/compare.js",
+   "name": "compare",
+   "public": true,
+   "calls": [
+    "assertValidOperator"
+   ],
+   "deps": [
+    {
+     "local": "compareVersions",
+     "module": "./compareVersions.js",
+     "kind": "local",
+     "member": "compareVersions"
+    }
+   ],
+   "params": [
+    "v1",
+    "v2",
+    "operator"
+   ],
+   "types": [
+    "any",
+    "any",
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 500 typed probes (throws 500, hangs 0)",
+   "nProbe": 500,
+   "nGood": 0,
+   "nThrow": 500,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": false,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": true,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "compare-versions",
+   "file": "lib/esm/compare.js",
+   "name": "assertValidOperator",
+   "public": false,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "op"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "fewer than 4 good rows after 96 typed probes (throws 96, hangs 0)",
+   "nProbe": 96,
+   "nGood": 0,
+   "nThrow": 96,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 2,
+   "goodRows": 0,
+   "badRows": 2,
+   "goodShare": 0,
+   "distinctOut": 0,
+   "status": "poor-table"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "compare-versions",
+   "file": "lib/esm/validate.js",
+   "name": "validate",
+   "public": true,
+   "calls": [],
+   "deps": [
+    {
+     "local": "semver",
+     "module": "./utils.js",
+     "kind": "local",
+     "member": "semver"
+    }
+   ],
+   "params": [
+    "version"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "version:any[typeof==string]",
+   "nProbe": 97,
+   "nGood": 97,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 2,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": false,
+    "mapset": false,
+    "regex": true,
+    "callbacks": false,
+    "closure": false,
+    "strbuild": false,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "compare-versions",
+   "file": "lib/esm/validate.js",
+   "name": "validateStrict",
+   "public": true,
+   "calls": [],
+   "deps": [],
+   "params": [
+    "version"
+   ],
+   "types": [
+    "any"
+   ],
+   "why": "version:any[typeof==string]",
+   "nProbe": 121,
+   "nGood": 121,
+   "nThrow": 0,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 30,
+   "goodRows": 30,
+   "badRows": 0,
+   "goodShare": 1,
+   "distinctOut": 1,
+   "status": "read"
+  },
+  {
+   "features": {
+    "loops": false,
+    "recursion": true,
+    "mapset": false,
+    "regex": true,
+    "callbacks": true,
+    "closure": false,
+    "strbuild": true,
+    "objects": false,
+    "throws": false,
+    "coercion": false,
+    "classes": false
+   },
+   "lib": "compare-versions",
+   "file": "lib/esm/satisfies.js",
+   "name": "satisfies",
+   "public": true,
+   "calls": [],
+   "deps": [
+    {
+     "local": "compare",
+     "module": "./compare.js",
+     "kind": "local",
+     "member": "compare"
+    },
+    {
+     "local": "compareSegments",
+     "module": "./utils.js",
+     "kind": "local",
+     "member": "compareSegments"
+    },
+    {
+     "local": "validateAndParse",
+     "module": "./utils.js",
+     "kind": "local",
+     "member": "validateAndParse"
+    }
+   ],
+   "params": [
+    "version",
+    "range"
+   ],
+   "types": [
+    "any",
+    "str"
+   ],
+   "why": "version:any[]; range:str[.replace() .includes() .split() .includes() .split() .includes()]",
+   "nProbe": 422,
+   "nGood": 4,
+   "nThrow": 418,
+   "nHang": 0,
+   "hangEx": [],
+   "nRows": 6,
+   "goodRows": 4,
+   "badRows": 2,
+   "goodShare": 0.67,
+   "distinctOut": 2,
+   "status": "read"
+  }
+ ],
+ "deps": [
+  {
+   "module": "./compareVersions.js",
+   "member": "compareVersions",
+   "status": "not-a-function-or-missing",
+   "kind": "local"
+  },
+  {
+   "module": "./utils.js",
+   "member": "semver",
+   "status": "not-a-function-or-missing",
+   "kind": "local"
+  },
+  {
+   "module": "./compare.js",
+   "member": "compare",
+   "status": "not-a-function-or-missing",
+   "kind": "local"
+  },
+  {
+   "module": "./utils.js",
+   "member": "compareSegments",
+   "status": "not-a-function-or-missing",
+   "kind": "local"
+  },
+  {
+   "module": "./utils.js",
+   "member": "validateAndParse",
+   "status": "not-a-function-or-missing",
+   "kind": "local"
+  }
+ ],
+ "missing": []
+}

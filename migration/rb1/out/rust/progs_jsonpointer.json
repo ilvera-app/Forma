@@ -1,0 +1,60 @@
+{
+ "progs": [
+  {
+   "name": "untilde",
+   "group": "jsonpointer",
+   "scope": [
+    [
+     "p0",
+     "str"
+    ]
+   ],
+   "out": "str",
+   "expr": [
+    "foldc",
+    [
+     "var",
+     "p0"
+    ],
+    [
+     "lit",
+     ""
+    ],
+    "q51403a",
+    "q51403e",
+    [
+     "cat",
+     [
+      "var",
+      "q51403a"
+     ],
+     [
+      "if",
+      [
+       "eq",
+       [
+        "var",
+        "q51403e"
+       ],
+       [
+        "lit",
+        ":"
+       ]
+      ],
+      [
+       "lit",
+       " "
+      ],
+      [
+       "var",
+       "q51403e"
+      ]
+     ]
+    ]
+   ],
+   "id": "mg1/jsonpointer/jsonpointer.js::untilde|f0@0",
+   "how": "dec",
+   "lib": "jsonpointer"
+  }
+ ]
+}

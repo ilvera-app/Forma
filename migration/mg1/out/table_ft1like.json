@@ -1,0 +1,921 @@
+[
+ {
+  "lib": "string-similarity",
+  "file": "src/index.js",
+  "name": "compareTwoStrings",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "mapset": true,
+   "regex": true
+  },
+  "read": false,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0.33,
+  "nHang": 0,
+  "status": "cant",
+  "code": "no-table",
+  "why": "fewer than 4 good rows after 450 typed probes (throws 449, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "string-similarity",
+  "file": "src/index.js",
+  "name": "findBestMatch",
+  "public": true,
+  "calls": [
+   "areArgsValid",
+   "compareTwoStrings"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "objects": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0.67,
+  "nHang": 0,
+  "status": "cant",
+  "code": "table-outside-language",
+  "why": "unsupported type or too few usable rows (scope [[\"p0\", \"any\"], [\"p1\", \"any\"]] -> out {\"rec\": []})",
+  "realiser": "not-in-language"
+ },
+ {
+  "lib": "string-similarity",
+  "file": "src/index.js",
+  "name": "areArgsValid",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "callbacks": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "status": "cant",
+  "code": "closure/callbacks",
+  "why": "net + checker found no program (refuted)",
+  "realiser": "refuted"
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "isObject",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dnf",
+  "expr": [
+   "or",
+   [
+    "or",
+    [
+     "typeis",
+     "rec",
+     [
+      "var",
+      "p0"
+     ]
+    ],
+    [
+     "typeis",
+     "set",
+     [
+      "var",
+      "p0"
+     ]
+    ]
+   ],
+   [
+    "typeis",
+    "map",
+    [
+     "var",
+     "p0"
+    ]
+   ]
+  ],
+  "uses_call": false,
+  "via_pg": false,
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "transform",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "closure": true,
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "status": "cant",
+  "code": "closure/callbacks",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "isValidValue",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "dnf",
+  "expr": [
+   "or",
+   [
+    "and",
+    [
+     "not",
+     [
+      "eq",
+      [
+       "var",
+       "p0"
+      ],
+      [
+       "lit",
+       ""
+      ]
+     ]
+    ],
+    [
+     "typeis",
+     "str",
+     [
+      "var",
+      "p0"
+     ]
+    ]
+   ],
+   [
+    "typeis",
+    "num",
+    [
+     "var",
+     "p0"
+    ]
+   ]
+  ],
+  "uses_call": false,
+  "via_pg": false,
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "isNumber",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.82,
+  "nHang": 0,
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "zeros",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "stringify",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   "any"
+  ],
+  "goodShare": 0.8,
+  "nHang": 0,
+  "status": "cant",
+  "code": "no program found (no loop / recursion / Map in the source)",
+  "why": "net + checker found no program (lost_after_cex)",
+  "realiser": "lost_after_cex"
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "pad",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "status": "cant",
+  "code": "string-building/coercion",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "toMaxLen",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 4,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "toSequence",
+  "public": false,
+  "calls": [
+   "toMaxLen"
+  ],
+  "deps": [],
+  "features": {
+   "callbacks": true,
+   "strbuild": true,
+   "coercion": true
+  },
+  "read": false,
+  "types": [
+   "any",
+   "any",
+   "any"
+  ],
+  "goodShare": 0,
+  "nHang": 0,
+  "status": "cant",
+  "code": "no-table",
+  "why": "fewer than 4 good rows after 497 typed probes (throws 497, hangs 0)",
+  "realiser": null
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "toRange",
+  "public": false,
+  "calls": [],
+  "deps": [
+   "to-regex-range"
+  ],
+  "features": {
+   "strbuild": true,
+   "objects": true
+  },
+  "read": false,
+  "types": null,
+  "goodShare": null,
+  "nHang": 0,
+  "status": "cant",
+  "code": "dependency",
+  "why": "old READ: calls another package / node built-in (to-regex-range) directly or through a callee",
+  "realiser": null
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "toRegex",
+  "public": false,
+  "calls": [],
+  "deps": [
+   "to-regex-range"
+  ],
+  "features": {
+   "strbuild": true
+  },
+  "read": false,
+  "types": null,
+  "goodShare": null,
+  "nHang": 0,
+  "status": "cant",
+  "code": "dependency",
+  "why": "old READ: calls another package / node built-in (to-regex-range) directly or through a callee",
+  "realiser": null
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "rangeError",
+  "public": false,
+  "calls": [],
+  "deps": [
+   "util"
+  ],
+  "features": {},
+  "read": false,
+  "types": null,
+  "goodShare": null,
+  "nHang": 0,
+  "status": "cant",
+  "code": "dependency",
+  "why": "old READ: calls another package / node built-in (util) directly or through a callee",
+  "realiser": null
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "invalidRange",
+  "public": false,
+  "calls": [
+   "rangeError"
+  ],
+  "deps": [],
+  "features": {
+   "throws": true
+  },
+  "read": false,
+  "types": null,
+  "goodShare": null,
+  "nHang": 0,
+  "status": "cant",
+  "code": "dependency",
+  "why": "old READ: calls another package / node built-in (util) directly or through a callee",
+  "realiser": null
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "invalidStep",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "strbuild": true,
+   "throws": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0.78,
+  "nHang": 0,
+  "status": "rebuilt",
+  "code": "ok",
+  "how": "guard+const",
+  "expr": [
+   "if",
+   [
+    "or",
+    [
+     "typeis",
+     "absent",
+     [
+      "var",
+      "p1"
+     ]
+    ],
+    [
+     "typeis",
+     "null",
+     [
+      "var",
+      "p1"
+     ]
+    ]
+   ],
+   [
+    "throw"
+   ],
+   [
+    "lit",
+    []
+   ]
+  ],
+  "uses_call": false,
+  "via_pg": false,
+  "realiser": "exact-checked"
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "fillNumbers",
+  "public": false,
+  "calls": [
+   "rangeError",
+   "zeros",
+   "stringify",
+   "transform",
+   "toRange",
+   "toMaxLen",
+   "pad",
+   "toSequence",
+   "toRegex"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "objects": true,
+   "throws": true,
+   "coercion": true
+  },
+  "read": false,
+  "types": null,
+  "goodShare": null,
+  "nHang": 0,
+  "status": "cant",
+  "code": "dependency",
+  "why": "old READ: calls another package / node built-in (util,to-regex-range) directly or through a callee",
+  "realiser": null
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "fillLetters",
+  "public": false,
+  "calls": [
+   "isNumber",
+   "invalidRange",
+   "toRange",
+   "toRegex"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true,
+   "objects": true
+  },
+  "read": false,
+  "types": null,
+  "goodShare": null,
+  "nHang": 0,
+  "status": "cant",
+  "code": "dependency",
+  "why": "old READ: calls another package / node built-in (util,to-regex-range) directly or through a callee",
+  "realiser": null
+ },
+ {
+  "lib": "fill-range",
+  "file": "index.js",
+  "name": "fill",
+  "public": true,
+  "calls": [
+   "isValidValue",
+   "invalidRange",
+   "isObject",
+   "isNumber",
+   "invalidStep",
+   "fillNumbers",
+   "fillLetters"
+  ],
+  "deps": [],
+  "features": {
+   "recursion": true,
+   "objects": true
+  },
+  "read": false,
+  "types": null,
+  "goodShare": null,
+  "nHang": 0,
+  "status": "cant",
+  "code": "dependency",
+  "why": "old READ: calls another package / node built-in (util,to-regex-range) directly or through a callee",
+  "realiser": null
+ },
+ {
+  "lib": "dequal",
+  "file": "src/index.js",
+  "name": "find",
+  "public": false,
+  "calls": [
+   "dequal"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any",
+   "any"
+  ],
+  "goodShare": 0.78,
+  "nHang": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "dequal",
+  "file": "src/index.js",
+  "name": "dequal",
+  "public": true,
+  "calls": [
+   "find"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (lost_after_cex)",
+  "realiser": "lost_after_cex"
+ },
+ {
+  "lib": "dequal",
+  "file": "src/lite.js",
+  "name": "dequal",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "status": "cant",
+  "code": "loops",
+  "why": "net + checker found no program (open)",
+  "realiser": "open"
+ },
+ {
+  "lib": "dequal",
+  "file": "src/alts.js",
+  "name": "v227",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "recursion": true,
+   "callbacks": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "status": "cant",
+  "code": "recursion",
+  "why": "net + checker found no program (lost_after_cex)",
+  "realiser": "lost_after_cex"
+ },
+ {
+  "lib": "dequal",
+  "file": "src/alts.js",
+  "name": "v255",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "status": "cant",
+  "code": "not-run (stopped for time)",
+  "why": "realiser run was stopped before this item (counted as NOT rebuilt)",
+  "realiser": null
+ },
+ {
+  "lib": "dequal",
+  "file": "src/alts.js",
+  "name": "v246",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "status": "cant",
+  "code": "not-run (stopped for time)",
+  "why": "realiser run was stopped before this item (counted as NOT rebuilt)",
+  "realiser": null
+ },
+ {
+  "lib": "dequal",
+  "file": "src/alts.js",
+  "name": "v225",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 1,
+  "nHang": 0,
+  "status": "cant",
+  "code": "not-run (stopped for time)",
+  "why": "realiser run was stopped before this item (counted as NOT rebuilt)",
+  "realiser": null
+ },
+ {
+  "lib": "js-levenshtein",
+  "file": "index.js",
+  "name": "module.exports",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "status": "cant",
+  "code": "not-run (stopped for time)",
+  "why": "realiser run was stopped before this item (counted as NOT rebuilt)",
+  "realiser": null
+ },
+ {
+  "lib": "ini",
+  "file": "lib/ini.js",
+  "name": "encode",
+  "public": true,
+  "calls": [
+   "safe",
+   "splitSections"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "recursion": true,
+   "callbacks": true,
+   "strbuild": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "status": "cant",
+  "code": "not-run (stopped for time)",
+  "why": "realiser run was stopped before this item (counted as NOT rebuilt)",
+  "realiser": null
+ },
+ {
+  "lib": "ini",
+  "file": "lib/ini.js",
+  "name": "splitSections",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 3,
+  "status": "cant",
+  "code": "not-run (stopped for time)",
+  "why": "realiser run was stopped before this item (counted as NOT rebuilt)",
+  "realiser": null
+ },
+ {
+  "lib": "ini",
+  "file": "lib/ini.js",
+  "name": "decode",
+  "public": true,
+  "calls": [
+   "unsafe",
+   "splitSections"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "regex": true,
+   "objects": true
+  },
+  "read": true,
+  "types": [
+   "any",
+   "any"
+  ],
+  "goodShare": 0.79,
+  "nHang": 0,
+  "status": "cant",
+  "code": "not-run (stopped for time)",
+  "why": "realiser run was stopped before this item (counted as NOT rebuilt)",
+  "realiser": null
+ },
+ {
+  "lib": "ini",
+  "file": "lib/ini.js",
+  "name": "isQuoted",
+  "public": false,
+  "calls": [],
+  "deps": [],
+  "features": {},
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.78,
+  "nHang": 0,
+  "status": "cant",
+  "code": "not-run (stopped for time)",
+  "why": "realiser run was stopped before this item (counted as NOT rebuilt)",
+  "realiser": null
+ },
+ {
+  "lib": "ini",
+  "file": "lib/ini.js",
+  "name": "safe",
+  "public": true,
+  "calls": [
+   "isQuoted"
+  ],
+  "deps": [],
+  "features": {
+   "regex": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.83,
+  "nHang": 0,
+  "status": "cant",
+  "code": "not-run (stopped for time)",
+  "why": "realiser run was stopped before this item (counted as NOT rebuilt)",
+  "realiser": null
+ },
+ {
+  "lib": "ini",
+  "file": "lib/ini.js",
+  "name": "unsafe",
+  "public": true,
+  "calls": [
+   "isQuoted"
+  ],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "strbuild": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.8,
+  "nHang": 0,
+  "status": "cant",
+  "code": "not-run (stopped for time)",
+  "why": "realiser run was stopped before this item (counted as NOT rebuilt)",
+  "realiser": null
+ },
+ {
+  "lib": "parse-numeric-range",
+  "file": "index.js",
+  "name": "parsePart",
+  "public": true,
+  "calls": [],
+  "deps": [],
+  "features": {
+   "loops": true,
+   "regex": true,
+   "callbacks": true,
+   "strbuild": true,
+   "coercion": true
+  },
+  "read": true,
+  "types": [
+   "any"
+  ],
+  "goodShare": 0.78,
+  "nHang": 0,
+  "status": "cant",
+  "code": "not-run (stopped for time)",
+  "why": "realiser run was stopped before this item (counted as NOT rebuilt)",
+  "realiser": null
+ }
+]

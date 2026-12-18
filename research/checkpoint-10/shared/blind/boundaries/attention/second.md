@@ -1,0 +1,3 @@
+# Follow-up after the primary loss
+
+Hypothesis. Penalizing a candidate by its avoidable cost alone favors small queries. Learn avoidable fraction of the query price. Add features computed from which unread patterns still look different on the unresolved decisions, and the guaranteed cost of distinguishing them. Test both changes separately. Keep the 1,338 training pairs and original supervision. Compare with density and a simple protected-group heuristic. Primary follow-up uses both changes on 600 different pairs with 17–25 keyword-only parameters, threshold 16 and the same call shift. Use the same three thresholds and composite controls. The new parameters are mostly irrelevant to the edit outcomes. This remains a new draw within one simulator.

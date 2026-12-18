@@ -1,0 +1,3 @@
+# Follow-up after first 28 cases
+
+For status and HTML bytes only, allow a disputed preview to be reused if an independently executed render still produces the exact approved output. Record every managed input before releasing the new snapshot. Check that snapshot under the publication lock. Keep unknown inputs unresolved. Do not silently approve changed HTML. Test every original case, three changes between rerender and publication, plus a new nested template, a new indirect configuration read, a new jointly activated pair of conditions, a nonmatching join that becomes visible, existing and missing settings, a config change that leaves output equal and a missing view of time. Treat this as development after inspecting the first failures.

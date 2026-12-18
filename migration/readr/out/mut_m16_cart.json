@@ -1,0 +1,736 @@
+[
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 6,
+  "kind": "strlit",
+  "desc": "'SAVE10' -> \"SAVE1\"",
+  "caught": true,
+  "by": [
+   "cartTotal=2",
+   "applyCoupon=51"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "10 -> 11",
+  "caught": true,
+  "by": [
+   "cartTotal=2",
+   "applyCoupon=46"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "10 -> 9",
+  "caught": true,
+  "by": [
+   "cartTotal=2",
+   "applyCoupon=47"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 6,
+  "kind": "strlit",
+  "desc": "'HALF' -> \"HAL\"",
+  "caught": true,
+  "by": [
+   "cartTotal=1",
+   "applyCoupon=47"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "50 -> 51",
+  "caught": true,
+  "by": [
+   "cartTotal=1",
+   "applyCoupon=41"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 6,
+  "kind": "offby1",
+  "desc": "50 -> 49",
+  "caught": true,
+  "by": [
+   "cartTotal=1",
+   "applyCoupon=39"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 9,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "lineTotal=182",
+   "cartTotal=179"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 9,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "lineTotal=92",
+   "cartTotal=102"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "<= -> <",
+  "caught": true,
+  "by": [
+   "lineTotal=3"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 9,
+  "kind": "compare",
+  "desc": "<= -> >=",
+  "caught": true,
+  "by": [
+   "lineTotal=205",
+   "cartTotal=262"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "lineTotal=11",
+   "cartTotal=7"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "lineTotal=3"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 9,
+  "kind": "logic",
+  "desc": "!Number.isInteger(it.qty) -> Number.isInteger(it.qty)",
+  "caught": true,
+  "by": [
+   "lineTotal=210",
+   "cartTotal=260"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 9,
+  "kind": "method",
+  "desc": "isInteger -> isFinite",
+  "caught": true,
+  "by": [
+   "lineTotal=87",
+   "cartTotal=99"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 9,
+  "kind": "neg0",
+  "desc": "0 -> (0) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "lineTotal=260",
+   "cartTotal=206"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 9,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "lineTotal=260",
+   "cartTotal=206"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 10,
+  "kind": "neg0",
+  "desc": "fromCents(cents(it.price) * it.qty) -> (fromCents(cents(it.price) * it.qty)) + ",
+  "caught": true,
+  "by": [
+   "lineTotal=5"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 10,
+  "kind": "arith",
+  "desc": "* -> /",
+  "caught": true,
+  "by": [
+   "lineTotal=100",
+   "cartTotal=206"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 14,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "cartTotal=205",
+   "applyCoupon=232"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 14,
+  "kind": "neg0",
+  "desc": "total -> (total) + 0",
+  "caught": true,
+  "by": [
+   "applyCoupon=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 15,
+  "kind": "method",
+  "desc": "find -> findLast",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 15,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "cartTotal=72",
+   "applyCoupon=489"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 15,
+  "kind": "strmethod",
+  "desc": "toUpperCase -> toLowerCase",
+  "caught": true,
+  "by": [
+   "cartTotal=3",
+   "applyCoupon=98"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 16,
+  "kind": "logic",
+  "desc": "!c -> c",
+  "caught": true,
+  "by": [
+   "cartTotal=127",
+   "applyCoupon=575"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 16,
+  "kind": "neg0",
+  "desc": "total -> (total) + 0",
+  "caught": true,
+  "by": [
+   "applyCoupon=13"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 17,
+  "kind": "neg0",
+  "desc": "fromCents(Math.round(cents(total) * (100 -> (fromCents(Math.round(cents(total) * (10",
+  "caught": true,
+  "by": [
+   "applyCoupon=5"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 17,
+  "kind": "method",
+  "desc": "round -> trunc",
+  "caught": true,
+  "by": [
+   "cartTotal=1",
+   "applyCoupon=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 17,
+  "kind": "method",
+  "desc": "round -> floor",
+  "caught": true,
+  "by": [
+   "cartTotal=1",
+   "applyCoupon=10"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 17,
+  "kind": "arith",
+  "desc": "/ -> *",
+  "caught": true,
+  "by": [
+   "cartTotal=3",
+   "applyCoupon=90"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 17,
+  "kind": "arith",
+  "desc": "* -> /",
+  "caught": true,
+  "by": [
+   "cartTotal=3",
+   "applyCoupon=90"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 17,
+  "kind": "arith",
+  "desc": "- -> +",
+  "caught": true,
+  "by": [
+   "cartTotal=3",
+   "applyCoupon=89"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "100 -> 101",
+  "caught": true,
+  "by": [
+   "cartTotal=3",
+   "applyCoupon=86"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "100 -> 99",
+  "caught": true,
+  "by": [
+   "cartTotal=3",
+   "applyCoupon=87"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "100 -> 101",
+  "caught": true,
+  "by": [
+   "cartTotal=3",
+   "applyCoupon=84"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 17,
+  "kind": "offby1",
+  "desc": "100 -> 99",
+  "caught": true,
+  "by": [
+   "cartTotal=3",
+   "applyCoupon=84"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "cartTotal=252"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 21,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "cartTotal=254"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 22,
+  "kind": "surrogate",
+  "desc": "cart.items -> (cart.items as any).split?.('') ?? cart.",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 22,
+  "kind": "arith",
+  "desc": "+= -> -=",
+  "caught": true,
+  "by": [
+   "cartTotal=216"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "cart.ts",
+  "line": 23,
+  "kind": "neg0",
+  "desc": "withTax(applyCoupon(sum, cart.coupon)) -> (withTax(applyCoupon(sum, cart.coupon)))",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 1,
+  "kind": "offby1",
+  "desc": "0.21 -> 1.21",
+  "caught": true,
+  "by": [
+   "cartTotal=204",
+   "TAX_RATE (value)=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 1,
+  "kind": "offby1",
+  "desc": "0.21 -> -0.79",
+  "caught": true,
+  "by": [
+   "cartTotal=204",
+   "TAX_RATE (value)=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 4,
+  "kind": "neg0",
+  "desc": "Math.round(x * 100) -> (Math.round(x * 100)) + 0",
+  "caught": true,
+  "by": [
+   "lineTotal=5",
+   "applyCoupon=5"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 4,
+  "kind": "method",
+  "desc": "round -> trunc",
+  "caught": true,
+  "by": [
+   "lineTotal=5",
+   "cartTotal=39",
+   "applyCoupon=6"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 4,
+  "kind": "method",
+  "desc": "round -> floor",
+  "caught": true,
+  "by": [
+   "lineTotal=14",
+   "cartTotal=53",
+   "applyCoupon=7"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 4,
+  "kind": "arith",
+  "desc": "* -> /",
+  "caught": true,
+  "by": [
+   "lineTotal=110",
+   "cartTotal=209",
+   "applyCoupon=91"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 4,
+  "kind": "offby1",
+  "desc": "100 -> 101",
+  "caught": true,
+  "by": [
+   "lineTotal=99",
+   "cartTotal=204",
+   "applyCoupon=83"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 4,
+  "kind": "offby1",
+  "desc": "100 -> 99",
+  "caught": true,
+  "by": [
+   "lineTotal=94",
+   "cartTotal=204",
+   "applyCoupon=84"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 8,
+  "kind": "neg0",
+  "desc": "c / 100 -> (c / 100) + 0",
+  "caught": true,
+  "by": [
+   "lineTotal=5",
+   "applyCoupon=5"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 8,
+  "kind": "arith",
+  "desc": "/ -> *",
+  "caught": true,
+  "by": [
+   "lineTotal=108",
+   "cartTotal=204",
+   "applyCoupon=90"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 8,
+  "kind": "offby1",
+  "desc": "100 -> 101",
+  "caught": true,
+  "by": [
+   "lineTotal=108",
+   "cartTotal=204",
+   "applyCoupon=90"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 8,
+  "kind": "offby1",
+  "desc": "100 -> 99",
+  "caught": true,
+  "by": [
+   "lineTotal=108",
+   "cartTotal=204",
+   "applyCoupon=90"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 12,
+  "kind": "neg0",
+  "desc": "fromCents(cents(x * (1 + TAX_RATE))) -> (fromCents(cents(x * (1 + TAX_RATE)))) +",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 12,
+  "kind": "arith",
+  "desc": "* -> /",
+  "caught": true,
+  "by": [
+   "cartTotal=204"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 12,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "cartTotal=204"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 12,
+  "kind": "offby1",
+  "desc": "1 -> 2",
+  "caught": true,
+  "by": [
+   "cartTotal=204"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\m16_cart",
+  "file": "money.ts",
+  "line": 12,
+  "kind": "offby1",
+  "desc": "1 -> 0",
+  "caught": true,
+  "by": [
+   "cartTotal=204"
+  ],
+  "err": null
+ }
+]

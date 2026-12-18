@@ -1,0 +1,444 @@
+[
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 3,
+  "kind": "strlit",
+  "desc": "'ValidationError' -> \"ValidationErro\"",
+  "caught": true,
+  "by": [
+   "checkAge=187"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 7,
+  "kind": "compare",
+  "desc": "=== -> !==",
+  "caught": true,
+  "by": [
+   "divide=515"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "divide=68"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 7,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "divide=68"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 7,
+  "kind": "strlit",
+  "desc": "'division by zero' -> \"division by zer\"",
+  "caught": true,
+  "by": [
+   "divide=48"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 8,
+  "kind": "neg0",
+  "desc": "a / b -> (a / b) + 0",
+  "caught": true,
+  "by": [
+   "divide=29"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 8,
+  "kind": "arith",
+  "desc": "/ -> *",
+  "caught": true,
+  "by": [
+   "divide=361"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 13,
+  "kind": "method",
+  "desc": "isNaN -> isFinite",
+  "caught": true,
+  "by": [
+   "parsePositive=261"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 13,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "parsePositive=243"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 13,
+  "kind": "strlit",
+  "desc": "'not a number: ' -> \"not a number:\"",
+  "caught": true,
+  "by": [
+   "parsePositive=243"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 14,
+  "kind": "offby1",
+  "desc": "<= -> <",
+  "caught": true,
+  "by": [
+   "parsePositive=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 14,
+  "kind": "compare",
+  "desc": "<= -> >=",
+  "caught": true,
+  "by": [
+   "parsePositive=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 14,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "parsePositive=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 14,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "parsePositive=9"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 14,
+  "kind": "arith",
+  "desc": "+ -> -",
+  "caught": true,
+  "by": [
+   "parsePositive=10"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 14,
+  "kind": "strlit",
+  "desc": "'not positive: ' -> \"not positive:\"",
+  "caught": true,
+  "by": [
+   "parsePositive=10"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 15,
+  "kind": "neg0",
+  "desc": "n -> (n) + 0",
+  "caught": false,
+  "by": [],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 19,
+  "kind": "strmethod",
+  "desc": "toUpperCase -> toLowerCase",
+  "caught": true,
+  "by": [
+   "requireName=117"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 23,
+  "kind": "logic",
+  "desc": "!Number.isInteger(age) -> Number.isInteger(age)",
+  "caught": true,
+  "by": [
+   "checkAge=216"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 23,
+  "kind": "method",
+  "desc": "isInteger -> isFinite",
+  "caught": true,
+  "by": [
+   "checkAge=107"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 23,
+  "kind": "strlit",
+  "desc": "'age must be whole' -> \"age must be whol\"",
+  "caught": true,
+  "by": [
+   "checkAge=110"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 24,
+  "kind": "logic",
+  "desc": "|| -> &&",
+  "caught": true,
+  "by": [
+   "checkAge=77"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 24,
+  "kind": "nullish",
+  "desc": "|| -> ??",
+  "caught": true,
+  "by": [
+   "checkAge=39"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 24,
+  "kind": "offby1",
+  "desc": "< -> <=",
+  "caught": true,
+  "by": [
+   "checkAge=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 24,
+  "kind": "compare",
+  "desc": "< -> >",
+  "caught": true,
+  "by": [
+   "checkAge=65"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 24,
+  "kind": "offby1",
+  "desc": "0 -> 1",
+  "caught": true,
+  "by": [
+   "checkAge=2"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 24,
+  "kind": "offby1",
+  "desc": "0 -> -1",
+  "caught": true,
+  "by": [
+   "checkAge=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 24,
+  "kind": "offby1",
+  "desc": "> -> >=",
+  "caught": true,
+  "by": [
+   "checkAge=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 24,
+  "kind": "compare",
+  "desc": "> -> <",
+  "caught": true,
+  "by": [
+   "checkAge=67"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 24,
+  "kind": "offby1",
+  "desc": "150 -> 151",
+  "caught": true,
+  "by": [
+   "checkAge=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 24,
+  "kind": "offby1",
+  "desc": "150 -> 149",
+  "caught": true,
+  "by": [
+   "checkAge=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 25,
+  "kind": "offby1",
+  "desc": ">= -> >",
+  "caught": true,
+  "by": [
+   "checkAge=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 25,
+  "kind": "compare",
+  "desc": ">= -> <=",
+  "caught": true,
+  "by": [
+   "checkAge=28"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 25,
+  "kind": "offby1",
+  "desc": "18 -> 19",
+  "caught": true,
+  "by": [
+   "checkAge=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 25,
+  "kind": "offby1",
+  "desc": "18 -> 17",
+  "caught": true,
+  "by": [
+   "checkAge=1"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 25,
+  "kind": "strlit",
+  "desc": "'adult' -> \"adul\"",
+  "caught": true,
+  "by": [
+   "checkAge=10"
+  ],
+  "err": null
+ },
+ {
+  "module": "tests\\t11_errors.ts",
+  "file": "t11_errors.ts",
+  "line": 25,
+  "kind": "strlit",
+  "desc": "'minor' -> \"mino\"",
+  "caught": true,
+  "by": [
+   "checkAge=19"
+  ],
+  "err": null
+ }
+]

@@ -1,0 +1,33 @@
+ordinary exact/6, calls, true/12, wrong, miss, correct refusals/48
+adaptive 6 24 12 0 0 48
+passive 0 12 0 0 12 48
+coding 6 48 12 0 0 48
+random 0 24 0 0 12 48
+supplied 6 0 12 0 0 48
+adaptive roles [15, 27, 34, 51, 60] true [15, 27, 34, 51, 60] timestamp 0
+false cases []
+locked exact/6, calls, true/12, wrong, miss, correct refusals/48
+adaptive 0 30 0 0 12 48
+passive 0 12 0 0 12 48
+coding 0 48 0 0 12 48
+random 0 30 0 0 12 48
+supplied 6 0 12 0 0 48
+adaptive roles [] true [14, 23, 28, 50, 55] timestamp 37
+false cases []
+stored exact/6, calls, true/12, wrong, miss, correct refusals/48
+adaptive 0 24 0 0 12 48
+passive 0 12 0 0 12 48
+coding 0 48 0 0 12 48
+random 0 24 0 0 12 48
+supplied 6 0 12 0 0 48
+adaptive roles [3, 22, 27, 30, 48, 61] true [3, 22, 27, 30, 61] timestamp 48
+false cases []
+missing exact/6, calls, true/12, wrong, miss, correct refusals/48
+adaptive 0 24 0 30 12 18
+passive 0 12 0 0 12 48
+coding 0 48 0 30 12 18
+random 0 24 0 0 12 48
+supplied 6 0 12 0 0 48
+adaptive roles [42, 55, 58, 63] true [1, 42, 55, 58, 63] timestamp 12
+false cases ['wrong actor', 'wrong type', 'wrong target', 'wrong marker', 'wrong payload']
+all real calibration writes 300

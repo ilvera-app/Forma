@@ -1,0 +1,10 @@
+Cases by decision {('known', 'accepted'): 42, ('absent', 'no evidence'): 12, ('known', 'ambiguous'): 6, ('absent', 'contradiction'): 12, ('missing late', 'missing'): 6, ('missing early', 'no evidence'): 6}
+text {'wrong': 42, 'missing late': 6, 'missing early': 6, 'correct': 6}
+fixed {'absent': 2, 'correct': 9, 'missing late': 1}
+choice {'correct': 42, 'absent': 12, 'missing late': 6}
+verified {'correct': 42}
+Contradictions [case, episode, batch, predicted, observed] [[7, 'episode/opening', 0, 10, 23], [10, 'episode/closing', 0, 12, 23], [12, 'episode/closing', 0, 10, 19], [13, 'episode/closing', 0, 13, 23], [15, 'episode/opening', 0, 8, 23], [20, 'episode/opening', 0, 9, 23], [22, 'episode/closing', 0, 9, 23], [24, 'episode/opening', 0, 10, 23], [34, 'episode/closing', 0, 11, 23], [40, 'episode/opening', 0, 9, 19], [44, 'episode/closing', 0, 11, 19], [64, 'episode/opening', 0, 9, 19]]
+Missing episode blocked retrieval
+seed {'bytes': 45056, 'head': 'c6607175502af19c3fd3397a81c60212f7004e9b48fec1e249ad329bbe1dd8d7', 'ms': 75.95749999745749} final bytes 90112
+cold ms 4.116399999475107 warm median/p95/max us 8.35 11.9 30.5 verification ms 151.8569000036223
+gate True

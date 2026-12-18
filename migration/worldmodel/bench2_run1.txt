@@ -1,0 +1,15 @@
+programs 2000, assignments per program 30, expression depth 3, proposer steps per assignment up to 20
+  proposer (untrusted) generating claims: 6.226122 s
+  total derivation steps 1001436, total assignments 60000
+  proposer sanity (500 programs, 20 random stores each, values up to 1000): 0 differ (must be 0)
+  oracle check: the fast interpreter agrees with World2's own `den` on 200 small programs: 200 of 200 (must be 200)
+  MOVE CHECKER (part by part), one thread: 1.075863 s
+  accepted 2000 of 2000 (all must be accepted)
+  speed: 930820.793114 derivation steps/s, 55769.163069 assignments/s, 1858.972102 program moves/s, 1074.320651 ns/step
+MUTANTS: tested 2000, refused 1817, still accepted 183, accepted but behavior DIFFERS 0 (must be 0)
+HOSTILE (genuine derivations attached to a different program): 100000, accepted 0, accepted but behavior DIFFERS 0 (must be 0)
+WHOLE-PROGRAM symbolic check of a program against itself (blow-up of the symbolic cells):
+  4 assignments: symbolic 0.452679 ms (accepted: true); part by part 0.005200 ms (accepted: true)
+  6 assignments: symbolic 9.278591 ms (accepted: true); part by part 0.005483 ms (accepted: true)
+  8 assignments: symbolic 781.381463 ms (accepted: true); part by part 0.012319 ms (accepted: true)
+  10 assignments: symbolic 343.765329 ms (accepted: true); part by part 0.012914 ms (accepted: true)

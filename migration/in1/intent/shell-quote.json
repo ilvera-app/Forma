@@ -1,0 +1,105 @@
+{
+ "library": "shell-quote",
+ "format": "in1-intent-v1",
+ "use_for_gate": "bugs[].input marks an intended difference: new==old is NOT required there; new must follow proposed_fix or the owner decides",
+ "intended_domain": [
+  "string args",
+  "edge strings",
+  "strings",
+  "simple",
+  "quotes+escapes+spaces only"
+ ],
+ "facts": [
+  {
+   "id": "sq.roundtrip",
+   "function": "quote/parse",
+   "fact": "parse(quote(args)) == args for non-empty strings without line terminators",
+   "source": "README (quote is the inverse of parse for strings)",
+   "confidence": "high",
+   "domain": "string args",
+   "trials": 1500,
+   "violations": 3,
+   "status": "REAL-INSIDE"
+  },
+  {
+   "id": "sq.roundtrip_empty",
+   "function": "quote/parse",
+   "fact": "empty-string and line-terminator args survive round trip",
+   "source": "README + law",
+   "confidence": "medium",
+   "domain": "edge strings",
+   "trials": 6,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sq.nothrow",
+   "function": "parse",
+   "fact": "parse never throws on strings and returns array",
+   "source": "law",
+   "confidence": "medium",
+   "domain": "strings",
+   "trials": 1500,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sq.env",
+   "function": "parse",
+   "fact": "$VAR expands from env object; quoted single not expanded",
+   "source": "README",
+   "confidence": "high",
+   "domain": "simple",
+   "trials": 5,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sq.bash_quote",
+   "function": "quote",
+   "fact": "bash reads quote(args) back as exactly args (string args, any chars except NUL/newline)",
+   "source": "README: quote returns a string suitable for shell commands; oracle = real bash",
+   "confidence": "high",
+   "domain": "string args",
+   "trials": 200,
+   "violations": 0,
+   "status": "holds"
+  },
+  {
+   "id": "sq.bash_parse",
+   "function": "parse",
+   "fact": "parse(s) equals bash word splitting for strings of plain words, quotes and escapes (no $, globs, operators)",
+   "source": "README; oracle = real bash (one script file per case)",
+   "confidence": "medium",
+   "domain": "quotes+escapes+spaces only",
+   "trials": 73,
+   "violations": 3,
+   "status": "FALSE-ALARM"
+  }
+ ],
+ "bugs": [
+  {
+   "fact": "sq.roundtrip",
+   "verdict": "REAL-INSIDE",
+   "function": "quote/parse",
+   "input": "[\")b]*(]\"]",
+   "original_output": "[{\"op\":\"glob\",\"pattern\":\")b]*(]\"}] via \\)b\\]\\*\\(\\]",
+   "why_unintended": "parse sets isGlob before checking the escape flag (parse.js line 264), so an escaped \\* or \\? is reported as {op:\"glob\"}. quote() escapes * ? so parse(quote([s])) is not [s].",
+   "proposed_fix": "Compute isGlob only when not escaped.",
+   "reported_reason": "round trip differs",
+   "inside_intended_domain": true
+  },
+  {
+   "fact": "sq.bash_parse",
+   "verdict": "FALSE-ALARM",
+   "function": "parse",
+   "input": "\"\\\\\"",
+   "original_output": "\"[x][]\"",
+   "why_unintended": "Only a dangling trailing backslash differs (bash treats it as line continuation). Garbage input; oracle artefact.",
+   "proposed_fix": "",
+   "reported_reason": "bash gives \"[x]\"",
+   "inside_intended_domain": false
+  }
+ ],
+ "own_tests": null
+}

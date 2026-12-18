@@ -1,0 +1,144 @@
+{
+  "native": {
+    "Mercurial": {
+      "candidate": "paired",
+      "seven": {
+        "exact": 52,
+        "ambiguous": 20,
+        "correct": 111,
+        "possible": 120,
+        "false": 1
+      },
+      "stress": {
+        "correct": 159,
+        "possible": 180,
+        "false": 11
+      },
+      "original_pass": false,
+      "stress_pass": false
+    },
+    "Trac": {
+      "candidate": "joint-cross",
+      "seven": {
+        "exact": 55,
+        "ambiguous": 20,
+        "correct": 109,
+        "possible": 120,
+        "false": 0
+      },
+      "stress": {
+        "correct": 169,
+        "possible": 180,
+        "false": 4
+      },
+      "original_pass": true,
+      "stress_pass": false
+    },
+    "Django": {
+      "candidate": "consensus",
+      "seven": {
+        "exact": 58,
+        "ambiguous": 19,
+        "correct": 114,
+        "possible": 120,
+        "false": 3
+      },
+      "stress": {
+        "correct": 169,
+        "possible": 180,
+        "false": 1
+      },
+      "original_pass": false,
+      "stress_pass": false
+    }
+  },
+  "signed": {
+    "old": {
+      "exact": 430,
+      "lost": 20,
+      "reversed": 5,
+      "extra": 68,
+      "review": 0,
+      "disputed": 18
+    },
+    "first": {
+      "exact": 458,
+      "lost": 12,
+      "reversed": 3,
+      "extra": 34,
+      "review": 0,
+      "disputed": 0
+    },
+    "revised": {
+      "exact": 481,
+      "lost": 10,
+      "reversed": 1,
+      "extra": 20,
+      "review": 0,
+      "disputed": 1
+    },
+    "all_views": {
+      "exact": 423,
+      "lost": 0,
+      "reversed": 0,
+      "extra": 90,
+      "review": 160,
+      "disputed": 40
+    }
+  },
+  "overlap": {
+    "raw": [],
+    "canonical": [
+      57
+    ],
+    "all": {
+      "cases": 60,
+      "both": 42,
+      "old_only": 0,
+      "new_only": 17,
+      "neither": 1
+    },
+    "no_canonical": {
+      "cases": 59,
+      "both": 42,
+      "old_only": 0,
+      "new_only": 16,
+      "neither": 1
+    },
+    "less_similar": {
+      "cases": 46,
+      "both": 35,
+      "old_only": 0,
+      "new_only": 10,
+      "neither": 1
+    },
+    "similar": [
+      0,
+      1,
+      4,
+      8,
+      24,
+      25,
+      30,
+      33,
+      34,
+      37,
+      42,
+      44,
+      46,
+      57
+    ]
+  },
+  "resources_met": true,
+  "archived_decisions": 1192,
+  "steps": 1458,
+  "independent_taste_choices": 0,
+  "release": false,
+  "permission": null,
+  "blocks": [
+    "Independent review and blinded taste evidence are absent.",
+    "No qualified taste learner participates in the connected run.",
+    "The last locked transfer fails the false-link or coverage requirements.",
+    "The revised reader still drops or reverses restrictions."
+  ]
+}

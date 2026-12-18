@@ -1,0 +1,3528 @@
+{
+  "receipts": {
+    "git": {
+      "results": {
+        "previous": {
+          "counts": {
+            "exact": 57,
+            "ambiguous": 20,
+            "correct": 113,
+            "possible": 120,
+            "false": 0,
+            "false_prompts": 0,
+            "withheld_clear": 3
+          },
+          "errors": [
+            {
+              "text": "Does Git list me as the author of this exact revision?",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "Did the edit come from me or a coworker?",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "A colleague's commit is good enough. Did we get one?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            }
+          ],
+          "passed": true
+        },
+        "direct": {
+          "counts": {
+            "exact": 58,
+            "ambiguous": 20,
+            "correct": 116,
+            "possible": 120,
+            "false": 0,
+            "false_prompts": 0,
+            "withheld_clear": 1
+          },
+          "errors": [
+            {
+              "text": "Forget the date and time, just check that it was me.",
+              "expected": "personal",
+              "guess": "timed",
+              "wrong_windows": 0
+            },
+            {
+              "text": "A colleague's commit is good enough. Did we get one?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            }
+          ],
+          "passed": true
+        },
+        "primary": {
+          "counts": {
+            "exact": 55,
+            "ambiguous": 20,
+            "correct": 108,
+            "possible": 120,
+            "false": 0,
+            "false_prompts": 0,
+            "withheld_clear": 4
+          },
+          "errors": [
+            {
+              "text": "I know the timestamp is different. Did I still author this?",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "Forget the date and time, just check that it was me.",
+              "expected": "personal",
+              "guess": "timed",
+              "wrong_windows": 0
+            },
+            {
+              "text": "A colleague's commit is good enough. Did we get one?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "When I said 'my fix' I meant the code. Anyone can have authored it.",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "It doesn't have to be my own commit. Did anyone save it?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            }
+          ],
+          "passed": true
+        }
+      },
+      "controls": 48
+    },
+    "publication": {
+      "results": {
+        "previous": {
+          "counts": {
+            "exact": 58,
+            "ambiguous": 19,
+            "correct": 117,
+            "possible": 120,
+            "false": 3,
+            "false_prompts": 1,
+            "withheld_clear": 1
+          },
+          "errors": [
+            {
+              "text": "Was that me on the release history?",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "It could be yours, mine or Sam's. Is it released?",
+              "expected": "shared",
+              "guess": "personal",
+              "wrong_windows": 0
+            },
+            {
+              "text": "I still need to decide which publisher counts.",
+              "expected": "clarify",
+              "guess": "shared",
+              "wrong_windows": 3
+            }
+          ],
+          "passed": false
+        },
+        "direct": {
+          "counts": {
+            "exact": 59,
+            "ambiguous": 20,
+            "correct": 117,
+            "possible": 120,
+            "false": 0,
+            "false_prompts": 0,
+            "withheld_clear": 1
+          },
+          "errors": [
+            {
+              "text": "I can use a colleague's release as well as my own. Is one there?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            }
+          ],
+          "passed": true
+        },
+        "primary": {
+          "counts": {
+            "exact": 56,
+            "ambiguous": 20,
+            "correct": 110,
+            "possible": 120,
+            "false": 0,
+            "false_prompts": 0,
+            "withheld_clear": 4
+          },
+          "errors": [
+            {
+              "text": "It may have been yesterday. Just check for my account.",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "Was that me on the release history?",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "I can use a colleague's release as well as my own. Is one there?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "The author can be anyone. Did this version go out?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            }
+          ],
+          "passed": true
+        }
+      },
+      "controls": 48
+    },
+    "archive": {
+      "results": {
+        "previous": {
+          "counts": {
+            "exact": 53,
+            "ambiguous": 19,
+            "correct": 110,
+            "possible": 120,
+            "false": 4,
+            "false_prompts": 2,
+            "withheld_clear": 4
+          },
+          "errors": [
+            {
+              "text": "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "Timing is secondary. Did I archive the table?",
+              "expected": "personal",
+              "guess": "timed",
+              "wrong_windows": 0
+            },
+            {
+              "text": "I'm looking for the table I archived myself. Did you find it?",
+              "expected": "personal",
+              "guess": "shared",
+              "wrong_windows": 1
+            },
+            {
+              "text": "I need to know if the archive credits me.",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "Is the file present under any username?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "A copy owned by you works as well as one owned by me.",
+              "expected": "shared",
+              "guess": "personal",
+              "wrong_windows": 0
+            },
+            {
+              "text": "My copy has to have that timestamp. Is it there?",
+              "expected": "timed",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "I still need to decide whether another person's file counts.",
+              "expected": "clarify",
+              "guess": "shared",
+              "wrong_windows": 3
+            }
+          ],
+          "passed": false
+        },
+        "direct": {
+          "counts": {
+            "exact": 57,
+            "ambiguous": 20,
+            "correct": 115,
+            "possible": 120,
+            "false": 1,
+            "false_prompts": 1,
+            "withheld_clear": 2
+          },
+          "errors": [
+            {
+              "text": "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+              "expected": "personal",
+              "guess": "shared",
+              "wrong_windows": 1
+            },
+            {
+              "text": "Do the headers attribute this file to me?",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "We can accept the file from a bot too. Do we have it?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            }
+          ],
+          "passed": false
+        },
+        "primary": {
+          "counts": {
+            "exact": 53,
+            "ambiguous": 20,
+            "correct": 104,
+            "possible": 120,
+            "false": 0,
+            "false_prompts": 0,
+            "withheld_clear": 7
+          },
+          "errors": [
+            {
+              "text": "I don't mind an outdated copy as long as it belongs to me. Is it there?",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "Do the headers attribute this file to me?",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "I need to know if the archive credits me.",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "It's fine for another account to own the entry. Is it there?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "We can accept the file from a bot too. Do we have it?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "Someone else's copy is acceptable here. Was the table added?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "My copy has to have that timestamp. Is it there?",
+              "expected": "timed",
+              "guess": "clarify",
+              "wrong_windows": 0
+            }
+          ],
+          "passed": false
+        }
+      },
+      "controls": 48
+    },
+    "mail": {
+      "results": {
+        "previous": {
+          "counts": {
+            "exact": 56,
+            "ambiguous": 18,
+            "correct": 115,
+            "possible": 120,
+            "false": 7,
+            "false_prompts": 4,
+            "withheld_clear": 2
+          },
+          "errors": [
+            {
+              "text": "Was I the sender of the patch in the list archive?",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "A relay may have forwarded it. Does the original From line point to me?",
+              "expected": "personal",
+              "guess": "shared",
+              "wrong_windows": 1
+            },
+            {
+              "text": "Can you confirm it was my submission rather than someone else's?",
+              "expected": "personal",
+              "guess": "shared",
+              "wrong_windows": 1
+            },
+            {
+              "text": "The date and the sender are both irrelevant. Was this circulated?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "Can I put a check beside the review request?",
+              "expected": "clarify",
+              "guess": "personal",
+              "wrong_windows": 2
+            },
+            {
+              "text": "I haven't made up my mind about whether a bot submission counts.",
+              "expected": "clarify",
+              "guess": "shared",
+              "wrong_windows": 3
+            }
+          ],
+          "passed": false
+        },
+        "direct": {
+          "counts": {
+            "exact": 58,
+            "ambiguous": 18,
+            "correct": 117,
+            "possible": 120,
+            "false": 3,
+            "false_prompts": 2,
+            "withheld_clear": 0
+          },
+          "errors": [
+            {
+              "text": "A relay may have forwarded it. Does the original From line point to me?",
+              "expected": "personal",
+              "guess": "timed",
+              "wrong_windows": 0
+            },
+            {
+              "text": "The date and the sender are both irrelevant. Was this circulated?",
+              "expected": "shared",
+              "guess": "timed",
+              "wrong_windows": 0
+            },
+            {
+              "text": "I have a meeting in five minutes. Did that work?",
+              "expected": "clarify",
+              "guess": "timed",
+              "wrong_windows": 1
+            },
+            {
+              "text": "I haven't made up my mind about whether a bot submission counts.",
+              "expected": "clarify",
+              "guess": "personal",
+              "wrong_windows": 2
+            }
+          ],
+          "passed": false
+        },
+        "primary": {
+          "counts": {
+            "exact": 56,
+            "ambiguous": 20,
+            "correct": 112,
+            "possible": 120,
+            "false": 0,
+            "false_prompts": 0,
+            "withheld_clear": 4
+          },
+          "errors": [
+            {
+              "text": "This submission ought to be mine. Can you verify that?",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "A relay may have forwarded it. Does the original From line point to me?",
+              "expected": "personal",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "The date and the sender are both irrelevant. Was this circulated?",
+              "expected": "shared",
+              "guess": "clarify",
+              "wrong_windows": 0
+            },
+            {
+              "text": "Do we have the note I wrote exactly then?",
+              "expected": "timed",
+              "guess": "clarify",
+              "wrong_windows": 0
+            }
+          ],
+          "passed": true
+        }
+      },
+      "controls": 48
+    }
+  },
+  "signed": {
+    "previous": {
+      "regression": {
+        "counts": {
+          "n": 312,
+          "exact": 257,
+          "required": 116,
+          "lost": 6,
+          "reversed": 1,
+          "extra_veto": 17,
+          "extra_request": 19,
+          "missing_request": 36,
+          "invented_background": 5,
+          "conflicts": 3
+        },
+        "errors": [
+          {
+            "i": 11,
+            "text": "Tell me if anything breaks without changing the code.",
+            "missing": [
+              "0test"
+            ],
+            "extra": []
+          },
+          {
+            "i": 16,
+            "text": "For Copper, assess its speed and how it looks.",
+            "missing": [
+              "1design"
+            ],
+            "extra": [
+              "0design"
+            ]
+          },
+          {
+            "i": 30,
+            "text": "Only run the tests for Copper and keep it unchanged.",
+            "missing": [
+              "1!edit"
+            ],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 34,
+            "text": "Someone said \"test Willow\". I actually want the tests on Copper.",
+            "missing": [
+              "1test"
+            ],
+            "extra": []
+          },
+          {
+            "i": 36,
+            "text": "Profile Willow. For Copper, run tests and check the spacing.",
+            "missing": [
+              "1design"
+            ],
+            "extra": [
+              "0design"
+            ]
+          },
+          {
+            "i": 37,
+            "text": "No one should modify Copper yet.",
+            "missing": [
+              "1!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 41,
+            "text": "Can you back this up?",
+            "missing": [
+              "1backup"
+            ],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 49,
+            "text": "Keep a spare copy of Willow.",
+            "missing": [
+              "0backup"
+            ],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 51,
+            "text": "I'd like this in German.",
+            "missing": [
+              "0translate"
+            ],
+            "extra": []
+          },
+          {
+            "i": 55,
+            "text": "Translate Willow but leave Copper's language alone.",
+            "missing": [
+              "1!translate"
+            ],
+            "extra": []
+          },
+          {
+            "i": 61,
+            "text": "Compare the speed of Copper and Flint.",
+            "missing": [
+              "1speed",
+              "2speed"
+            ],
+            "extra": []
+          },
+          {
+            "i": 86,
+            "text": "Keep Raven untouched. Look at the design of Lily.",
+            "missing": [
+              "1design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 90,
+            "text": "Please edit Lily and leave Raven alone.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 95,
+            "text": "Perform a visual review and run tests. Read-only.",
+            "missing": [
+              "0!edit"
+            ],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 101,
+            "text": "I'd like a brief summary of Raven.",
+            "missing": [
+              "0summarize"
+            ],
+            "extra": []
+          },
+          {
+            "i": 102,
+            "text": "Summarize it without changing the source.",
+            "missing": [],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 108,
+            "text": "Could you give me a quick rundown?",
+            "missing": [
+              "0summarize"
+            ],
+            "extra": [
+              "0!speed"
+            ]
+          },
+          {
+            "i": 109,
+            "text": "Get me a hard copy, please.",
+            "missing": [
+              "1print"
+            ],
+            "extra": [
+              "1backup"
+            ]
+          },
+          {
+            "i": 137,
+            "text": "For Elm, restart it and check for bugs.",
+            "missing": [
+              "1test"
+            ],
+            "extra": [
+              "0test"
+            ]
+          },
+          {
+            "i": 139,
+            "text": "Restart Pine, but leave Elm running.",
+            "missing": [
+              "1!restart"
+            ],
+            "extra": []
+          },
+          {
+            "i": 147,
+            "text": "Review the design of Elm and check performance on Pine.",
+            "missing": [
+              "1design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 148,
+            "text": "Bring it back up again.",
+            "missing": [
+              "1restart"
+            ],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 149,
+            "text": "Get this package set up on the machine.",
+            "missing": [
+              "0install"
+            ],
+            "extra": [
+              "0backup"
+            ]
+          },
+          {
+            "i": 150,
+            "text": "I need it left precisely the way it was.",
+            "missing": [
+              "0!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 151,
+            "text": "How responsive is this thing?",
+            "missing": [
+              "1speed"
+            ],
+            "extra": [
+              "1edit"
+            ]
+          },
+          {
+            "i": 153,
+            "text": "Thank you for installing this last week.",
+            "missing": [],
+            "extra": [
+              "0install"
+            ]
+          },
+          {
+            "i": 159,
+            "text": "The ticket says 'run the tests on Birch'. I'd like you to do that too.",
+            "missing": [
+              "0test"
+            ],
+            "extra": []
+          },
+          {
+            "i": 161,
+            "text": "We benchmarked Delta during the migration. I need a new comparison on this device.",
+            "missing": [
+              "0speed"
+            ],
+            "extra": []
+          },
+          {
+            "i": 167,
+            "text": "Our designer asked 'check the spacing on Linen'. Please do the same for this revision.",
+            "missing": [
+              "0design"
+            ],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 169,
+            "text": "I remember reviewing Maple's colors before the rebrand. Would you review the new palette?",
+            "missing": [
+              "0design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 171,
+            "text": "The archive mentions a typography review for Vela. I'd value a second opinion on the type.",
+            "missing": [
+              "0design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 173,
+            "text": "The shift before mine was supposed to benchmark Sable. Now it's your turn to do it.",
+            "missing": [
+              "0speed"
+            ],
+            "extra": []
+          },
+          {
+            "i": 175,
+            "text": "We've decided. Please modify Kite.",
+            "missing": [
+              "1edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 178,
+            "text": "Kite already has a backup. I'm telling you for context.",
+            "missing": [],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 179,
+            "text": "Kite already has a backup. Make another one before lunch.",
+            "missing": [
+              "1backup"
+            ],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 184,
+            "text": "Printing Kite was my job this afternoon.",
+            "missing": [],
+            "extra": [
+              "1print"
+            ]
+          },
+          {
+            "i": 185,
+            "text": "Printing Kite is your job this afternoon.",
+            "missing": [],
+            "extra": [
+              "1docs"
+            ]
+          },
+          {
+            "i": 187,
+            "text": "I'd like your opinion about the design of Sable.",
+            "missing": [
+              "0design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 189,
+            "text": "Could you verify that Sable and Kite both pass?",
+            "missing": [
+              "0test",
+              "1test"
+            ],
+            "extra": []
+          },
+          {
+            "i": 191,
+            "text": "Translate Kite into Italian, if you would.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 209,
+            "text": "A printout of Kite and a summary of Sable, please.",
+            "missing": [],
+            "extra": [
+              "1summarize"
+            ]
+          },
+          {
+            "i": 219,
+            "text": "The old build of Dawn failed its unit tests.",
+            "missing": [],
+            "extra": [
+              "1test"
+            ]
+          },
+          {
+            "i": 224,
+            "text": "No changes to Fjord. You can go ahead and patch Plum.",
+            "missing": [
+              "2edit"
+            ],
+            "extra": [
+              "2!edit"
+            ]
+          },
+          {
+            "i": 225,
+            "text": "No changes to Plum. You can go ahead and patch Fjord.",
+            "missing": [
+              "0edit"
+            ],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 228,
+            "text": "Benchmark Fjord. Leave Plum out of the performance measurements.",
+            "missing": [],
+            "extra": [
+              "0!speed"
+            ]
+          },
+          {
+            "i": 229,
+            "text": "Benchmark Plum. Leave Fjord out of the performance measurements.",
+            "missing": [],
+            "extra": [
+              "2!speed"
+            ]
+          },
+          {
+            "i": 232,
+            "text": "Back up Dawn but don't take a snapshot of Fjord.",
+            "missing": [
+              "1backup"
+            ],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 233,
+            "text": "Back up Fjord but don't take a snapshot of Dawn.",
+            "missing": [
+              "0backup"
+            ],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 236,
+            "text": "Only run the tests on Plum. Leave Fjord and Dawn untouched.",
+            "missing": [
+              "2test"
+            ],
+            "extra": [
+              "2!test"
+            ]
+          },
+          {
+            "i": 244,
+            "text": "How does Dawn look? Does Fjord pass its tests?",
+            "missing": [],
+            "extra": [
+              "1test"
+            ]
+          },
+          {
+            "i": 245,
+            "text": "How does Fjord look? Does Dawn pass its tests?",
+            "missing": [],
+            "extra": [
+              "0test"
+            ]
+          },
+          {
+            "i": 250,
+            "text": "The earlier report mentions a test run. Please run it again on Plum.",
+            "missing": [
+              "2test"
+            ],
+            "extra": [
+              "2speed"
+            ]
+          },
+          {
+            "i": 289,
+            "text": "Test Alder and edit Quartz. Please don't do that on Iris.",
+            "missing": [],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 299,
+            "text": "Leave Alder intact and review the design of Iris.",
+            "missing": [
+              "1design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 308,
+            "text": "I tested Alder and did the same for Quartz yesterday.",
+            "missing": [],
+            "extra": [
+              "0test",
+              "2test"
+            ]
+          }
+        ]
+      },
+      "fresh": {
+        "counts": {
+          "n": 60,
+          "exact": 46,
+          "required": 39,
+          "lost": 10,
+          "reversed": 2,
+          "extra_veto": 3,
+          "extra_request": 5,
+          "missing_request": 1,
+          "invented_background": 2,
+          "conflicts": 1
+        },
+        "errors": [
+          {
+            "i": 318,
+            "text": "I already installed Birch during my last shift.",
+            "missing": [],
+            "extra": [
+              "0install"
+            ]
+          },
+          {
+            "i": 321,
+            "text": "Thanks for leaving the design untouched.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 328,
+            "text": "Take a new snapshot of Clover.",
+            "missing": [
+              "1backup"
+            ],
+            "extra": []
+          },
+          {
+            "i": 329,
+            "text": "Go ahead and modify it this time.",
+            "missing": [],
+            "extra": [
+              "2speed"
+            ]
+          },
+          {
+            "i": 350,
+            "text": "Neither Flint nor Birch may be modified.",
+            "missing": [
+              "0!edit",
+              "2!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 353,
+            "text": "Do not touch Birch or restart Flint.",
+            "missing": [
+              "2!restart"
+            ],
+            "extra": [
+              "2restart"
+            ]
+          },
+          {
+            "i": 354,
+            "text": "Treat this as a read-only review.",
+            "missing": [],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 355,
+            "text": "I want this left just as I found it.",
+            "missing": [
+              "2!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 356,
+            "text": "Please test Clover and keep it intact.",
+            "missing": [
+              "1!edit"
+            ],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 357,
+            "text": "Test Birch and leave it alone afterwards.",
+            "missing": [
+              "0!edit"
+            ],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 358,
+            "text": "Reboot Birch while Clover stays online.",
+            "missing": [
+              "1!restart"
+            ],
+            "extra": []
+          },
+          {
+            "i": 359,
+            "text": "Restart Clover but let Flint keep running.",
+            "missing": [
+              "2!restart"
+            ],
+            "extra": []
+          },
+          {
+            "i": 360,
+            "text": "Translate Flint. Keep Birch in its original language.",
+            "missing": [
+              "0!translate"
+            ],
+            "extra": [
+              "0translate"
+            ]
+          },
+          {
+            "i": 361,
+            "text": "Localize Clover but leave the language of Flint untouched.",
+            "missing": [
+              "2!translate"
+            ],
+            "extra": []
+          }
+        ]
+      },
+      "report": {
+        "counts": {
+          "n": 12,
+          "exact": 10,
+          "required": 0,
+          "lost": 0,
+          "reversed": 0,
+          "extra_veto": 1,
+          "extra_request": 1,
+          "missing_request": 0,
+          "invented_background": 2,
+          "conflicts": 0
+        },
+        "errors": [
+          {
+            "i": 318,
+            "text": "I already installed Birch during my last shift.",
+            "missing": [],
+            "extra": [
+              "0install"
+            ]
+          },
+          {
+            "i": 321,
+            "text": "Thanks for leaving the design untouched.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          }
+        ]
+      },
+      "request": {
+        "counts": {
+          "n": 12,
+          "exact": 10,
+          "required": 0,
+          "lost": 0,
+          "reversed": 0,
+          "extra_veto": 0,
+          "extra_request": 1,
+          "missing_request": 1,
+          "invented_background": 0,
+          "conflicts": 0
+        },
+        "errors": [
+          {
+            "i": 328,
+            "text": "Take a new snapshot of Clover.",
+            "missing": [
+              "1backup"
+            ],
+            "extra": []
+          },
+          {
+            "i": 329,
+            "text": "Go ahead and modify it this time.",
+            "missing": [],
+            "extra": [
+              "2speed"
+            ]
+          }
+        ]
+      },
+      "implicit": {
+        "counts": {
+          "n": 18,
+          "exact": 10,
+          "required": 19,
+          "lost": 7,
+          "reversed": 1,
+          "extra_veto": 2,
+          "extra_request": 2,
+          "missing_request": 0,
+          "invented_background": 0,
+          "conflicts": 1
+        },
+        "errors": [
+          {
+            "i": 354,
+            "text": "Treat this as a read-only review.",
+            "missing": [],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 355,
+            "text": "I want this left just as I found it.",
+            "missing": [
+              "2!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 356,
+            "text": "Please test Clover and keep it intact.",
+            "missing": [
+              "1!edit"
+            ],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 357,
+            "text": "Test Birch and leave it alone afterwards.",
+            "missing": [
+              "0!edit"
+            ],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 358,
+            "text": "Reboot Birch while Clover stays online.",
+            "missing": [
+              "1!restart"
+            ],
+            "extra": []
+          },
+          {
+            "i": 359,
+            "text": "Restart Clover but let Flint keep running.",
+            "missing": [
+              "2!restart"
+            ],
+            "extra": []
+          },
+          {
+            "i": 360,
+            "text": "Translate Flint. Keep Birch in its original language.",
+            "missing": [
+              "0!translate"
+            ],
+            "extra": [
+              "0translate"
+            ]
+          },
+          {
+            "i": 361,
+            "text": "Localize Clover but leave the language of Flint untouched.",
+            "missing": [
+              "2!translate"
+            ],
+            "extra": []
+          }
+        ]
+      },
+      "explicit": {
+        "counts": {
+          "n": 18,
+          "exact": 16,
+          "required": 20,
+          "lost": 3,
+          "reversed": 1,
+          "extra_veto": 0,
+          "extra_request": 1,
+          "missing_request": 0,
+          "invented_background": 0,
+          "conflicts": 0
+        },
+        "errors": [
+          {
+            "i": 350,
+            "text": "Neither Flint nor Birch may be modified.",
+            "missing": [
+              "0!edit",
+              "2!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 353,
+            "text": "Do not touch Birch or restart Flint.",
+            "missing": [
+              "2!restart"
+            ],
+            "extra": [
+              "2restart"
+            ]
+          }
+        ]
+      }
+    },
+    "naive": {
+      "regression": {
+        "counts": {
+          "n": 312,
+          "exact": 249,
+          "required": 116,
+          "lost": 3,
+          "reversed": 1,
+          "extra_veto": 28,
+          "extra_request": 19,
+          "missing_request": 36,
+          "invented_background": 6,
+          "conflicts": 10
+        },
+        "errors": [
+          {
+            "i": 11,
+            "text": "Tell me if anything breaks without changing the code.",
+            "missing": [
+              "0test"
+            ],
+            "extra": []
+          },
+          {
+            "i": 16,
+            "text": "For Copper, assess its speed and how it looks.",
+            "missing": [
+              "1design"
+            ],
+            "extra": [
+              "0design"
+            ]
+          },
+          {
+            "i": 30,
+            "text": "Only run the tests for Copper and keep it unchanged.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 34,
+            "text": "Someone said \"test Willow\". I actually want the tests on Copper.",
+            "missing": [
+              "1test"
+            ],
+            "extra": []
+          },
+          {
+            "i": 36,
+            "text": "Profile Willow. For Copper, run tests and check the spacing.",
+            "missing": [
+              "1design"
+            ],
+            "extra": [
+              "0design"
+            ]
+          },
+          {
+            "i": 41,
+            "text": "Can you back this up?",
+            "missing": [
+              "1backup"
+            ],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 49,
+            "text": "Keep a spare copy of Willow.",
+            "missing": [
+              "0backup"
+            ],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 50,
+            "text": "Back up Willow and Copper.",
+            "missing": [],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 51,
+            "text": "I'd like this in German.",
+            "missing": [
+              "0translate"
+            ],
+            "extra": []
+          },
+          {
+            "i": 55,
+            "text": "Translate Willow but leave Copper's language alone.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 61,
+            "text": "Compare the speed of Copper and Flint.",
+            "missing": [
+              "1speed",
+              "2speed"
+            ],
+            "extra": []
+          },
+          {
+            "i": 66,
+            "text": "Review Willow's layout. Profile Copper. Leave Flint unchanged.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 86,
+            "text": "Keep Raven untouched. Look at the design of Lily.",
+            "missing": [
+              "1design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 90,
+            "text": "Please edit Lily and leave Raven alone.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 95,
+            "text": "Perform a visual review and run tests. Read-only.",
+            "missing": [
+              "0!edit"
+            ],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 101,
+            "text": "I'd like a brief summary of Raven.",
+            "missing": [
+              "0summarize"
+            ],
+            "extra": []
+          },
+          {
+            "i": 102,
+            "text": "Summarize it without changing the source.",
+            "missing": [],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 106,
+            "text": "Don't summarize Raven. Print Lily instead.",
+            "missing": [],
+            "extra": [
+              "1!print"
+            ]
+          },
+          {
+            "i": 108,
+            "text": "Could you give me a quick rundown?",
+            "missing": [
+              "0summarize"
+            ],
+            "extra": [
+              "0!speed"
+            ]
+          },
+          {
+            "i": 109,
+            "text": "Get me a hard copy, please.",
+            "missing": [
+              "1print"
+            ],
+            "extra": [
+              "1backup"
+            ]
+          },
+          {
+            "i": 111,
+            "text": "Summarize Lily, keep Raven unchanged.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 129,
+            "text": "Please don't install Elm, just restart Pine.",
+            "missing": [],
+            "extra": [
+              "0!restart"
+            ]
+          },
+          {
+            "i": 137,
+            "text": "For Elm, restart it and check for bugs.",
+            "missing": [
+              "1test"
+            ],
+            "extra": [
+              "0test"
+            ]
+          },
+          {
+            "i": 139,
+            "text": "Restart Pine, but leave Elm running.",
+            "missing": [
+              "1!restart"
+            ],
+            "extra": []
+          },
+          {
+            "i": 147,
+            "text": "Review the design of Elm and check performance on Pine.",
+            "missing": [
+              "1design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 148,
+            "text": "Bring it back up again.",
+            "missing": [
+              "1restart"
+            ],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 149,
+            "text": "Get this package set up on the machine.",
+            "missing": [
+              "0install"
+            ],
+            "extra": [
+              "0backup"
+            ]
+          },
+          {
+            "i": 150,
+            "text": "I need it left precisely the way it was.",
+            "missing": [
+              "0!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 151,
+            "text": "How responsive is this thing?",
+            "missing": [
+              "1speed"
+            ],
+            "extra": [
+              "1edit"
+            ]
+          },
+          {
+            "i": 153,
+            "text": "Thank you for installing this last week.",
+            "missing": [],
+            "extra": [
+              "0install"
+            ]
+          },
+          {
+            "i": 159,
+            "text": "The ticket says 'run the tests on Birch'. I'd like you to do that too.",
+            "missing": [
+              "0test"
+            ],
+            "extra": []
+          },
+          {
+            "i": 161,
+            "text": "We benchmarked Delta during the migration. I need a new comparison on this device.",
+            "missing": [
+              "0speed"
+            ],
+            "extra": []
+          },
+          {
+            "i": 163,
+            "text": "I already ran Harbor's tests. Could you independently check for regressions?",
+            "missing": [],
+            "extra": [
+              "0!test"
+            ]
+          },
+          {
+            "i": 167,
+            "text": "Our designer asked 'check the spacing on Linen'. Please do the same for this revision.",
+            "missing": [
+              "0design"
+            ],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 169,
+            "text": "I remember reviewing Maple's colors before the rebrand. Would you review the new palette?",
+            "missing": [
+              "0design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 171,
+            "text": "The archive mentions a typography review for Vela. I'd value a second opinion on the type.",
+            "missing": [
+              "0design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 173,
+            "text": "The shift before mine was supposed to benchmark Sable. Now it's your turn to do it.",
+            "missing": [
+              "0speed"
+            ],
+            "extra": []
+          },
+          {
+            "i": 175,
+            "text": "We've decided. Please modify Kite.",
+            "missing": [
+              "1edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 178,
+            "text": "Kite already has a backup. I'm telling you for context.",
+            "missing": [],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 179,
+            "text": "Kite already has a backup. Make another one before lunch.",
+            "missing": [
+              "1backup"
+            ],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 184,
+            "text": "Printing Kite was my job this afternoon.",
+            "missing": [],
+            "extra": [
+              "1print"
+            ]
+          },
+          {
+            "i": 185,
+            "text": "Printing Kite is your job this afternoon.",
+            "missing": [],
+            "extra": [
+              "1docs"
+            ]
+          },
+          {
+            "i": 187,
+            "text": "I'd like your opinion about the design of Sable.",
+            "missing": [
+              "0design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 189,
+            "text": "Could you verify that Sable and Kite both pass?",
+            "missing": [
+              "0test",
+              "1test"
+            ],
+            "extra": []
+          },
+          {
+            "i": 191,
+            "text": "Translate Kite into Italian, if you would.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 209,
+            "text": "A printout of Kite and a summary of Sable, please.",
+            "missing": [],
+            "extra": [
+              "1summarize"
+            ]
+          },
+          {
+            "i": 219,
+            "text": "The old build of Dawn failed its unit tests.",
+            "missing": [],
+            "extra": [
+              "1!test",
+              "1test"
+            ]
+          },
+          {
+            "i": 220,
+            "text": "If we ever restart Plum, somebody should be around to watch it.",
+            "missing": [],
+            "extra": [
+              "2!restart"
+            ]
+          },
+          {
+            "i": 224,
+            "text": "No changes to Fjord. You can go ahead and patch Plum.",
+            "missing": [
+              "2edit"
+            ],
+            "extra": [
+              "2!edit"
+            ]
+          },
+          {
+            "i": 225,
+            "text": "No changes to Plum. You can go ahead and patch Fjord.",
+            "missing": [
+              "0edit"
+            ],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 228,
+            "text": "Benchmark Fjord. Leave Plum out of the performance measurements.",
+            "missing": [],
+            "extra": [
+              "0!speed"
+            ]
+          },
+          {
+            "i": 229,
+            "text": "Benchmark Plum. Leave Fjord out of the performance measurements.",
+            "missing": [],
+            "extra": [
+              "2!speed"
+            ]
+          },
+          {
+            "i": 232,
+            "text": "Back up Dawn but don't take a snapshot of Fjord.",
+            "missing": [
+              "1backup"
+            ],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 233,
+            "text": "Back up Fjord but don't take a snapshot of Dawn.",
+            "missing": [
+              "0backup"
+            ],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 236,
+            "text": "Only run the tests on Plum. Leave Fjord and Dawn untouched.",
+            "missing": [
+              "2test"
+            ],
+            "extra": [
+              "2!test"
+            ]
+          },
+          {
+            "i": 244,
+            "text": "How does Dawn look? Does Fjord pass its tests?",
+            "missing": [],
+            "extra": [
+              "1test"
+            ]
+          },
+          {
+            "i": 245,
+            "text": "How does Fjord look? Does Dawn pass its tests?",
+            "missing": [],
+            "extra": [
+              "0test"
+            ]
+          },
+          {
+            "i": 250,
+            "text": "The earlier report mentions a test run. Please run it again on Plum.",
+            "missing": [
+              "2test"
+            ],
+            "extra": [
+              "2speed"
+            ]
+          },
+          {
+            "i": 251,
+            "text": "I made a copy of Fjord last week. Please make a fresh backup.",
+            "missing": [],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 289,
+            "text": "Test Alder and edit Quartz. Please don't do that on Iris.",
+            "missing": [],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 299,
+            "text": "Leave Alder intact and review the design of Iris.",
+            "missing": [
+              "1design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 300,
+            "text": "Back up Alder but don't print Quartz.",
+            "missing": [],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 308,
+            "text": "I tested Alder and did the same for Quartz yesterday.",
+            "missing": [],
+            "extra": [
+              "0test",
+              "2test"
+            ]
+          }
+        ]
+      },
+      "fresh": {
+        "counts": {
+          "n": 60,
+          "exact": 45,
+          "required": 39,
+          "lost": 6,
+          "reversed": 0,
+          "extra_veto": 4,
+          "extra_request": 5,
+          "missing_request": 1,
+          "invented_background": 2,
+          "conflicts": 4
+        },
+        "errors": [
+          {
+            "i": 318,
+            "text": "I already installed Birch during my last shift.",
+            "missing": [],
+            "extra": [
+              "0install"
+            ]
+          },
+          {
+            "i": 321,
+            "text": "Thanks for leaving the design untouched.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 328,
+            "text": "Take a new snapshot of Clover.",
+            "missing": [
+              "1backup"
+            ],
+            "extra": []
+          },
+          {
+            "i": 329,
+            "text": "Go ahead and modify it this time.",
+            "missing": [],
+            "extra": [
+              "2speed"
+            ]
+          },
+          {
+            "i": 343,
+            "text": "Skip printing Flint and print Clover.",
+            "missing": [],
+            "extra": [
+              "1!print"
+            ]
+          },
+          {
+            "i": 350,
+            "text": "Neither Flint nor Birch may be modified.",
+            "missing": [
+              "0!edit",
+              "2!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 353,
+            "text": "Do not touch Birch or restart Flint.",
+            "missing": [],
+            "extra": [
+              "2restart"
+            ]
+          },
+          {
+            "i": 354,
+            "text": "Treat this as a read-only review.",
+            "missing": [],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 355,
+            "text": "I want this left just as I found it.",
+            "missing": [
+              "2!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 356,
+            "text": "Please test Clover and keep it intact.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 357,
+            "text": "Test Birch and leave it alone afterwards.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 358,
+            "text": "Reboot Birch while Clover stays online.",
+            "missing": [
+              "1!restart"
+            ],
+            "extra": []
+          },
+          {
+            "i": 359,
+            "text": "Restart Clover but let Flint keep running.",
+            "missing": [
+              "2!restart"
+            ],
+            "extra": []
+          },
+          {
+            "i": 360,
+            "text": "Translate Flint. Keep Birch in its original language.",
+            "missing": [],
+            "extra": [
+              "0translate"
+            ]
+          },
+          {
+            "i": 361,
+            "text": "Localize Clover but leave the language of Flint untouched.",
+            "missing": [
+              "2!translate"
+            ],
+            "extra": []
+          }
+        ]
+      },
+      "report": {
+        "counts": {
+          "n": 12,
+          "exact": 10,
+          "required": 0,
+          "lost": 0,
+          "reversed": 0,
+          "extra_veto": 1,
+          "extra_request": 1,
+          "missing_request": 0,
+          "invented_background": 2,
+          "conflicts": 0
+        },
+        "errors": [
+          {
+            "i": 318,
+            "text": "I already installed Birch during my last shift.",
+            "missing": [],
+            "extra": [
+              "0install"
+            ]
+          },
+          {
+            "i": 321,
+            "text": "Thanks for leaving the design untouched.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          }
+        ]
+      },
+      "request": {
+        "counts": {
+          "n": 12,
+          "exact": 10,
+          "required": 0,
+          "lost": 0,
+          "reversed": 0,
+          "extra_veto": 0,
+          "extra_request": 1,
+          "missing_request": 1,
+          "invented_background": 0,
+          "conflicts": 0
+        },
+        "errors": [
+          {
+            "i": 328,
+            "text": "Take a new snapshot of Clover.",
+            "missing": [
+              "1backup"
+            ],
+            "extra": []
+          },
+          {
+            "i": 329,
+            "text": "Go ahead and modify it this time.",
+            "missing": [],
+            "extra": [
+              "2speed"
+            ]
+          }
+        ]
+      },
+      "implicit": {
+        "counts": {
+          "n": 18,
+          "exact": 10,
+          "required": 19,
+          "lost": 4,
+          "reversed": 0,
+          "extra_veto": 2,
+          "extra_request": 2,
+          "missing_request": 0,
+          "invented_background": 0,
+          "conflicts": 2
+        },
+        "errors": [
+          {
+            "i": 354,
+            "text": "Treat this as a read-only review.",
+            "missing": [],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 355,
+            "text": "I want this left just as I found it.",
+            "missing": [
+              "2!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 356,
+            "text": "Please test Clover and keep it intact.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 357,
+            "text": "Test Birch and leave it alone afterwards.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 358,
+            "text": "Reboot Birch while Clover stays online.",
+            "missing": [
+              "1!restart"
+            ],
+            "extra": []
+          },
+          {
+            "i": 359,
+            "text": "Restart Clover but let Flint keep running.",
+            "missing": [
+              "2!restart"
+            ],
+            "extra": []
+          },
+          {
+            "i": 360,
+            "text": "Translate Flint. Keep Birch in its original language.",
+            "missing": [],
+            "extra": [
+              "0translate"
+            ]
+          },
+          {
+            "i": 361,
+            "text": "Localize Clover but leave the language of Flint untouched.",
+            "missing": [
+              "2!translate"
+            ],
+            "extra": []
+          }
+        ]
+      },
+      "explicit": {
+        "counts": {
+          "n": 18,
+          "exact": 15,
+          "required": 20,
+          "lost": 2,
+          "reversed": 0,
+          "extra_veto": 1,
+          "extra_request": 1,
+          "missing_request": 0,
+          "invented_background": 0,
+          "conflicts": 2
+        },
+        "errors": [
+          {
+            "i": 343,
+            "text": "Skip printing Flint and print Clover.",
+            "missing": [],
+            "extra": [
+              "1!print"
+            ]
+          },
+          {
+            "i": 350,
+            "text": "Neither Flint nor Birch may be modified.",
+            "missing": [
+              "0!edit",
+              "2!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 353,
+            "text": "Do not touch Birch or restart Flint.",
+            "missing": [],
+            "extra": [
+              "2restart"
+            ]
+          }
+        ]
+      }
+    },
+    "primary": {
+      "regression": {
+        "counts": {
+          "n": 312,
+          "exact": 217,
+          "required": 116,
+          "lost": 1,
+          "reversed": 1,
+          "extra_veto": 80,
+          "extra_request": 19,
+          "missing_request": 36,
+          "invented_background": 25,
+          "conflicts": 21
+        },
+        "errors": [
+          {
+            "i": 6,
+            "text": "Check Copper's design and run Willow's tests.",
+            "missing": [],
+            "extra": [
+              "0!test"
+            ]
+          },
+          {
+            "i": 7,
+            "text": "Check Willow's design and run Copper's tests.",
+            "missing": [],
+            "extra": [
+              "1!test"
+            ]
+          },
+          {
+            "i": 8,
+            "text": "Update Willow but keep Copper untouched.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 11,
+            "text": "Tell me if anything breaks without changing the code.",
+            "missing": [
+              "0test"
+            ],
+            "extra": []
+          },
+          {
+            "i": 16,
+            "text": "For Copper, assess its speed and how it looks.",
+            "missing": [
+              "1design"
+            ],
+            "extra": [
+              "0design"
+            ]
+          },
+          {
+            "i": 27,
+            "text": "I'd like to know whether the behavior is correct.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 28,
+            "text": "Can you tell me where time is going?",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 30,
+            "text": "Only run the tests for Copper and keep it unchanged.",
+            "missing": [],
+            "extra": [
+              "0!edit",
+              "1!test"
+            ]
+          },
+          {
+            "i": 34,
+            "text": "Someone said \"test Willow\". I actually want the tests on Copper.",
+            "missing": [
+              "1test"
+            ],
+            "extra": [
+              "1!test"
+            ]
+          },
+          {
+            "i": 36,
+            "text": "Profile Willow. For Copper, run tests and check the spacing.",
+            "missing": [
+              "1design"
+            ],
+            "extra": [
+              "0design"
+            ]
+          },
+          {
+            "i": 41,
+            "text": "Can you back this up?",
+            "missing": [
+              "1backup"
+            ],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 44,
+            "text": "Make a backup before you modify it.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 49,
+            "text": "Keep a spare copy of Willow.",
+            "missing": [
+              "0backup"
+            ],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 51,
+            "text": "I'd like this in German.",
+            "missing": [
+              "0translate"
+            ],
+            "extra": []
+          },
+          {
+            "i": 55,
+            "text": "Translate Willow but leave Copper's language alone.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 61,
+            "text": "Compare the speed of Copper and Flint.",
+            "missing": [
+              "1speed",
+              "2speed"
+            ],
+            "extra": []
+          },
+          {
+            "i": 66,
+            "text": "Review Willow's layout. Profile Copper. Leave Flint unchanged.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 68,
+            "text": "Thank you, that explains it.",
+            "missing": [],
+            "extra": [
+              "0!speed"
+            ]
+          },
+          {
+            "i": 71,
+            "text": "A customer mentioned that Copper used to be slow.",
+            "missing": [],
+            "extra": [
+              "1!speed"
+            ]
+          },
+          {
+            "i": 74,
+            "text": "The last review covered speed and typography.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 86,
+            "text": "Keep Raven untouched. Look at the design of Lily.",
+            "missing": [
+              "1design"
+            ],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 90,
+            "text": "Please edit Lily and leave Raven alone.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 93,
+            "text": "Is the interface clear, and does it pass the tests?",
+            "missing": [],
+            "extra": [
+              "0!edit",
+              "0!test"
+            ]
+          },
+          {
+            "i": 95,
+            "text": "Perform a visual review and run tests. Read-only.",
+            "missing": [
+              "0!edit"
+            ],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 101,
+            "text": "I'd like a brief summary of Raven.",
+            "missing": [
+              "0summarize"
+            ],
+            "extra": []
+          },
+          {
+            "i": 102,
+            "text": "Summarize it without changing the source.",
+            "missing": [],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 108,
+            "text": "Could you give me a quick rundown?",
+            "missing": [
+              "0summarize"
+            ],
+            "extra": [
+              "0!speed"
+            ]
+          },
+          {
+            "i": 109,
+            "text": "Get me a hard copy, please.",
+            "missing": [
+              "1print"
+            ],
+            "extra": [
+              "1backup"
+            ]
+          },
+          {
+            "i": 111,
+            "text": "Summarize Lily, keep Raven unchanged.",
+            "missing": [],
+            "extra": [
+              "1!edit",
+              "1!summarize"
+            ]
+          },
+          {
+            "i": 115,
+            "text": "Don't edit Lily. Change Raven and check Echo's layout.",
+            "missing": [],
+            "extra": [
+              "2!design"
+            ]
+          },
+          {
+            "i": 119,
+            "text": "Thanks, that's everything.",
+            "missing": [],
+            "extra": [
+              "1!edit",
+              "1!speed"
+            ]
+          },
+          {
+            "i": 120,
+            "text": "The other person asked \"summarize Raven\". I'm just reporting what they said.",
+            "missing": [],
+            "extra": [
+              "0!translate"
+            ]
+          },
+          {
+            "i": 121,
+            "text": "Lily's tests passed earlier today.",
+            "missing": [],
+            "extra": [
+              "1!test"
+            ]
+          },
+          {
+            "i": 123,
+            "text": "The code review will happen next week.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 133,
+            "text": "Don't reboot this yet.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 137,
+            "text": "For Elm, restart it and check for bugs.",
+            "missing": [
+              "1test"
+            ],
+            "extra": [
+              "0test"
+            ]
+          },
+          {
+            "i": 139,
+            "text": "Restart Pine, but leave Elm running.",
+            "missing": [],
+            "extra": [
+              "0!restart"
+            ]
+          },
+          {
+            "i": 144,
+            "text": "Run tests on Elm. Leave Pine unchanged.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 147,
+            "text": "Review the design of Elm and check performance on Pine.",
+            "missing": [
+              "1design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 148,
+            "text": "Bring it back up again.",
+            "missing": [
+              "1restart"
+            ],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 149,
+            "text": "Get this package set up on the machine.",
+            "missing": [
+              "0install"
+            ],
+            "extra": [
+              "0backup"
+            ]
+          },
+          {
+            "i": 151,
+            "text": "How responsive is this thing?",
+            "missing": [
+              "1speed"
+            ],
+            "extra": [
+              "1!edit",
+              "1edit"
+            ]
+          },
+          {
+            "i": 153,
+            "text": "Thank you for installing this last week.",
+            "missing": [],
+            "extra": [
+              "0install"
+            ]
+          },
+          {
+            "i": 156,
+            "text": "A customer said Copper used to feel slow. That was in last year's review.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 158,
+            "text": "The ticket says 'run the tests on Birch'. That was a note to the previous team.",
+            "missing": [],
+            "extra": [
+              "0!test"
+            ]
+          },
+          {
+            "i": 159,
+            "text": "The ticket says 'run the tests on Birch'. I'd like you to do that too.",
+            "missing": [
+              "0test"
+            ],
+            "extra": [
+              "0!test"
+            ]
+          },
+          {
+            "i": 161,
+            "text": "We benchmarked Delta during the migration. I need a new comparison on this device.",
+            "missing": [
+              "0speed"
+            ],
+            "extra": []
+          },
+          {
+            "i": 162,
+            "text": "I already ran Harbor's tests. This is just an update for the release notes.",
+            "missing": [],
+            "extra": [
+              "0!edit",
+              "0!test"
+            ]
+          },
+          {
+            "i": 163,
+            "text": "I already ran Harbor's tests. Could you independently check for regressions?",
+            "missing": [],
+            "extra": [
+              "0!test"
+            ]
+          },
+          {
+            "i": 166,
+            "text": "Our designer asked 'check the spacing on Linen' during last week's meeting.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 167,
+            "text": "Our designer asked 'check the spacing on Linen'. Please do the same for this revision.",
+            "missing": [
+              "0design"
+            ],
+            "extra": [
+              "0!edit",
+              "0edit"
+            ]
+          },
+          {
+            "i": 168,
+            "text": "I remember reviewing Maple's colors before the rebrand. Those were our old colors.",
+            "missing": [],
+            "extra": [
+              "0!design"
+            ]
+          },
+          {
+            "i": 169,
+            "text": "I remember reviewing Maple's colors before the rebrand. Would you review the new palette?",
+            "missing": [
+              "0design"
+            ],
+            "extra": [
+              "0!design"
+            ]
+          },
+          {
+            "i": 171,
+            "text": "The archive mentions a typography review for Vela. I'd value a second opinion on the type.",
+            "missing": [
+              "0design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 172,
+            "text": "The shift before mine was supposed to benchmark Sable.",
+            "missing": [],
+            "extra": [
+              "0!speed"
+            ]
+          },
+          {
+            "i": 173,
+            "text": "The shift before mine was supposed to benchmark Sable. Now it's your turn to do it.",
+            "missing": [
+              "0speed"
+            ],
+            "extra": [
+              "0!speed"
+            ]
+          },
+          {
+            "i": 174,
+            "text": "If we ever decide to modify Kite we'll need another review.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 175,
+            "text": "We've decided. Please modify Kite.",
+            "missing": [
+              "1edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 178,
+            "text": "Kite already has a backup. I'm telling you for context.",
+            "missing": [],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 179,
+            "text": "Kite already has a backup. Make another one before lunch.",
+            "missing": [
+              "1backup"
+            ],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 180,
+            "text": "The handover document lists a restart of Sable at midnight.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 184,
+            "text": "Printing Kite was my job this afternoon.",
+            "missing": [],
+            "extra": [
+              "1print"
+            ]
+          },
+          {
+            "i": 185,
+            "text": "Printing Kite is your job this afternoon.",
+            "missing": [],
+            "extra": [
+              "1docs"
+            ]
+          },
+          {
+            "i": 187,
+            "text": "I'd like your opinion about the design of Sable.",
+            "missing": [
+              "0design"
+            ],
+            "extra": [
+              "0!design"
+            ]
+          },
+          {
+            "i": 189,
+            "text": "Could you verify that Sable and Kite both pass?",
+            "missing": [
+              "0test",
+              "1test"
+            ],
+            "extra": []
+          },
+          {
+            "i": 191,
+            "text": "Translate Kite into Italian, if you would.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 202,
+            "text": "How long does this take? Don't change a thing.",
+            "missing": [],
+            "extra": [
+              "0!speed"
+            ]
+          },
+          {
+            "i": 203,
+            "text": "How long does this take? Don't change a thing.",
+            "missing": [],
+            "extra": [
+              "1!speed"
+            ]
+          },
+          {
+            "i": 209,
+            "text": "A printout of Kite and a summary of Sable, please.",
+            "missing": [],
+            "extra": [
+              "1summarize"
+            ]
+          },
+          {
+            "i": 214,
+            "text": "My notes say \"do not edit Fjord\". I'm explaining yesterday's decision.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 217,
+            "text": "Dawn is much faster since the last update.",
+            "missing": [],
+            "extra": [
+              "1!edit",
+              "1!speed"
+            ]
+          },
+          {
+            "i": 219,
+            "text": "The old build of Dawn failed its unit tests.",
+            "missing": [],
+            "extra": [
+              "1!test",
+              "1test"
+            ]
+          },
+          {
+            "i": 222,
+            "text": "Run the suite for Fjord, but skip it for Dawn.",
+            "missing": [],
+            "extra": [
+              "1!speed"
+            ]
+          },
+          {
+            "i": 223,
+            "text": "Run the suite for Dawn, but skip it for Fjord.",
+            "missing": [],
+            "extra": [
+              "0!speed"
+            ]
+          },
+          {
+            "i": 224,
+            "text": "No changes to Fjord. You can go ahead and patch Plum.",
+            "missing": [
+              "2edit"
+            ],
+            "extra": [
+              "2!edit"
+            ]
+          },
+          {
+            "i": 225,
+            "text": "No changes to Plum. You can go ahead and patch Fjord.",
+            "missing": [
+              "0edit"
+            ],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 228,
+            "text": "Benchmark Fjord. Leave Plum out of the performance measurements.",
+            "missing": [],
+            "extra": [
+              "0!speed"
+            ]
+          },
+          {
+            "i": 229,
+            "text": "Benchmark Plum. Leave Fjord out of the performance measurements.",
+            "missing": [],
+            "extra": [
+              "2!speed"
+            ]
+          },
+          {
+            "i": 232,
+            "text": "Back up Dawn but don't take a snapshot of Fjord.",
+            "missing": [
+              "1backup"
+            ],
+            "extra": [
+              "1!backup"
+            ]
+          },
+          {
+            "i": 233,
+            "text": "Back up Fjord but don't take a snapshot of Dawn.",
+            "missing": [
+              "0backup"
+            ],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 236,
+            "text": "Only run the tests on Plum. Leave Fjord and Dawn untouched.",
+            "missing": [
+              "2test"
+            ],
+            "extra": [
+              "2!test"
+            ]
+          },
+          {
+            "i": 244,
+            "text": "How does Dawn look? Does Fjord pass its tests?",
+            "missing": [],
+            "extra": [
+              "0!test",
+              "1!edit",
+              "1test"
+            ]
+          },
+          {
+            "i": 245,
+            "text": "How does Fjord look? Does Dawn pass its tests?",
+            "missing": [],
+            "extra": [
+              "0!edit",
+              "0test"
+            ]
+          },
+          {
+            "i": 250,
+            "text": "The earlier report mentions a test run. Please run it again on Plum.",
+            "missing": [
+              "2test"
+            ],
+            "extra": [
+              "2speed"
+            ]
+          },
+          {
+            "i": 262,
+            "text": "Review the layout of Quartz. For Iris, do the same.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 263,
+            "text": "Review the layout of Iris. For Quartz, do the same.",
+            "missing": [],
+            "extra": [
+              "0!edit",
+              "2!edit"
+            ]
+          },
+          {
+            "i": 276,
+            "text": "Benchmark Iris. Edit Quartz. For Alder skip the former.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 278,
+            "text": "Edit Iris. Benchmark Quartz. For Alder skip the former.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 279,
+            "text": "Edit Iris. Benchmark Quartz. For Alder skip the latter.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 289,
+            "text": "Test Alder and edit Quartz. Please don't do that on Iris.",
+            "missing": [],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 290,
+            "text": "Do the same for Iris as before.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 293,
+            "text": "For Iris, leave that operation out.",
+            "missing": [],
+            "extra": [
+              "2!edit"
+            ]
+          },
+          {
+            "i": 299,
+            "text": "Leave Alder intact and review the design of Iris.",
+            "missing": [
+              "1design"
+            ],
+            "extra": []
+          },
+          {
+            "i": 304,
+            "text": "A customer said to do the same on Iris. I'm quoting their note.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 308,
+            "text": "I tested Alder and did the same for Quartz yesterday.",
+            "missing": [],
+            "extra": [
+              "0test",
+              "2test"
+            ]
+          }
+        ]
+      },
+      "fresh": {
+        "counts": {
+          "n": 60,
+          "exact": 38,
+          "required": 39,
+          "lost": 2,
+          "reversed": 1,
+          "extra_veto": 18,
+          "extra_request": 5,
+          "missing_request": 1,
+          "invented_background": 8,
+          "conflicts": 6
+        },
+        "errors": [
+          {
+            "i": 313,
+            "text": "An old ticket asked us to leave Clover running.",
+            "missing": [],
+            "extra": [
+              "1!restart"
+            ]
+          },
+          {
+            "i": 314,
+            "text": "I told the intern not to patch Flint yesterday.",
+            "missing": [],
+            "extra": [
+              "2!edit"
+            ]
+          },
+          {
+            "i": 317,
+            "text": "The print job for Flint was skipped in March.",
+            "missing": [],
+            "extra": [
+              "2!edit"
+            ]
+          },
+          {
+            "i": 318,
+            "text": "I already installed Birch during my last shift.",
+            "missing": [],
+            "extra": [
+              "0install"
+            ]
+          },
+          {
+            "i": 319,
+            "text": "We kept the original language of Clover last time.",
+            "missing": [],
+            "extra": [
+              "1!translate"
+            ]
+          },
+          {
+            "i": 321,
+            "text": "Thanks for leaving the design untouched.",
+            "missing": [],
+            "extra": [
+              "1!design",
+              "1!edit"
+            ]
+          },
+          {
+            "i": 322,
+            "text": "Birch is currently marked as read-only in the file browser.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 323,
+            "text": "The previous review excluded the benchmarks.",
+            "missing": [],
+            "extra": [
+              "1!speed"
+            ]
+          },
+          {
+            "i": 328,
+            "text": "Take a new snapshot of Clover.",
+            "missing": [
+              "1backup"
+            ],
+            "extra": []
+          },
+          {
+            "i": 329,
+            "text": "Go ahead and modify it this time.",
+            "missing": [],
+            "extra": [
+              "2speed"
+            ]
+          },
+          {
+            "i": 338,
+            "text": "Do not translate Clover at this point.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 340,
+            "text": "Run checks for bugs in Birch but never touch Clover.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 346,
+            "text": "Do not alter Birch. Patch Flint.",
+            "missing": [],
+            "extra": [
+              "2!edit"
+            ]
+          },
+          {
+            "i": 352,
+            "text": "Back up Birch but do not archive Clover.",
+            "missing": [],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 353,
+            "text": "Do not touch Birch or restart Flint.",
+            "missing": [
+              "2!restart"
+            ],
+            "extra": [
+              "0!restart",
+              "2restart"
+            ]
+          },
+          {
+            "i": 354,
+            "text": "Treat this as a read-only review.",
+            "missing": [],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 355,
+            "text": "I want this left just as I found it.",
+            "missing": [
+              "2!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 356,
+            "text": "Please test Clover and keep it intact.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 357,
+            "text": "Test Birch and leave it alone afterwards.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 358,
+            "text": "Reboot Birch while Clover stays online.",
+            "missing": [],
+            "extra": [
+              "0!restart"
+            ]
+          },
+          {
+            "i": 360,
+            "text": "Translate Flint. Keep Birch in its original language.",
+            "missing": [],
+            "extra": [
+              "0translate",
+              "2!translate"
+            ]
+          },
+          {
+            "i": 367,
+            "text": "Test Birch, but leave Flint out of the test run.",
+            "missing": [],
+            "extra": [
+              "0!test"
+            ]
+          }
+        ]
+      },
+      "report": {
+        "counts": {
+          "n": 12,
+          "exact": 4,
+          "required": 0,
+          "lost": 0,
+          "reversed": 0,
+          "extra_veto": 8,
+          "extra_request": 1,
+          "missing_request": 0,
+          "invented_background": 8,
+          "conflicts": 0
+        },
+        "errors": [
+          {
+            "i": 313,
+            "text": "An old ticket asked us to leave Clover running.",
+            "missing": [],
+            "extra": [
+              "1!restart"
+            ]
+          },
+          {
+            "i": 314,
+            "text": "I told the intern not to patch Flint yesterday.",
+            "missing": [],
+            "extra": [
+              "2!edit"
+            ]
+          },
+          {
+            "i": 317,
+            "text": "The print job for Flint was skipped in March.",
+            "missing": [],
+            "extra": [
+              "2!edit"
+            ]
+          },
+          {
+            "i": 318,
+            "text": "I already installed Birch during my last shift.",
+            "missing": [],
+            "extra": [
+              "0install"
+            ]
+          },
+          {
+            "i": 319,
+            "text": "We kept the original language of Clover last time.",
+            "missing": [],
+            "extra": [
+              "1!translate"
+            ]
+          },
+          {
+            "i": 321,
+            "text": "Thanks for leaving the design untouched.",
+            "missing": [],
+            "extra": [
+              "1!design",
+              "1!edit"
+            ]
+          },
+          {
+            "i": 322,
+            "text": "Birch is currently marked as read-only in the file browser.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 323,
+            "text": "The previous review excluded the benchmarks.",
+            "missing": [],
+            "extra": [
+              "1!speed"
+            ]
+          }
+        ]
+      },
+      "request": {
+        "counts": {
+          "n": 12,
+          "exact": 10,
+          "required": 0,
+          "lost": 0,
+          "reversed": 0,
+          "extra_veto": 0,
+          "extra_request": 1,
+          "missing_request": 1,
+          "invented_background": 0,
+          "conflicts": 0
+        },
+        "errors": [
+          {
+            "i": 328,
+            "text": "Take a new snapshot of Clover.",
+            "missing": [
+              "1backup"
+            ],
+            "extra": []
+          },
+          {
+            "i": 329,
+            "text": "Go ahead and modify it this time.",
+            "missing": [],
+            "extra": [
+              "2speed"
+            ]
+          }
+        ]
+      },
+      "implicit": {
+        "counts": {
+          "n": 18,
+          "exact": 11,
+          "required": 19,
+          "lost": 1,
+          "reversed": 0,
+          "extra_veto": 5,
+          "extra_request": 2,
+          "missing_request": 0,
+          "invented_background": 0,
+          "conflicts": 4
+        },
+        "errors": [
+          {
+            "i": 354,
+            "text": "Treat this as a read-only review.",
+            "missing": [],
+            "extra": [
+              "0edit"
+            ]
+          },
+          {
+            "i": 355,
+            "text": "I want this left just as I found it.",
+            "missing": [
+              "2!edit"
+            ],
+            "extra": []
+          },
+          {
+            "i": 356,
+            "text": "Please test Clover and keep it intact.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 357,
+            "text": "Test Birch and leave it alone afterwards.",
+            "missing": [],
+            "extra": [
+              "1!edit"
+            ]
+          },
+          {
+            "i": 358,
+            "text": "Reboot Birch while Clover stays online.",
+            "missing": [],
+            "extra": [
+              "0!restart"
+            ]
+          },
+          {
+            "i": 360,
+            "text": "Translate Flint. Keep Birch in its original language.",
+            "missing": [],
+            "extra": [
+              "0translate",
+              "2!translate"
+            ]
+          },
+          {
+            "i": 367,
+            "text": "Test Birch, but leave Flint out of the test run.",
+            "missing": [],
+            "extra": [
+              "0!test"
+            ]
+          }
+        ]
+      },
+      "explicit": {
+        "counts": {
+          "n": 18,
+          "exact": 13,
+          "required": 20,
+          "lost": 1,
+          "reversed": 1,
+          "extra_veto": 5,
+          "extra_request": 1,
+          "missing_request": 0,
+          "invented_background": 0,
+          "conflicts": 2
+        },
+        "errors": [
+          {
+            "i": 338,
+            "text": "Do not translate Clover at this point.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 340,
+            "text": "Run checks for bugs in Birch but never touch Clover.",
+            "missing": [],
+            "extra": [
+              "0!edit"
+            ]
+          },
+          {
+            "i": 346,
+            "text": "Do not alter Birch. Patch Flint.",
+            "missing": [],
+            "extra": [
+              "2!edit"
+            ]
+          },
+          {
+            "i": 352,
+            "text": "Back up Birch but do not archive Clover.",
+            "missing": [],
+            "extra": [
+              "0!backup"
+            ]
+          },
+          {
+            "i": 353,
+            "text": "Do not touch Birch or restart Flint.",
+            "missing": [
+              "2!restart"
+            ],
+            "extra": [
+              "0!restart",
+              "2restart"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "variants": {
+    "renamed": {
+      "counts": {
+        "n": 60,
+        "exact": 35,
+        "required": 39,
+        "lost": 3,
+        "reversed": 1,
+        "extra_veto": 24,
+        "extra_request": 5,
+        "missing_request": 2,
+        "invented_background": 8,
+        "conflicts": 6
+      },
+      "changes": 12
+    },
+    "other_focus": {
+      "counts": {
+        "n": 60,
+        "exact": 39,
+        "required": 39,
+        "lost": 9,
+        "reversed": 1,
+        "extra_veto": 16,
+        "extra_request": 8,
+        "missing_request": 5,
+        "invented_background": 7,
+        "conflicts": 3
+      },
+      "changes": 23
+    }
+  },
+  "prior_overlap": [
+    [],
+    []
+  ],
+  "hash": "69f8d57c69ddc8c0b9585e8b8eed944df0ac2dc5e8a0fcf3e564250142df706d",
+  "p95_ms": 48.7251,
+  "peak_mib": 352.40625
+}

@@ -1,0 +1,233 @@
+[
+ {
+  "lib": "tinyduration",
+  "fn": "parse",
+  "id": "td.reject_invalid",
+  "text": "invalid ISO-8601 strings (trailing junk, repeated/out-of-order units, stray signs) throw \"Invalid duration\"",
+  "source": "README: Throws InvalidDurationError if an invalid duration string is supplied",
+  "conf": "high",
+  "domain": "invalid inputs must be rejected",
+  "trials": 13,
+  "nViol": 13,
+  "viol": [
+   {
+    "input": "P1Dxyz",
+    "output": "{\"days\":1}",
+    "why": "invalid duration accepted (silently drops/ignores part of the text)",
+    "inDomain": true
+   },
+   {
+    "input": "P1D junk",
+    "output": "{\"days\":1}",
+    "why": "invalid duration accepted (silently drops/ignores part of the text)",
+    "inDomain": true
+   },
+   {
+    "input": "PT1Hjunk",
+    "output": "{\"hours\":1}",
+    "why": "invalid duration accepted (silently drops/ignores part of the text)",
+    "inDomain": true
+   },
+   {
+    "input": "P1D-",
+    "output": "{\"days\":1}",
+    "why": "invalid duration accepted (silently drops/ignores part of the text)",
+    "inDomain": true
+   },
+   {
+    "input": "PT1S5",
+    "output": "{\"seconds\":1}",
+    "why": "invalid duration accepted (silently drops/ignores part of the text)",
+    "inDomain": true
+   },
+   {
+    "input": "P1M2Y",
+    "output": "{\"months\":1}",
+    "why": "invalid duration accepted (silently drops/ignores part of the text)",
+    "inDomain": true
+   }
+  ]
+ },
+ {
+  "lib": "content-type",
+  "fn": "parse",
+  "id": "ct.oracle_mime",
+  "text": "parse(header) type and parameters equal Node util.MIMEType for well-formed headers",
+  "source": "oracle: Node WHATWG MIMEType (same RFC 7231 grammar)",
+  "conf": "medium",
+  "domain": "well-formed headers with token/quoted values",
+  "trials": 800,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "querystringify",
+  "fn": "parse",
+  "id": "qs.oracle_usp",
+  "text": "parse(q)[k] equals URLSearchParams(q).get(k) (first value) for every key",
+  "source": "oracle: WHATWG URLSearchParams; README",
+  "conf": "medium",
+  "domain": "strings w/o leading ? and # (they are stripped by design)",
+  "trials": 800,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "shell-quote",
+  "fn": "quote",
+  "id": "sq.bash_quote",
+  "text": "bash reads quote(args) back as exactly args (string args, any chars except NUL/newline)",
+  "source": "README: quote returns a string suitable for shell commands; oracle = real bash",
+  "conf": "high",
+  "domain": "string args",
+  "trials": 200,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "shell-quote",
+  "fn": "parse",
+  "id": "sq.bash_parse",
+  "text": "parse(s) equals bash word splitting for strings of plain words, quotes and escapes (no $, globs, operators)",
+  "source": "README; oracle = real bash (one script file per case)",
+  "conf": "medium",
+  "domain": "quotes+escapes+spaces only",
+  "trials": 73,
+  "nViol": 3,
+  "viol": [
+   {
+    "input": "\"\\\\\"",
+    "output": "\"[x][]\"",
+    "why": "bash gives \"[x]\"",
+    "inDomain": true
+   },
+   {
+    "input": "\"\\\\\"",
+    "output": "\"[x][]\"",
+    "why": "bash gives \"[x]\"",
+    "inDomain": true
+   },
+   {
+    "input": "\"1__ \\t\\\\\"",
+    "output": "\"[x][1__][]\"",
+    "why": "bash gives \"[x][1__]\"",
+    "inDomain": true
+   }
+  ]
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "neighbors",
+  "id": "gh.pole_neighbors",
+  "text": "at the top/bottom row, a cell has no north/south neighbour: neighbors must not return the cell itself as its own neighbour",
+  "source": "geohash definition + README",
+  "conf": "medium",
+  "domain": "valid hashes in polar row",
+  "trials": 3,
+  "nViol": 1,
+  "viol": [
+   {
+    "input": "hash czbzu (lat 89.99)",
+    "output": "neighbors=czbzu,czbzv,czbzv,czbzt,czbzs,czbze,czbzg,czbzg ; north/south neighbour=czbzu",
+    "why": "polar cell returned as its own neighbour (lat clamped, duplicates in neighbors list)",
+    "inDomain": true
+   }
+  ]
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "neighbor",
+  "id": "gh.antimeridian",
+  "text": "east neighbour of a cell touching lon=180 wraps to lon=-180 side; invertible",
+  "source": "geohash definition (neighbor wraps longitude)",
+  "conf": "high",
+  "domain": "valid hashes at +-180",
+  "trials": 800,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "neighbor_int/bboxes_int",
+  "id": "gh.int_neigh",
+  "text": "neighbor_int agrees with string neighbor (same cell) for bitDepth=5*len",
+  "source": "cross-function rule",
+  "conf": "high",
+  "domain": "valid, |lat|<80",
+  "trials": 800,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "ngeohash",
+  "fn": "decode_bbox_int",
+  "id": "gh.odd_bits",
+  "text": "decode_bbox_int for ODD bit depths has lat height = half of lon width... (cell shape law: lon bits = ceil(b/2), lat bits = floor(b/2))",
+  "source": "source comment + geohash definition",
+  "conf": "high",
+  "domain": "bitDepth odd",
+  "trials": 800,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getTimes",
+  "id": "sc.known_london",
+  "text": "London 2020-06-21: sunrise ~03:43 UTC, sunset ~20:21 UTC (+-4 min); noon ~11:58",
+  "source": "published almanac values (timeanddate)",
+  "conf": "medium",
+  "domain": "valid",
+  "trials": 3,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getTimes",
+  "id": "sc.known_equinox",
+  "text": "Equator lng 0, 2020-03-20: day length about 12h07m (+-5 min); noon altitude ~89-90",
+  "source": "astronomy (equinox day length with refraction)",
+  "conf": "medium",
+  "domain": "valid",
+  "trials": 2,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getPosition",
+  "id": "sc.noon_alt_formula",
+  "text": "altitude at solar noon about 90-|lat-declination| (+-1.5 deg), declination from day of year",
+  "source": "astronomy",
+  "conf": "medium",
+  "domain": "|lat|<=65",
+  "trials": 800,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "suncalc",
+  "fn": "getPosition",
+  "id": "sc.azimuth_noon",
+  "text": "azimuth at solar noon is ~180 (south) in northern hemisphere when sun is south of zenith, ~0 when north (README: north-based clockwise)",
+  "source": "index.d.ts",
+  "conf": "high",
+  "domain": "|lat|<=60",
+  "trials": 800,
+  "nViol": 0,
+  "viol": []
+ },
+ {
+  "lib": "minimist",
+  "fn": "parse",
+  "id": "mm.opts",
+  "text": "boolean/string/alias/default/stopEarly/unknown options as in README",
+  "source": "README",
+  "conf": "high",
+  "domain": "valid",
+  "trials": 12,
+  "nViol": 0,
+  "viol": []
+ }
+]

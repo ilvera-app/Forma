@@ -1,0 +1,9 @@
+# Metacognition test plan · fixed before running
+
+Use the previous discovery split and hidden output pairs. Only predict equality of two stored results. Eight observations are free. The budget permits 24 additional observations for one quarter of cases. The new reader can use all 32. Both readers use the previous comparison features and ridge regression. This is a replay study on a previously examined dataset.
+
+Primary comparison is realised Brier error per test function under the same budget. Compare random allocation in expectation, uncertainty p(1−p) averaged across predictions, predicted current error, and predicted error reduction from observing more. Also report never, always, and a hindsight ceiling at this fixed budget. Assign ties fractionally in expectation so input order never decides. A simple baseline uses how often the first eight outputs differ. Compare prediction error and benefit separately. Report residual failures where the model was confident.
+
+Train the two forecasts only on outcomes from packages the first readers did not train on. Use the same cheap input, uncertainty and output variation for both. Fit on validation fold 1 using readers trained on folds 2–4. Hold back fold 0 for scoring with earlier duplicate exclusions. Do not select settings by test results. Report results also on the varied subgroup and package averages. Use a package bootstrap for paired policy differences conditional on the fitted allocation. Include an independent check where picking extra observations cannot use hidden outcomes.
+
+Formal check separately. Compare arithmetic midpoint of two ordered unsigned 32-bit numbers under mathematical and wrapping addition. Check a correction and remove an assumption. Do not credit the AI with deriving the fix or choosing these checks.

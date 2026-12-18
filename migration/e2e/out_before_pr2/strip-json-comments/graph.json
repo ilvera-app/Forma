@@ -1,0 +1,448 @@
+{
+ "strip-json-comments/index.js::stripWithoutWhitespace": {
+  "id": "strip-json-comments/index.js::stripWithoutWhitespace",
+  "lib": "strip-json-comments",
+  "kind": "fn",
+  "fn": "index.js::stripWithoutWhitespace",
+  "file": "index.js",
+  "name": "stripWithoutWhitespace",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 87,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "candidate",
+   "rs": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/strip-json-comments__stripWithoutWhitespace.rs",
+   "exe": "C:/Users/ilver/Desktop/AI/t4/ty1/out/rust/strip-json-comments__stripWithoutWhitespace.exe",
+   "types": [],
+   "ret": "str",
+   "throws": false,
+   "clippy_claim": "clean",
+   "engine": "t4"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "strip_without_whitespace",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_strip_json_comments",
+   "claim": [
+    1,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": {
+   "n": 2,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 85,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "dyn_replay": {
+   "n": 80,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 7,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": {
+   "verdict": "PROVEN",
+   "bounds": null,
+   "why": null,
+   "cx": null,
+   "prover": "pv4"
+  },
+  "clippy": true,
+  "form": "typed",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": false,
+     "why": "only 2 replayable cases (<20)"
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 3,
+     "cap": 53
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "PROVEN",
+   "reward": 0.438
+  },
+  "level": "PROVEN",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "strip-json-comments/index.js::stripWithWhitespace": {
+  "id": "strip-json-comments/index.js::stripWithWhitespace",
+  "lib": "strip-json-comments",
+  "kind": "fn",
+  "fn": "index.js::stripWithWhitespace",
+  "file": "index.js",
+  "name": "stripWithWhitespace",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 1101,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "string method replaceAll with a regex"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "strip_with_whitespace",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_strip_json_comments",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 1059,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 42,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 18,
+     "cap": 53
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "strip-json-comments/index.js::isEscaped": {
+  "id": "strip-json-comments/index.js::isEscaped",
+  "lib": "strip-json-comments",
+  "kind": "fn",
+  "fn": "index.js::isEscaped",
+  "file": "index.js",
+  "name": "isEscaped",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 805,
+  "intent": {
+   "facts": 0,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "call of unknown function Boolean"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "is_escaped",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_strip_json_comments",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 791,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 14,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": true,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": true,
+     "why": "",
+     "rust_lines": 36,
+     "cap": 77
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.8
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "strip-json-comments/index.js::stripJsonComments": {
+  "id": "strip-json-comments/index.js::stripJsonComments",
+  "lib": "strip-json-comments",
+  "kind": "fn",
+  "fn": "index.js::stripJsonComments",
+  "file": "index.js",
+  "name": "stripJsonComments",
+  "module": "index",
+  "lifted": "ok",
+  "rec_n": 774,
+  "intent": {
+   "facts": 7,
+   "violated": 0,
+   "bugs": 0
+  },
+  "bug_flags": null,
+  "typed": {
+   "status": "none",
+   "why": "destructuring default"
+  },
+  "dyn": {
+   "status": "candidate",
+   "why": null,
+   "unit": "u0",
+   "rname": "strip_json_comments",
+   "crate_src": "C:/Users/ilver/Desktop/AI/t2/src1/rust/lib_strip_json_comments",
+   "claim": [
+    400,
+    0
+   ],
+   "engine": "t2"
+  },
+  "typed_replay": null,
+  "dyn_replay": {
+   "n": 746,
+   "bad": 0,
+   "state": "clean",
+   "skipped": 28,
+   "rows": [],
+   "candidate": "ok"
+  },
+  "proof": null,
+  "clippy": true,
+  "form": "dynamic",
+  "gate": {
+   "passed": false,
+   "rules": {
+    "G1": {
+     "ok": true,
+     "why": ""
+    },
+    "G2": {
+     "ok": true,
+     "why": ""
+    },
+    "G3b": {
+     "ok": true,
+     "why": ""
+    },
+    "G3": {
+     "ok": true,
+     "why": "",
+     "n": 0
+    },
+    "G4": {
+     "ok": true,
+     "why": ""
+    },
+    "G5": {
+     "ok": false,
+     "why": "420 Rust lines > cap 239 (3 x 63 + 50)",
+     "rust_lines": 420,
+     "cap": 239
+    },
+    "G6": {
+     "ok": true,
+     "why": ""
+    },
+    "G7": {
+     "ok": true,
+     "why": "",
+     "detail": {
+      "fmt": true,
+      "clippy": true,
+      "compile": true,
+      "why": ""
+     }
+    }
+   },
+   "level": "TESTED",
+   "reward": 0.438
+  },
+  "level": "TESTED",
+  "last_skill": null,
+  "lift_n": 400,
+  "rec_lock": true
+ },
+ "LIB:strip-json-comments": {
+  "id": "LIB:strip-json-comments",
+  "lib": "strip-json-comments",
+  "kind": "lib",
+  "assembled": 1,
+  "built": 1,
+  "built_ok": true,
+  "report": "C:/Users/ilver/Desktop/AI/e2e/out/strip-json-comments/MIGRATION_REPORT.md",
+  "forms_in_crate": {
+   "strip-json-comments/index.js::stripWithoutWhitespace": "typed",
+   "strip-json-comments/index.js::stripWithWhitespace": "dynamic",
+   "strip-json-comments/index.js::isEscaped": "dynamic",
+   "strip-json-comments/index.js::stripJsonComments": "dynamic"
+  },
+  "test_result": {
+   "rc": 0,
+   "passed": 1,
+   "failed": 0,
+   "tail": " (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\strip_json_comments_rs_check-93d36307af9a422e.exe)\n     Running tests\\t_index_strip_without_whitespace.rs (C:/Users/ilver/Desktop/AI/e2e/target\\release\\deps\\t_index_strip_without_whitespace-2622d71873e687b5.exe)\n   Doc-tests strip_json_comments_rs\n"
+  },
+  "tests_written": "tests written 1, skipped 0",
+  "crate_name": "strip_json_comments_rs",
+  "crate_root": "C:/Users/ilver/Desktop/AI/e2e/out/strip-json-comments/crate/",
+  "mods": {
+   "index": [
+    "strip-json-comments/index.js::stripWithoutWhitespace",
+    "strip-json-comments/index.js::stripWithWhitespace",
+    "strip-json-comments/index.js::isEscaped",
+    "strip-json-comments/index.js::stripJsonComments"
+   ]
+  },
+  "dyn_any": true,
+  "fmt_clean": true,
+  "build_err": "",
+  "check_exe": "C:/Users/ilver/Desktop/AI/e2e/target/release/strip_json_comments_rs_check.exe",
+  "clippy_dirty": {},
+  "clippy_counts": {},
+  "clippy_lines": {}
+ }
+}

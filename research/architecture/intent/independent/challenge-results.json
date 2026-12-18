@@ -1,0 +1,75 @@
+{
+  "correctness": {
+    "base": {
+      "selected": 379,
+      "correct": 379,
+      "wrong": 0,
+      "rows": 552,
+      "withheld": 173,
+      "incomplete": 11,
+      "both_pass": 140,
+      "invalid_reference": 8,
+      "unsupported": 10,
+      "both_fail": 4,
+      "selected_tasks": 221
+    },
+    "prompt": {
+      "selected": 59,
+      "correct": 59,
+      "wrong": 0,
+      "rows": 108,
+      "withheld": 49,
+      "incomplete": 1,
+      "both_pass": 32,
+      "invalid example": 16,
+      "selected_tasks": 37
+    },
+    "all": {
+      "selected": 438,
+      "correct": 438,
+      "wrong": 0,
+      "rows": 660,
+      "withheld": 222,
+      "incomplete": 12,
+      "both_pass": 172,
+      "invalid_reference": 8,
+      "unsupported": 10,
+      "invalid example": 16,
+      "both_fail": 4,
+      "selected_tasks": 258
+    }
+  },
+  "lbpp": {
+    "priority": {
+      "weighted": {
+        "tasks": 51.0,
+        "selected": 17.0,
+        "passed": 16.0,
+        "withheld": 34.0,
+        "failed": 1.0,
+        "working_alternative": 0.0
+      },
+      "rate": 0.9411764705882353,
+      "failures": [
+        "lbpp/117"
+      ]
+    },
+    "rotate": {
+      "weighted": {
+        "tasks": 51.0,
+        "selected": 15.292424242424243,
+        "passed": 14.625757575757577,
+        "withheld": 35.70757575757576,
+        "failed": 0.6666666666666666,
+        "working_alternative": 0.0
+      },
+      "rate": 0.9564054295055979,
+      "failures": [
+        "lbpp/117"
+      ]
+    }
+  },
+  "rejected_edits": 1980,
+  "release": false,
+  "permission": null
+}
